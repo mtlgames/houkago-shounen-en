@@ -1,0 +1,338 @@
+[
+ {
+  "id": "speaker:1",
+  "box": "speaker",
+  "jp": "ＮＳＤ＿ＢＵＰ＿ＬＥＦＴ",
+  "en": ""
+ },
+ {
+  "id": "speaker:2",
+  "box": "speaker",
+  "jp": "ＮＳＤ＿ＢＵＰ＿ＲＩＧＨＴ",
+  "en": ""
+ },
+ {
+  "id": "speaker:3",
+  "box": "speaker",
+  "jp": "ＮＳＤ＿ＢＵＰ＿ＷＩｎ",
+  "en": ""
+ },
+ {
+  "id": "speaker:4",
+  "box": "speaker",
+  "jp": "!おさむ!",
+  "en": ""
+ },
+ {
+  "id": "speaker:5",
+  "box": "speaker",
+  "jp": "!あつし!の声",
+  "en": ""
+ },
+ {
+  "id": "speaker:6",
+  "box": "speaker",
+  "jp": "!かずゆき!の声",
+  "en": ""
+ },
+ {
+  "id": "speaker:7",
+  "box": "speaker",
+  "jp": "!よしお!の声",
+  "en": ""
+ },
+ {
+  "id": "speaker:8",
+  "box": "speaker",
+  "jp": "お母さんの声",
+  "en": ""
+ },
+ {
+  "id": "speaker:9",
+  "box": "speaker",
+  "jp": "!まゆみ!",
+  "en": ""
+ },
+ {
+  "id": "speaker:10",
+  "box": "speaker",
+  "jp": "!お母さん!",
+  "en": ""
+ },
+ {
+  "id": "speaker:11",
+  "box": "speaker",
+  "jp": "!お父さん!",
+  "en": ""
+ },
+ {
+  "id": "speaker:12",
+  "box": "speaker",
+  "jp": "!あつし!",
+  "en": ""
+ },
+ {
+  "id": "speaker:13",
+  "box": "speaker",
+  "jp": "!かずゆき!",
+  "en": ""
+ },
+ {
+  "id": "speaker:14",
+  "box": "speaker",
+  "jp": "!よしお!",
+  "en": ""
+ },
+ {
+  "id": "speaker:15",
+  "box": "speaker",
+  "jp": "!ともひろ!",
+  "en": ""
+ },
+ {
+  "id": "speaker:16",
+  "box": "speaker",
+  "jp": "!はるみ!",
+  "en": ""
+ },
+ {
+  "id": "speaker:17",
+  "box": "speaker",
+  "jp": "!のりこ!",
+  "en": ""
+ },
+ {
+  "id": "speaker:18",
+  "box": "speaker",
+  "jp": "電話",
+  "en": ""
+ },
+ {
+  "id": "speaker:19",
+  "box": "speaker",
+  "jp": "時報",
+  "en": ""
+ },
+ {
+  "id": "speaker:20",
+  "box": "speaker",
+  "jp": "!おさむ!・まゆみ",
+  "en": ""
+ },
+ {
+  "id": "speaker:21",
+  "box": "speaker",
+  "jp": "テレビ",
+  "en": ""
+ },
+ {
+  "id": "speaker:22",
+  "box": "speaker",
+  "jp": "!おさむ!・!まゆみ!",
+  "en": ""
+ },
+ {
+  "id": "speaker:23",
+  "box": "speaker",
+  "jp": "みんな",
+  "en": ""
+ },
+ {
+  "id": "speaker:24",
+  "box": "speaker",
+  "jp": "!お父さん!・!お母さん!",
+  "en": ""
+ },
+ {
+  "id": "speaker:25",
+  "box": "speaker",
+  "jp": "まゆみ",
+  "en": ""
+ },
+ {
+  "id": "speaker:26",
+  "box": "speaker",
+  "jp": "!ちかこ!",
+  "en": ""
+ },
+ {
+  "id": "speaker:27",
+  "box": "speaker",
+  "jp": "!たつや!",
+  "en": ""
+ },
+ {
+  "id": "speaker:28",
+  "box": "speaker",
+  "jp": "!まこと!",
+  "en": ""
+ },
+ {
+  "id": "speaker:29",
+  "box": "speaker",
+  "jp": "!せつこ!",
+  "en": ""
+ },
+ {
+  "id": "speaker:30",
+  "box": "speaker",
+  "jp": "？？？",
+  "en": ""
+ },
+ {
+  "id": "speaker:31",
+  "box": "speaker",
+  "jp": "!かおる!",
+  "en": ""
+ },
+ {
+  "id": "speaker:32",
+  "box": "speaker",
+  "jp": "２人",
+  "en": ""
+ },
+ {
+  "id": "speaker:33",
+  "box": "speaker",
+  "jp": "!おばあちゃん!",
+  "en": ""
+ },
+ {
+  "id": "speaker:34",
+  "box": "speaker",
+  "jp": "!おさむ!たち",
+  "en": ""
+ },
+ {
+  "id": "speaker:35",
+  "box": "speaker",
+  "jp": "!たけし!",
+  "en": ""
+ },
+ {
+  "id": "speaker:36",
+  "box": "speaker",
+  "jp": "子猫",
+  "en": ""
+ },
+ {
+  "id": "speaker:37",
+  "box": "speaker",
+  "jp": "!みよ!",
+  "en": ""
+ },
+ {
+  "id": "speaker:38",
+  "box": "speaker",
+  "jp": "３人",
+  "en": ""
+ },
+ {
+  "id": "speaker:39",
+  "box": "speaker",
+  "jp": "４人",
+  "en": ""
+ },
+ {
+  "id": "speaker:40",
+  "box": "speaker",
+  "jp": "!まゆみ!・!のりこ!",
+  "en": ""
+ },
+ {
+  "id": "speaker:41",
+  "box": "speaker",
+  "jp": "猫",
+  "en": ""
+ },
+ {
+  "id": "speaker:42",
+  "box": "speaker",
+  "jp": "カミナリおやじ",
+  "en": ""
+ },
+ {
+  "id": "speaker:43",
+  "box": "speaker",
+  "jp": "!ひでき!",
+  "en": ""
+ },
+ {
+  "id": "speaker:44",
+  "box": "speaker",
+  "jp": "!だいすけ!",
+  "en": ""
+ },
+ {
+  "id": "speaker:45",
+  "box": "speaker",
+  "jp": "!いく!",
+  "en": ""
+ },
+ {
+  "id": "speaker:46",
+  "box": "speaker",
+  "jp": "!だいすけ !",
+  "en": ""
+ },
+ {
+  "id": "speaker:47",
+  "box": "speaker",
+  "jp": "!井上先生!",
+  "en": ""
+ },
+ {
+  "id": "speaker:48",
+  "box": "speaker",
+  "jp": "あつし",
+  "en": ""
+ },
+ {
+  "id": "speaker:49",
+  "box": "speaker",
+  "jp": "４人!",
+  "en": ""
+ },
+ {
+  "id": "speaker:50",
+  "box": "speaker",
+  "jp": "女子",
+  "en": ""
+ },
+ {
+  "id": "speaker:51",
+  "box": "speaker",
+  "jp": "男子",
+  "en": ""
+ },
+ {
+  "id": "speaker:52",
+  "box": "speaker",
+  "jp": "家の人",
+  "en": ""
+ },
+ {
+  "id": "speaker:53",
+  "box": "speaker",
+  "jp": "!たつや!の母",
+  "en": ""
+ },
+ {
+  "id": "speaker:54",
+  "box": "speaker",
+  "jp": "５人",
+  "en": ""
+ },
+ {
+  "id": "speaker:55",
+  "box": "speaker",
+  "jp": "エラーメッセージ",
+  "en": ""
+ },
+ {
+  "id": "speaker:56",
+  "box": "speaker",
+  "jp": "ラジオ",
+  "en": ""
+ }
+]

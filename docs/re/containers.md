@@ -41,9 +41,13 @@ bottom-up), 4bpp tiles, palettes, 16-bit tilemaps, sprite cell sets. `tools/gfx.
   header's used size and every file in the file table. Files can grow and move, NitroFS holds the offsets.
 - **RAM:** no free run found in ARM9 or the overlays. The one zero run in ARM9, `0x02000BA1`-`0x02003000`, is a
   **guess**: not poisoned, don't use it before a trap-byte tour.
-- **Hook RAM plan (guess):** the main heap runs `0x020C92E0`-`0x023E0000`, start literal at `0x02037184`. Raise it and
-  load the hook there. `0x020C92E0` is exactly the end of ovl1 with its BSS.
-- `.mes` files load into heap buffers; whether a longer file fits is untested. Phase 5 must test it.
+- **Room behind overlay 1:** the main heap runs `0x020C92E0`-`0x023E0000`, start literal at `0x02037184` (the only copy).
+  `0x020C92E0` is exactly the end of ovl1 with its BSS. `gametext.insert` raises the literal when overlay 1 grows; hooks can
+  go there the same way. Overlays 2-6 end far below it and can grow without touching the heap.
+- **Tested (2026-12-24):** a ROM with every movable string moved (overlay 1 larger by 17 KB beyond its BSS) and 12 KB more in
+  each reached `.mes` looked like the original for 1,300 frames in `S_op`, `S_0010`, `S_0130`, `S_0150`, `S_HEvent02`, `S_end`,
+  `S_mg_start`, `mg1`-`mg3`, `menu_sweets`, `menu_friend`, `name`, `title` and `save`. Free heap was not measured, nor were other
+  scenes run.
 
 ## Debug leftovers: verified as present, not started
 

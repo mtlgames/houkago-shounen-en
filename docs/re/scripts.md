@@ -24,9 +24,30 @@ to either one hangs in the line index loop (`0x0207EEA0`) with a garbage length.
 | Call | Handler | Arguments |
 |---|---|---|
 | 0501 | `0x0201BF18` | say: speaker line id, text line id, box side, style |
-| 0502 | `0x0201BF9C` | say with text from the script's data segment, not the `.mes` |
-| 0504 | `0x0201C134` | text from the data segment |
-| 0506 | `0x0201C17C` | choices from the data segment |
+| 0502 | `0x0201BF9C` | menu: speaker, question, row of pointers to the choices ending in 0; dx unknown |
+| 0504 | `0x0201C134` | narration, time |
+| 0506 | `0x0201C17C` | say: speaker, text |
+| 0003 | `0x0201AF84` | place name of the scene (from the strings passed; not traced further) |
+| 0B06 | `0x0201DAA4` | the same with another handler |
+| 0628 | not traced | help box: four lines, one string each |
+| 0002 | `0x0201AF60` | `printf` for the developers, not shown |
+
+All but 0501 take strings of the script's data segment.
+
+## Data segment: verified by `tests/test_text.py`
+
+- The game copies it into a zeroed 64 KB segment (`0x0202438C`), length = data size + (code size & 15). The scripts use one or two
+  words behind it as variables, never more than 0x40 bytes, so longer strings go behind that.
+- Every string shown has exactly one pointer: a `mov reg, imm16` at the call, or a word of a menu row. Many scripts also carry
+  menus nothing refers to, such as the library's yes/no at 0xCCA.
+- Menu rows sit in a group before their strings. A call takes one row, a computed row of the group (`add cx, table`), or a row
+  picked by a helper function.
+- A coordinate can equal a string's address (0xCCC is 0.8 in 1/4096ths). Rewrite a pointer only where a call uses it.
+
+## Which scripts run: verified by `test_dead_scripts`
+
+ARM9 starts only `S_op`; every other script is started by name from a script. 12 are never named by one that runs: `S_001a`,
+`S_001a_e01`, `S_001c`, `S_002a`, `S_002b`, `S_0140b`, `S_HEvent`, `S_item`, `S_nsd`, `dbg_mes`, `dbg_sel`, `dbg_snd`.
 
 Others used here: 0601/0602 set and get a variable, 0605/0606 flags, 0B03 start minigame N (0-14), 0B0B shop, 0B0C radio,
 0B0D and 0B0E eremeka crane. Handlers of the rest are in the dispatcher.

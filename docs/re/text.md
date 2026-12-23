@@ -26,8 +26,17 @@ kana has no glyph. The dump holds one half-width run, `･･･` in `S_0260_e01
 | ovl5 `0x02081920`-`0x020837C0` | 213 | same: menko talk and help | verified by reading |
 | ovl6 `0x02079AB0`-`0x0207A5FC` | 30 | same: name entry | verified by reading |
 
-The code counts are pointed-to strings with at least one kana, so all-kanji and all-symbol strings are extra: phase 4
-must list those too. The same strings repeat across ovl3/4/5.
+The code counts are pointed-to strings with at least one kana. `script/` ([format](../script-format.md)) lists all of them, all-kanji
+and all-symbol ones included; `tests/test_text.py` checks that no string is left over. The same strings repeat across ovl3/4/5.
+
+**Line pairs:** in every `.mes`, an odd line is the speaker of the even line after it. All 21,989 say calls pass (n, n + 1).
+
+**The loader's special bytes** (ovl1 `0x0207ED10`): a quote, CR or LF ends a line, and a colon makes it read the six bytes before
+as a line id. None may appear in a message; `mes_insert` refuses them. Phase 5 has to give English other codes for `"` and `:`.
+
+**Fixed arrays:** some code strings are copied byte by byte or indexed, so they can't move or grow (`by_address` in
+`gametext.py` finds them): 23 default names at `0x0204BD48`, 16 bytes each; the file-select defaults at `0x0208271C` and
+`0x0208273C`; `0x020826DC`, `0x020826E7`, `0x020B1DA7`; and digit and kana tables of 3 bytes a glyph.
 
 `dbg_mes`, `dbg_sel`, `dbg_snd` are developer scripts. `S_001a.mes` has raw blank lines after line 101 (test scene).
 
@@ -69,6 +78,8 @@ The main loop is ovl1 `0x020842AC`; on `!` it calls `0x02084A18`, the only calle
     (friendship, a guess) replaces the result with the nickname at `0x0206CDBE`. Verified by disassembly otherwise.
     English must cut and join names differently for 4 and 5.
   - 23 夢 (dream, `0x0206CDD0`), 24 時, 25 分, 26 おまいり, 27 数, 28 数２: numbers drawn as full-width digits.
+- Code strings have codes of their own, seen in the text and not traced: `@` line break (one string has `*`), `cNN`..`c14` colour,
+  `c`..`c` highlight, `c*NNc` the name with index NN, `%s`.
 - `\n` is a line break. `|KUCHIPAKU_OFF` occurs once; the drawer ignores it.
 - `S_0260.mes` has one `co12基地co15` without its `!`: a typo in the original that shows on screen.
 

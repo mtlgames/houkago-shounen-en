@@ -1,0 +1,1663 @@
+[
+ {
+  "id": "S_mg_start:2",
+  "box": "say",
+  "speaker": "ＮＳＤ＿ＢＵＰ＿ＬＥＦＴ",
+  "jp": "右側に同じキャラが出ています",
+  "same": "S_0000:2",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:4",
+  "box": "say",
+  "speaker": "ＮＳＤ＿ＢＵＰ＿ＲＩＧＨＴ",
+  "jp": "左側に同じキャラが出ています",
+  "same": "S_0000:4",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:6",
+  "box": "say",
+  "speaker": "ＮＳＤ＿ＢＵＰ＿ＷＩｎ",
+  "jp": "同じキャラが指定されています",
+  "same": "S_0000:6",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:8",
+  "box": "say",
+  "speaker": "",
+  "jp": "みんなと前より\\nなかよくなった気がする。",
+  "same": "S_0000:8",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:10",
+  "box": "say",
+  "speaker": "",
+  "jp": "みんなにちょっと\\n嫌われちゃったかも…",
+  "same": "S_0000:10",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:12",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!あつし!!co15と前より\\nなかよくなった気がする。",
+  "same": "S_0000:12",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:14",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!あつし!!co15にちょっと\\n嫌われちゃったかも…",
+  "same": "S_0000:14",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:16",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!かずゆき!!co15と前より\\nなかよくなった気がする。",
+  "same": "S_0000:16",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:18",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!かずゆき!!co15にちょっと\\n嫌われちゃったかも…",
+  "same": "S_0000:18",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:20",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!よしお!!co15と前より\\nなかよくなった気がする。",
+  "same": "S_0000:20",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:22",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!よしお!!co15にちょっと\\n嫌われちゃったかも…",
+  "same": "S_0000:22",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:24",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!ひでき!!co15と前より\\nなかよくなった気がする。",
+  "same": "S_0000:24",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:26",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!ひでき!!co15にちょっと\\n嫌われちゃったかも…",
+  "same": "S_0000:26",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:28",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!だいすけ!!co15と前より\\nなかよくなった気がする。",
+  "same": "S_0000:28",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:30",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!だいすけ!!co15にちょっと\\n嫌われちゃったかも…",
+  "same": "S_0000:30",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:32",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!たけし!!co15と前より\\nなかよくなった気がする。",
+  "same": "S_0000:32",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:34",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!たけし!!co15にちょっと\\n嫌われちゃったかも…",
+  "same": "S_0000:34",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:36",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!ともひろ!!co15と前より\\nなかよくなった気がする。",
+  "same": "S_0000:36",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:38",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!ともひろ!!co15にちょっと\\n嫌われちゃったかも…",
+  "same": "S_0000:38",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:40",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!いく!!co15と前より\\nなかよくなった気がする。",
+  "same": "S_0000:40",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:42",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!いく!!co15にちょっと\\n嫌われちゃったかも…",
+  "same": "S_0000:42",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:44",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!たつや!!co15と前より\\nなかよくなった気がする。",
+  "same": "S_0000:44",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:46",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!たつや!!co15にちょっと\\n嫌われちゃったかも…",
+  "same": "S_0000:46",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:48",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!かおる!!co15と前より\\nなかよくなった気がする。",
+  "same": "S_0000:48",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:50",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!かおる!!co15にちょっと\\n嫌われちゃったかも…",
+  "same": "S_0000:50",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:52",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!はるみ!!co15と前より\\nなかよくなった気がする。",
+  "same": "S_0000:52",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:54",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!はるみ!!co15にちょっと\\n嫌われちゃったかも…",
+  "same": "S_0000:54",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:56",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11委員長!co15と前より\\nなかよくなった気がする。",
+  "same": "S_0000:56",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:58",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11委員長!co15にちょっと\\n嫌われちゃったかも…",
+  "same": "S_0000:58",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:60",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!まこと!!co15と前より\\nなかよくなった気がする。",
+  "same": "S_0000:60",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:62",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!まこと!!co15にちょっと\\n嫌われちゃったかも…",
+  "same": "S_0000:62",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:64",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!せつこ!!co15と前より\\nなかよくなった気がする。",
+  "same": "S_0000:64",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:66",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!せつこ!!co15にちょっと\\n嫌われちゃったかも…",
+  "same": "S_0000:66",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:68",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!みよ!!co15と前より\\nなかよくなった気がする。",
+  "same": "S_0000:68",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:70",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11!みよ!!co15にちょっと\\n嫌われちゃったかも…",
+  "same": "S_0000:70",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:72",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "やった～！　これでぜんぶそろったぞ！",
+  "same": "S_0000:72",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:74",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co13「スー消しコレクター」のカード!co15が\\nカード画面に追加されました！",
+  "same": "S_0000:74",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:76",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co13「めんこコレクター」のカード!co15が\\nカード画面に追加されました！",
+  "same": "S_0000:76",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:78",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co13「牛乳キャップコレクター」のカード!co15が\\nカード画面に追加されました！",
+  "same": "S_0000:78",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:80",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co13「あられ屋コレクター」のカード!co15が\\nカード画面に追加されました！",
+  "same": "S_0000:80",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:82",
+  "box": "say",
+  "speaker": "",
+  "jp": "カード画面は、モード選択から\\nひらくことができます。",
+  "same": "S_0000:82",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:84",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "やった！　!co13空きビン!co15発見！",
+  "same": "S_0000:84",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:86",
+  "box": "say",
+  "speaker": "",
+  "jp": "　　　　～空きビンについて～",
+  "same": "S_0000:86",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:88",
+  "box": "say",
+  "speaker": "",
+  "jp": "町のあちこちに落ちてる!co13空きビン!co15は",
+  "same": "S_0000:88",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:90",
+  "box": "say",
+  "speaker": "",
+  "jp": "!co11あられ屋のおばあちゃん!co15に渡すと\\n１本につき５円に換金してくれます。",
+  "same": "S_0000:90",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:92",
+  "box": "say",
+  "speaker": "",
+  "jp": "たくさん見つけて集めれば\\n大金持ちになれるかも？",
+  "same": "S_0000:92",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:94",
+  "box": "say",
+  "speaker": "!あつし!",
+  "jp": "…ん？　また対戦すんのか？",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:96",
+  "box": "say",
+  "speaker": "!あつし!",
+  "jp": "そろそろトレーニングしたいからさ\\n今度にしようぜ。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:98",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "う、うん…",
+  "same": "S_0010:220",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:100",
+  "box": "say",
+  "speaker": "!かずゆき!",
+  "jp": "げっ、またかよ？",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:102",
+  "box": "say",
+  "speaker": "!かずゆき!",
+  "jp": "対戦ばっかじゃつまんねえから\\nもうやめとこうぜ。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:104",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "う、うん…",
+  "same": "S_0010:220",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:106",
+  "box": "say",
+  "speaker": "!よしお!",
+  "jp": "えっ、まだ対戦やるの？",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:108",
+  "box": "say",
+  "speaker": "!よしお!",
+  "jp": "もう疲れちゃったよ～。\\n…また今度にしない？",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:110",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "う、うん…",
+  "same": "S_0010:220",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:112",
+  "box": "say",
+  "speaker": "!ひでき!",
+  "jp": "え…　まだやるのかい？\\nまったく、キミも飽きないよな。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:114",
+  "box": "say",
+  "speaker": "!ひでき!",
+  "jp": "悪いけど、そんなにヒマじゃないんだ。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:116",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "そ、そっか…",
+  "same": "S_0050:406",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:118",
+  "box": "say",
+  "speaker": "!だいすけ!",
+  "jp": "ま、また対戦するの…？",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:120",
+  "box": "say",
+  "speaker": "!だいすけ!",
+  "jp": "なんか、疲れちゃったから…\\n…ご、ごめんね。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:122",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "う、うん…",
+  "same": "S_0010:220",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:124",
+  "box": "say",
+  "speaker": "!たけし!",
+  "jp": "なんだよ、!co11!おさむ!!co15！",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:126",
+  "box": "say",
+  "speaker": "!たけし!",
+  "jp": "そんなに何度もお前の相手してやると\\n思ってんのか？　ガハハ！",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:128",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "………",
+  "same": "S_0010:100",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:130",
+  "box": "say",
+  "speaker": "!ともひろ!",
+  "jp": "……またですか～？",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:132",
+  "box": "say",
+  "speaker": "!ともひろ!",
+  "jp": "ぼく、読みたい本があるので…\\n今度にしてください。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:134",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "う、うん…",
+  "same": "S_0010:220",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:136",
+  "box": "say",
+  "speaker": "!いく!",
+  "jp": "…ふ～ん、!co11!おさむ!!co15って\\n遊ぶのが大好きなんだね。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:138",
+  "box": "say",
+  "speaker": "!いく!",
+  "jp": "ぼく、疲れちゃったから…\\n今日はもういいや。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:140",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "そ、そっか…",
+  "same": "S_0050:406",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:142",
+  "box": "say",
+  "speaker": "!せつこ!",
+  "jp": "えっ！　まだやるの…？\\nあんたって、そういうとこあるよね～。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:144",
+  "box": "say",
+  "speaker": "!せつこ!",
+  "jp": "あたし、飽きちゃったから\\n今日はもうおしまい。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:146",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "………",
+  "same": "S_0010:100",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:fba",
+  "box": "choice",
+  "jp": "スー消し（レース）",
+  "ptr": "55a4",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:fce",
+  "box": "choice",
+  "jp": "スー消し（すもう）",
+  "ptr": "55a6",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:fe8",
+  "box": "choice",
+  "jp": "スー消し（レース）",
+  "ptr": "55d2",
+  "same": "S_mg_start.ws:fba",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:ffc",
+  "box": "choice",
+  "jp": "めんこ",
+  "ptr": "55d4",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:100a",
+  "box": "choice",
+  "jp": "スー消し（すもう）",
+  "ptr": "55f4",
+  "same": "S_mg_start.ws:fce",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:101e",
+  "box": "choice",
+  "jp": "めんこ",
+  "ptr": "55f6",
+  "same": "S_mg_start.ws:ffc",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:f84",
+  "box": "choice",
+  "jp": "スー消し（レース）",
+  "ptr": "556c",
+  "same": "S_mg_start.ws:fba",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:f98",
+  "box": "choice",
+  "jp": "スー消し（すもう）",
+  "ptr": "556e",
+  "same": "S_mg_start.ws:fce",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:fac",
+  "box": "choice",
+  "jp": "めんこ",
+  "ptr": "5570",
+  "same": "S_mg_start.ws:ffc",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:f6c",
+  "box": "choice",
+  "jp": "やる",
+  "ptr": "5556",
+  "same": "S_0030.ws:1222",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:f72",
+  "box": "choice",
+  "jp": "やめとく",
+  "ptr": "5558",
+  "same": "S_0040.ws:17c2",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:1026",
+  "box": "speaker",
+  "jp": "!あつし!",
+  "ptr": "3406",
+  "same": "speaker:12",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:1030",
+  "box": "ask",
+  "speaker": "!あつし!",
+  "jp": "おっ、俺と対戦するか？",
+  "ptr": "3409",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:1048",
+  "box": "speaker",
+  "jp": "!あつし!",
+  "ptr": "3424",
+  "same": "speaker:12",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:1052",
+  "box": "ask",
+  "speaker": "!あつし!",
+  "jp": "どれで対戦するんだ？",
+  "ptr": "3427",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:148",
+  "box": "say",
+  "speaker": "!あつし!",
+  "jp": "じゃあ、対戦に使う\\n!co13マシン!co15を選んでくれよ。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:150",
+  "box": "say",
+  "speaker": "!あつし!",
+  "jp": "じゃあ、対戦に使う\\n!co13めんこ!co15を選んでくれよ。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:152",
+  "box": "say",
+  "speaker": "!あつし!",
+  "jp": "なんだ、やらないのか。",
+  "same": "S_mg_end:410",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:154",
+  "box": "say",
+  "speaker": "!あつし!",
+  "jp": "なんだ、やらないのか。",
+  "same": "S_mg_end:410",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:156",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "（う～ん…　いまは\\n　やめといたほうがいいかな）",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:1068",
+  "box": "speaker",
+  "jp": "!かずゆき!",
+  "ptr": "354e",
+  "same": "speaker:13",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:1074",
+  "box": "ask",
+  "speaker": "!かずゆき!",
+  "jp": "おっ、いいね。対戦しようぜ！",
+  "ptr": "3551",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:1092",
+  "box": "speaker",
+  "jp": "!かずゆき!",
+  "ptr": "356c",
+  "same": "speaker:13",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:109e",
+  "box": "ask",
+  "speaker": "!かずゆき!",
+  "jp": "好きなの選んでいいぜ。",
+  "ptr": "356f",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:158",
+  "box": "say",
+  "speaker": "!かずゆき!",
+  "jp": "んじゃ、!co13マシン!co15はどれを使うんだ？",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:160",
+  "box": "say",
+  "speaker": "!かずゆき!",
+  "jp": "んじゃ、!co13めんこ!co15はどれを使うんだ",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:162",
+  "box": "say",
+  "speaker": "!かずゆき!",
+  "jp": "なんだよ～、つまんねえの。",
+  "same": "S_mg_end:438",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:164",
+  "box": "say",
+  "speaker": "!かずゆき!",
+  "jp": "なんだよ～、つまんねえの。",
+  "same": "S_mg_end:438",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:166",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "（う～ん…　いまは\\n　やめといたほうがいいかな）",
+  "same": "S_mg_start:156",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:10b6",
+  "box": "speaker",
+  "jp": "!よしお!",
+  "ptr": "368a",
+  "same": "speaker:14",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:10c0",
+  "box": "ask",
+  "speaker": "!よしお!",
+  "jp": "え、ぼくと対戦するの？",
+  "ptr": "368d",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:10d8",
+  "box": "speaker",
+  "jp": "!よしお!",
+  "ptr": "36a8",
+  "same": "speaker:14",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:10e2",
+  "box": "ask",
+  "speaker": "!よしお!",
+  "jp": "じゃあ…　どれにする？",
+  "ptr": "36ab",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:168",
+  "box": "say",
+  "speaker": "!よしお!",
+  "jp": "…えっと、じゃあ\\n対戦に使う!co13マシン!co15を選んでね。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:170",
+  "box": "say",
+  "speaker": "!よしお!",
+  "jp": "…えっと、じゃあ\\n対戦に使う!co13めんこ!co15を選んでね。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:172",
+  "box": "say",
+  "speaker": "!よしお!",
+  "jp": "ほっ…",
+  "same": "S_mg_end:466",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:174",
+  "box": "say",
+  "speaker": "!よしお!",
+  "jp": "ほっ…",
+  "same": "S_mg_end:466",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:176",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "（う～ん…　いまは\\n　やめといたほうがいいかな）",
+  "same": "S_mg_start:156",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:10fa",
+  "box": "speaker",
+  "jp": "!ひでき!",
+  "ptr": "37d5",
+  "same": "speaker:43",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:1104",
+  "box": "ask",
+  "speaker": "!ひでき!",
+  "jp": "対戦？　あんまりキミの相手をしてる\\n時間はないんだけどなあ…",
+  "ptr": "37d8",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:1140",
+  "box": "speaker",
+  "jp": "!ひでき!",
+  "ptr": "37f3",
+  "same": "speaker:43",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:114a",
+  "box": "ask",
+  "speaker": "!ひでき!",
+  "jp": "まあ、ちょっとだけならいいか。\\n…どれで遊ぶんだい？",
+  "ptr": "37f6",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:178",
+  "box": "say",
+  "speaker": "!ひでき!",
+  "jp": "キミは、どんな!co13マシン!co15を\\n持ってるんだい？",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:180",
+  "box": "say",
+  "speaker": "!ひでき!",
+  "jp": "キミは、どんな!co13めんこ!co15を\\n持ってるんだい？",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:182",
+  "box": "say",
+  "speaker": "!ひでき!",
+  "jp": "な、なんだよ！　バカにしてるのか？",
+  "same": "S_mg_end:506",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:184",
+  "box": "say",
+  "speaker": "!ひでき!",
+  "jp": "な、なんだよ！　バカにしてるのか？",
+  "same": "S_mg_end:506",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:186",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "（う～ん…　いまは\\n　やめといたほうがいいかな）",
+  "same": "S_mg_start:156",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:117e",
+  "box": "speaker",
+  "jp": "!だいすけ!",
+  "ptr": "3920",
+  "same": "speaker:44",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:118a",
+  "box": "ask",
+  "speaker": "!だいすけ!",
+  "jp": "ぼ、ぼくと対戦するの…？\\n弱いけどいい？",
+  "ptr": "3923",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:11b2",
+  "box": "speaker",
+  "jp": "!だいすけ!",
+  "ptr": "393e",
+  "same": "speaker:44",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:11be",
+  "box": "ask",
+  "speaker": "!だいすけ!",
+  "jp": "わ、分かった…　どれにする？",
+  "ptr": "3941",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:188",
+  "box": "say",
+  "speaker": "!だいすけ!",
+  "jp": "が、がんばるぞ…",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:190",
+  "box": "say",
+  "speaker": "!だいすけ!",
+  "jp": "が、がんばるぞ…",
+  "same": "S_mg_start:188",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:192",
+  "box": "say",
+  "speaker": "!だいすけ!",
+  "jp": "そ、そうだよね…",
+  "same": "S_mg_end:542",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:194",
+  "box": "say",
+  "speaker": "!だいすけ!",
+  "jp": "そ、そうだよね…",
+  "same": "S_mg_end:542",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:196",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "（う～ん…　いまは\\n　やめといたほうがいいかな）",
+  "same": "S_mg_start:156",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:11dc",
+  "box": "speaker",
+  "jp": "!たけし!",
+  "ptr": "3a6b",
+  "same": "speaker:35",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:11e6",
+  "box": "ask",
+  "speaker": "!たけし!",
+  "jp": "…お前、オレと対戦すんのかよ。\\n勝てると思ってんのか？",
+  "ptr": "3a6e",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:121c",
+  "box": "speaker",
+  "jp": "!たけし!",
+  "ptr": "3a89",
+  "same": "speaker:35",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:1226",
+  "box": "ask",
+  "speaker": "!たけし!",
+  "jp": "ふ～ん…　じゃあ\\nどれにするか選べよ。",
+  "ptr": "3a8c",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:198",
+  "box": "say",
+  "speaker": "!たけし!",
+  "jp": "ま、どれにしても\\n勝つのはオレだけどな。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:200",
+  "box": "say",
+  "speaker": "!たけし!",
+  "jp": "ま、どれにしても\\n勝つのはオレだけどな。",
+  "same": "S_mg_start:198",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:202",
+  "box": "say",
+  "speaker": "!たけし!",
+  "jp": "なんだよ、逃げんのかよ。",
+  "same": "S_mg_end:582",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:204",
+  "box": "say",
+  "speaker": "!たけし!",
+  "jp": "なんだよ、逃げんのかよ。",
+  "same": "S_mg_end:582",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:206",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "（う～ん…　いまは\\n　やめといたほうがいいかな）",
+  "same": "S_mg_start:156",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:124c",
+  "box": "speaker",
+  "jp": "!ともひろ!",
+  "ptr": "3bb8",
+  "same": "speaker:15",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:1258",
+  "box": "ask",
+  "speaker": "!ともひろ!",
+  "jp": "対戦ですか？　いいですね。",
+  "ptr": "3bbb",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:1274",
+  "box": "speaker",
+  "jp": "!ともひろ!",
+  "ptr": "3bd6",
+  "same": "speaker:15",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:1280",
+  "box": "ask",
+  "speaker": "!ともひろ!",
+  "jp": "そうこなくっちゃ！　何にするかは\\n!co11!おさむ!!co15が選んでいいですよ。",
+  "ptr": "3bd9",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:208",
+  "box": "say",
+  "speaker": "!ともひろ!",
+  "jp": "!co11!おさむ!!co15、!co13マシン!co15選びは\\n勝負のカギですよ。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:210",
+  "box": "say",
+  "speaker": "!ともひろ!",
+  "jp": "!co11!おさむ!!co15、!co13めんこ!co15選びは\\n勝負のカギですよ。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:212",
+  "box": "say",
+  "speaker": "!ともひろ!",
+  "jp": "な、何がしたいんですか？",
+  "same": "S_mg_end:630",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:214",
+  "box": "say",
+  "speaker": "!ともひろ!",
+  "jp": "な、何がしたいんですか？",
+  "same": "S_mg_end:630",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:216",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "（う～ん…　いまは\\n　やめといたほうがいいかな）",
+  "same": "S_mg_start:156",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:12c8",
+  "box": "speaker",
+  "jp": "!いく!",
+  "ptr": "3d05",
+  "same": "speaker:45",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:12d0",
+  "box": "ask",
+  "speaker": "!いく!",
+  "jp": "ぼくと対戦するの？",
+  "ptr": "3d08",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:12e4",
+  "box": "speaker",
+  "jp": "!いく!",
+  "ptr": "3d23",
+  "same": "speaker:45",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:12ec",
+  "box": "ask",
+  "speaker": "!いく!",
+  "jp": "いいけど…　ぼく\\nスー消しのほうが得意かな。",
+  "ptr": "3d26",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:218",
+  "box": "say",
+  "speaker": "!いく!",
+  "jp": "!co13マシン!co15は、選ばなくていいの？",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:220",
+  "box": "say",
+  "speaker": "!いく!",
+  "jp": "!co13めんこ!co15は、選ばなくていいの？",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:222",
+  "box": "say",
+  "speaker": "!いく!",
+  "jp": "あれ、気分が変わったの？",
+  "same": "S_mg_end:662",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:224",
+  "box": "say",
+  "speaker": "!いく!",
+  "jp": "あれ、気分が変わったの？",
+  "same": "S_mg_end:662",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:226",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "（う～ん…　いまは\\n　やめといたほうがいいかな）",
+  "same": "S_mg_start:156",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:228",
+  "box": "say",
+  "speaker": "!たつや!",
+  "jp": "あ、ごめんね。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:230",
+  "box": "say",
+  "speaker": "!たつや!",
+  "jp": "ボク、そういう遊びは\\nやったことがないから…",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:232",
+  "box": "say",
+  "speaker": "!まゆみ!",
+  "jp": "お兄ちゃん、まゆと遊びたいの？\\nめずらしい～。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:234",
+  "box": "say",
+  "speaker": "!まゆみ!",
+  "jp": "遊んであげてもいいけど\\nお人形さん持ってきてよねー。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:236",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "………",
+  "same": "S_0010:100",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:238",
+  "box": "say",
+  "speaker": "!のりこ!",
+  "jp": "え…？",
+  "same": "S_0071:448",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:240",
+  "box": "say",
+  "speaker": "!のりこ!",
+  "jp": "あ、あたし…　そういうの\\nよく分かんない…",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:242",
+  "box": "say",
+  "speaker": "!かおる!",
+  "jp": "またそんなので遊んでるの？\\n男子って、子供だよね～。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:244",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "………",
+  "same": "S_0010:100",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:246",
+  "box": "say",
+  "speaker": "!はるみ!",
+  "jp": "えっ…？",
+  "same": "S_0130:162",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:248",
+  "box": "say",
+  "speaker": "!はるみ!",
+  "jp": "あの、ごめんね。\\nそういうの、私はよくわからないから…",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:250",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "そ、そうだよね。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:252",
+  "box": "say",
+  "speaker": "!はるみ!",
+  "jp": "…あ、そうだ。\\nさっきね、!co12あられ屋!co15のクジで",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:254",
+  "box": "say",
+  "speaker": "!はるみ!",
+  "jp": "「なんとか消しゴム」が\\n当たったんだけど…",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:256",
+  "box": "say",
+  "speaker": "!はるみ!",
+  "jp": "!co11!おさむ!!co15、いる？",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:258",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "あっ…！",
+  "same": "S_0020c:1198",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:260",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "これ、!co13ガチャだま!co15に入ってない\\nめずらしい!co13マシン!co15だよ！",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:262",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "すごいよ、!co11!はるみ!!co15！\\nボクにくれるの…？",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:264",
+  "box": "say",
+  "speaker": "!はるみ!",
+  "jp": "うん、あげる。\\n私はいらないから。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:266",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "やった！　ありがとう～！！",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:268",
+  "box": "say",
+  "speaker": "!はるみ!",
+  "jp": "えっ…？",
+  "same": "S_0130:162",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:270",
+  "box": "say",
+  "speaker": "!はるみ!",
+  "jp": "あの、ごめんね。\\nそういうの、私はよくわからないから…",
+  "same": "S_mg_start:248",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:272",
+  "box": "say",
+  "speaker": "!ちかこ!",
+  "jp": "…それ、学校には\\n持ってきたらダメだからね。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:274",
+  "box": "say",
+  "speaker": "!まこと!",
+  "jp": "男の子の遊びって、単純だよね。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:276",
+  "box": "say",
+  "speaker": "!まこと!",
+  "jp": "…ま、単純だから\\nおもしろいのかもしれないけど。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:278",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "………",
+  "same": "S_0010:100",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:1332",
+  "box": "speaker",
+  "jp": "!せつこ!",
+  "ptr": "4169",
+  "same": "speaker:29",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:133c",
+  "box": "ask",
+  "speaker": "!せつこ!",
+  "jp": "えっ、あたしと勝負するの？",
+  "ptr": "416c",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:1358",
+  "box": "speaker",
+  "jp": "!せつこ!",
+  "ptr": "4187",
+  "same": "speaker:29",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:1362",
+  "box": "ask",
+  "speaker": "!せつこ!",
+  "jp": "…しかたない、相手してやるか。\\nあたし、めんこだったら自信あるよ。",
+  "ptr": "418a",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:280",
+  "box": "say",
+  "speaker": "!せつこ!",
+  "jp": "えっと、じゃあ\\n対戦に使う!co13マシン!co15を選んでよ。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:282",
+  "box": "say",
+  "speaker": "!せつこ!",
+  "jp": "えっと、じゃあ\\n対戦に使う!co13めんこ!co15を選んでよ。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:284",
+  "box": "say",
+  "speaker": "!せつこ!",
+  "jp": "え～、なんなのよもう！",
+  "same": "S_mg_end:686",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:286",
+  "box": "say",
+  "speaker": "!せつこ!",
+  "jp": "え～、なんなのよもう！",
+  "same": "S_mg_end:686",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:288",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "（う～ん…　いまは\\n　やめといたほうがいいかな）",
+  "same": "S_mg_start:156",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:290",
+  "box": "say",
+  "speaker": "!みよ!",
+  "jp": "う～ん、あんまり興味ないなあ…",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:292",
+  "box": "say",
+  "speaker": "!お父さん!",
+  "jp": "…父さんも子供のころは\\n色んな遊びをしたもんだ。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:294",
+  "box": "say",
+  "speaker": "!お父さん!",
+  "jp": "!co11!おさむ!!co15、遊ぶのはかまわないが\\nちゃんと勉強もするんだぞ。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:296",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "う、うん。",
+  "same": "S_0010:164",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:298",
+  "box": "say",
+  "speaker": "!お父さん!",
+  "jp": "…よし、じゃあ\\nたまには父さんと遊ぶか！",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:300",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "え…？",
+  "same": "S_0020c:1660",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:13a4",
+  "box": "speaker",
+  "jp": "!お父さん!",
+  "ptr": "4341",
+  "same": "speaker:11",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:13b0",
+  "box": "ask",
+  "speaker": "!お父さん!",
+  "jp": "!co11!おさむ!!co15、父さんと勝負だ！",
+  "ptr": "4344",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:13d6",
+  "box": "speaker",
+  "jp": "!お父さん!",
+  "ptr": "4358",
+  "same": "speaker:11",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:13e2",
+  "box": "ask",
+  "speaker": "!お父さん!",
+  "jp": "父さんと勝負するか？",
+  "ptr": "435b",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:13f8",
+  "box": "speaker",
+  "jp": "!お父さん!",
+  "ptr": "4376",
+  "same": "speaker:11",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start.ws:1404",
+  "box": "ask",
+  "speaker": "!お父さん!",
+  "jp": "何で遊ぶんだ？",
+  "ptr": "4379",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:302",
+  "box": "say",
+  "speaker": "!お父さん!",
+  "jp": "ふふふ、なんだか\\n楽しくなってきたなあ！",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:304",
+  "box": "say",
+  "speaker": "!お父さん!",
+  "jp": "ふふふ、なんだか\\n楽しくなってきたなあ！",
+  "same": "S_mg_start:302",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:306",
+  "box": "say",
+  "speaker": "!お父さん!",
+  "jp": "はっはっは、そうか。\\nいつでも相手になってやるぞ。",
+  "same": "S_mg_end:694",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:308",
+  "box": "say",
+  "speaker": "!お父さん!",
+  "jp": "はっはっは、そうか。\\nいつでも相手になってやるぞ。",
+  "same": "S_mg_end:694",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:310",
+  "box": "say",
+  "speaker": "!お父さん!",
+  "jp": "…こら、!co11!おさむ!!co15。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:312",
+  "box": "say",
+  "speaker": "!お父さん!",
+  "jp": "こんな時間に遊んでばっかりいると\\n母さんに怒られるぞ。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:314",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "は、はーい…",
+  "same": "S_HEvent19:124",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:316",
+  "box": "say",
+  "speaker": "!お父さん!",
+  "jp": "ふふ、また休みの日にでも\\n一緒に遊ぼうな。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:318",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "…うん！",
+  "same": "S_0140:1626",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:320",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "（う～ん…　いまは\\n　やめといたほうがいいかな）",
+  "same": "S_mg_start:156",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:322",
+  "box": "say",
+  "speaker": "!お母さん!",
+  "jp": "遊んでばっかりいないで\\nちゃんと宿題もやりなさいね。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:324",
+  "box": "say",
+  "speaker": "!井上先生!",
+  "jp": "!co11!おさむ!!co15、オモチャは学校に\\n持ってきてはいけませんよ。",
+  "en": ""
+ },
+ {
+  "id": "S_mg_start:326",
+  "box": "say",
+  "speaker": "!おさむ!",
+  "jp": "（いまは遊んでる場合じゃないや…）",
+  "en": ""
+ }
+]

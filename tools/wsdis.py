@@ -17,7 +17,10 @@ DEC = Path(__file__).resolve().parents[1] / "work" / "dec"
 
 def load(name):
     """(code, data segment): code starts at 0x200, DS base is the code end & ~15 (arm9 0x0202438C)."""
-    b = (DEC / f"{name}.ws").read_bytes()
+    return split((DEC / f"{name}.ws").read_bytes())
+
+
+def split(b):
     code, data, dsize, _ = struct.unpack_from("<4I", b, 0x24)
     return b[0x200:0x200 + code], b[0x200 + (code & ~15):0x200 + data + dsize]
 
@@ -27,9 +30,13 @@ def names():
 
 
 def listing(name):
+    return disasm(load(name)[0])
+
+
+def disasm(code):
     md = Cs(CS_ARCH_X86, CS_MODE_16)
     md.skipdata = True
-    return list(md.disasm(load(name)[0], 0))
+    return list(md.disasm(code, 0))
 
 
 def cstr(data, off):
@@ -44,7 +51,8 @@ def cstr(data, off):
 
 
 def wrappers(ins):
-    """{address: op}. A wrapper stores its op number in a slot (its address differs per script) and reads [slot + 0x104]."""
+    """{address: op}. A wrapper stores its op number in a slot (its address differs per script) and reads [slot + 0x104],
+    or returns at once when the call has no result."""
     out, start = {}, 0
     for i, x in enumerate(ins):
         m = re.fullmatch(r"word ptr \[(\w+)\], (0x\w+|\d+)", x.op_str)
@@ -52,7 +60,9 @@ def wrappers(ins):
             slot = int(m[1], 0)
             n = re.fullmatch(r"word ptr \[(\w+)\], 0", ins[i + 1].op_str)
             tail = "".join(y.op_str for y in ins[i + 2: i + 4])
-            if n and int(n[1], 0) == slot + 2 and re.search(rf"\[{hex(slot + 0x104)}\]", tail):
+            rest = [y.mnemonic for y in ins[i + 2: i + 7]]
+            void = "ret" in rest and set(rest[:rest.index("ret")]) <= {"pop"}
+            if n and int(n[1], 0) == slot + 2 and (void or re.search(rf"\[{hex(slot + 0x104)}\]", tail)):
                 out[start] = int(m[2], 0)
         if x.mnemonic == "ret":
             start = x.address + 1
@@ -60,17 +70,21 @@ def wrappers(ins):
 
 
 def calls(ins, wr):
-    """(address, op, {reg: value or None}) for each call of a wrapper: constants set since the last call or branch."""
+    """(address, op, {reg: value or None}) for each call of a wrapper: constants set since the last call or branch.
+    A computed register plus a constant (an indexed table) counts as the constant, the table's start."""
     regs = {}
     for x in ins:
         ops = x.op_str.split(", ")
         if x.mnemonic == "mov" and ops[0] in ("ax", "bx", "cx", "dx"):
             regs[ops[0]] = int(ops[1], 0) if ops[1][:1].isdigit() else None
+        elif x.mnemonic == "add" and ops[0] in regs and regs[ops[0]] is None and ops[1][:1].isdigit():
+            regs[ops[0]] = int(ops[1], 0)
         elif x.mnemonic == "xor" and len(set(ops)) == 1:
             regs[ops[0]] = 0
         elif x.mnemonic == "call":
-            if ops[0][:1].isdigit() and int(ops[0], 0) in wr:
-                yield x.address, wr[int(ops[0], 0)], regs
+            # 16-bit code: a backward call from past 0x8000 wraps, which capstone prints as 0x1xxxx
+            if ops[0][:1].isdigit() and int(ops[0], 0) & 0xFFFF in wr:
+                yield x.address, wr[int(ops[0], 0) & 0xFFFF], regs
             regs = {}
         elif x.mnemonic[0] == "j" or x.mnemonic == "ret":
             regs = {}

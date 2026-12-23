@@ -1,4 +1,4 @@
-"""Build build/houkago_en.nds from the checked dump. No edits yet, so the output is byte-identical to the original."""
+"""Build build/houkago_en.nds from the checked dump and the English in script/."""
 import sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
@@ -9,6 +9,7 @@ import ndspy.rom
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 import check_rom  # noqa: E402
+import gametext  # noqa: E402
 import layers  # noqa: E402
 import ndsrom  # noqa: E402
 
@@ -29,6 +30,8 @@ def build_bytes(orig, files={}, code={}):
         for i, b in zip(ids, packed):
             rom.files[i] = b
         for n, b in zip(numbers, blocks):
+            # a grown overlay carries its zeroed variables (BSS) itself, so it only ever takes over from that size
+            overlays[n].bssSize = max(0, overlays[n].bssSize - (len(code[n]) - overlays[n].ramSize))
             overlays[n].ramSize, overlays[n].compressedSize = len(code[n]), len(b)
             rom.files[overlays[n].fileID] = b
         if arm9:
@@ -40,5 +43,6 @@ def build_bytes(orig, files={}, code={}):
 if __name__ == "__main__":
     check_rom.check()
     OUT.parent.mkdir(exist_ok=True)
-    OUT.write_bytes(build_bytes(ROM.read_bytes()))
+    orig = ROM.read_bytes()
+    OUT.write_bytes(build_bytes(orig, *gametext.insert(*gametext.unpack(orig), gametext.load())))
     print(OUT.relative_to(ROOT))
