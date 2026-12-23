@@ -13,6 +13,10 @@ Everything starts from a cold boot; no user save is needed. `S="$(python tools/s
   speaker; no range shows all. It only shows `.ws` and `.mes` text: overlay text (menus, minigames) is seen by warping.
 - **Save editor:** `tools/debug/save.py` (`base`, `show`, `edit`), fields in `save_layout.tsv`. `base` makes the game write the
   first save. Load one with `emu.py --sav FILE --route tools/routes/continue.txt` (slot 2).
+- **Marker build:** `tools/debug/marker.py` writes `build/marker.nds`: every text is its number and filler up to the limit of
+  its box (`docs/boxes.tsv`). `--set ID=TEXT` changes single strings of the Japanese game instead.
+- **Box shots:** `tools/debug/boxshots.py [SHOT ..]` builds it and shoots every box to `work/qa/boxes/` in a minute.
+- **Draw log:** `--script tools/lua/boxlog.lua` logs each run of characters drawn; `tools/debug/boxlog.py` reads it.
 - **Stubs:** `tools/debug/stubs.py` prints the ARM words in `warp.lua` (needs keystone-engine).
 
 The developers' own menu (state table `0x0204B7CC`, labels at `0x02050C00`) starts the same states as `warp.lua`, so it was not

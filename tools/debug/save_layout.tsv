@@ -13,3 +13,4 @@ money	0x59C	u16	1	yen
 friend	0x5B0	u8	23	one per name, 0x32 at a new game
 owned	0x5C8	u8	28	one bit per item, card, cap, sweet and photo
 match	0x5EC	u32	30	minigame records, 3 games by 10 opponents: wins, losses, draws, 10 bits each
+won	0x5E4	u8	1	one bit per reward card of the file menu

@@ -13,7 +13,6 @@
 |---|---|---|
 | `0x020262E8` | one dialogue character, glyph buffer `0x0206CBC4` (0x90 bytes) | verified, hook hits in dialogue |
 | `0x0202B878`, `0x0202BA80` | menu strings in 12-px cells | verified by disassembly, screens not matched |
-| `0x020263DC` and the function after it | choices and banners | guess |
+| `0x020263DC` and the function after it | choices and banners | verified: patched and shot, `work/qa/boxes/ask.png` |
 
-For phase 5: half-width letters need either a variable-width hook in these renderers or paired letters in the 12-px
-cells. All of them share the lookup and the glyph copy, so those two are the hook points to try first.
+How the English build draws its letters: [engine.md](engine.md).

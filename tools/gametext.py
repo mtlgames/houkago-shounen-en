@@ -83,6 +83,12 @@ RAW = re.compile(r"(!(?:co|sp|se|na|nc|ng)\d\d|!wa\d{3}|![^\x00-\x7f][^!]*!|\\n|
 RAW_CODE = re.compile(r"(c\*\d\dc|c\d\d|[@*{}]|%s|\[[0-9A-F]{2}\])")
 
 
+# names the player can edit: one full-width code a letter, as the name entry types them (a longer one is packed)
+TYPED = [("arm9", 0x0204BD48, 0x0204BEA8), ("ovl2", 0x0208271C, 0x0208274C), ("ovl2", 0x020837F8, 0x02083808),
+         ("ovl6", 0x02079AE8, 0x0207A304)]
+WIDE = {ord("-"): "\uff0d", **{c: c + 0xFEE0 for c in range(0x30, 0x7B) if chr(c).isalnum()}}
+
+
 def english(text, raw=RAW):
     """English text to bytes. `raw` = RAW_CODE for code strings. A Japanese character left in it keeps its own code."""
     out = []
@@ -372,6 +378,9 @@ def insert(files, code, script):
         if text == e["jp"]:  # Japanese put back
             return encode_c(text) if code or ".ws:" in e["id"] else encode(text)
         if code:
+            at = (e["id"].split(":")[0], int(e["id"].split(":")[1], 16))
+            if len(text) <= 7 and any(m == at[0] and a <= at[1] <= z for m, a, z in TYPED):
+                text = text.translate(WIDE)
             return encode_c(text, lambda s: english(s, RAW_CODE))
         return encode_c(text, english) if ".ws:" in e["id"] else english(text)
     speakers = {encode(e["jp"]): coded(e, e["en"]) for e in script.get("speakers", []) if e["en"]}
@@ -405,6 +414,19 @@ def insert(files, code, script):
         struct.pack_into("<I", arm9, at, end + 31 & ~31)
         blocks["arm9"] = bytes(arm9)
     return ({n: b for n, b in new.items() if b != files[n]}, {m: b for m, b in blocks.items() if b != code[m]})
+
+
+def nicknames(script):
+    """How friends call each of the 23 characters, bytes: the name's first syllable + っちゃん for Yoshio and Setsuko, the
+    first two + ちゃん for the rest (the game, ovl1 0x020859A0, uses it for some of them only)."""
+    text = {e["id"]: e["en"] or e["jp"] for stem in ("arm9", "ovl1") for e in script[stem]}
+    out = []
+    for k in range(23):
+        name, n = text[f"arm9:{0x0204BD48 + 16 * k:08x}"], 1 if k in (3, 16) else 2
+        first = re.match(r"([^aeiou]*[aeiou]){%d}" % n, name) if name.isascii() else None
+        nick = (first[0] if first else name[:n]) + text["ovl1:020be3ac" if n == 1 else "ovl1:020be39c"]
+        out.append(english(nick))
+    return out
 
 
 def load():

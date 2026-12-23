@@ -86,7 +86,7 @@ for d = 0, 31 do
     [0x0206CC60] = d <= 10 and 6 or 7, [0x0206CC61] = d <= 10 and 20 + d or d - 10, [0x0206CC64] = d } }
 end
 
-local def = SCENE and (SCENES[SCENE] or (STATES[SCENE] and { state = STATES[SCENE] }) or { ws = SCENE })
+local def = SCENE and (SCENES[SCENE] or (STATES[SCENE] and { state = STATES[SCENE], pokes = SCENE:match("^mg") and FULL }) or { ws = SCENE })
 local state = def and (def.state or 9)
 if VIEW then def.quiet = true end
 local warped = def == nil -- no SCENE: only the flag check (scene_states.py --sav-cases)
@@ -205,17 +205,18 @@ local function drive(n)
   end
   if VIEW and started then
     local mode, st = rd32(MODE), rd32(TALK)
-    if mode == 13 and st == 3 then -- typing: one character a frame, no scripted waits
+    if (mode == 13 or mode == 2) and st == 3 then -- typing: one character a frame, no scripted waits
       wr32(TALK + 0x28, 0); wr32(TALK + 0x30, 0)
       vt = 0
     elseif (mode == 13 and st == 2) or mode == 2 then -- box finished (dialogue), or a choice window sliding in
       vt = vt + 1
-      if vt == (mode == 2 and 40 or 3) then
+      -- choices slide in, narration (0x504) fades in
+      if vt == ((mode == 2 or VIEW[vi].op == 0x504) and 90 or 3) then
         page = page + 1
         L.shot(string.format("v%05d_%d.png", vi, page))
         L.log(string.format("VIEW f%d %d page %d", n, vi, page))
         L.press("a", 4); L.press("-", 4)
-      elseif vt > 50 and vt % 12 == 0 then L.press("a", 4); L.press("-", 4) end
+      elseif vt > 100 and vt % 12 == 0 then L.press("a", 4); L.press("-", 4) end
     elseif calm >= 2 then
       vi, vt, page = vi + 1, 0, 0
       if vi > #VIEW then L.log("VIEW done " .. #VIEW); L.stop(); return end

@@ -15,7 +15,9 @@ ARM9, OVERLAY = 0x02000000, 0x020755C0
 TABLE, TABLE_END = 0x020513AC, 0x020513AC + 4 * latin.GLYPHS
 WIDTHS = TABLE + 2 * latin.GLYPHS + 2
 HOOKS = WIDTHS + latin.CODES
-STRINGS = 0x02054200  # .. TABLE_END: room for ARM9 strings that grow (gametext.code_insert)
+NICKS = 0x02054240   # 23 names of 16 bytes: how friends call each character (gametext.nicknames)
+MEMO = NICKS + 23 * 16  # 256 bytes: a friend memo with its names put in
+STRINGS = MEMO + 256  # .. TABLE_END: room for ARM9 strings that grow (gametext.code_insert)
 LINE = 216  # px; a character that starts here or later is followed by a line break, like the 19th of the original
 
 ASM = f"""
@@ -30,6 +32,31 @@ off: .word 0          @ px to add to the game's x: what the characters before it
 
 @ r1, r2 = lead and trail byte -> r0 glyph (-1: none), r1 width
 index:
+  orr r0, r2, r1, lsl #8
+  ldr r3, =0x817C       @ full-width letters, digits and hyphen: names typed by the player
+  cmp r0, r3
+  ldreq r0, ={latin.CELLS.index("-")}
+  beq glyph
+  cmp r1, #0x82
+  bne cell
+  sub r3, r2, #0x4F
+  cmp r3, #0x4B
+  bhi cell
+  cmp r2, #0x81
+  subhs r3, r3, #1
+  ldr r0, ={latin.CELLS.index("0")}
+  add r0, r0, r3
+  b glyph
+raw:                    @ the name entry steps 12 px a letter: replaces its lookup, keeps full-width letters
+  push {{r4, lr}}
+  ldr r4, =cur
+  str r0, [r4]
+  ldrb r1, [r0]
+  ldrb r2, [r0, #1]
+  bl cell
+  str r1, [r4, #4]
+  pop {{r4, pc}}
+cell:
   subs r3, r1, #{latin.FIRST_LEAD}
   blo kanji
   sub r2, r2, #0x40
@@ -37,6 +64,7 @@ index:
   subhs r2, r2, #1
   mov r0, #188
   mla r0, r3, r0, r2
+glyph:
   ldr r1, ={WIDTHS}
   ldrb r1, [r1, r0]
   ldr r2, ={latin.GLYPHS}
@@ -96,8 +124,13 @@ blit:
   bne other
   add ip, r7, #1        @ the same character again: its shadow is drawn at x + 1, y + 1
   cmp ip, #2
+  bhi step
+  ldr ip, [r4, #16]     @ not if it is on another line: some renderers copy each character to the same address
+  sub ip, r1, ip
+  add ip, ip, #1
+  cmp ip, #2
   bls apply
-  b step
+  b fresh
 other:
   sub ip, r5, r6
   cmp ip, #2
@@ -225,9 +258,19 @@ choice:                 @ r0 = r8 + width of the character before r4
 
 @ narration: r0 = context. Its +0x84 = what centres the line at +0x14 round x = 134, as the game's table does
 narration:
-  push {{r4, r5, r6, lr}}
-  mov r6, r0
-  ldr r4, [r6, #0x14]
+  push {{r4, lr}}
+  mov r4, r0
+  ldr r0, [r4, #0x14]
+  bl measure
+  rsb r0, r0, #212
+  asr r0, r0, #1
+  str r0, [r4, #0x84]
+  pop {{r4, pc}}
+
+@ width of the story text at r0 up to its line's end: codes take no room, a !name! that of its value
+measure:
+  push {{r4, r5, lr}}
+  mov r4, r0
   mov r5, #0
 char:
   ldrb r0, [r4]
@@ -280,12 +323,16 @@ known:
   add r5, r5, r0
   b char
 line:
-  rsb r0, r5, #212
-  asr r0, r0, #1
-  str r0, [r6, #0x84]
-  pop {{r4, r5, r6, pc}}
+  mov r0, r5
+  pop {{r4, r5, pc}}
+row_pen:                @ row of a choice: sl += width of the character just drawn
+  push {{r0, lr}}
+  ldr r0, =curw
+  ldr r0, [r0]
+  add sl, sl, r0
+  pop {{r0, pc}}
 
-@ copies the text at r0 up to @, NUL or 31 characters into linebuf; r0 = what follows
+@ copies the text at r0 up to @, *, NUL or 31 characters into linebuf; r0 = what follows
 split:
   ldr r1, =linebuf
   mov r2, #0
@@ -294,6 +341,7 @@ half:
   cmp r3, #0
   beq full
   cmp r3, #0x40
+  cmpne r3, #0x2A
   addeq r0, r0, #1
   beq full
   cmp r2, #62
@@ -315,10 +363,37 @@ line_r0:
 line_r3:
   ldr r3, =linebuf
   bx lr
+
+memo_r0:
+  ldr r0, ={MEMO}
+  bx lr
+memo_r4:
+  ldr r4, ={MEMO}
+  bx lr
+
+@ the game cut a name after one or two characters and put a suffix behind it. r0 = where to, r1 = number of the name
+nick3:
+  mov r1, #3
+nick:
+  push {{r0, r1, r2, lr}}
+  ldr r2, ={0x0206CC65}  @ a friend the player renamed is called by the new name
+  rsb r3, r1, r1, lsl #4
+  add r0, r2, r3
+  str r0, [sp, #8]
+  ldr r2, ={0x0204BD48}
+  add r1, r2, r1, lsl #4
+  bl #{0x02041458}
+  cmp r0, #0
+  pop {{r0, r1, r2, lr}}
+  ldr r3, ={NICKS}
+  addeq r1, r3, r1, lsl #4
+  movne r1, r2
+  b #{0x02041598}
 linebuf:
 """ + "  .word 0\n" * 16 + "end:\n"
 
 ROWS, ROW = 0x128, 42  # the six names a menu list shows: offset in its struct (they were at 0x18, 18 bytes each), bytes each
+SHOWN = ROWS + 6 * ROW  # in the same struct: 256 bytes, a copy of the description or memo shown (was at 0x84, 164 bytes)
 STRLEN = "bl #0x20414b4"
 # {module: {address: (instruction there, the one that replaces it)}}. "b"/"bl" with a name goes to that hook.
 SITES = {
@@ -328,6 +403,7 @@ SITES = {
         # choices and banners, 0x020263DC: centred round x = 113
         0x0202645C: ("add r0, r8, #1", "bl choice"),
         0x02026488: ("sub r7, r7, #7", "nop"),
+        0x020264B0: ("cmp r7, #0xf4", "cmp r7, #0x1a0"),  # 18 characters at most: 32
         0x02026554: ("mov r1, #0xd", "mov r1, #1"),
         # place name
         0x0202BA9C: (STRLEN, "bl bytes6"),
@@ -345,12 +421,34 @@ SITES = {
         0x02086168: ("mov r0, #0xd", "mov r0, #1"),
         **{a: ("add sb, sb, #0xd", "bl plate_pen") for a in (0x020862C0, 0x020863C4, 0x020863F4)},
         0x02086418: ("push {r4, r5, r6, r7, r8, sb, sl, lr}", "b narration"),
+        # rows of a choice, 0x02087F90: sb = width in px, sl = pen from 40, centred in the row at x = 131
+        0x020880F4: ("add r0, sb, sb, lsr #31", "ldr r0, [sp, #0x3c]"),
+        0x020880F8: ("asr r0, r0, #1", "bl measure"),
+        **{a: ("mov r1, #6", "asr r1, sb, #1") for a in (0x020881F8, 0x0208827C)},
+        **{a: ("smulbb r1, sb, r1", "nop") for a in (0x020881FC, 0x02088280)},
+        **{a: ("add r1, r1, #0x54", "add r1, r1, #0x5b") for a in (0x02088204, 0x02088288)},
+        **{a: ("add sl, sl, #0xd", "bl row_pen") for a in (0x02088218, 0x02088298)},
+        # nicknames
+        **{a: ("mov r1, r5", "mov r1, r7") for a in (0x02085AB4, 0x02085AD4)},
+        0x02085AB8: ("mov r2, #3", "bl nick"),
+        0x02085AD8: ("mov r2, #5", "bl nick"),
+        **{a: ("bl #0x2041544", "b #0x2085aec") for a in (0x02085ABC, 0x02085ADC)},
+        **{a + k: ("add r4, r4, #1", "nop") for a in (0x02099FA0, 0x0209A09C, 0x0209A148, 0x0209A414) for k in (0, 4)},
+        **{a: ("bl #0x20438d8", "bl nick3") for a in (0x02099FB0, 0x0209A0AC, 0x0209A158, 0x0209A424)},
+        0x0209AA88: ("add r0, r5, #2", "mov r0, r5"),
+        0x0209AA8C: ("ldr r1, [pc, #8]", "mov r1, r4"),
+        0x0209AA90: ("bl #0x2041598", "bl nick"),
         # menus that centre a text or put the next one behind it
         **{a: (STRLEN, "bl bytes6") for a in (
             0x020A4B64, 0x020A4BEC, 0x020A4C6C, 0x020A4CD4, 0x020A4D4C, 0x020A4DA4, 0x020A4E1C, 0x020A4EC4, 0x020A4F80,
             0x020A503C, 0x020A50F4, 0x020A5164, 0x020AAD70)},
         # menu lists: six name slots of 17 letters and a NUL ran into each other. New ones behind the struct.
-        0x0208EA48: ("word 0x126", f"word {ROWS + 6 * ROW}"),
+        0x0208EA48: ("word 0x126", f"word {SHOWN + 256}"),
+        **{a: ("add r0, r0, #0x84", f"add r0, r0, #{SHOWN}") for a in (0x02096988, 0x02096B1C, 0x02097168)},
+        **{a: ("add r1, r1, #0x84", f"add r1, r1, #{SHOWN}") for a in (0x02096864, 0x02096A60, 0x02096FF8)},
+        # the memo was put together in 164 bytes of stack
+        **{a: ("add r0, sp, #0xb8", "bl memo_r0") for a in (0x020971E8, 0x02097224, 0x0209723C)},
+        0x02097244: ("add r4, sp, #0xb8", "bl memo_r4"),
         **{a: ("add r3, r0, #0x18", f"add r3, r0, #{ROWS}") for a in (0x0209440C, 0x0209445C, 0x020944AC, 0x020944FC)},
         **{a: ("add r2, r0, #0x18", f"add r2, r0, #{ROWS}") for a in (0x0209454C, 0x020945CC, 0x02094620, 0x02094674)},
         **{a + 8: ("mov r0, #0x12", f"mov r0, #{ROW}") for a in (
@@ -360,6 +458,7 @@ SITES = {
         **{a: ("add ip, r3, #0x18", f"add ip, r3, #{ROWS}") for a in (0x0209475C, 0x020976C8)},
         **{a + 4: ("mov r3, #0x12", f"mov r3, #{ROW}") for a in (0x0209475C, 0x020976C8)},
         0x020964C4: ("bgt #0x2096578", "nop"),  # no more than 11 characters from x = 126
+        0x020A8370: ("cmp r0, #0x100", "cmp r0, #0x200"),  # shop rows ended at 12 px a character
         # descriptions: characters a line (0x0209A964, by page). English breaks its lines itself, with @.
         **{a: ("mov r0, #7", "mov r0, #16") for a in (0x0209A9A0, 0x0209A9A8, 0x0209A9B0, 0x0209A9C0, 0x0209A9C8)},
         0x0209A9B8: ("mov r0, #8", "mov r0, #16"),
@@ -379,6 +478,38 @@ SITES = {
         **{a: ("add r0, sp, #0x27", "bl line_r0") for a in (0x0208DAB4, 0x0208DAFC)},
         **{a: ("add r3, sp, #0x27", "bl line_r3") for a in (0x0208DAD0, 0x0208DB18)},
     },
+    2: {
+        # file menu, help: a copy loop over 7 characters a line, 16 bytes of stack; r4 = which of the texts at sp + 0x14
+        0x02078804: ("mov r5, #0", "add r5, sp, #0x14"),
+        0x02078808: ("b #0x207880c", "ldr r0, [r5, r4, lsl #2]"),
+        0x0207880C: ("b #0x20788d4", "bl split"),
+        0x02078810: ("lsl r1, r4, #2", "str r0, [r5, r4, lsl #2]"),
+        0x02078814: ("add r0, sp, #0x14", "b #0x207891c"),
+        0x02078940: ("add r3, sp, #4", "bl line_r3"),
+        0x020783E0: ("cmp r5, #0xb", "cmp r5, #30"),  # reward card: characters a line
+        # name and nickname: full-width letters in the grid, start on the tab with A-Z (2), not hiragana (0)
+        0x02077504: ("bl #0x20247f8", "bl raw"),
+        0x0207D98C: ("mov r0, #0", "mov r0, #2"),
+        0x0207D994: ("mov r0, #6", "mov r0, #8"),  # its button, and that button's picture
+        0x0207D9A0: ("ldrb r1, [r1, #0x4d]", "ldrb r1, [r1, #0x65]"),
+    },
+    6: {  # the same screen for the names and dreams of the friends
+        0x020797CC: ("bl #0x20247f8", "bl raw"),
+        0x02076A3C: ("mov r0, #4", "mov r0, #6"),
+        0x02076A6C: ("mov r1, #0", "mov r1, #2"),
+    },
+    # minigames: a nickname; the description of a car or card, the same loop over 8 characters a line, 0x14 bytes of stack
+    **{mod: {
+        nick: ("bl #0x20414dc", "bl nick3"),
+        nick + 12: ("bl #0x2041484", "nop"),
+        a: ("add r0, sp, #8", "mov r0, r4"),
+        a + 8: ("bl #0x20438d8", "mov r4, r0"),
+        a + 0xC: ("mov r6, #0", f"b #{a + 0xA4}"),
+        a + 0xA4: ("add r0, sp, #8", "bl line_r0"),
+        a + 0xB8: ("add r0, sp, #8", "bl line_r0"),
+        a + 4: (f"ldr r1, [pc, #{lit}]", "bl split"),
+    } for mod, a, lit, nick in ((3, 0x0207F848, 0x110, 0x0208110C), (4, 0x0207CBBC, 0x110, 0x0207E430),
+                                (5, 0x0207CA48, 0x110, 0x0207E394))},
 }
 
 
@@ -411,16 +542,20 @@ def word(text, at, labels):
     return int.from_bytes(raw, "little")
 
 
-def patch(files, code, original):
-    """original = the ARM9 of the dump: longer strings may already sit on the table's end in code["arm9"]."""
+def patch(files, code, original, nicks):
+    """original = the ARM9 of the dump: longer strings may already sit on the table's end in code["arm9"].
+    nicks = the 23 nicknames, bytes."""
     arm9 = bytearray(code["arm9"])
     table = struct.unpack_from(f"<{latin.GLYPHS}I", original, TABLE - ARM9)
     if list(table) != sorted(table) or table[-1] >= latin.FIRST_LEAD << 8:
         raise ValueError("no glyph code table")
     blob, names = assemble()
     new = struct.pack(f"<{latin.GLYPHS}H2x", *table) + latin.widths() + blob
-    if TABLE + len(new) > STRINGS:
+    if TABLE + len(new) > NICKS:
         raise ValueError(f"hooks end at {TABLE + len(new):#x}")
+    if max(map(len, nicks)) > 15:
+        raise ValueError(f"nickname over 15 bytes: {max(nicks, key=len)!r}")
+    new = new.ljust(NICKS - TABLE, b"\0") + b"".join(n.ljust(16, b"\0") for n in nicks)
     arm9[TABLE - ARM9:STRINGS - ARM9] = new.ljust(STRINGS - TABLE, b"\0")
     code["arm9"] = bytes(arm9)
     for mod, sites in SITES.items():

@@ -1,0 +1,50 @@
+# Boxes of the game, measured with build/marker.nds, whose texts fill them to exactly these limits (tools/debug/marker.py).
+# tools/fit.py checks the English against this table. group = where a text is drawn (tools/fit.py: TABLES, RANGES).
+# line_max in px. shot: made by tools/debug/boxshots.py. chars = most letter cells (up to 3 letters each), - = no such limit.
+# group	wrap	line_max	shot	lines	chars	note
+say	px	216	work/qa/boxes/say.png	2	-	dialogue
+ask	px	216	work/qa/boxes/ask.png	2	-	question over a menu
+narration	px	212	work/qa/boxes/narration.png	2	-	centred, no plate
+choice	px	204	work/qa/boxes/ask.png	1	-	centred
+speaker	px	143	work/qa/boxes/ask.png	1	19	name plate, grows up to 11 cells of 13 px
+place	px	130	work/qa/boxes/say.png	1	10	top screen, centred; copied to 24 bytes of stack
+room	px	40	work/qa/boxes/room.png	1	4	put behind a name as a place name
+help	px	150	work/qa/boxes/help.png	1	-	four-line box, one text a line
+friend	px	84	work/qa/boxes/friends.png	1	7	fixed 14 bytes
+hero	px	60	work/qa/boxes/name.png	1	7	default name, nickname, class
+suffix	px	40	work/qa/boxes/suffix.png	1	4	put behind a name
+shopkeeper	px	130	work/qa/boxes/shopkeeper.png	1	11	fixed 22 bytes
+item	px	98	work/qa/boxes/items.png	1	20	list row
+sweet	px	98	work/qa/boxes/sweets.png	1	20	list row
+cap	px	98	work/qa/boxes/caps.png	1	20	list row
+album	px	84	work/qa/boxes/album.png	1	20	list row
+menko	px	100	work/qa/boxes/menko.png	1	20	name box
+car	px	100	work/qa/boxes/cars.png	1	20	name box
+item_text	px	88	work/qa/boxes/items.png	5	16	paper under the picture
+sweet_text	px	88	work/qa/boxes/sweets.png	5	16	paper under the picture
+album_text	px	94	work/qa/boxes/album.png	4	16	right page
+menko_text	px	92	work/qa/boxes/menko_text.png	5	31	panel after Y
+car_text	px	92	work/qa/boxes/cars_text.png	5	31	panel after Y
+memo	px	110	work/qa/boxes/memo.png	10	12	left page; 255 bytes in all with the names put in
+no_items	px	98	work/qa/boxes/no_items.png	1	-	list row
+clock_help	px	90	work/qa/boxes/clock.png	1	-	four lines, one text each
+clock_label	px	72	work/qa/boxes/clock_done.png	1	-	time setting
+clock_done	px	180	work/qa/boxes/clock_done.png	1	-	message
+unknown	px	84	work/qa/boxes/unknown.png	1	-	stands for a name or text not found yet
+prompt	px	200	work/qa/boxes/save.png	1	-	question box, one text a line
+slot_class	px	48	work/qa/boxes/save.png	1	-	save slot, %s = class
+slot_date	px	60	work/qa/boxes/save.png	1	-	save slot
+slot_new	px	108	work/qa/boxes/slot_new.png	1	12	save slot without a save
+save_say	px	200	work/qa/boxes/erased.png	1	-	saving, loading, errors
+file_help	px	88	work/qa/boxes/slot.png	4	31	* starts a line
+card	px	132	work/qa/boxes/card.png	1	11	name of a reward card; a longer one is drawn off the screen
+card_text	px	132	work/qa/boxes/card.png	4	30	under the card's name
+card_none	px	100	work/qa/boxes/card_none.png	1	-	card not won yet, two lines, one text each
+name_ask	px	170	work/qa/boxes/name_ask.png	1	-	banner of the name screen
+shop_row	px	168	work/qa/boxes/shop.png	1	-	name and price
+shop_name	px	96	work/qa/boxes/shop_ask.png	1	-	red name in the question
+shop_ask	px	120	work/qa/boxes/shop_ask.png	1	-	put behind the name
+shop_say	px	210	work/qa/boxes/shop_say.png	1	-	answer of the shopkeeper
+song	px	200	work/qa/boxes/radio.png	1	-	tape player
+game_say	px	108	work/qa/boxes/game.png	1	-	speech bubble, one text a line
+game_help	px	230	work/qa/boxes/game_help.png	1	-	rules, one text a line

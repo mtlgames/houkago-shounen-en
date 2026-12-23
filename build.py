@@ -49,7 +49,7 @@ def build(orig, script):
     new_files["font12.char"] = rom.getFileByName("data/font12.char")
     for mod in engine.SITES:
         new_code.setdefault(mod, code[mod])
-    engine.patch(new_files, new_code, code["arm9"])
+    engine.patch(new_files, new_code, code["arm9"], gametext.nicknames(script))
     return build_bytes(orig, new_files, new_code)
 
 

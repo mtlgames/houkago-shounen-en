@@ -67,7 +67,7 @@ The main loop is ovl1 `0x020842AC`; on `!` it calls `0x02084A18`, the only calle
 
 - **A stray `!` can hang the game.** After `!c`, `!s` or `!n` an unknown second letter reaches an endless loop
   (`0x02084ABC`, `0x02084B24`, `0x02084BCC`). `!w` plus anything but `a` eats both letters; any other ASCII letter is eaten.
-  So English must never put an ASCII `!` in a message except as a code. The lint has to check this.
+  `gametext.english` turns every `!` that is not part of a known code into a letter cell, so English may use it freely.
 - `!<kana>!`: `0x02084FBC` copies the name up to the next `!` into a 15-byte stack buffer and `0x02085944` compares it
   with the 29 names at `0x020B1E58` (16 bytes each). Keep these keys in Japanese in the English script; translate the
   values they insert.
@@ -76,7 +76,7 @@ The main loop is ovl1 `0x020842AC`; on `!` it calls `0x02084A18`, the only calle
     4 first character + っちゃん, 5 first two characters + ちゃん (4 and 5 cut the name with limits of 3 and 5 bytes;
     that these count the NUL is a guess). For the hero (name 0), a byte of 0x41 or more at `0x0206D210 + speaker`
     (friendship, a guess) replaces the result with the nickname at `0x0206CDBE`. Verified by disassembly otherwise.
-    English must cut and join names differently for 4 and 5.
+    English takes 4 and 5 from a table of finished nicknames ([engine.md](engine.md)).
   - 23 夢 (dream, `0x0206CDD0`), 24 時, 25 分, 26 おまいり, 27 数, 28 数２: numbers drawn as full-width digits.
 - Code strings have codes of their own, seen in the text and not traced: `@` line break (one string has `*`), `cNN`..`c14` colour,
   `c`..`c` highlight, `c*NNc` the name with index NN, `%s`.
