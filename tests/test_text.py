@@ -11,6 +11,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT), str(ROOT / "tools")]
 import gametext as gt  # noqa: E402
+import latin  # noqa: E402
 import wsdis  # noqa: E402
 
 pytestmark = pytest.mark.skipif(not gt.ROM.is_file(), reason="needs the original dump in rom/")
@@ -124,7 +125,7 @@ def test_ws_coverage(game, script):
 def test_code_coverage(game, script):
     """Every Japanese string of the ARM9 and the overlays is an entry, a key of the !name! code, or a glyph table."""
     files, code = game
-    font = gt.font_codes(code["arm9"])
+    font = gt.font_codes(code["arm9"]) - latin.DECODE.keys()  # the dump has no letter cells
     left = []
     for mod, b in code.items():
         base, label = gt.BASE[mod], mod if mod == "arm9" else f"ovl{mod}"
@@ -144,7 +145,7 @@ def test_longer_text(game, script):
     """Text that outgrows its slot moves, every pointer follows, and what was there before stays."""
     files, code = game
     def longer(e):
-        return e["jp"] if "max" in e or e["id"].startswith("arm9") else e["jp"] + "ながい" * 12
+        return e["jp"] if "max" in e or e["id"].startswith("arm9") else e["jp"].translate(latin.PLAIN) + "ながい" * 12
     new_files, new_code = gt.insert(files, code, filled(script, longer))
     assert sum(n.endswith(".mes") for n in new_files) == 87 and set(new_code) == {"arm9", 1, 2, 3, 4, 5, 6}
     got = gt.extract({**files, **new_files}, {**code, **new_code})
@@ -167,7 +168,7 @@ def test_longer_text(game, script):
 
 def test_bad_text(game):
     files, code = game
-    for bad in ('say "hi"', "one: two", "a\nb"):
+    for bad in ("say [22]hi[22]", "one[3A] two", "a\nb"):
         with pytest.raises(ValueError):
             gt.insert(files, code, {"S_op": [{"id": "S_op:6", "jp": "", "en": bad}]})
     with pytest.raises(ValueError):

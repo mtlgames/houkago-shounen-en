@@ -18,6 +18,8 @@ import ndspy.codeCompression
 import ndspy.rom
 from capstone import CS_ARCH_ARM, CS_MODE_ARM, Cs
 
+import engine
+import latin
 import layers
 import wsdis
 
@@ -48,9 +50,13 @@ DEAD = {"S_001a", "S_001a_e01", "S_001c", "S_002a", "S_002b", "S_0140b", "S_HEve
 
 # --- codec ---------------------------------------------------------------------------------------------------------
 def decode(raw):
-    """Shift-JIS to text; a byte that does not come back the same way becomes [XX]."""
+    """Shift-JIS and letter cells (latin.py) to text; a byte that does not come back the same way becomes [XX]."""
     out, i = "", 0
     while i < len(raw):
+        if raw[i:i + 2] in latin.DECODE:
+            out += latin.DECODE[raw[i:i + 2]]
+            i += 2
+            continue
         for n in (2, 1):
             try:
                 c = raw[i:i + n].decode("cp932")
@@ -71,6 +77,23 @@ def encode(text):
                     for t in re.split(r"(\[[0-9A-F]{2}\])", text))
 
 
+# what stays raw in English text: control codes (docs/re/text.md) and [XX]; everything else in ASCII becomes letter cells
+RAW = re.compile(r"(!(?:co|sp|se|na|nc|ng)\d\d|!wa\d{3}|![^\x00-\x7f][^!]*!|\\n|\[[0-9A-F]{2}\])")
+# code strings: {..} is written for the highlight the game marks c..c, so that "c" stays a letter
+RAW_CODE = re.compile(r"(c\*\d\dc|c\d\d|[@*{}]|%s|\[[0-9A-F]{2}\])")
+
+
+def english(text, raw=RAW):
+    """English text to bytes. `raw` = RAW_CODE for code strings. A Japanese character left in it keeps its own code."""
+    out = []
+    for k, part in enumerate(raw.split(text.translate(latin.PLAIN))):
+        if k % 2:
+            out.append(b"c" if part in "{}" else encode(part))
+        else:
+            out += [latin.encode(s) if s[:1].isascii() else encode(s) for s in re.split(r"([\x20-\x7e]+)", part)]
+    return b"".join(out)
+
+
 def decode_c(raw):
     r"""A C string of a .ws: its line break 0x0A is written \n, as the .mes files write it."""
     lines = [decode(s) for s in raw.split(b"\n")]
@@ -78,8 +101,8 @@ def decode_c(raw):
     return r"\n".join(lines)
 
 
-def encode_c(text):
-    return b"\n".join(map(encode, text.split(r"\n")))
+def encode_c(text, enc=encode):
+    return b"\n".join(map(enc, text.split(r"\n")))
 
 
 # --- .mes: NNNNNN:"text" lines, speaker on the odd ids, its line on the next even one --------------------------------
@@ -91,15 +114,14 @@ def mes_entries(name, b):
 
 
 def mes_insert(b, lines):
-    """lines = {id: text}. The loader cuts a line at a quote or line feed and takes a colon as an id (ovl1 0x0207ED10)."""
+    """lines = {id: bytes}. The loader cuts a line at a quote or line feed and takes a colon as an id (ovl1 0x0207ED10)."""
     def swap(m):
         i = int(m[1])
         if i not in lines:
             return m[0]
-        raw = encode(lines[i])
-        if set(raw) & set(b'":\r\n\0'):
+        if set(lines[i]) & set(b'":\r\n\0'):
             raise ValueError(f'line {i}: a quote, colon or control byte breaks the loader: {lines[i]!r}')
-        return b'%s:"%s"' % (m[1], raw)
+        return b'%s:"%s"' % (m[1], lines[i])
     return MES_LINE.sub(swap, b)
 
 
@@ -172,13 +194,13 @@ def ws_entries(item):
 
 
 def ws_insert(b, lines):
-    """lines = [(string offset, pointer file offset, text)]. A string that outgrows its slot moves behind the data."""
+    """lines = [(string offset, pointer file offset, bytes)]. A string that outgrows its slot moves behind the data."""
     code, dstart, _, _ = struct.unpack_from("<4I", b, 0x24)
     seg, end = 0x200 + (code & ~15), ws_end(b)
     data, extra = bytearray(b[seg:seg + end] + b"\0"), bytearray()
     out = bytearray(b)
-    for o, ptr, text in lines:
-        raw = encode_c(text) + b"\0"
+    for o, ptr, raw in lines:
+        raw += b"\0"
         if struct.unpack_from("<H", b, ptr)[0] != o:
             raise ValueError(f"{ptr:x} does not point at {o:x}")
         room = len(slot(data, o, 2))
@@ -212,7 +234,7 @@ def slot(b, o, align):
 
 # --- arm9 and overlays: C strings in constant pools, reached by 32-bit pointers -------------------------------------
 def font_codes(arm9):
-    return {struct.pack(">H", c) for c in struct.unpack_from("<3563I", arm9, 0x513AC)}
+    return {struct.pack(">H", c) for c in struct.unpack_from("<3563I", arm9, 0x513AC)} | latin.DECODE.keys()
 
 
 def is_text(raw, font):
@@ -276,26 +298,32 @@ def code_entries(mod, b, font):
 
 
 def code_insert(mod, b, lines):
-    """lines = [(address, [pointer addresses] or None, max, text)]. Outgrown strings go behind the module's BSS."""
+    """lines = [(address, [pointer addresses] or None, max, bytes)]. Outgrown strings go behind the module's BSS; those of
+    the ARM9, which can't grow, into the room engine.py frees."""
     base, out, extra = BASE[mod], bytearray(b), bytearray()
-    bss = BSS[mod]
-    for a, ptrs, limit, text in lines:
-        o, raw = a - base, encode_c(text) + b"\0"
+    behind = engine.STRINGS if mod == "arm9" else base + len(b) + BSS[mod]
+    for a, ptrs, limit, raw in lines:
+        o, raw = a - base, raw + b"\0"
         room = limit + 1 if ptrs is None else len(slot(b, o, 4))
         if len(raw) <= room:
             out[o:o + room] = raw.ljust(room, b"\0")
             continue
-        if ptrs is None or bss is None:
-            raise ValueError(f"{mod} {a:08x}: {len(raw)} bytes do not fit {room}: {text!r}")
+        if ptrs is None:
+            raise ValueError(f"{mod} {a:08x}: {len(raw)} bytes do not fit {room}: {decode(raw[:-1])!r}")
         for p in ptrs:
             if struct.unpack_from("<I", b, p - base)[0] != a:
                 raise ValueError(f"{mod} {p:08x} does not point at {a:08x}")
-            struct.pack_into("<I", out, p - base, base + len(b) + bss + len(extra))
+            struct.pack_into("<I", out, p - base, behind + len(extra))
         extra += raw + bytes(-len(raw) % 4)
-    return bytes(out + bytes(bss) + extra) if extra else bytes(out)
+    if extra and mod == "arm9":
+        if behind + len(extra) > engine.TABLE_END:
+            raise ValueError(f"arm9: {len(extra)} bytes of longer strings do not fit")
+        out[behind - base:behind - base + len(extra)] = extra
+        return bytes(out)
+    return bytes(out + bytes(BSS[mod]) + extra) if extra else bytes(out)
 
 
-BSS = {"arm9": None, 1: OVL1_BSS, 2: 0x3D00, 3: 0x820, 4: 0x560, 5: 0x5C0, 6: 0x20}  # arm9 can't grow: overlays follow it
+BSS = {1: OVL1_BSS, 2: 0x3D00, 3: 0x820, 4: 0x560, 5: 0x5C0, 6: 0x20}
 
 
 # --- the whole game ------------------------------------------------------------------------------------------------
@@ -339,7 +367,14 @@ def insert(files, code, script):
     entries = [e for es in script.values() for e in es]
     en = {e["id"]: e["en"] for e in entries}
     mes, ws, mods = (collections.defaultdict(list) for _ in range(3))
-    speakers = {encode(e["jp"]): e["en"] for e in script.get("speakers", []) if e["en"]}
+    def coded(e, text):
+        code = "box" not in e
+        if text == e["jp"]:  # Japanese put back
+            return encode_c(text) if code or ".ws:" in e["id"] else encode(text)
+        if code:
+            return encode_c(text, lambda s: english(s, RAW_CODE))
+        return encode_c(text, english) if ".ws:" in e["id"] else english(text)
+    speakers = {encode(e["jp"]): coded(e, e["en"]) for e in script.get("speakers", []) if e["en"]}
     for name, b in files.items():
         if name.endswith(".mes") and name[:-4] not in DEAD and speakers:
             mes[name] += [(int(i), speakers[s]) for i, s in MES_LINE.findall(b) if int(i) % 2 and s in speakers]
@@ -348,6 +383,7 @@ def insert(files, code, script):
         where, at = e["id"].split(":")
         if not text or where == "speaker":
             continue
+        text = coded(e, text)
         if where.endswith(".ws"):
             ws[where].append((int(at, 16), int(e["ptr"], 16), text))
         elif where == "arm9" or where.startswith("ovl"):

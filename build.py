@@ -9,6 +9,7 @@ import ndspy.rom
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 import check_rom  # noqa: E402
+import engine  # noqa: E402
 import gametext  # noqa: E402
 import layers  # noqa: E402
 import ndsrom  # noqa: E402
@@ -40,9 +41,20 @@ def build_bytes(orig, files={}, code={}):
     return ndsrom.save(rom, orig)
 
 
+def build(orig, script):
+    """The English ROM with the text of `script` ({stem: [entry]}, as gametext.load gives it)."""
+    files, code = gametext.unpack(orig)
+    new_files, new_code = gametext.insert(files, code, script)
+    rom = ndspy.rom.NintendoDSRom(orig)
+    new_files["font12.char"] = rom.getFileByName("data/font12.char")
+    for mod in engine.SITES:
+        new_code.setdefault(mod, code[mod])
+    engine.patch(new_files, new_code, code["arm9"])
+    return build_bytes(orig, new_files, new_code)
+
+
 if __name__ == "__main__":
     check_rom.check()
     OUT.parent.mkdir(exist_ok=True)
-    orig = ROM.read_bytes()
-    OUT.write_bytes(build_bytes(orig, *gametext.insert(*gametext.unpack(orig), gametext.load())))
+    OUT.write_bytes(build(ROM.read_bytes(), gametext.load()))
     print(OUT.relative_to(ROOT))
