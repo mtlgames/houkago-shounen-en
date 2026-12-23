@@ -1,0 +1,33 @@
+# Cold boot, title, first empty slot, name entry with the default name: the game writes its first save.
+# Touch coordinates are on the bottom screen.
+300 -
+6 t128,96
+300 -
+6 t128,96
+300 -
+6 t128,96
+300 -
+6 t128,96
+300 -
+6 t128,96
+300 -
+6 t128,96
+300 -
+6 t231,155
+60 -
+6 a
+150 -
+6 t231,155
+60 -
+6 a
+150 -
+6 t231,155
+150 -
+6 t220,116
+150 -
+6 a
+200 -
+6 t220,116
+150 -
+6 a
+200 -

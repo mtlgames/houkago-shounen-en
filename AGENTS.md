@@ -8,7 +8,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Check:    `python -X utf8 tools/check.py`  (tests; add `batches.py check` in phase 6; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/houkago_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Setup:    `python -X utf8 tools/phase0_check.py` (doctor.py + smoke, no shell substitution)
-- Warp:     not built yet (phase 2: `tools/debug/`); never ask the user to play to a scene
+- Warp:     any scene of `tools/debug/scenes.tsv` from a cold boot, its state in `work/states/<scene>.dst`; string viewer, save editor: `docs/re/debug.md`. Never ask the user to play to a scene
 - Release:  `python -X utf8 tools/release.py` (not built yet, phase 9); never publish without the user
 
 ## Paths

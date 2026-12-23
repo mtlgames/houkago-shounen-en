@@ -42,7 +42,8 @@ bottom-up), 4bpp tiles, palettes, 16-bit tilemaps, sprite cell sets. `tools/gfx.
 ## Debug leftovers: verified as present, not started
 
 ARM9 `0x02050C00`-`0x02050D44` holds a debug menu's labels (MAIN, SCRIPT, TITLE, NAME_INPUT, MG_001, MG_002, TEST and
-staff test entries), and there are `dbg_*.mes/.ws` scripts. First thing to try for the phase 2 debug tool.
+staff test entries), and there are `dbg_*.mes/.ws` scripts. `tools/debug/warp.lua`
+starts the same states, so the menu was not revived ([debug.md](debug.md)).
 
 ## Prior work
 

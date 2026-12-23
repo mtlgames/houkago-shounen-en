@@ -35,11 +35,11 @@ must list those too. The same strings repeat across ovl3/4/5.
 
 A script draws a `.mes` line by its id. `textlog.lua` logs each id (`M` lines); the logged ids matched the file's lines.
 
-## `.ws` scripts: verified header, guess for opcodes
+## `.ws` scripts: verified; code and system calls in [scripts.md](scripts.md)
 
 Header text `(C)2005 WILL CO.LTD. SCRIPT DATA`, then from 0x24 four u32: code size, data-segment offset, data size,
 total size. In all 99 files the data segment starts at the code end rounded to 16. Strings are referenced from the code
-as offsets into the data segment. Opcode meanings are not mapped; a string can move only with every pointer to it.
+as offsets into the data segment. A string can move only with every pointer to it.
 
 ## Control codes in messages: verified by disassembly
 

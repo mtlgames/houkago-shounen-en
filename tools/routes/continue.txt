@@ -1,0 +1,12 @@
+# Cold boot, title, Continue on slot 2, story: loads the save given with emu.py --sav.
+700 -
+6 t128,96
+500 -
+6 t128,96
+330 -
+6 down
+50 -
+6 a
+200 -
+6 a
+350 -

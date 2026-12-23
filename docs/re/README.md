@@ -12,7 +12,9 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| [text.md](text.md) | encoding, text locations and counts, `.ws` pointers, control codes, names | verified; `.ws` opcodes open |
+| [text.md](text.md) | encoding, text locations and counts, `.ws` pointers, control codes, names | verified |
+| [scripts.md](scripts.md) | `.ws` script code and system calls, story state in RAM, save file | verified |
+| [debug.md](debug.md) | warp, scene list, string viewer, save editor | verified |
 | [font.md](font.md) | glyph table, lookup, renderers | verified; choice/banner renderer a guess |
 | [containers.md](containers.md) | header, overlays, LZ10, WDFF archives, free space, debug leftovers, prior work | verified; RAM free space a guess |
-| [graphics.md](graphics.md), [graphics.tsv](graphics.tsv) | every tile-drawn or textured Japanese element | sources verified; screens past the opening not visited |
+| [graphics.md](graphics.md), [graphics.tsv](graphics.tsv) | every tile-drawn or textured Japanese element | sources verified; a proof shot per scene in `work/states/` (debug.md) |
