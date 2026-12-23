@@ -18,7 +18,12 @@ All seven are compressed and share one address, so only one is loaded at a time.
 ## Compression: verified
 
 Almost every file in `data/` is BIOS LZ10. Stored plain: `dlp_icon.char/.pltt`, `font12.char/.pltt`, `S_0140b.mes/.ws`,
-`S_item.mes/.ws`, `sound_data.sdat`. `tools/bioslz.py` unpacks. No packer yet: phase 3.
+`S_item.mes/.ws`, `sound_data.sdat`. `tools/bioslz.py` unpacks and packs. The original packer is greedy: longest match,
+farthest on a tie, distance 2 or more. `test_identity_build` repacks all 1,168 files to the same bytes.
+
+ARM9 and overlays use Nintendo's backward LZ. ndspy packs the same stream; `layers.compress_code` corrects the footer,
+which counts trailing literals as compressed (raw prefix a multiple of 4). The same test covers all eight blocks.
+The end address of the packed ARM9 is at `0x02000B7C`; the build updates it.
 
 ## WDFF archives: verified
 
@@ -26,7 +31,8 @@ Almost every file in `data/` is BIOS LZ10. Stored plain: `dlp_icon.char/.pltt`, 
 `KEY = b"WILL CO.,LTD.\0"` (decoder at ARM9 `0x02006744`). 958 are encrypted, 16 are plain. `tools/wdff.py` does both
 directions; `test_archives` rewraps every one byte-for-byte.
 
-Payload: u32 count, then (offset, size) pairs, offsets counted from byte 4. Members: 3D models, textures (stored
+Payload: u32 count, then (offset, size) pairs, offsets counted from byte 4, each member zero-padded to 4 bytes
+(`gfx.members`, `gfx.pack`; `test_identity_build`). Members: 3D models, textures (stored
 bottom-up), 4bpp tiles, palettes, 16-bit tilemaps, sprite cell sets. `tools/gfx.py dump` turns them into PNGs.
 
 ## Free space

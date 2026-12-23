@@ -27,6 +27,15 @@ def members(b):
     return [b[4 + o: 4 + o + s] for o, s in (struct.unpack_from("<2I", b, 4 + i * 8) for i in range(n))]
 
 
+def pack(ms):
+    """Inverse of members(): each member is zero-padded to 4 bytes, the size in the table is the unpadded one."""
+    table, body = struct.pack("<I", len(ms)), b""
+    for m in ms:
+        table += struct.pack("<2I", 8 * len(ms) + len(body), len(m))
+        body += m + b"\0" * (-len(m) % 4)
+    return table + body
+
+
 def kind(d):
     z = len(d)
     if d[:4] == b"HBDF":
