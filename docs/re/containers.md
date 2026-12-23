@@ -1,0 +1,50 @@
+# Header, compression, archives, free space
+
+## Cartridge: verified
+
+Game code YHGJ, 64 MiB, 1,185 files, SHA-1 in `rom.sha1`. ARM9 loads at `0x02000000`, entry `0x02000800`, compressed;
+0x5D8B8 bytes unpacked. Its `2106C0DE` footer is present.
+
+| Overlay | RAM | Size | BSS | Content |
+|---|---|---|---|---|
+| 0 | `0x020755C0` | 0x20 | 0 | stub |
+| 1 | `0x020755C0` | 0x4EF40 | 0x4DE0 | story: dialogue, field, menus |
+| 2 | `0x020755C0` | 0xE300 | 0x3D00 | title, file select |
+| 3, 4, 5 | `0x020755C0` | 0x11CC0, 0xE340, 0xE220 | 0x820, 0x560, 0x5C0 | minigames |
+| 6 | `0x020755C0` | 0x5060 | 0x20 | name entry |
+
+All seven are compressed and share one address, so only one is loaded at a time.
+
+## Compression: verified
+
+Almost every file in `data/` is BIOS LZ10. Stored plain: `dlp_icon.char/.pltt`, `font12.char/.pltt`, `S_0140b.mes/.ws`,
+`S_item.mes/.ws`, `sound_data.sdat`. `tools/bioslz.py` unpacks. No packer yet: phase 3.
+
+## WDFF archives: verified
+
+`*_data_LZ.bin`, after LZ10: `WDFF`, u32 size, u32 1, u32 0, then the payload XORed with `(KEY[i % 14] + i) & 0xFF`,
+`KEY = b"WILL CO.,LTD.\0"` (decoder at ARM9 `0x02006744`). 958 are encrypted, 16 are plain. `tools/wdff.py` does both
+directions; `test_archives` rewraps every one byte-for-byte.
+
+Payload: u32 count, then (offset, size) pairs, offsets counted from byte 4. Members: 3D models, textures (stored
+bottom-up), 4bpp tiles, palettes, 16-bit tilemaps, sprite cell sets. `tools/gfx.py dump` turns them into PNGs.
+
+## Free space
+
+- **ROM:** data ends at `0x38BF4C0`; `0x740B41` bytes of 0xFF padding follow. Verified as unused: it is outside the
+  header's used size and every file in the file table. Files can grow and move, NitroFS holds the offsets.
+- **RAM:** no free run found in ARM9 or the overlays. The one zero run in ARM9, `0x02000BA1`-`0x02003000`, is a
+  **guess**: not poisoned, don't use it before a trap-byte tour.
+- **Hook RAM plan (guess):** the main heap runs `0x020C92E0`-`0x023E0000`, start literal at `0x02037184`. Raise it and
+  load the hook there. `0x020C92E0` is exactly the end of ovl1 with its BSS.
+- `.mes` files load into heap buffers; whether a longer file fits is untested. Phase 5 must test it.
+
+## Debug leftovers: verified as present, not started
+
+ARM9 `0x02050C00`-`0x02050D44` holds a debug menu's labels (MAIN, SCRIPT, TITLE, NAME_INPUT, MG_001, MG_002, TEST and
+staff test entries), and there are `dbg_*.mes/.ws` scripts. First thing to try for the phase 2 debug tool.
+
+## Prior work
+
+Two web searches on 2026-12-24 (English and Japanese/Chinese terms) found no patch or format notes for this game. They
+do not prove there is none.

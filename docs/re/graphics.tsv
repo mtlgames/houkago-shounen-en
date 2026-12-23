@@ -1,0 +1,75 @@
+id	tier	where	sources	jp
+intro_captions	ui	intro after the Konami logo, white text on black	title_direct:map21 title_direct:map24 title_direct:map27 title_direct:map30 title_direct:map33	今も残るあの頃の思い出ー / 毎日が輝いていた少年の日々ー / 大切な友達とー / 日が暮れるまで遊んだ / あの頃の『放課後』をもう一度…
+title_logo	ui	title screen	title:map48	放課後少年 (furigana ほうかごしょうねん)
+title_touch	ui	title screen prompt	title:cell53	画面をタッチしてください
+event_logo	ui	logo over the opening and ending view	event_101:title	放課後少年
+title_bars	ui	file select, mode select and save headers	title:cell36 title:cell40	データファイルを選択してください / 項目を選択してください / 今日の思い出を記録します
+mode_menu	ui	mode select buttons, normal and selected; time speed	title:cell67	ものがたり / データ消去 / 時間設定 / カード / ゆっくり / ふつう / はやい
+mode_menu_bg	ui	same labels in grey on the notebook background	title:map55 title:map58	ものがたり / データ消去 / 時間設定 / カード
+saving	ui	save in progress note	title:cell71	セーブしています… / ＤＳ本体の電源をＯＦＦにしたりＤＳカードをぬいたりしないでください (also へのへのもへじ, the doodle face spelled in kana, drawn stroke by stroke)
+card_header	ui	achievement card screen	title:cell87 title:cell91	持っているカードを確認することができます / カード
+cards	ui	8 achievement cards	title:cell91	めんこコレクター / スー消しコレクター / 牛乳キャップコレクター / エピソードクリア / あそびチャンピオン (勝利) / 放課後マスター / あられ屋コレクター
+notebook_bg	scene	file info background	title:map82	comic cover, スーパーヒーロー style lettering cut off by the edge
+name_labels	ui	name entry field labels	name:cell17 name:cell21	名前 / あだ名 / クラス / 将来の夢 / 猫の名前 / 友達の名前
+name_keys	ui	name entry keyboard tabs and side keys	name:cell17	かな / カナ / Aa / ☆ / 小字 / 大字 / デフォルト / 決定
+popup_yesno	ui	yes/no popup buttons	popup:cell9	はい / いいえ
+key_help	ui	key-help bar at the bottom of most screens	popup:cell13 popup:cell17	選択 / 決定 / 戻る / 入力・決定 / 前削除・戻る / 閉じる / 写真を見る / 中を見る / ヘルプ / メモを見る / 名前を変更 / キャンセル / 再生 / 停止 / 一時停止 / 縮小 / 拡大 / セーブ / メニュー / 説明 / メニューを閉じる
+radio_key_help	ui	radio-cassette screen	radio:cell5	選択 / 再生 / 停止 / 一時停止
+map_bubbles	ui	top-screen map markers	mini_mapSP:cell2	今ココ / 目的地
+map_date	ui	date and weekday over the map	mini_mapSP:cell2	月 日 / （月）（火）（水）（木）（金）（土）（日）
+map_key_help	ui	key-help bar over the map	mini_mapSP:cell6	縮小 / 拡大 / セーブ / メニュー / 説明 / メニューを閉じる
+map_a1	ui	hand-lettered area map 1	mini_mapA1:map0	うら山へ / 神社 / あられ屋 / 学校へ / ボクんち / 川へ
+map_a2	ui	hand-lettered area map 2	mini_mapA2:map0	ニュータウン / カミナリおやじ / 駅へ
+map_a3	ui	hand-lettered area map 3	mini_mapA3:map0	うら山へ / ボクんちへ / 元町通りへ
+map_a4	ui	hand-lettered area map 4	mini_mapA4:map0	うら山へ / 空き地へ
+map_a5	ui	hand-lettered area map 5	mini_mapA5:map0	学校へ / 昭和駅 / 商店街へ
+map_a6	ui	hand-lettered area map 6	mini_mapA6:map0	あられ屋 / ひみつきち
+map_a7	ui	hand-lettered area map 7	mini_mapA7:map0	神社へ / 学校へ
+menu_icons	ui	main menu icons	main_menu_main:cell8	持ちもの / コレクション / アルバム / 友だちメモ / 対戦メモ / 時間設定
+menu_date	ui	main menu date and clock	main_menu_main:cell12	月 火 水 木 金 土 日 / 6月 / 7月
+menu_logo_bg	ui	vertical logo on the menu background	main_menu_main:map3 main_menu_arare:map11	放課後少年
+menu_titles	ui	title bars of the menu pages	main_menu_album:cell5 main_menu_arare:cell5 main_menu_asobi:cell15 main_menu_asobi:cell19 main_menu_asobi:cell23 main_menu_asobi:cell27 main_menu_friend:cell5 main_menu_item:cell5 main_menu_milk:cell5 minigame_s_menu:cell8 minigame_m_menu:cell5	アルバム / あられ屋コレクション / スーパーカー消しゴム / レース / すもう / めんこ / 友だちメモ / 持ちもの / 牛乳キャップコレクション
+collection_icons	ui	collection page icons	main_menu_arare:cell16	牛乳キャップ / めんこ / スーパーカー消しゴム / あられ屋
+match_marks	ui	match memo result marks	main_menu_asobi:cell19 main_menu_asobi:cell27	勝ち / 負け / 分け
+menko_sizes	ui	menko size marks	main_menu_asobi:cell23 minigame_m_menu:cell5	小 / 中 / 大 / 角
+help_button	ui	Y button label	main_menu_asobi:cell15 main_menu_asobi:cell23 minigame_m_menu:cell5 minigame_s_menu:cell8	説明
+stat_labels	ui	car and menko stat labels	main_menu_asobi:map0 main_menu_asobi:map7 minigame_s_menu:map0 minigame_s_menu:map3 minigame_m_menu:map0	おもさ / すべり / あたり
+stat_help	ui	stat help panel (text drawn into the map)	main_menu_asobi:map29 main_menu_asobi:map32 minigame_m_menu:map7 minigame_s_menu:map10	おもさ：相手のこうげきにたえる力 重いほど弾かれにくい / すべり：たくさんすべるほど遠くまで移動できる / あたり：ぶつかったときの弱さ あたりが高いと大きく弾く
+mg_turn	ui	minigame turn banners	minigame:cell5	相手の番です / あなたの番です
+mg_result	ui	minigame result rows	minigame:cell5	勝ち 回 / 負け 回 / 分け 回
+mg_titles	ui	minigame title bars	minigame:cell28	スーパーカー消しゴム（すもう） / スーパーカー消しゴム（レース） / めんこ
+mg_key_help	ui	minigame key help and tabs	minigame:cell32	ゲーム開始 / マシン選択に戻る / めんこ選択に戻る / 操作説明 / あそびの説明
+mg_help_bg	ui	minigame rules page headings	minigame:map22	ルールなど / 遊び方のコツ
+mg_versus_bg	scene	versus screen background doodles	minigame:map0	勝負 / 正正 tally marks
+shop_ui	ui	shop key help and buttons	shop_sp:cell2	選択 / 買う / やめる / 決定 / 戻る / 交換する
+ending_messages	ui	16 farewell messages beside portraits in the ending	end_ch01:cell2 end_ch02:cell2 end_ch03:cell2 end_ch04:cell2 end_ch05:cell2 end_ch06:cell2 end_ch07:cell2 end_ch08:cell2 end_ch09:cell2 end_ch10:cell2 end_ch11:cell2 end_ch12:cell2 end_ch13:cell2 end_ch14:cell2 end_ch15:cell2 end_ch16:cell2	one farewell per classmate, e.g. キミなら、きっとたくさんお友達ができるわ。先生、また会える日を楽しみにしてるよ。元気でね。
+credits	ui	staff roll, 25 blocks	staffroll01:cell2 staffroll02:cell2 staffroll03:cell2 staffroll04:cell2 staffroll05:cell2 staffroll06:cell2 staffroll07:cell2 staffroll08:cell2 staffroll09:cell2 staffroll10:cell2 staffroll11:cell2 staffroll12:cell2 staffroll13:cell2 staffroll14:cell2 staffroll15:cell2 staffroll16:cell2 staffroll17:cell2 staffroll18:cell2 staffroll19:cell2 staffroll20:cell2 staffroll21:cell2 staffroll22:cell2 staffroll23:cell2 staffroll24:cell2 staffroll25:cell2	role headings in ＜ ＞ and names, one block cut across several archives (lines run over the block edges)
+credits_special	ui	copyright strip of the staff roll	staffroll_sp:cell2	放課後少年 / (C) HOUKAGO / 株式会社コナミデジタルエンタテインメント
+fin	ui	end card	event_508_3d:fin	おしまい。
+calendar_06	ui	June calendar	event_106a:calendar_06	6月 / 日 月 火 水 木 金 土
+calendar_07	ui	July calendar and its two pasted marks	event_106b:calendar_07 event_106b:check16 event_106b:check21	7月 / 日 月 火 水 木 金 土 / うみ / ひっこし
+sunset_photo	ui	handwritten line on a photo	event_009:asb_ev009	たまには昭和町の夕日を見に帰ってらっしゃい
+scratch_card	ui	lucky scratch card	scene_gm01a:asb_mp0050_tg01bk scene_gm01a:asb_mp0050_tg02a	ラッキースクラッチ！ / 幸運 / はずれ / スクラッチくじ / 丸い部分をけずってね！ / あたり
+space_game	ui	coin machine "Space Trip"	eremeka_02:map3 eremeka_02_mdl:bg5 eremeka_02_mdl:bg6 eremeka_02_mdl:bg7 eremeka_02_mdl:atari	宇宙旅行ゲーム / 10円 / 水星 金星 地球 火星 木星 土星 天王星 海王星 冥王星 太陽 / あたり / はずれ
+tape_labels	ui	five cassette labels in the radio screen	radio_mdl:tape1b radio_mdl:tape2b radio_mdl:tape3b radio_mdl:tape4b radio_mdl:tape5b	ロマンス / およげ！たいやきくん / としたのおとこのこ / ビューティフルサンデー / 木綿のハンカチーフ
+menko_backs	ui	menko card backs, flat and in the minigame	menu_mg002_01:mg02_ura_cercle01 menu_mg002_02:mg02_ura_cercle02 menu_mg002_03:mg02_ura_cercle03 menu_mg002_04:mg02_ura_cercle04 menu_mg002_05:mg02_ura_cercle05 menu_mg002_07:mg02_ura_cercle07 menu_mg002_08:mg02_ura_cercle08 menu_mg002_20:mg02_ura_cercle06 mg002_m:mg02_ura_cercle01	ファール / ボール / ストライク / ２ベース / ３ベース / アウト / ヒット / ホームラン
+menko_backs_square	ui	square menko backs with janken hands	menu_mg002_06:mg02_ura_corner01 menu_mg002_11:mg02_ura_corner02 menu_mg002_16:mg02_ura_corner03 menu_mg002_17:mg02_ura_corner08 menu_mg002_19:mg02_ura_corner05 mg002_m:mg02_ura_corner01	パー / グー
+milk_caps	ui	20 milk caps, flat close-ups	bustup_milkcap_01:map0 bustup_milkcap_02:map0 bustup_milkcap_03:map0 bustup_milkcap_04:map0 bustup_milkcap_05:map0 bustup_milkcap_06:map0 bustup_milkcap_07:map0 bustup_milkcap_08:map0 bustup_milkcap_09:map0 bustup_milkcap_10:map0 bustup_milkcap_11:map0 bustup_milkcap_12:map0 bustup_milkcap_13:map0 bustup_milkcap_14:map0 bustup_milkcap_15:map0 bustup_milkcap_16:map0 bustup_milkcap_17:map0 bustup_milkcap_18:map0 bustup_milkcap_19:map0 bustup_milkcap_20:map0	brand name (e.g. のびのび牛乳, ハロー乳業, 流星牛乳), kind (牛乳, 乳飲料, 加工乳), ring of unreadable small print
+milk_caps_3d	ui	the same caps as textures	milkcap:asb_Item_gf01 milkcap:asb_Item_gf02 milkcap:asb_Item_gf03 milkcap:asb_Item_gf04 milkcap:asb_Item_gf05 milkcap:asb_Item_gf06 milkcap:asb_Item_gf07 milkcap:asb_Item_gf08 milkcap:asb_Item_gf09 milkcap:asb_Item_gf10 milkcap:asb_Item_gf11 milkcap:asb_Item_gf12 milkcap:asb_Item_gf13 milkcap:asb_Item_gf14 milkcap:asb_Item_gf15 milkcap:asb_Item_gf16 milkcap:asb_Item_gf17 milkcap:asb_Item_gf18 milkcap:asb_Item_gf19 milkcap:asb_Item_gf20	same as milk_caps
+item_closeups	ui	item close-ups with readable print	bustup_item_03:map0 bustup_item_10:map0 bustup_item_21:map0 bustup_item_22:map0	10%割引 / book title / 銀 エンゼル / 金 エンゼル
+snack_closeups	ui	snack packs, flat (bustup_okasi) and as textures (okasi)	bustup_okasi_01:map0 bustup_okasi_08:map0 bustup_okasi_10:map0 bustup_okasi_12:map0 bustup_okasi_14:map0 bustup_okasi_19:map0 bustup_okasi_20:map0 okasi_01:asb_okasi01 okasi_08:asb_okasi08 okasi_10:asb_okasi10 okasi_12:asb_okasi12 okasi_14:asb_okasi14 okasi_19:asb_okasi19 okasi_20:asb_okasi20	酢イカ / フルーツガム / オレンジ / ラーメンスナック / ソースあられ / コーヒー / おもちゃのカンヅメ
+arareya_front	scene	shop front, day and evening, plus its two still copies	scene_0050a:asb_mp0050a_bk scene_0050b:asb_mp0050b_bk title_direct:map3 eremeka_02:map0	あられ屋 / アイスクリーム / unreadable posters
+arareya_street	scene	street with the shop far away	scene_0040a:asb_mp004a_bk scene_0040b:asb_mp004b_bk	pole and shop signs, a few pixels high
+machine_broken	scene	out-of-order note on the machine	scene_0050a:kosyo	故障中
+shop_street	scene	Motomachi street, day and evening	scene_0080a:asb_mp0080a_bk scene_0080b:asb_mp0080b_bk	太陽貸本 (cut off) / たばこ / 昭和町商店 / 雑貨・日用品 / 竹竹商店 style pole signs
+station_front	scene	station front, day and evening, and its roof overlay	scene_0210a:asb_mp0210a_bk scene_0210b:asb_mp0210b_bk	昭和駅
+farewell_board	scene	classroom blackboard at the farewell party	scene_0140d:mp0140d	元気でね！！
+own_room	scene	protagonist's room wall calligraphy	scene_0030a:asb_mp0030a_bk scene_0030b:asb_mp0030b_bk	火の用心 style and 友達 sheets, 6-8 px high
+secret_base_sign	scene	carved board at the secret base	scene_0260:kanban	ひみつきち style carving around a face
+road_barrier	scene	construction barrier and wooden barricade	scene_0090:asb_mp0090_gm02 scene_0270b:asb_mp027b_gm02 scene_0280a:asb_mp028a_gm02 scene_0280a:asb_mp028_ob02	工事中 style, 3-5 px high
+moving_boxes	scene	moving boxes	scene_0021a:asb_mp0021_ob01	みかん and print too small to read
+cabbage_box	scene	cardboard box item	item03:asb_mp0071_ob02	キャベツ
+milk_crate	scene	milk box at the houses	scene_0010:bin	牛乳
+posters	scene	two concert posters at the station	scene_gm02a:asb_mp0210_tg01 scene_gm02b:asb_mp0210_tg03	シュガーレス / スペシャルコンサート / 田小次郎 (cut off)
+capsule_machine	scene	capsule toy machine	scene_gm03a:asb_mp0050_tg04 scene_gm03a:asb_mp0050_tg08	20円 / スーパーカー
+debug_placeholder	dead	placeholder background of an unused scene	scene_0340a:scene_0340	ホーム見送り

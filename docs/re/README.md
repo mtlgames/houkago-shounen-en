@@ -12,4 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [text.md](text.md) | encoding, text locations and counts, `.ws` pointers, control codes, names | verified; `.ws` opcodes open |
+| [font.md](font.md) | glyph table, lookup, renderers | verified; choice/banner renderer a guess |
+| [containers.md](containers.md) | header, overlays, LZ10, WDFF archives, free space, debug leftovers, prior work | verified; RAM free space a guess |
+| [graphics.md](graphics.md), [graphics.tsv](graphics.tsv) | every tile-drawn or textured Japanese element | sources verified; screens past the opening not visited |
