@@ -1,6 +1,6 @@
-# <Game title> English translation
+# Houkago Shounen English translation
 
-Unofficial English fan translation of **<Game title>** (<platform>, <publisher>, <year>): the source text and tools
+Unofficial English fan translation of **Houkago Shounen** (放課後少年, Nintendo DS, Konami, 2008): the source text and tools
 that build the patch.
 
 **Just want to play?** Download the patch from [Releases](../../releases) and follow its README. This repository holds
@@ -13,13 +13,13 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue and story | Not started |
+| Menus, items, system messages | Not started |
+| Title screen, logos, graphics with text | Not started |
+| Name entry | Not started |
+| Credits | Not started |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Known issues: see [Issues](../../issues).
 
 ## What's here
 
@@ -40,12 +40,13 @@ Known issues: <none known / see [Issues](../../issues)>.
 Needs Python 3.12+ and your own dump of the Japanese game.
 
 ```sh
-git clone https://github.com/minhnhattonthat/<repo>
-cd <repo>
-# copy your dump to: rom/<file>
-#   (<size> bytes, SHA-1 <sha1>; the build refuses any other dump, see rom.sha1)
-python -X utf8 tools/build.py                          # -> build/<game>_en.<ext>
-python -X utf8 tools/check.py                          # tests + text lint
+git clone https://github.com/mtlgames/houkago-shounen-en
+cd houkago-shounen-en
+pip install ndspy pytest
+# copy your dump to: rom/Houkago Shounen (Japan).nds
+#   (67108864 bytes, SHA-1 56e78a9664c8f644630b73d5e1f38fe8b1ddab45; the build refuses any other dump, see rom.sha1)
+python -X utf8 build.py                                # -> build/houkago_en.nds
+python -X utf8 tools/check.py                          # tests
 ```
 
 ## Support
@@ -56,8 +57,8 @@ If you enjoy this translation, you can support my work on Ko-fi:
 
 ## Licence
 
-Tools and English translation: MIT. The original Japanese text in `script/` is <publisher>'s and is included only so
-the translation can be checked against it. <Game title> is (c) <publisher>; this project is not affiliated with them.
+Tools and English translation: MIT. The original Japanese text in `script/` is Konami's and is included only so
+the translation can be checked against it. Houkago Shounen is (c) Konami; this project is not affiliated with them.
 Do not share patched ROMs.
 
 The translation was made with extensive AI assistance (Claude by Anthropic). Corrections are very welcome.

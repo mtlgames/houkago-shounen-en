@@ -1,0 +1,15 @@
+# Cold boot through the Konami logo and intro to the title, tap to the file select, tap a slot, land on name entry.
+# Touch coordinates are on the bottom screen.
+300 -
+6 t128,96
+300 -
+6 t128,96
+300 -
+6 t128,96
+300 -
+6 t128,96
+300 -
+6 t128,96
+300 -
+6 t128,96
+300 -
