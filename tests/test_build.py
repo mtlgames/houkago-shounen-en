@@ -116,6 +116,7 @@ def test_container(game):
     archives = {s.split(":")[0] for s in drawn()} | set(draw.COPIES.read_text().split())
     scripts = {n for n in old.files if n.endswith((".mes", ".ws")) and n.rsplit(".", 1)[0] not in gt.DEAD}
     assert old.changed - scripts - {"font12.char"} - {f"{n}_data_LZ.bin" for n in archives} == set()
+    assert new.files["font12.char"].startswith(old.files["font12.char"])  # glyphs are only added
     others = {i for i, (x, y) in enumerate(zip(a.files, b.files)) if x != y} - {a.filenames.idOf("data/" + n) for n in old.changed}
     assert others == {before[n].fileID for n in range(1, 7)}
 
@@ -142,6 +143,8 @@ def test_every_slot(game, script):
     names = {gt.encode(e["jp"]): en for key, (e, en) in script.items() if key.startswith("speaker:")}
     for name, rows in old.mes.items():
         assert rows.keys() == new.mes[name].keys(), name
+        frame, now = (gt.MES_LINE.sub(rb'\1:""', s.files[name + ".mes"]) for s in game)
+        assert frame == now, name  # the bytes around the texts
         for i, s in rows.items():
             if i % 2 and name not in gt.DEAD and (name, i) not in gt.PLATES:
                 want = names[s].translate(latin.PLAIN) or gt.decode(s) if s else ""
@@ -172,14 +175,16 @@ def test_code_writes(game, script):
 
 
 def test_hook_branches(game):
-    """No branch of the original lands behind the first instruction of a replaced run."""
+    """No branch of the original, in the same module or from an overlay into the ARM9, lands behind the first instruction of a
+    replaced run."""
     old, _ = game
-    dead = {0x020788D8}  # ovl2: the end of the copy loop 0x0207881C-0x02078918, which the new code jumps over
-    for mod, sites in engine.SITES.items():
-        base = gt.BASE[mod]
+    dead = {(2, 0x020788D8)}  # the end of the copy loop 0x0207881C-0x02078918, which the new code jumps over
+    bases = {n: o.ramAddress for n, o in old.rom.loadArm9Overlays().items()}
+    for mod, base in {"arm9": gt.BASE["arm9"], **bases}.items():
+        sites = {*engine.SITES["arm9"], *engine.SITES.get(mod, ())}
         for i, w in enumerate(struct.unpack_from(f"<{len(old.code[mod]) // 4}I", old.code[mod])):
             at = base + 4 * i
-            if w >> 25 & 7 == 5 and w >> 28 != 15 and at not in sites and at not in dead:
+            if w >> 25 & 7 == 5 and w >> 28 != 15 and at not in sites and (mod, at) not in dead:
                 to = at + 8 + 4 * ((w & 0xFFFFFF) - (w >> 23 & 1) * 0x1000000)
                 assert not (to in sites and to - 4 in sites), (mod, hex(at), hex(to))
 

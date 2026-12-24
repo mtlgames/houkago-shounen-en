@@ -436,13 +436,14 @@ def nicknames(script):
 
 CODES = re.compile(r"![^\x00-\x7f][^!]*!")
 KANA = re.compile(r"[\u3040-\u30fa\u30fd-\u30ff\u3400-\u9fff]")
-MARKS = str.maketrans({"。": ".", "！": "!", "？": "?", "（": "(", "）": ")", "～": "~", "、": ", ", "・": ".", "\u3000": "    ",
+MARKS = str.maketrans({"。": ".", "！": "!", "？": "?", "（": "(", "）": ")", "～": "", "、": ", ", "・": ".", "\u3000": "    ",
                        **{c + 0xFEE0: c for c in range(0x30, 0x7B) if chr(c).isalnum()}})
 
 
 def marks(jp):
-    """A line of names and punctuation only, as English writes it. A full-width space is 12 px, four Latin ones."""
-    return re.sub("…+[。・]?", lambda m: "..." if len(m[0]) < 5 else "......", jp).translate(MARKS)
+    """A line of names and punctuation only, as English writes it (glossary.md, Style rules). A full-width space is 12 px, four
+    Latin ones. jp marks a line break with a backslash and an n."""
+    return re.sub(r"((?:^|(?<=\\n))…{2,}[。・]?(?=\\n|$))|…+[。・]?", lambda m: "......" if m[1] else "...", jp).translate(MARKS)
 
 
 def load():

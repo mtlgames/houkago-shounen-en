@@ -18,7 +18,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Style rules
 - Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ and … -> ..., ！？ -> !?, （thought） -> (thought), ～ -> a stretched word
   ("Sooo", "pleeease") or nothing; never print ~.
-- One … or several: `...`. A line that is only "……" becomes "......".
+- One … or several: `...`. A line that is only two or more … ("……", "………") becomes "......".
 - Laughs: へへへ Heh heh heh, えへへ Hehe, うふふ Hee hee (women: Hehe), ガハハ Gahaha, わははは Wahaha, くふふ Kufufu (Makoto only),
   はっはっは Ha ha ha, あははは Ahahaha.
 - Voices: docs/style-reference.md.

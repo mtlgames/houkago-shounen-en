@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, not started. Last build: sha1 `ea4b4196b1152853391834792813e5b6dc31d2c7`, smoke ok (2026-12-24).
+- **Phase:** 8. QA in the emulator, not started. Last build: sha1 `2a7ac2e0403f1d9e13021b626cabbd58639ce203`, smoke ok (2026-12-24).
 - **Done:**
   - Phase 0: hooks, guard, dump check, build and check commands, DeSmuME QA fork qa-5, xdelta3, boot route, rulings D1-D9.
   - Phase 1: formats, text locations, control codes, font, archives and the graphics-text survey are in `docs/re/`
@@ -23,7 +23,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 7: `tools/check.py` is the one-command check. New in it: `tests/test_build.py` builds a ROM, unpacks it and holds it to the
     dump: every string slot shows the script's English, no write outside text, pointers, hooks and drawn pictures, no stale
     pointer, no Japanese the game can reach. 156 lines of names and punctuation (`Osamu。`) had no English: `gametext.load` now
-    gives them Latin punctuation. Four drawn pictures were missing from `docs/re/graphics.tsv`; added.
+    gives them Latin punctuation. Four drawn pictures were missing from `docs/re/graphics.tsv`; added. The phase-7 review's
+    findings are fixed except one minor: the lint and the story chapters read `script/` itself, so those 156 lines show blank
+    there (`test_marks` and the width gate cover them).
 - **Next:** phase 8: tour, sheets, visual-QA verdicts, text coverage (the skill's `references/emulator-qa.md`).
   - After any script edit run `tools/phase6_check.py`: it re-makes the story chapters, and a changed one needs a new verdict.
   - Look at scenes with `tools/debug/shoot.py SCENE ..` (6 emulators side by side), at pictures with `tools/draw.py sheet GROUP`.
