@@ -14,15 +14,27 @@ end
 L.on_frame(function(n)
   if n % 5 == 1 then for name, m in pairs(MODULES) do here[name] = loaded(m) end end
 end)
-local spans = {}
-for name, m in pairs(MODULES) do
-  for i = 1, #m.spans, 2 do
-    L.on_read(m.spans[i], m.spans[i + 1], function(a)
-      local id = here[name] and m.at[a]
-      if id and not seen[id] then
-        seen[id] = true
-        L.log("TEXT " .. id)
-      end
-    end)
+local function shown(a)
+  for name, m in pairs(MODULES) do
+    local id = here[name] and m.at[a]
+    if id and not seen[id] then
+      seen[id] = true
+      L.log("TEXT " .. id)
+    end
   end
 end
+local spans = {}
+for _, m in pairs(MODULES) do
+  for i = 1, #m.spans, 2 do spans[#spans + 1] = { m.spans[i], m.spans[i + 1] } end
+end
+table.sort(spans, function(a, b) return a[1] < b[1] end)
+-- DeSmuME keeps one function an address, the last one registered: overlays that overlap must share a hook
+local lo, hi
+for _, s in ipairs(spans) do
+  if hi and s[1] <= hi then hi = math.max(hi, s[2])
+  else
+    if hi then L.on_read(lo, hi, shown) end
+    lo, hi = s[1], s[2]
+  end
+end
+if hi then L.on_read(lo, hi, shown) end

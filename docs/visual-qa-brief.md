@@ -36,7 +36,12 @@ Standing non-bugs, `ok`:
 - the speaker plate `!?`-free full-width `？？？？` of people not met yet in menus, and the kana tabs of the name entry keyboard;
 - letters typed on the name entry screen are wide (full-width) there, and proportional elsewhere;
 - signs in the scenery that can't be read in the original either: far shop signs in the street, the carved board of the secret
-  base, the road barrier;
+  base, the road barrier; nor letter-like marks on the item pictures of the stamp, the book, the soda and the postcard;
+- the class "6- 1" and the date "6/2 0" with wide digits on the name and save-file screens (the class is a letter the player types),
+  the default name `Tomohiro` in narrow letters there (eight wide ones do not fit), and `おさむ` as the hero's name on a save slot
+  (the test save was made that way);
+- the Piccadilly Circus machine's lower half in stripes on its first pictures: the original does the same while it loads;
+- the white picture behind the turned pages of minigame help, the plate "Nickname" and the tag "10 yen" being tight but whole;
 - honorifics (-san, -kun, -chan) and Sensei stay; given name first.
 
 ## Verdicts

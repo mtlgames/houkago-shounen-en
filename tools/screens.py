@@ -41,6 +41,11 @@ def grid(first, down, row=10, rows=2, step="right16"):
     return each(step, row, first) + f" {down} " + each(step, row).replace("right", "left")
 
 
+def drag(x0, y0, x1, y1):
+    """The stylus pulls something across the lower screen."""
+    return " ".join(f"t{x0 + (x1 - x0) * k // 8},{y0 + (y1 - y0) * k // 8}:3" for k in range(9))
+
+
 # name: (start, frame it is ready, {case: keys or (keys, [(to, from) ..])}, crop: "low" / "top" / "both")
 SCREENS = {}
 
@@ -57,10 +62,10 @@ screen("cars", "menu_cars", 760, {"name": grid("*", "down16"), "text": grid("y60
 screen("album", "menu_album", 560, {"list": each("down16", 23)})
 screen("photos", "menu_album", 560, {f"p{k:02d}": "down16 " * k + "a110 *" for k in range(23)}, "both")
 screen("friends", "menu_friends", 560, each("down16", 22))
-MEMO = [0x020BEDC0 + 4 * k for k in range(65)]  # ovl1: which memo a friend has depends on the story, so every entry is shown in turn
+MEMO = [0x020BEDBC + 4 * k for k in range(66)]  # ovl1: which memo a friend has depends on the story, so every entry is shown in turn
 screen("memos", "menu_friends", 560, {f"m{k:02d}": ("a120 *", [(to, src) for to in MEMO]) for k, src in enumerate(MEMO)})
 screen("matches", "menu_matches", 560, {"race": each("down16", 10), "sumo": "r60 " + each("down16", 2), "menko": "r60 r60 " + each("down16", 2)})
-screen("clock", "menu_clock", 640, {"slow": "* up20 * a30 *", "normal": "a30 *", "fast": "down20 * a30 *"})
+screen("clock", "menu_clock", 640, {"slow": "* up20 * a30 * -40 *", "normal": "a30 * -40 *", "fast": "down20 * a30 * -40 *"})
 ALL = "{" + ",".join(f"[{a}]=255" for a in range(0x0206D228, 0x0206D244)) + "}"
 screen("radio", "radio", 420, each("right60", 5) + " a90 * b60 *", pokes="{[0x0206D246]=255}")  # all songs found
 screen("radio_none", "radio", 420, "*")
@@ -68,16 +73,26 @@ screen("shop", "shop", 420, {"list": each("down14", 24), "buy": "a60 * a80 * -12
                              **{f"ask{k:02d}": "down14 " * k + "a60 *" for k in range(22)}, "medal": "down14 " * 23 + "a70 * -100 *"})
 screen("shop_all", "shop", 420, {"list": each("down14", 24), "have": "a60 * a80 * -120 *", "sold": "down14 " * 19 + "a60 * a80 * -60 *"}, pokes=ALL)
 RICH = "[0x0206D1FC]=100,[0x0206D1FD]=3,[0x0206D200]=200,"  # yen, medals
-screen("shop_rich", "shop", 420, {**{f"trade{k}": "down14 " * k + "* a60 *" for k in (19, 20, 21)}, "have": "down14 " * 3 + "a60 *"},
+screen("shop_rich", "shop", 420, {**{f"trade{k}": "down14 " * k + "* a60 * a90 * -200 * -200 *" for k in (19, 20, 21)}, "have": "down14 " * 3 + "a60 *",
+                                "names": ("down14 " * 21 + "*", [(0x020C3C34 + k, 0x020C3C8C + k) for k in (0, 4, 8)])},  # prizes seen before
        pokes="{%s%s}" % (RICH, ",".join(f"[{a}]=255" for a in range(0x0206D228, 0x0206D22C))))
 screen("shop_poor", "shop", 420, "a60 *", pokes="{[0x0206D1FC]=0}")
 screen("shop_again", "shop", 420, {f"ask{k:02d}": "down14 " * k + "a60 *" for k in range(3, 19)},  # a sweet eaten before
        pokes="{%s%s}" % (RICH, ",".join(f"[{a}]=255" for a in range(0x0206D23C, 0x0206D240))))
-screen("x_save", "save", 460, "* a90 * -300 * -300 * -300 * a60 *", "both")
+MODE = 0x020C87CC  # why the save screen is open: 0 the day ends, 1 the story ends, 2 from the menu
+screen("x_day", "save", 460, {"day": ("b90 * a120 *", [(MODE, 0, 0)]), "end": ("b90 * a120 *", [(MODE, 0, 1)])}, "both")
+screen("x_end", "S_0010", 400, ("start200 *", [(0x020B2AD0 + k, 0x020B2AD8 + k) for k in (0, 4)]), "both")  # the question when the story ends
+screen("x_july","save", 460, "*", "both", pokes="{[0x0206CC60]=7,[0x0206CC61]=5}")
+NOP = 0xE1A00000
+screen("x_save", "save", 460, "* a90 *", "both")
+# after a warp the game waits for the DS Card for ever; a story loaded from a save can write one
+screen("x_saved", (["script=S_0010", "money=345"], "6 down;50 -;6 a;200 -;6 a;350 -"), 2760, {"a": "* start240 * a200 * -200 * -200 * a200 *",
+        "fail": ("start240 a200 * -200 *", [(0x0209B07C, 0, 0xEA000002)])}, "both")  # as if the DS Card did not answer
 screen("mg1", "mg1", 420, {"start": "* start90 * b60 b60 *", "help": "a90 * r60 * r60 *", "text": grid("y90 *", "down16"),
                            "name": grid("*", "down16"), "play": "a90 a200 * a200 * b60 * a200 * a120 * a120 *"}, "both")
 screen("mg2", "mg2", 420, SCREENS["mg1"]["cases"], "both")
-screen("mg3", "mg3", 420, SCREENS["mg1"]["cases"], "both")
+MENKO = "{[0x020708DB]=1}"  # menko has no opponent of its own: Atsushi
+screen("mg3", "mg3", 420, SCREENS["mg1"]["cases"], "both", pokes=MENKO)
 
 
 def talk(start, end, shown=()):
@@ -89,21 +104,36 @@ def talk(start, end, shown=()):
 BUBBLE = (0, 84, 160, 150)
 screen("talk1", "mg1", 115, talk(0x02085694, 0x02085A50), BUBBLE)
 screen("talk2", "mg2", 115, talk(0x02081DC8, 0x02082130), BUBBLE, after="talk1")
-screen("talk3", "mg3", 115, talk(0x02081C64, 0x02081FCC, (0x02081EFC, 0x02081F6C)), BUBBLE, after="talk1")
+screen("talk3", "mg3", 115, talk(0x02081C64, 0x02081FCC), BUBBLE, after="talk1", pokes=MENKO)
 screen("x_file", ([], ""), 1560, {"new": "* a200 * start40 * a100 * a200 * start40 * a100 * a200 *", "slot": "down30 * a150 * down30 * down30 * down30 *",
                                   "erase": "down30 a120 down30 a120 * left20 a200 * a200 *", "cards": "down30 a120 down30 down30 down30 a160 * right60 * right60 *",
-                                  "time": "down30 a120 down30 down30 a60 * down20 * a60 *"}, "both")
+                                  "time": "down30 a120 down30 down30 a60 * down20 * a60 *",
+                                  "slow": "down30 a120 down30 down30 a60 up20 a60 *", "normal": "down30 a120 down30 down30 a60 a60 *",
+                                  "erasefail": ("down30 a120 down30 a120 left20 a200 * a200 *", [(0x02079EB0, 0, NOP)])}, "both")
+screen("x_unread", ([], ""), 1280, {"a": ("-60 * -100 *", [(0x0207A6E8, 0, 0xE3A00000)])}, "both")  # as if the DS Card did not answer
+screen("x_new", (None, "6 t128,96;300 -;6 t128,96;300 -"), 2160,  # as tools/routes/newgame.txt, to the first save
+       "* t231,155:66 * a156 * t231,155:66 * a156 * t231,155:156 * t220,116:156 * a206 * t220,116:156 * a60 * -100 * -100 * -100 *", "both")
+screen("x_repair", ([], ""), 1240, "-30 * " * 12, "both", spoil=[1])  # a damaged save, which the game mends from its backup
+screen("x_broken", ([], ""), 1240, "-30 * " * 12, "both", spoil=[1, 3])  # the backup damaged as well
 BACK = "t240,180"  # the arrow at the lower right
-screen("x_erem1", "eremeka1", 420, {"a": "* a60 * a60 * a120 * a120 * b60 *", "quit": f"{BACK}:60 *"}, "both")
-screen("x_erem2", "eremeka2", 420, {"a": "* a60 * a60 * a120 * a120 * b60 *", "quit": f"{BACK}:60 *"}, "both")
+screen("x_erem1", "eremeka1", 420, {"a": "* a60 * a60 * a120 * a120 * b60 *", "quit": drag(100, 180, 212, 36) + f" -60 * {BACK}:60 *"}, "both")
+screen("x_erem2", "eremeka2", 420, {"a": "* a60 * a60 * a120 * a120 * b60 *", "quit": drag(233, 61, 191, 27) + f" -60 * {BACK}:60 *"}, "both")
 screen("x_won", (["owned[*]=255", "won=255"], ""), 1560, "down30 a120 down30 down30 down30 a160 " + each("down40", 8), "both")  # the reward cards
-screen("x_none", "S_0010", 400, {"items": "x60 a200 *", "unknown": "x60 right20 a120 a200 *"})  # nothing found yet
+screen("x_none", "S_0010", 400, {"items": "x60 a200 *", "unknown": "x60 right20 a120 a200 *",  # nothing found yet
+                                  "menko": "x60 right20 a120 right20 a200 * y60 *", "cars": "x60 right20 a120 down20 a200 * y60 *",
+                                  "sweets": "x60 right20 a120 down20 right20 a200 *", "photos": "x60 right20 right20 a200 *",
+                                  "friends": "x60 down20 a200 * a120 *", "matches": "x60 down20 right20 a200 *"})
+NOTHING = "{" + ",".join(f"[{a}]=0" for a in range(0x0206D228, 0x0206D244)) + ",[0x020708DB]=1}"
+for _k in (1, 2, 3):
+    screen(f"x_none{_k}", f"mg{_k}", 420, "* right20 * y90 *", "both", pokes=NOTHING)
 screen("x_quit1", "mg1", 420, f"a90 a200 a200 {BACK}:60 *", "both")
 screen("x_quit2", "mg2", 420, f"a90 a200 a200 {BACK}:60 *", "both")
-screen("x_quit3", "mg3", 420, f"a90 a200 a200 {BACK}:60 *", "both")
+screen("x_quit3", "mg3", 420, f"a90 a200 a200 {BACK}:60 *", "both", pokes=MENKO)
 
 screen("intro", None, 60, "* " + "-150 * " * 24, "both")  # cold boot: logos, captions, title
 screen("name", "name", 600, "* y40 * r40 * r40 * r40 * r40 * a40 a40 * start60 * start60 *", "both")
+for _k in range(1, 17):  # whom to name: the cat, then the friends
+    screen(f"name{_k:02d}", "name", 600, "* start60 *", "both", pokes="{[0x02070898]=%d}" % _k)
 for _n, _event in {"photo": 7, "logo": 23, "june": 28, "july": 29, "fin": 36}.items():  # the event pictures with drawn text
     screen(f"ev_{_n}", "S_0010", 400, "* -120 *", op=(0x0A01, _event))
 screen("roll", "S_end", 200, "-170 * " * 64, "top", op=(0x0A08, 0x73))  # staff roll, then the farewells
@@ -149,7 +179,10 @@ def run(job):
     if isinstance(s["start"], tuple):  # fields of the save editor, route from the save slots
         fields, route = s["start"]
         sav = out / "start.dsv"
-        sav.write_bytes(save.edit(BASE.read_bytes(), fields) if fields is not None else b"")
+        data = bytearray(save.edit(BASE.read_bytes(), fields) if fields is not None else b"")
+        for slot in s.get("spoil", ()):
+            data[0x10 + slot * save.STEP + 0x100] ^= 0xFF
+        sav.write_bytes(data)
         args += ["--sav", str(sav), "--route-str", f"{FILE};{route}" if route else FILE]
     elif s["start"]:
         args += ["--script", str(ROOT / "tools/debug/warp.lua"), "--var", f"SCENE='{s['start']}'"]

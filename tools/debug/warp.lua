@@ -220,7 +220,8 @@ local function drive(n)
     end
     if (mode == 13 or mode == 2) and st == 3 then -- typing: one character a frame, no scripted waits
       wr32(TALK + 0x28, 0); wr32(TALK + 0x30, 0)
-      wr32(TALK + 0x34, 0) -- 0506 takes a time to close by itself from the stack, which a posted call leaves to chance
+      -- 0506 takes a time to close by itself from the stack, which a posted call leaves to chance; a narration's is its own
+      if VIEW[vi].op ~= 0x504 then wr32(TALK + 0x34, 0) end
       vt = 0
     elseif (mode == 13 and st == 2) or mode == 2 then -- box finished (dialogue), or a choice window sliding in
       vt = vt + 1

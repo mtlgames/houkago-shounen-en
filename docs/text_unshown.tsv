@@ -1,0 +1,9 @@
+ovl1:020be3a4	name suffix -san: the build's name routine (tools/engine.py, D12) no longer puts it behind a cut name
+ovl1:020be3ac	name suffix -cchan: the build's name routine (tools/engine.py, D12) no longer puts it behind a cut name
+ovl1:020bed5c	never drawn: the game compares list names with it (strcmp at 0x02097114)
+ovl1:020c2e94	fallback name for a menko or car the player does not own; the screens draw the copy 020becd8 (x_none menko, cars)
+ovl1:020c2ea4	fallback text for a menko or car the player does not own; seen in the minigames' copies (x_none2, x_none3) and on x_none menko, cars
+ovl1:020c3d08	name of an unknown prize in the shop's buy question; the game asks "Trading for a prize?" without a name instead (shop_rich)
+ovl2:0208271c	on the screen in x_new (Osa-kun); copied as data before the read hook knows the overlay
+ovl2:0208272c	on the screen in x_new (class 6-1); copied as data before the read hook knows the overlay
+ovl2:02082a40	one-line copy no code points to; the game draws the same sentence from two strings (x_file cards)
