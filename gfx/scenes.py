@@ -86,7 +86,7 @@ def concert(p):
 
 def capsule(p):
     erase(p, rect(72, 18, 36, 14), dark(390))
-    label(p, 90, 25, "20 yen", "helvb8", (64, 64, 64))
+    label(p, 90, 25, "20 yen", "FiraSansCondensed-Medium.ttf", (48, 48, 48), 15, aa=True)  # smooth: the scene squeezes it to 5/6
 
 
 def cars(p):

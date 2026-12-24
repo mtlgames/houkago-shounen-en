@@ -69,11 +69,19 @@ def diffuse(canvas, hole):
         canvas[ys, xs] = (canvas[ys - 1, xs] + canvas[ys + 1, xs] + canvas[ys, xs - 1] + canvas[ys, xs + 1]) / 4
 
 
+# the font's M looks like an H at this size
+M = np.array([[c == "#" for c in row] for row in (".#....#.", ".##..##.", ".##..##.", ".#.##.#.", ".#.##.#.", *[".#....#."] * 5)])
+
+
 def letters(canvas, s, cx, cy, color):
     lines = s.split("\n")
     cap = np.nonzero((D.mask("H", FONT, SIZE, 0, True) > 100).any(1))[0]
     for n, line in enumerate(lines):
-        m = np.pad(D.mask(line, FONT, SIZE, 0, True), 1) / 255.0
+        m = D.mask(line, FONT, SIZE, 0, True).copy()
+        if "M" in line:
+            x = D.mask(line[:line.index("M") + 1], FONT, SIZE, 0, True).shape[1] - M.shape[1]
+            m[cap[0]:cap[0] + len(M), x:x + M.shape[1]] = M * 255
+        m = np.pad(m, 1) / 255.0
         x = cx - m.shape[1] // 2
         y = cy - (cap[0] + cap[-1]) // 2 + (2 * n - len(lines) + 1) * 6 - 1
         rim = np.max([np.roll(m, (dy, dx), (0, 1)) for dy in (-1, 0, 1) for dx in (-1, 0, 1)], axis=0)

@@ -2105,7 +2105,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "うっひょひょぉ～\\nまぁだ、教えてやんね～。",
-  "en": "Woo-hoo-hoo! I'm not tellin' ya yeeet!"
+  "en": "Woo-hoo-hoo! I'm not tellin' yaaa yet!"
  },
  {
   "id": "S_0130:544",
@@ -2707,14 +2707,14 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そうすれば、夏休みの合宿だって\\nできるしプールも修学旅行も",
-  "en": "Then he can do the summer sleepover,\\nand the pool, the class trip..."
+  "en": "Then he can do the summer sleepover,\\nand the pool, the school trip..."
  },
  {
   "id": "S_0130:714",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "秋祭りも…。",
-  "en": "...and the fall festival tooo..."
+  "en": "...and the autumn festival tooo..."
  },
  {
   "id": "S_0130:716",

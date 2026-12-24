@@ -9,7 +9,7 @@ def draw(arc):
     a = arc("shop_sp")
     for c, words in ((8, ["Select", "Buy", "Quit"]), (9, ["Select", "OK", "Back"])):
         a.cell(2, c).bar([(x, x + 9, s) for x, s in zip((3, 51, 99), words)], 13)
-    for c, word in ((10, "Buy"), (11, "Buy"), (12, "Quit"), (13, "Quit"), (27, "Trade"), (28, "Trade")):
+    for c, word in ((10, "Buy"), (11, "Buy"), (12, "Cancel"), (13, "Cancel"), (27, "Trade"), (28, "Trade")):
         b = a.cell(2, c)
         mid = 28
         inner = b.ix[2:14, 9:48]

@@ -152,7 +152,7 @@ def stat_help(arc):
                     p.ix[y, x] = np.bincount(near).argmax()
                     gone[y, x] = False
         for y, label, text in [(41, "Weight:", "Resists your rival's hits."), (55, "", "Heavier is harder to knock away."),
-                               (73, "Slide:", "The more it slides,"), (87, "", "the farther it goes."),
+                               (73, "Slide:", "How smoothly it slides."), (87, "", "A high Slide goes farther."),
                                (105, "Hit:", "How hard it strikes."), (119, "", "A high Hit sends rivals flying.")]:
             if label:
                 p.text((33, y), label, "helv", white)
