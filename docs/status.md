@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator, not started. Last build: sha1 `2a7ac2e0403f1d9e13021b626cabbd58639ce203`, smoke ok (2026-12-24).
+- **Phase:** 9. Release, not started. Last build: sha1 `753d45a6aad4ddd98a71bd55a0a8c6edffbeb1ec`, smoke ok (2026-12-25).
 - **Done:**
   - Phase 0: hooks, guard, dump check, build and check commands, DeSmuME QA fork qa-5, xdelta3, boot route, rulings D1-D9.
   - Phase 1: formats, text locations, control codes, font, archives and the graphics-text survey are in `docs/re/`
@@ -26,17 +26,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
     gives them Latin punctuation. Four drawn pictures were missing from `docs/re/graphics.tsv`; added. The phase-7 review's
     findings are fixed except one minor: the lint and the story chapters read `script/` itself, so those 156 lines show blank
     there (`test_marks` and the width gate cover them).
-- **Next:** phase 8: tour, sheets, visual-QA verdicts, text coverage (the skill's `references/emulator-qa.md`).
+  - Phase 8: `tools/tour.py` shows all 20,979 story texts in the game's box, `tools/screens.py` plays 201 screens (menus, shop, save,
+    names, minigames, every scene's start) beside the original. All 691 sheets have a passing verdict, 22,555 texts were seen shown,
+    9 are waived with the reason (`docs/text_unshown.tsv`). Check: `tools/phase8_check.py`. What reviewers must not report, with why:
+    `docs/visual-qa-brief.md`.
+- **Next:** phase 9: `tools/release.py`, readme, patch (the skill's release notes). Never publish without the user.
+  - After any change to the build: `tools/screens.py run-en`, `tools/tour.py texts`, both `sheets`, then `qa_gate.py init`, `todo`,
+    `vqa.py` (~25 min; unchanged text blocks are skipped, unchanged sheets keep their verdict). Wait for both runs to end first.
   - After any script edit run `tools/phase6_check.py`: it re-makes the story chapters, and a changed one needs a new verdict.
   - Look at scenes with `tools/debug/shoot.py SCENE ..` (6 emulators side by side), at pictures with `tools/draw.py sheet GROUP`.
 - **Open bugs:** none.
 - **Not proven yet:**
-  - Still Japanese on purpose, so phase 8 may see it: the kana tabs of the name entry (D12), full-width `？？？？` for unknown names in
+  - Still Japanese on purpose: the title logo (D5), the kana tabs of the name entry (D12), full-width `？？？？` for unknown names in
     menus. Ten single kana (ovl1 `0x020BEF28`) sit in a table no code points to.
-  - Most redrawn graphics were judged on offline sheets; only the menus and a few scenes were seen in the emulator. Phase 8 must
-    show each one, most of all the staff roll, the minigame grade stamps (`gfx/stamps.py`, missed by the phase-1 survey) and the menko backs.
-  - 12 scripts are left out as unreachable (D10). `scenes.tsv` still lists 10 of them; their Japanese is expected, so drop them
-    from the QA scenes in phase 8.
+  - Scenes were reached by warp and shown line by line, not played through from start to end, and nothing was tried on a real DS.
+  - 12 scripts are left out as unreachable (D10).
+  - Names a player types with 7 wide letters can push a line past the box, as they do in the original (more often there).
   - The string viewer shows `.ws`/`.mes` text only, not overlay text; `boxshots.py` has routes to the menus.
 - **Waiting on the user:** nothing blocking. Keyboard input in the DeSmuME window (`tools/desmume/`) was not tried by
   hand (unattended run); scripted input is proven by the selfcheck.
