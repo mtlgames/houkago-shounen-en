@@ -372,14 +372,14 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "わ、すごいいきおいで食べてる。",
-  "en": ""
+  "en": "Wow, it's gobbling it all up."
  },
  {
   "id": "S_0071:96",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "おなかすいてたんだね～。",
-  "en": ""
+  "en": "It must've been hungryyy."
  },
  {
   "id": "S_0071:98",
@@ -394,112 +394,112 @@
   "box": "say",
   "speaker": "!まゆみ!・!のりこ!",
   "jp": "ひゃっ！？",
-  "en": ""
+  "en": "Eek!?"
  },
  {
   "id": "S_0071:102",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お、お兄ちゃん！？",
-  "en": ""
+  "en": "O-Onii-chan!?"
  },
  {
   "id": "S_0071:104",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "な、なんでこんなところにいるの！？",
-  "en": ""
+  "en": "Wh-what are you doing here!?"
  },
  {
   "id": "S_0071:106",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "お前たちこそ、こんなところで\\n何やってるんだよ。",
-  "en": ""
+  "en": "What are YOU two doing in a place like this?"
  },
  {
   "id": "S_0071:108",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "それはその～…",
-  "en": ""
+  "en": "Well, that's, ummm..."
  },
  {
   "id": "S_0071:110",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え～っと…",
-  "en": ""
+  "en": "Ummm..."
  },
  {
   "id": "S_0071:112",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "うううぅ～…",
-  "en": ""
+  "en": "Uuuuu..."
  },
  {
   "id": "S_0071:114",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あ！ほら！!co11!のりこ!!co15\\n泣いちゃったじゃない！",
-  "en": ""
+  "en": "There! See? You made !co11!のりこ!!co15 cry!"
  },
  {
   "id": "S_0071:116",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃんのバカ！",
-  "en": ""
+  "en": "Onii-chan, you dummy!"
  },
  {
   "id": "S_0071:118",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そんな…　ボクはただ…",
-  "en": ""
+  "en": "B-but... I was only..."
  },
  {
   "id": "S_0071:120",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、そ、そうだ！",
-  "en": ""
+  "en": "Oh, r-right!"
  },
  {
   "id": "S_0071:122",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!はるみ!!co15も\\n心配してたんだよ！？",
-  "en": ""
+  "en": "!co11!はるみ!!co15 was worried\\nabout you too, you know!"
  },
  {
   "id": "S_0071:124",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "え…？　グス…\\nお姉ちゃんが？",
-  "en": ""
+  "en": "Huh...? Sniff... My big sister was?"
  },
  {
   "id": "S_0071:126",
   "box": "say",
   "speaker": "",
   "jp": "ニャ～ン",
-  "en": ""
+  "en": "Meeew"
  },
  {
   "id": "S_0071:128",
   "box": "say",
   "speaker": "!まゆみ!・!のりこ!",
   "jp": "…あ。",
-  "en": ""
+  "en": "...Ah."
  },
  {
   "id": "S_0071:130",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あ、ネコ。",
-  "en": ""
+  "en": "...Oh, a cat."
  },
  {
   "id": "S_0071:132",
@@ -514,21 +514,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうか、こういうことだったのか…",
-  "en": ""
+  "en": "I get it, so this is what you were up to..."
  },
  {
   "id": "S_0071:136",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うん…　このまえね\\nここで鳴いてるのを見つけたんだぁ…",
-  "en": ""
+  "en": "Yeah... We found it crying here the other day..."
  },
  {
   "id": "S_0071:138",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ねぇ、!co11!のりこ!!co15。",
-  "en": ""
+  "en": "Right, !co11!のりこ!!co15?"
  },
  {
   "id": "S_0071:140",
@@ -543,56 +543,56 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうか、それで２人で\\nごはん持ってきてあげてたんだな。",
-  "en": ""
+  "en": "I see. So the two of you\\nhave been bringing it food."
  },
  {
   "id": "S_0071:144",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうならそうと、言えばいいのに…\\nどうして逃げたりしたんだよ？",
-  "en": ""
+  "en": "You could've just told me that...\\nWhy'd you have to go and run away?"
  },
  {
   "id": "S_0071:146",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "だって…２人だけの秘密なんだもん…",
-  "en": ""
+  "en": "'Cause... it's a secret, just for the two of us..."
  },
  {
   "id": "S_0071:148",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、秘密かぁ～。",
-  "en": ""
+  "en": "Hmm, a secret, huh..."
  },
  {
   "id": "S_0071:150",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃんだって\\n秘密くらいあるでしょ？",
-  "en": ""
+  "en": "You've got secrets too, don't you, Onii-chan?"
  },
  {
   "id": "S_0071:152",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　まぁねぇ…",
-  "en": ""
+  "en": "Hmm... Well, I guess..."
  },
  {
   "id": "S_0071:154",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "だからぁ～…",
-  "en": ""
+  "en": "Sooo..."
  },
  {
   "id": "S_0071:156",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "この子のこと、お母さんたちには\\nナイショにしてて！",
-  "en": ""
+  "en": "Don't tell Mom and Dad about the kitty!"
  },
  {
   "id": "S_0071:158",
@@ -607,21 +607,21 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "おねがい！",
-  "en": ""
+  "en": "Pleeease!"
  },
  {
   "id": "S_0071.ws:fe6",
   "box": "choice",
   "jp": "お母さんたちには黙っておくよ",
   "ptr": "6ea0",
-  "en": ""
+  "en": "I won't tell Mom and Dad"
  },
  {
   "id": "S_0071.ws:1004",
   "box": "choice",
   "jp": "!はるみ!に報告するよ",
   "ptr": "6ea2",
-  "en": ""
+  "en": "I'm going to let !はるみ! know"
  },
  {
   "id": "S_0071.ws:1104",
@@ -637,21 +637,21 @@
   "speaker": "!おさむ!",
   "jp": "う～ん、そうだな…",
   "ptr": "375c",
-  "en": ""
+  "en": "Hmm, let's see..."
  },
  {
   "id": "S_0071:162",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "わかった。\\nお母さんたちには黙っておくよ。",
-  "en": ""
+  "en": "Okay. I won't tell Mom and Dad."
  },
  {
   "id": "S_0071:164",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ホントに？",
-  "en": ""
+  "en": "You mean it?"
  },
  {
   "id": "S_0071:166",
@@ -666,49 +666,49 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "べつに危険な所で\\n遊んでるわけじゃないしね。",
-  "en": ""
+  "en": "It's not like you're playing anywhere dangerous."
  },
  {
   "id": "S_0071:170",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "やったぁ！\\nお兄ちゃんありがとう！",
-  "en": ""
+  "en": "Yaaay! Thank you, Onii-chan!"
  },
  {
   "id": "S_0071:172",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "あ…　!wa030あの…　!wa030じゃあ\\n!co11!まゆみ!!co15のお兄ちゃんも一緒に…",
-  "en": ""
+  "en": "Um... !wa030Um... !wa030Then maybe\\n!co11!まゆみ!!co15's big brother could, too..."
  },
  {
   "id": "S_0071:174",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ん？",
-  "en": ""
+  "en": "Hm?"
  },
  {
   "id": "S_0071:176",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…あっ、そうか！",
-  "en": ""
+  "en": "...Oh, yeah!"
  },
  {
   "id": "S_0071:178",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃんも一緒に\\n猫ちゃんのお世話してよ！",
-  "en": ""
+  "en": "Onii-chan, you help us\\ntake care of the kitty, too!"
  },
  {
   "id": "S_0071:180",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　ボクも？",
-  "en": ""
+  "en": "Huh? Me too?"
  },
  {
   "id": "S_0071:182",
@@ -723,133 +723,133 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "そしたら、家からごはん持ってきやすく\\nなるし。",
-  "en": ""
+  "en": "Then it'll be easier to bring food from home."
  },
  {
   "id": "S_0071:186",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "猫ちゃんも…\\nよろこぶ…　!wa030とおもう…",
-  "en": ""
+  "en": "The kitty would be... happy, too... !wa030I think..."
  },
  {
   "id": "S_0071:188",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…そうだな～",
-  "en": ""
+  "en": "Hmm... Let me think..."
  },
  {
   "id": "S_0071:190",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "まあいいか、分かった。協力する！",
-  "en": ""
+  "en": "Oh, why not. Okay, I'll help!"
  },
  {
   "id": "S_0071:192",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "やった～！\\n!co11!のりこ!!co15、ナイスアイデア！",
-  "en": ""
+  "en": "Yaaay! Nice idea, !co11!のりこ!!co15!"
  },
  {
   "id": "S_0071:194",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "えへへへへ…",
-  "en": ""
+  "en": "Hehehe..."
  },
  {
   "id": "S_0071:196",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（なんだか、２人に\\n　うまくやられちゃったなぁ…）",
-  "en": ""
+  "en": "(I get the feeling those two\\njust played me like a fiddle...)"
  },
  {
   "id": "S_0071:198",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "分かった。\\nお母さんたちには黙っておくけど…",
-  "en": ""
+  "en": "Okay. I won't tell Mom and Dad, but..."
  },
  {
   "id": "S_0071:200",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "でも、!co11!はるみ!!co15には\\n言ってもいい？",
-  "en": ""
+  "en": "But is it all right if I let !co11!はるみ!!co15 know?"
  },
  {
   "id": "S_0071:202",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "え…お姉ちゃんに？",
-  "en": ""
+  "en": "Huh...? My big sister?"
  },
  {
   "id": "S_0071:204",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "えー？なんでー？",
-  "en": ""
+  "en": "Whaaat? How come?"
  },
  {
   "id": "S_0071:206",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "だって、!co11!はるみ!!co15だって\\n心配してるんだぞ？",
-  "en": ""
+  "en": "Because !co11!はるみ!!co15's worried\\nabout you two, that's why."
  },
  {
   "id": "S_0071:208",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "…でも、お姉ちゃん…\\nネコ…好きじゃないの…",
-  "en": ""
+  "en": "...But my sister... doesn't... like cats..."
  },
  {
   "id": "S_0071:210",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？!co11!はるみ!!co15が？",
-  "en": ""
+  "en": "Huh? !co11!はるみ!!co15 doesn't?"
  },
  {
   "id": "S_0071:212",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（そうかなぁ、意外だな…）",
-  "en": ""
+  "en": "(Really? That's a surprise...)"
  },
  {
   "id": "S_0071:214",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "でも、!co11!はるみ!!co15に\\n心配させたままはかわいそうじゃない？",
-  "en": ""
+  "en": "But don't you feel bad, leaving\\n!co11!はるみ!!co15 worried like that?"
  },
  {
   "id": "S_0071:216",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "なによぉー、お兄ちゃん\\n!co11!はるみ!!co15のことばっかり！",
-  "en": ""
+  "en": "Hmph! All you ever talk about\\nis !co11!はるみ!!co15, Onii-chan!"
  },
  {
   "id": "S_0071:218",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "べ、べつにそんなんじゃないよ！",
-  "en": ""
+  "en": "N-no, it's not like that!"
  },
  {
   "id": "S_0071:220",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ただ、!co11!はるみ!!co15\\nすっごく心配してたし…",
-  "en": ""
+  "en": "It's just, !co11!はるみ!!co15 was\\nreally, really worried..."
  },
  {
   "id": "S_0071:222",
@@ -864,245 +864,245 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "まぁ…、べつに危ないとこで\\n遊んでたわけじゃないから",
-  "en": ""
+  "en": "I mean... it's not like you were\\nplaying somewhere dangerous."
  },
  {
   "id": "S_0071:226",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "きちんと話して\\n安心させてあげようよ？",
-  "en": ""
+  "en": "So let's tell her everything,\\nso she can stop worrying. Okay?"
  },
  {
   "id": "S_0071:228",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "うん…、わかった。",
-  "en": ""
+  "en": "Mm-hm... Okay."
  },
  {
   "id": "S_0071:230",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あ！　そんじゃ、お兄ちゃん！",
-  "en": ""
+  "en": "Oh! Then listen, Onii-chan!"
  },
  {
   "id": "S_0071:232",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃんも\\n猫ちゃんのお世話一緒にしてよ！",
-  "en": ""
+  "en": "You have to help us take care of the kitty, too!"
  },
  {
   "id": "S_0071:234",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ええ～？\\nなんでそうなるんだよ？",
-  "en": ""
+  "en": "Whaaat? How did we get from there to that?"
  },
  {
   "id": "S_0071:236",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "いいじゃん、いいじゃん！\\nもう、お兄ちゃんも仲間！",
-  "en": ""
+  "en": "Come on, come on!\\nYou're one of us now, Onii-chan!"
  },
  {
   "id": "S_0071:238",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "そのほうが、ご飯とか運びやすいもん。\\nね？　!co11!のりこ!!co15？",
-  "en": ""
+  "en": "It'll be easier to bring food and\\nstuff that way. Right, !co11!のりこ!!co15?"
  },
  {
   "id": "S_0071:240",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "うん！…お願いします。",
-  "en": ""
+  "en": "Mm-hm! ...Please help us."
  },
  {
   "id": "S_0071:242",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…しょうがないなあ。",
-  "en": ""
+  "en": "Hmm... Oh, all right."
  },
  {
   "id": "S_0071:244",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "わかったよ。",
-  "en": ""
+  "en": "I'll do it."
  },
  {
   "id": "S_0071:246",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "やった～！",
-  "en": ""
+  "en": "Yaaay!"
  },
  {
   "id": "S_0071:248",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "うふふふ…",
-  "en": ""
+  "en": "Hee hee hee..."
  },
  {
   "id": "S_0071:250",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ここだよ。",
-  "en": ""
+  "en": "It's over heeere."
  },
  {
   "id": "S_0071:252",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "こんな所から裏に回れたのか…",
-  "en": ""
+  "en": "So you can get around back this way, huh..."
  },
  {
   "id": "S_0071:254",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "知らなかった～。",
-  "en": ""
+  "en": "I had no idea."
  },
  {
   "id": "S_0071:256",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…お！　ネコは\\nそのダンボールの中にいるのか？",
-  "en": ""
+  "en": "...Oh! Is the cat inside that cardboard box?"
  },
  {
   "id": "S_0071:258",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うん、そうだよ。",
-  "en": ""
+  "en": "Yeah, that's right."
  },
  {
   "id": "S_0071:260",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "どれどれ…",
-  "en": ""
+  "en": "Lessee, lessee..."
  },
  {
   "id": "S_0071:262",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おお…！",
-  "en": ""
+  "en": "Whoa...!"
  },
  {
   "id": "S_0071:264",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "うっひょー！",
-  "en": ""
+  "en": "Hoo-wee!"
  },
  {
   "id": "S_0071:266",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…か、かわいい。",
-  "en": ""
+  "en": "...It's s-so cute."
  },
  {
   "id": "S_0071:268",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "でしょ～？",
-  "en": ""
+  "en": "Isn't iiit?"
  },
  {
   "id": "S_0071:270",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "はは、ちいちゃいなぁ…",
-  "en": ""
+  "en": "Haha, look how tiny it is..."
  },
  {
   "id": "S_0071:272",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なぁ、こいつ\\n腹とかへってんじゃねーか？",
-  "en": ""
+  "en": "Hey, ya think this little guy's hungry?"
  },
  {
   "id": "S_0071:274",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あ！　ぼく、この子のために\\n食べ物持ってきたんだぁ。",
-  "en": ""
+  "en": "Oh! I brought some food, just for the kitty."
  },
  {
   "id": "S_0071:276",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "何を持ってきたの？",
-  "en": ""
+  "en": "What did you bring?"
  },
  {
   "id": "S_0071:278",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うふふ、特別にねぇ\\nぼくの大好きなチョコレート。",
-  "en": ""
+  "en": "Hee hee, something extra special.\\nMy very favorite chocolate."
  },
  {
   "id": "S_0071:280",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ええ？　チョコかぁ？\\n…それ、ダメじゃないか？",
-  "en": ""
+  "en": "What? Chocolate? ...Isn't that bad for it?"
  },
  {
   "id": "S_0071:282",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "え？　ネコって\\nチョコレート食べないかな？",
-  "en": ""
+  "en": "Huh? Don't cats eat chocolate?"
  },
  {
   "id": "S_0071:284",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "おいしいのに。",
-  "en": ""
+  "en": "But it's so yummy."
  },
  {
   "id": "S_0071:286",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへっ、!co11!よしお!!co15なら\\nなんだっておいしいじゃんか。",
-  "en": ""
+  "en": "Heh heh, everything's yummy to you, !co11!よしお!!co15."
  },
  {
   "id": "S_0071:288",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "子猫が、腹こわすかも知れないぜ。",
-  "en": ""
+  "en": "A kitten could get a\\nbellyache from that, y'know."
  },
  {
   "id": "S_0071:290",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そ、それは困るねぇ。\\nよーし、味見してみようっと…。",
-  "en": ""
+  "en": "Th-that'd be awful. Okaaay,\\nI'd better do a taste test..."
  },
  {
   "id": "S_0071:292",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "これだもの…。",
-  "en": ""
+  "en": "And there he goes..."
  },
  {
   "id": "S_0071:294",
@@ -1117,168 +1117,168 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あれ～～～！？",
-  "en": ""
+  "en": "Whaaaaat!?"
  },
  {
   "id": "S_0071:298",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃんたち\\nなんでここにいるの～！？",
-  "en": ""
+  "en": "What are you guys doing here, Onii-chan!?"
  },
  {
   "id": "S_0071:300",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "だから～、この猫ちゃんは\\nまゆたちが見つけて飼ってたの～。",
-  "en": ""
+  "en": "Like I saaaid, we're the ones who\\nfound this kitty and took care of it!"
  },
  {
   "id": "S_0071:302",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そ、そうだったのかぁ…。",
-  "en": ""
+  "en": "Ohhh, s-so that's what it was..."
  },
  {
   "id": "S_0071:304",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うふふっ、寒くないように\\nダンボールにタオルしいてあげたりぃ",
-  "en": ""
+  "en": "Hee hee, we put a towel in the\\nbox so it wouldn't be cold..."
  },
  {
   "id": "S_0071:306",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ごはん持ってきてあげてたんだ。\\nね！　!co11!のりこ!!co15？",
-  "en": ""
+  "en": "...and we brought it food. Right, !co11!のりこ!!co15?"
  },
  {
   "id": "S_0071:308",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "う、うん…\\nあと、…お給食、残してきたりして…",
-  "en": ""
+  "en": "Mm-hm... And... we saved\\nsome of our school lunch..."
  },
  {
   "id": "S_0071:310",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なんだぁ、話してくれればいいのに…。",
-  "en": ""
+  "en": "Aw, you could've just told me..."
  },
  {
   "id": "S_0071:312",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "だってぇ、!co11!のりこ!!co15と\\nまゆの秘密なんだもん。",
-  "en": ""
+  "en": "But it's !co11!のりこ!!co15 and Mayu's secret!"
  },
  {
   "id": "S_0071:314",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ね？　!co11!のりこ!!co15\\n猫ちゃんにご飯あげよ。",
-  "en": ""
+  "en": "Okay, !co11!のりこ!!co15? Let's give the kitty its food."
  },
  {
   "id": "S_0071:316",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "うん…。\\nはいどうぞ…、めしあがれ…。",
-  "en": ""
+  "en": "Mm-hm... Here you go... Eat up..."
  },
  {
   "id": "S_0071:318",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "おいしいよぉ…。",
-  "en": ""
+  "en": "It's yummyyy..."
  },
  {
   "id": "S_0071:320",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "今日は、給食でチーズ１個\\nよぶんにもらっといたんだよ。",
-  "en": ""
+  "en": "Mayu got an extra piece of\\ncheese at school lunch today."
  },
  {
   "id": "S_0071:322",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あちゃぁー、賢い女どもだねぇ。",
-  "en": ""
+  "en": "Hoo boy, these dames are sharp cookies."
  },
  {
   "id": "S_0071:324",
   "box": "say",
   "speaker": "猫",
   "jp": "んにゃ～～～ん！",
-  "en": ""
+  "en": "Mrrreeeow!"
  },
  {
   "id": "S_0071:326",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うわ～～、食べてる食べてる…",
-  "en": ""
+  "en": "Wooow, look at it eat, look at it eat..."
  },
  {
   "id": "S_0071:328",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "かわいいな～\\nぼくも給食残してくればよかったな～",
-  "en": ""
+  "en": "It's so cuuute. I should've\\nsaved some of my lunch, too..."
  },
  {
   "id": "S_0071:330",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ホントはもっと\\n持ってきてあげたいんだけど…",
-  "en": ""
+  "en": "We really wanna bring it more, but..."
  },
  {
   "id": "S_0071:332",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そうだ！",
-  "en": ""
+  "en": "I've got it!"
  },
  {
   "id": "S_0071:334",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "じゃあさ、俺たちも協力して\\nこいつのメシ、持ってきてやろうぜ！",
-  "en": ""
+  "en": "Listen, we'll all pitch in and bring\\nfood for this little guy, too!"
  },
  {
   "id": "S_0071:336",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…え！？　ホントー？",
-  "en": ""
+  "en": "...Huh!? Really?"
  },
  {
   "id": "S_0071:338",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "おお、そうだな、みんなで少しづつ\\n持ってくれば、なんとかなるぜ。",
-  "en": ""
+  "en": "Yeah, good thinkin'.\\nIf we all bring a little bit, it'll work out."
  },
  {
   "id": "S_0071:340",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うーん、いいね！\\nぼくも、がんばって給食残す！",
-  "en": ""
+  "en": "Ooh, I like it! I'll try my very\\nhardest to leave some lunch, too!"
  },
  {
   "id": "S_0071:342",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おいおい、給食残すのに\\nがんばるのかぁ？",
-  "en": ""
+  "en": "Hey, hey, you have to try hard\\nto leave some of your lunch?"
  },
  {
   "id": "S_0071:344",
@@ -1293,49 +1293,49 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ありがとう！\\nよかったね、!co11!のりこ!!co15？",
-  "en": ""
+  "en": "Thank you! Isn't that great, !co11!のりこ!!co15?"
  },
  {
   "id": "S_0071:348",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "うんっ。",
-  "en": ""
+  "en": "Mm-hm!"
  },
  {
   "id": "S_0071:350",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よし、じゃあ決まりだな。",
-  "en": ""
+  "en": "All right, then it's settled."
  },
  {
   "id": "S_0071:352",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "これからは、このネコも\\n俺たちの仲間だ！",
-  "en": ""
+  "en": "From now on, this cat's one of the gang, too!"
  },
  {
   "id": "S_0071:354",
   "box": "say",
   "speaker": "!まゆみ!・!のりこ!",
   "jp": "やったー！",
-  "en": ""
+  "en": "Yaaay!"
  },
  {
   "id": "S_0071:356",
   "box": "say",
   "speaker": "猫",
   "jp": "ニャオーン！",
-  "en": ""
+  "en": "Meowww!"
  },
  {
   "id": "S_0071:358",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あれ？\\nこいつ、意味分かってんのかぁ？",
-  "en": ""
+  "en": "Huh? Ya think this guy\\nknows what we're sayin'?"
  },
  {
   "id": "S_0071:360",
@@ -1350,7 +1350,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "寝てるところもかわいいよね～。",
-  "en": ""
+  "en": "It's so cute when it's sleeping, too."
  },
  {
   "id": "S_0071:364",
@@ -1365,49 +1365,49 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あっ、動いた！　かわいい～っ！",
-  "en": ""
+  "en": "Ah, it moved! So cuuute!"
  },
  {
   "id": "S_0071:368",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "ま、!co11!まゆみ!!co15\\n猫ちゃんが起きちゃうよ。",
-  "en": ""
+  "en": "!co11!まゆみ!!co15, y-you'll wake up the kitty."
  },
  {
   "id": "S_0071:370",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あ！　そっか…ごめん。",
-  "en": ""
+  "en": "Oh! Yeah... Sorry."
  },
  {
   "id": "S_0071:372",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "わあ、食べてる食べてる～！",
-  "en": ""
+  "en": "Wow, it's eating, it's eating!"
  },
  {
   "id": "S_0071:374",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "猫ちゃん、なんだかうれしそう。",
-  "en": ""
+  "en": "The kitty looks kind of happy."
  },
  {
   "id": "S_0071:376",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うん、やっぱり\\nおなかすいてたんだね～。",
-  "en": ""
+  "en": "Yeah, it really was hungry, huh."
  },
  {
   "id": "S_0071:378",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "かわいいなあ～。",
-  "en": ""
+  "en": "It's so cuuute."
  },
  {
   "id": "S_0071:380",
@@ -1422,56 +1422,56 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "（かわいいね～）",
-  "en": ""
+  "en": "(So cuuute...)"
  },
  {
   "id": "S_0071:384",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "（うん）",
-  "en": ""
+  "en": "(Mm-hm.)"
  },
  {
   "id": "S_0071:386",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "かわいいね～。",
-  "en": ""
+  "en": "So cuuute."
  },
  {
   "id": "S_0071:388",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "うん",
-  "en": ""
+  "en": "Mm-hm."
  },
  {
   "id": "S_0071:390",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "わあ～、食べてる食べてる！",
-  "en": ""
+  "en": "Wooow, it's eating, it's eating!"
  },
  {
   "id": "S_0071:392",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ほら、牛乳も飲め。",
-  "en": ""
+  "en": "Here, drink some milk, too."
  },
  {
   "id": "S_0071:394",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "よっぽど、腹へってたんだな～。",
-  "en": ""
+  "en": "Boy, this little guy musta been starvin'."
  },
  {
   "id": "S_0071:396",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "食べてるとこも、かわいいね～。",
-  "en": ""
+  "en": "It's so cute when it's eating, too."
  },
  {
   "id": "S_0071:398",
@@ -1486,84 +1486,84 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "だな～。",
-  "en": ""
+  "en": "Sure is."
  },
  {
   "id": "S_0071:402",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…お兄ちゃんも\\nコロッケ持ってきてたんだね。",
-  "en": ""
+  "en": "...So you brought a croquette too, Onii-chan."
  },
  {
   "id": "S_0071:404",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうなんだよぉ。\\n１個だけなら、まぁいいかなって…。",
-  "en": ""
+  "en": "Yeah, I did. I figured just one would be okay..."
  },
  {
   "id": "S_0071:406",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "そっか。\\nそんじゃあ、２個もなくなったら…",
-  "en": ""
+  "en": "Oh. But then, if two of them are gone..."
  },
  {
   "id": "S_0071:408",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、お母さん…\\nたぶん気づくよなぁ？",
-  "en": ""
+  "en": "Hmm, Mom's...\\nprobably going to notice, isn't she?"
  },
  {
   "id": "S_0071:410",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "う、うん…。\\nまゆ、あとで戻しとく！",
-  "en": ""
+  "en": "Y-yeah... Mayu'll put hers back later!"
  },
  {
   "id": "S_0071:412",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あ～あ、まゆも猫ちゃんに\\nごはんあげたかったなあ。",
-  "en": ""
+  "en": "Awww, Mayu wanted to feed the kitty, too."
  },
  {
   "id": "S_0071:414",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…お兄ちゃんも\\nレーズンパン持ってきてたんだね。",
-  "en": ""
+  "en": "...So you brought raisin bread too, Onii-chan."
  },
  {
   "id": "S_0071:416",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん。\\nそれに、!co11!よしお!!co15もな。",
-  "en": ""
+  "en": "Yeah. And so did !co11!よしお!!co15."
  },
  {
   "id": "S_0071:418",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うううっ、猫ちゃん、かわいそう！\\nレーズンパン、ばっかりじゃない。",
-  "en": ""
+  "en": "Uuu, poor kitty! It's nothing but raisin bread!"
  },
  {
   "id": "S_0071:420",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "まゆのパン、!co11!のりこ!!co15と\\n食べよっか？",
-  "en": ""
+  "en": "!co11!のりこ!!co15, wanna share Mayu's bread?"
  },
  {
   "id": "S_0071:422",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "なんだぁ、!co11!よしお!!co15\\nレーズンパン、嫌いなの？",
-  "en": ""
+  "en": "Ohhh, so !co11!よしお!!co15 doesn't like raisin bread?"
  },
  {
   "id": "S_0071:424",
@@ -1586,28 +1586,28 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "あの…　猫ちゃんのごはん\\nありがとう。",
-  "en": ""
+  "en": "Um... Thank you for the kitty's food."
  },
  {
   "id": "S_0071:430",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、ああ…、どういたしまして。",
-  "en": ""
+  "en": "Oh, uh... you're welcome."
  },
  {
   "id": "S_0071:432",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!のりこ!!co15って、時々\\n　!co11!はるみ!!co15より）",
-  "en": ""
+  "en": "(You know, sometimes it's\\n!co11!のりこ!!co15, not !co11!はるみ!!co15...)"
  },
  {
   "id": "S_0071:434",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（お姉さんの顔するときあるよなぁ…）",
-  "en": ""
+  "en": "(...who looks like the big sister of the two.)"
  },
  {
   "id": "S_0071:436",
@@ -1630,7 +1630,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ねえ、お兄ちゃん\\nどうしたらいいかな…？",
-  "en": ""
+  "en": "Hey, Onii-chan, what should we do...?"
  },
  {
   "id": "S_0071:442",
@@ -1645,70 +1645,70 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ごはんをちゃんと食べてくれたら\\n少しは元気になると思うんだけど…",
-  "en": ""
+  "en": "I think it'd perk up a little if it\\nwould just eat its food properly..."
  },
  {
   "id": "S_0071:446",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ひょっとしたら、ダンボールで\\n飼ってるのが原因なのかな。",
-  "en": ""
+  "en": "...Maybe the trouble is that we're\\nkeeping it in a cardboard box."
  },
  {
   "id": "S_0071:448",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "え…？",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "S_0071:450",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "食べ物だけじゃなくて\\nキレイな所に住ませてあげないと…",
-  "en": ""
+  "en": "It's not just food. We need to\\ngive it a nice, clean place to live..."
  },
  {
   "id": "S_0071:452",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "そっか…",
-  "en": ""
+  "en": "Oh..."
  },
  {
   "id": "S_0071:454",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あのさ、!co11!おさむ!!co15…\\nいま、みんなと話してたんだけど",
-  "en": ""
+  "en": "Listen, !co11!おさむ!!co15... I was just\\ntalking with the guys, and..."
  },
  {
   "id": "S_0071:456",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "やっぱり、ちゃんとした飼い主が\\nいたほうが良いんじゃねえかな。",
-  "en": ""
+  "en": "We figure it'd be better off with a real owner."
  },
  {
   "id": "S_0071:458",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…うん、そうだね。",
-  "en": ""
+  "en": "...Yeah, you're right."
  },
  {
   "id": "S_0071:460",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "そうだわ！",
-  "en": ""
+  "en": "I know!"
  },
  {
   "id": "S_0071:462",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃん、猫ちゃん\\nうちで飼おうよ！",
-  "en": ""
+  "en": "Onii-chan, let's keep the kitty at our house!"
  },
  {
   "id": "S_0071:464",
@@ -1723,77 +1723,77 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "そうよ、そうしよ！\\nお父さんもお母さんも、動物好きだし。",
-  "en": ""
+  "en": "Yeah, let's do it!\\nDad and Mom both like animals."
  },
  {
   "id": "S_0071:468",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "なぁ－んだぁ、簡単なことじゃない。\\nお兄ちゃん、そうしよそうしよ！",
-  "en": ""
+  "en": "Aw, it's so easy!\\nLet's do it, Onii-chan, let's do it!"
  },
  {
   "id": "S_0071:470",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そっか…。\\nははは、バカだね",
-  "en": ""
+  "en": "Y-yeah... Haha, boy, am I dumb."
  },
  {
   "id": "S_0071:472",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なんで、そんな簡単なことに\\n気が付かなかったんだろう！",
-  "en": ""
+  "en": "Why didn't I think of something that simple?"
  },
  {
   "id": "S_0071:474",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "さっそくお父さんとお母さんに\\n相談しよう！",
-  "en": ""
+  "en": "Let's go talk to Mom and\\nDad about it right away!"
  },
  {
   "id": "S_0071:476",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うーん…",
-  "en": ""
+  "en": "Ummm..."
  },
  {
   "id": "S_0071:478",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "どうしたんだ？",
-  "en": ""
+  "en": "What's the matter?"
  },
  {
   "id": "S_0071:480",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "う、うん…。",
-  "en": ""
+  "en": "N-nothing..."
  },
  {
   "id": "S_0071:482",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…？　変なやつだな。",
-  "en": ""
+  "en": "...? You're acting weird."
  },
  {
   "id": "S_0071:484",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "!co11!まゆみ!!co15のお兄ちゃん…\\n猫ちゃんの飼い主さん、見つかるかな？",
-  "en": ""
+  "en": "!co11!まゆみ!!co15's big brother...\\nDo you think we'll find the kitty an owner?"
  },
  {
   "id": "S_0071:486",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "大丈夫、きっと見つかるって。",
-  "en": ""
+  "en": "Don't worry, I'm sure we will."
  },
  {
   "id": "S_0071:488",
@@ -1808,35 +1808,35 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうだ、!co11!のりこ!!co15ちはどうなんだい？",
-  "en": ""
+  "en": "Hey, what about your house, !co11!のりこ!!co15?"
  },
  {
   "id": "S_0071:492",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "ええ？\\nうちは、お姉ちゃんが…",
-  "en": ""
+  "en": "Huh? At our house, my big sister..."
  },
  {
   "id": "S_0071:494",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、そうか…。\\n!co11!はるみ!!co15が…",
-  "en": ""
+  "en": "Oh, right... !co11!はるみ!!co15..."
  },
  {
   "id": "S_0071:496",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "猫嫌いだったんだっけ…。\\nたしか、そうだったよね？",
-  "en": ""
+  "en": "She hates cats, doesn't she...?\\nThat was it, right?"
  },
  {
   "id": "S_0071:498",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "え？　…。",
-  "en": ""
+  "en": "Huh? ..."
  },
  {
   "id": "S_0071:500",
@@ -1851,14 +1851,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（ん？　違うの？\\n　どっちなんだろう？）",
-  "en": ""
+  "en": "(Hm? She doesn't? Well, which is it?)"
  },
  {
   "id": "S_0071:504",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "猫ちゃんの飼い主さん\\n見つかるといいな。",
-  "en": ""
+  "en": "I hope we find the kitty an owner."
  },
  {
   "id": "S_0071:506",
@@ -1873,42 +1873,42 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お母さんたち、猫ちゃん飼っても\\nいいって言うよね？",
-  "en": ""
+  "en": "Mom and Dad are gonna say\\nwe can keep the kitty, right?"
  },
  {
   "id": "S_0071:510",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そりゃぁ、大丈夫さぁ。",
-  "en": ""
+  "en": "Oh, sure they will."
  },
  {
   "id": "S_0071:512",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "猫ちゃん、元気になるよね？",
-  "en": ""
+  "en": "The kitty's gonna get better, right?"
  },
  {
   "id": "S_0071:514",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、!co11!まゆみ!!co15と２人で\\nちゃんと世話すれば、大丈夫だよ。",
-  "en": ""
+  "en": "Yeah. If you and !co11!まゆみ!!co15 take\\ngood care of it, it'll be fine."
  },
  {
   "id": "S_0071:516",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "よかったー…",
-  "en": ""
+  "en": "Oh, gooood..."
  },
  {
   "id": "S_0071:518",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!のりこ!!co15も、遊びにおいでね。",
-  "en": ""
+  "en": "You come over and play too, !co11!のりこ!!co15."
  },
  {
   "id": "S_0071:520",
@@ -1923,91 +1923,91 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "!co11!まゆみ!!co15のお兄ちゃん\\n猫ちゃんをお願いします…",
-  "en": ""
+  "en": "!co11!まゆみ!!co15's big brother,\\nplease take care of the kitty..."
  },
  {
   "id": "S_0071:524",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、まかせといて。",
-  "en": ""
+  "en": "Yeah, leave it to me."
  },
  {
   "id": "S_0071:526",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ…!co11!はるみ!!co15？",
-  "en": ""
+  "en": "Huh...? !co11!はるみ!!co15?"
  },
  {
   "id": "S_0071:528",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ひょっとして、子猫にごはん\\nあげてくれてたの？",
-  "en": ""
+  "en": "Were you giving the kitten\\nsome food, by any chance?"
  },
  {
   "id": "S_0071:530",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "え？　あ",
-  "en": ""
+  "en": "What? Oh..."
  },
  {
   "id": "S_0071:532",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "…うん。",
-  "en": ""
+  "en": "...Yes."
  },
  {
   "id": "S_0071:534",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ありがとう。",
-  "en": ""
+  "en": "Thank you."
  },
  {
   "id": "S_0071:536",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ？\\n…でも、!co11!はるみ!!co15て",
-  "en": ""
+  "en": "Huh? ...But !co11!はるみ!!co15, I thought you..."
  },
  {
   "id": "S_0071:538",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "猫は苦手なんじゃ…？",
-  "en": ""
+  "en": "...weren't very fond of cats...?"
  },
  {
   "id": "S_0071:540",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "え、なんで…？",
-  "en": ""
+  "en": "Oh? Why do you say that...?"
  },
  {
   "id": "S_0071:542",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "だってほら、前に子猫の話をしたとき…",
-  "en": ""
+  "en": "Well, you know, when we\\ntalked about the kitten before..."
  },
  {
   "id": "S_0071:544",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "そうだ、!co11!おさむ!!co15！",
-  "en": ""
+  "en": "Oh, I know, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0071:546",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "猫って、時々は\\n小魚とかあげたほうがいいのよ。",
-  "en": ""
+  "en": "You really should give cats\\nsome little fish now and then."
  },
  {
   "id": "S_0071:548",
@@ -2022,42 +2022,42 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "あ、ほら。骨とか丈夫になるし…",
-  "en": ""
+  "en": "You see, it makes their bones strong, and..."
  },
  {
   "id": "S_0071:552",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "猫ちゃんだって、生きてるんだから\\nだいじにしてあげなくちゃ…",
-  "en": ""
+  "en": "A kitty is a living thing, too,\\nso you have to take good care of it..."
  },
  {
   "id": "S_0071:554",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、うん…、分かった。",
-  "en": ""
+  "en": "Oh, yeah... Okay."
  },
  {
   "id": "S_0071:556",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "あ、じゃ私、…もう行くね。",
-  "en": ""
+  "en": "Um, well, I... I'd better be going."
  },
  {
   "id": "S_0071:558",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "バイバイ。",
-  "en": ""
+  "en": "Bye-bye."
  },
  {
   "id": "S_0071:560",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、バイバイ…",
-  "en": ""
+  "en": "Oh, bye..."
  },
  {
   "id": "S_0071:562",
@@ -2071,14 +2071,14 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ちゃんと、ごはんあげてね。",
-  "en": ""
+  "en": "Be sure to feed it properly, all right?"
  },
  {
   "id": "S_0071:566",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ちゃんと見てあげないと\\nかわいそうだよ。",
-  "en": ""
+  "en": "If you don't look after it\\nproperly, it's just too sad."
  },
  {
   "id": "S_0071:568",
@@ -2093,77 +2093,77 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…!co11!はるみ!!co15\\n猫が苦手ってわけじゃないのかな…",
-  "en": ""
+  "en": "...Maybe !co11!はるみ!!co15 doesn't\\nreally dislike cats after all..."
  },
  {
   "id": "S_0071:572",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!はるみ!!co15\\nどうしたんだろう。",
-  "en": ""
+  "en": "I wonder what's up with !co11!はるみ!!co15."
  },
  {
   "id": "S_0071:574",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なんだか様子が変だったけど…",
-  "en": ""
+  "en": "She was acting kind of strange..."
  },
  {
   "id": "S_0071:576",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ホントだ…\\nどこにもいないや…",
-  "en": ""
+  "en": "It's true... It's not anywhere..."
  },
  {
   "id": "S_0071:578",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!おさむ!!co15～\\n…どういうこと？",
-  "en": ""
+  "en": "!co11!おさむ!!co15... What's going ooon?"
  },
  {
   "id": "S_0071:580",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…あの子猫、!co11!おさむ!!co15の家で\\n飼うことになったんじゃないの？",
-  "en": ""
+  "en": "...Wasn't that kitten going to\\nlive at your house, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0071:582",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…………\\nそれが…",
-  "en": ""
+  "en": "............ About that..."
  },
  {
   "id": "S_0071:584",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ダメだったんだ…",
-  "en": ""
+  "en": "It didn't work out..."
  },
  {
   "id": "S_0071:586",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんでだ？\\n親に、ダメって言われたのか？",
-  "en": ""
+  "en": "How come? Did your folks say no?"
  },
  {
   "id": "S_0071:588",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え…っと…その…",
-  "en": ""
+  "en": "Um... well... it's just..."
  },
  {
   "id": "S_0071:590",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "まぁ、その話はあとだ。\\nとにかく、手分けして探そうぜ！",
-  "en": ""
+  "en": "Look, save that for later.\\nLet's split up and search!"
  },
  {
   "id": "S_0071:592",
@@ -2202,42 +2202,42 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ホントに気持ちよさそうだな…",
-  "en": ""
+  "en": "It really does look comfy..."
  },
  {
   "id": "S_0071:600",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あんまり食べすぎて\\nおなかこわすなよ。",
-  "en": ""
+  "en": "Don't eat so much you\\nget a tummy ache, okay?"
  },
  {
   "id": "S_0071:602",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うちで飼ってやるからな。",
-  "en": ""
+  "en": "We're going to keep you at our house, okay?"
  },
  {
   "id": "S_0071:604",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ごめんな…",
-  "en": ""
+  "en": "I'm sorry..."
  },
  {
   "id": "S_0071:606",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "お前の家は、ちゃんと\\n見つけてあげるからね…",
-  "en": ""
+  "en": "I'll find you a proper home, I promise..."
  },
  {
   "id": "S_0071:608",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "かわいいなあ…",
-  "en": ""
+  "en": "It's so cute..."
  },
  {
   "id": "S_0071:610",
@@ -2252,6 +2252,6 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あははは、よろこんでるのかな。",
-  "en": ""
+  "en": "Ahahaha, I wonder if it's happy."
  }
 ]

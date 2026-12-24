@@ -4,476 +4,476 @@
   "box": "say",
   "speaker": "ＮＳＤ＿ＢＵＰ＿ＬＥＦＴ",
   "jp": "右側に同じキャラが出ています",
-  "en": ""
+  "en": "The same character is already on the right."
  },
  {
   "id": "S_0000:4",
   "box": "say",
   "speaker": "ＮＳＤ＿ＢＵＰ＿ＲＩＧＨＴ",
   "jp": "左側に同じキャラが出ています",
-  "en": ""
+  "en": "The same character is already on the left."
  },
  {
   "id": "S_0000:6",
   "box": "say",
   "speaker": "ＮＳＤ＿ＢＵＰ＿ＷＩｎ",
   "jp": "同じキャラが指定されています",
-  "en": ""
+  "en": "The same character has been specified."
  },
  {
   "id": "S_0000:8",
   "box": "say",
   "speaker": "",
   "jp": "みんなと前より\\nなかよくなった気がする。",
-  "en": ""
+  "en": "I feel like everyone and\\nI are closer than before."
  },
  {
   "id": "S_0000:10",
   "box": "say",
   "speaker": "",
   "jp": "みんなにちょっと\\n嫌われちゃったかも…",
-  "en": ""
+  "en": "Maybe everyone likes me a little less now..."
  },
  {
   "id": "S_0000:12",
   "box": "say",
   "speaker": "",
   "jp": "!co11!あつし!!co15と前より\\nなかよくなった気がする。",
-  "en": ""
+  "en": "I feel like !co11!あつし!!co15 and\\nI are closer than before."
  },
  {
   "id": "S_0000:14",
   "box": "say",
   "speaker": "",
   "jp": "!co11!あつし!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": ""
+  "en": "Maybe !co11!あつし!!co15 likes me a little less now..."
  },
  {
   "id": "S_0000:16",
   "box": "say",
   "speaker": "",
   "jp": "!co11!かずゆき!!co15と前より\\nなかよくなった気がする。",
-  "en": ""
+  "en": "I feel like !co11!かずゆき!!co15 and\\nI are closer than before."
  },
  {
   "id": "S_0000:18",
   "box": "say",
   "speaker": "",
   "jp": "!co11!かずゆき!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": ""
+  "en": "Maybe !co11!かずゆき!!co15 likes me a little less now..."
  },
  {
   "id": "S_0000:20",
   "box": "say",
   "speaker": "",
   "jp": "!co11!よしお!!co15と前より\\nなかよくなった気がする。",
-  "en": ""
+  "en": "I feel like !co11!よしお!!co15 and\\nI are closer than before."
  },
  {
   "id": "S_0000:22",
   "box": "say",
   "speaker": "",
   "jp": "!co11!よしお!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": ""
+  "en": "Maybe !co11!よしお!!co15 likes me a little less now..."
  },
  {
   "id": "S_0000:24",
   "box": "say",
   "speaker": "",
   "jp": "!co11!ひでき!!co15と前より\\nなかよくなった気がする。",
-  "en": ""
+  "en": "I feel like !co11!ひでき!!co15 and\\nI are closer than before."
  },
  {
   "id": "S_0000:26",
   "box": "say",
   "speaker": "",
   "jp": "!co11!ひでき!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": ""
+  "en": "Maybe !co11!ひでき!!co15 likes me a little less now..."
  },
  {
   "id": "S_0000:28",
   "box": "say",
   "speaker": "",
   "jp": "!co11!だいすけ!!co15と前より\\nなかよくなった気がする。",
-  "en": ""
+  "en": "I feel like !co11!だいすけ!!co15 and\\nI are closer than before."
  },
  {
   "id": "S_0000:30",
   "box": "say",
   "speaker": "",
   "jp": "!co11!だいすけ!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": ""
+  "en": "Maybe !co11!だいすけ!!co15 likes me a little less now..."
  },
  {
   "id": "S_0000:32",
   "box": "say",
   "speaker": "",
   "jp": "!co11!たけし!!co15と前より\\nなかよくなった気がする。",
-  "en": ""
+  "en": "I feel like !co11!たけし!!co15 and\\nI are closer than before."
  },
  {
   "id": "S_0000:34",
   "box": "say",
   "speaker": "",
   "jp": "!co11!たけし!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": ""
+  "en": "Maybe !co11!たけし!!co15 likes me a little less now..."
  },
  {
   "id": "S_0000:36",
   "box": "say",
   "speaker": "",
   "jp": "!co11!ともひろ!!co15と前より\\nなかよくなった気がする。",
-  "en": ""
+  "en": "I feel like !co11!ともひろ!!co15\\nand I are closer than before."
  },
  {
   "id": "S_0000:38",
   "box": "say",
   "speaker": "",
   "jp": "!co11!ともひろ!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": ""
+  "en": "Maybe !co11!ともひろ!!co15\\nlikes me a little less now..."
  },
  {
   "id": "S_0000:40",
   "box": "say",
   "speaker": "",
   "jp": "!co11!いく!!co15と前より\\nなかよくなった気がする。",
-  "en": ""
+  "en": "I feel like !co11!いく!!co15 and I are\\nbetter friends than before."
  },
  {
   "id": "S_0000:42",
   "box": "say",
   "speaker": "",
   "jp": "!co11!いく!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": ""
+  "en": "!co11!いく!!co15 might not like\\nme quite as much now..."
  },
  {
   "id": "S_0000:44",
   "box": "say",
   "speaker": "",
   "jp": "!co11!たつや!!co15と前より\\nなかよくなった気がする。",
-  "en": ""
+  "en": "I feel like !co11!たつや!!co15 and I\\nare better friends than before."
  },
  {
   "id": "S_0000:46",
   "box": "say",
   "speaker": "",
   "jp": "!co11!たつや!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": ""
+  "en": "!co11!たつや!!co15 might not like\\nme quite as much now..."
  },
  {
   "id": "S_0000:48",
   "box": "say",
   "speaker": "",
   "jp": "!co11!かおる!!co15と前より\\nなかよくなった気がする。",
-  "en": ""
+  "en": "I feel like !co11!かおる!!co15 and I are\\nbetter friends than before."
  },
  {
   "id": "S_0000:50",
   "box": "say",
   "speaker": "",
   "jp": "!co11!かおる!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": ""
+  "en": "!co11!かおる!!co15 might not like\\nme quite as much now..."
  },
  {
   "id": "S_0000:52",
   "box": "say",
   "speaker": "",
   "jp": "!co11!はるみ!!co15と前より\\nなかよくなった気がする。",
-  "en": ""
+  "en": "I feel like !co11!はるみ!!co15 and I\\nare better friends than before."
  },
  {
   "id": "S_0000:54",
   "box": "say",
   "speaker": "",
   "jp": "!co11!はるみ!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": ""
+  "en": "!co11!はるみ!!co15 might not like\\nme quite as much now..."
  },
  {
   "id": "S_0000:56",
   "box": "say",
   "speaker": "",
   "jp": "!co11委員長!co15と前より\\nなかよくなった気がする。",
-  "en": ""
+  "en": "I feel like !co11Class Rep!co15 and I are\\nbetter friends than before."
  },
  {
   "id": "S_0000:58",
   "box": "say",
   "speaker": "",
   "jp": "!co11委員長!co15にちょっと\\n嫌われちゃったかも…",
-  "en": ""
+  "en": "!co11Class Rep!co15 might not like\\nme quite as much now..."
  },
  {
   "id": "S_0000:60",
   "box": "say",
   "speaker": "",
   "jp": "!co11!まこと!!co15と前より\\nなかよくなった気がする。",
-  "en": ""
+  "en": "I feel like !co11!まこと!!co15 and I\\nare better friends than before."
  },
  {
   "id": "S_0000:62",
   "box": "say",
   "speaker": "",
   "jp": "!co11!まこと!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": ""
+  "en": "!co11!まこと!!co15 might not like\\nme quite as much now..."
  },
  {
   "id": "S_0000:64",
   "box": "say",
   "speaker": "",
   "jp": "!co11!せつこ!!co15と前より\\nなかよくなった気がする。",
-  "en": ""
+  "en": "I feel like !co11!せつこ!!co15 and I\\nare better friends than before."
  },
  {
   "id": "S_0000:66",
   "box": "say",
   "speaker": "",
   "jp": "!co11!せつこ!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": ""
+  "en": "!co11!せつこ!!co15 might not\\nlike me quite as much now..."
  },
  {
   "id": "S_0000:68",
   "box": "say",
   "speaker": "",
   "jp": "!co11!みよ!!co15と前より\\nなかよくなった気がする。",
-  "en": ""
+  "en": "I feel like !co11!みよ!!co15 and I are\\nbetter friends than before."
  },
  {
   "id": "S_0000:70",
   "box": "say",
   "speaker": "",
   "jp": "!co11!みよ!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": ""
+  "en": "!co11!みよ!!co15 might not like\\nme quite as much now..."
  },
  {
   "id": "S_0000:72",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やった～！　これでぜんぶそろったぞ！",
-  "en": ""
+  "en": "Yesss! Now I've got the whole set!"
  },
  {
   "id": "S_0000:74",
   "box": "say",
   "speaker": "",
   "jp": "!co13「スー消しコレクター」のカード!co15が\\nカード画面に追加されました！",
-  "en": ""
+  "en": "The !co13\"Car Eraser Collector\" card!co15\\nwas added to the card screen!"
  },
  {
   "id": "S_0000:76",
   "box": "say",
   "speaker": "",
   "jp": "!co13「めんこコレクター」のカード!co15が\\nカード画面に追加されました！",
-  "en": ""
+  "en": "The !co13\"Menko Collector\" card!co15\\nwas added to the card screen!"
  },
  {
   "id": "S_0000:78",
   "box": "say",
   "speaker": "",
   "jp": "!co13「牛乳キャップコレクター」のカード!co15が\\nカード画面に追加されました！",
-  "en": ""
+  "en": "The !co13\"Milk Cap Collector\" card!co15\\nwas added to the card screen!"
  },
  {
   "id": "S_0000:80",
   "box": "say",
   "speaker": "",
   "jp": "!co13「あられ屋コレクター」のカード!co15が\\nカード画面に追加されました！",
-  "en": ""
+  "en": "The !co13\"Arareya Collector\" card!co15\\nwas added to the card screen!"
  },
  {
   "id": "S_0000:82",
   "box": "say",
   "speaker": "",
   "jp": "カード画面は、モード選択から\\nひらくことができます。",
-  "en": ""
+  "en": "You can open the card screen\\nfrom the mode select menu."
  },
  {
   "id": "S_0000:84",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やった！　!co13空きビン!co15発見！",
-  "en": ""
+  "en": "Yes! I found an !co13empty bottle!co15!"
  },
  {
   "id": "S_0000:86",
   "box": "say",
   "speaker": "",
   "jp": "　　　　～空きビンについて～",
-  "en": ""
+  "en": "-- About Empty Bottles --"
  },
  {
   "id": "S_0000:88",
   "box": "say",
   "speaker": "",
   "jp": "町のあちこちに落ちてる!co13空きビン!co15は",
-  "en": ""
+  "en": "You'll find !co13empty bottles!co15\\nlying around all over town."
  },
  {
   "id": "S_0000:90",
   "box": "say",
   "speaker": "",
   "jp": "!co11あられ屋のおばあちゃん!co15に渡すと\\n１本につき５円に換金してくれます。",
-  "en": ""
+  "en": "Take them to the !co11Arareya granny!co15 and\\nshe'll pay you 5 yen for each one."
  },
  {
   "id": "S_0000:92",
   "box": "say",
   "speaker": "",
   "jp": "たくさん見つけて集めれば\\n大金持ちになれるかも？",
-  "en": ""
+  "en": "Find and save up lots of them,\\nand who knows? You might get rich!"
  },
  {
   "id": "S_0000:94",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…今日はもう帰ろう…",
-  "en": ""
+  "en": "...I'll just go home for today..."
  },
  {
   "id": "S_0000:96",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…疲れたなあ。\\n今日はもうやめとこう…",
-  "en": ""
+  "en": "...I'm so tired. I'd better call it a day..."
  },
  {
   "id": "S_0000:98",
   "box": "say",
   "speaker": "!あつし!の声",
   "jp": "おーい、!co11!おさむ!!co15\\n!co12あられ屋!co15にいこうぜ。",
-  "en": ""
+  "en": "Heeey, !co11!おさむ!!co15! Let's go to !co12Arareya!co15!"
  },
  {
   "id": "S_0000:100",
   "box": "say",
   "speaker": "!あつし!の声",
   "jp": "おーい、!co11!おさむ!!co15\\n!co12千願神社!co15にいこうぜ。",
-  "en": ""
+  "en": "Heeey, !co11!おさむ!!co15!\\nLet's go to !co12Sengan Shrine!co15!"
  },
  {
   "id": "S_0000:102",
   "box": "say",
   "speaker": "!かずゆき!の声",
   "jp": "おーい。\\n猫の飼い主探し終了。",
-  "en": ""
+  "en": "Heeey! That's it for the cat owner hunt."
  },
  {
   "id": "S_0000:104",
   "box": "say",
   "speaker": "!よしお!の声",
   "jp": "早く子猫に、ごはんをあげに行こうよ。",
-  "en": ""
+  "en": "Come ooon, let's go give the kitten its food."
  },
  {
   "id": "S_0000:106",
   "box": "say",
   "speaker": "お母さんの声",
   "jp": "そろそろごはんよ。",
-  "en": ""
+  "en": "It's almost time for dinner."
  },
  {
   "id": "S_0000:108",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "こんな時間だ…　今日はもう帰ろう。",
-  "en": ""
+  "en": "Look at the time...\\nI'd better go home for today."
  },
  {
   "id": "S_0000:110",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "もうこんな時間か…",
-  "en": ""
+  "en": "Is it that late already...?"
  },
  {
   "id": "S_0000:112",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、あれ！？　消えた…？",
-  "en": ""
+  "en": "H-huh!? Gone...?"
  },
  {
   "id": "S_0000:114",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "おかしいな、見失っちゃった…",
-  "en": ""
+  "en": "That's funny. I lost the trail..."
  },
  {
   "id": "S_0000:116",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いったい、誰だったんだろう…",
-  "en": ""
+  "en": "Who in the world was that...?"
  },
  {
   "id": "S_0000:118",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あっ、お兄ちゃん。",
-  "en": ""
+  "en": "Oh, Onii-chan!"
  },
  {
   "id": "S_0000:120",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お母さんに\\n猫ちゃんのこと話してみようよ～。",
-  "en": ""
+  "en": "Let's go talk to Mom about the kitty, pleeease!"
  },
  {
   "id": "S_0000:122",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ…　見失っちゃった。",
-  "en": ""
+  "en": "Huh...? I lost the trail."
  },
  {
   "id": "S_0000:124",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "こっちだと思ったんだけど…\\n…おっかしいなぁ。",
-  "en": ""
+  "en": "I thought it was this way... That's so weird."
  },
  {
   "id": "S_0000:126",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!おさむ!!co15、そろそろごはんよ。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, it's almost time for dinner."
  },
  {
   "id": "S_0000:128",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あ、お父さん。",
-  "en": ""
+  "en": "...Oh, Dad."
  },
  {
   "id": "S_0000:130",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "もう、ごはんの時間だぞ。",
-  "en": ""
+  "en": "It's dinnertime already, son."
  },
  {
   "id": "S_0000:132",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、分かった。",
-  "en": ""
+  "en": "Okay, I'm coming."
  },
  {
   "id": "S_0000:134",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!おさむ!!co15、こんな所にいたのか。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, so this is where you were."
  },
  {
   "id": "S_0000:136",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ…　!co11!あつし!!co15。",
-  "en": ""
+  "en": "Oh... !co11!あつし!!co15."
  },
  {
   "id": "S_0000:138",
@@ -487,98 +487,98 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "今日も、お菓子買って\\n!co12ひみつ基地!co15行こうぜ。",
-  "en": ""
+  "en": "Let's buy some snacks and hit\\nthe !co12secret base!co15, same as always."
  },
  {
   "id": "S_0000:142",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…　そうだね、行こうか。",
-  "en": ""
+  "en": "Yeah... You're right. Let's go."
  },
  {
   "id": "S_0000:144",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "じゃあ、!co12あられ屋!co15行こう！\\nみんな、待ってるからよ…",
-  "en": ""
+  "en": "Then let's go to !co12Arareya!co15!\\nEverybody's waiting for you..."
  },
  {
   "id": "S_0000:146",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…。",
-  "en": ""
+  "en": "Yeah..."
  },
  {
   "id": "S_0000:148",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あっ、!co11!おさむ!!co15。\\nこんな所にいたのか。",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15! So this is where you were."
  },
  {
   "id": "S_0000:150",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "早くしないと日が暮れちまうぞ。",
-  "en": ""
+  "en": "Hurry up, or it'll be dark before we get there!"
  },
  {
   "id": "S_0000:152",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、ごめん。",
-  "en": ""
+  "en": "Oh, sorry."
  },
  {
   "id": "S_0000:154",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "猫の飼い主探し終了。",
-  "en": ""
+  "en": "That's it for the cat owner hunt."
  },
  {
   "id": "S_0000:156",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あっ、!co11!おさむ!!co15。\\nこんな所にいたんだ。",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15! So this is where you were."
  },
  {
   "id": "S_0000:158",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "早く子猫に、ごはんをあげに行こうよ。",
-  "en": ""
+  "en": "Come ooon, let's go give the kitten its food."
  },
  {
   "id": "S_0000:160",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、ごめん。",
-  "en": ""
+  "en": "Yeah, sorry."
  },
  {
   "id": "S_0000:162",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あっ、お兄ちゃん。\\nこんな所にいたんだ。",
-  "en": ""
+  "en": "Oh, Onii-chan! There you are!"
  },
  {
   "id": "S_0000:164",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "早く帰って、お母さんに\\n猫ちゃんのこと話してみようよ～。",
-  "en": ""
+  "en": "Let's hurry home and talk to\\nMom about the kitty, pleeease!"
  },
  {
   "id": "S_0000:166",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃん、遅いよ～。\\nごはんの時間だよ。",
-  "en": ""
+  "en": "Onii-chan, you're sooo late! It's dinnertime!"
  },
  {
   "id": "S_0000:168",
@@ -593,70 +593,70 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…もしかして、猫ちゃんの飼い主\\n見つからなかったの？",
-  "en": ""
+  "en": "...Did you not find anybody to take the kitty?"
  },
  {
   "id": "S_0000:172",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…",
-  "en": ""
+  "en": "No..."
  },
  {
   "id": "S_0000:174",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…ねえ、お兄ちゃん。",
-  "en": ""
+  "en": "...Hey, Onii-chan?"
  },
  {
   "id": "S_0000:176",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ちょっと考えたんだけど…\\n猫ちゃん、うちで飼えないかな？",
-  "en": ""
+  "en": "Mayu was thinking...\\nCouldn't we keep the kitty at our house?"
  },
  {
   "id": "S_0000:178",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うちで…？",
-  "en": ""
+  "en": "At our house...?"
  },
  {
   "id": "S_0000:180",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うん、だってうちはお父さんも\\nお母さんも、動物好きでしょ？",
-  "en": ""
+  "en": "Yeah! 'Cause Mom and Dad\\nboth like animals, don't they?"
  },
  {
   "id": "S_0000:182",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "それに、飼えない理由なんて\\nなんにもないし。",
-  "en": ""
+  "en": "And there's no reason at all why we can't!"
  },
  {
   "id": "S_0000:184",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そっか…なるほど…。\\nよし、とにかくみんなに話してみよう。",
-  "en": ""
+  "en": "Oh... I guess you're right...\\nOkay, let's go tell everybody, anyway."
  },
  {
   "id": "S_0000:186",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うん。",
-  "en": ""
+  "en": "Yeah!"
  },
  {
   "id": "S_0000:188",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "!co11!おさむ!!co15、こんな所にいたのか。\\n探したんだぞ。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, so this is where you were.\\nI've been looking for you, son."
  },
  {
   "id": "S_0000:190",
@@ -687,14 +687,14 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "!co11!おさむ!!co15、こんな所にいたのか。\\n晩ごはんの時間だぞ。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, so this is where you were.\\nIt's time for dinner, son."
  },
  {
   "id": "S_0000:198",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!おさむ!!co15、そろそろごはんよ。\\n帰ってらっしゃい。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, it's almost time for dinner.\\nCome on home."
  },
  {
   "id": "S_0000:200",

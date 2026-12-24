@@ -372,7 +372,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!あつし!!co15\\nこんな所で何してるの？",
-  "en": ""
+  "en": "!co11!あつし!!co15, what are you doing over here?"
  },
  {
   "id": "S_0122:96",
@@ -387,21 +387,21 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "鉄棒で、きたえてたんだよ。",
-  "en": ""
+  "en": "Working out on the bars."
  },
  {
   "id": "S_0122:100",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…えっ？",
-  "en": ""
+  "en": "...Huh?"
  },
  {
   "id": "S_0122:102",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "今度、野球の試合があるから\\nトレーニングしてたんだ。",
-  "en": ""
+  "en": "I've got a baseball game\\ncoming up, so I'm in training!"
  },
  {
   "id": "S_0122:104",
@@ -512,35 +512,35 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…えっ？\\nひょっとして、トレーニング？",
-  "en": ""
+  "en": "...Huh? Are you training, by any chance?"
  },
  {
   "id": "S_0122:132",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ああ、まあな…",
-  "en": ""
+  "en": "Yeah, sort of..."
  },
  {
   "id": "S_0122:134",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "でも、さすがに\\nちょっと疲れたなあ…",
-  "en": ""
+  "en": "But man, even I'm getting kinda tired..."
  },
  {
   "id": "S_0122:136",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "大丈夫…？",
-  "en": ""
+  "en": "Are you okay...?"
  },
  {
   "id": "S_0122:138",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "う～ん、やっぱり力だけじゃなくて\\n体力もつけないとダメか…",
-  "en": ""
+  "en": "Hmm, so muscle's not enough.\\nI've gotta build up my stamina too..."
  },
  {
   "id": "S_0122:140",
@@ -555,7 +555,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺、今度はランニングしてくる。\\n!co11!おさむ!!co15、じゃあな！",
-  "en": ""
+  "en": "I'm going for a run next. See ya, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0122:144",
@@ -602,14 +602,14 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "いや…　どんなピッチャーが\\n出てくるか、分からないからな。",
-  "en": ""
+  "en": "Nah... You never know what\\nkind of pitcher they'll send out."
  },
  {
   "id": "S_0122:156",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺がホームランを打ちまくるためには\\nもっとトレーニングしないと！",
-  "en": ""
+  "en": "If I'm gonna smash homer after homer,\\nI've gotta train way harder!"
  },
  {
   "id": "S_0122:158",
@@ -632,21 +632,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（がんばるなあ…）",
-  "en": ""
+  "en": "(Boy, he sure works hard...)"
  },
  {
   "id": "S_0122:164",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よう\\n!co11!おさむ!!co15じゃないか。",
-  "en": ""
+  "en": "Yo! If it isn't !co11!おさむ!!co15."
  },
  {
   "id": "S_0122:166",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!あつし!!co15、今日もトレーニング？",
-  "en": ""
+  "en": "!co11!あつし!!co15, are you training again today?"
  },
  {
   "id": "S_0122:168",
@@ -661,140 +661,140 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…なあ、最近俺\\n筋肉がついてきたと思わないか？",
-  "en": ""
+  "en": "...Hey, don't you think I've been\\nputting on some muscle lately?"
  },
  {
   "id": "S_0122:172",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、そう言われると\\nついてきたような…",
-  "en": ""
+  "en": "Um, now that you mention it,\\nI guess you have..."
  },
  {
   "id": "S_0122:174",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "だろ～？",
-  "en": ""
+  "en": "Right?"
  },
  {
   "id": "S_0122:176",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ここんとこ、ずっと鉄棒で\\nきたえてるからな。",
-  "en": ""
+  "en": "I've been working out on the\\nbars this whole time, that's why."
  },
  {
   "id": "S_0122:178",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "もしかしたら、腕ずもうで\\nアニキに勝てるかもしれないぜ！",
-  "en": ""
+  "en": "I bet I could even beat my\\nbig brother at arm wrestling!"
  },
  {
   "id": "S_0122:180",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "す、すごいね～！",
-  "en": ""
+  "en": "W-wow, that's amazing!"
  },
  {
   "id": "S_0122:182",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よっしゃ！　大会までもう少しだ。\\nがんばるぞ～！",
-  "en": ""
+  "en": "All right! The tournament's almost here.\\nI'm gonna give it my all!"
  },
  {
   "id": "S_0122:184",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボク、応援してるね！",
-  "en": ""
+  "en": "I'll be rooting for you!"
  },
  {
   "id": "S_0122:186",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おう、サンキュー！",
-  "en": ""
+  "en": "Yeah, thanks!"
  },
  {
   "id": "S_0122:188",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!あつし!!co15\\n　優勝できるといいなあ…）",
-  "en": ""
+  "en": "(I hope !co11!あつし!!co15 wins the whole thing...)"
  },
  {
   "id": "S_0122:190",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!ともひろ!!co15、何してるの？",
-  "en": ""
+  "en": "!co11!ともひろ!!co15, what are you doing?"
  },
  {
   "id": "S_0122:192",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あ、!co11!おさむ!!co15…",
-  "en": ""
+  "en": "Ah, !co11!おさむ!!co15..."
  },
  {
   "id": "S_0122:194",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼく、今日の体育の授業で\\n鉄棒がまったくできなかったので",
-  "en": ""
+  "en": "In gym class today, I could not\\ndo a single thing on the bars."
  },
  {
   "id": "S_0122:196",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "原因を追究しているんです。",
-  "en": ""
+  "en": "I am therefore investigating the cause."
  },
  {
   "id": "S_0122:198",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "げ、原因を…　追究？",
-  "en": ""
+  "en": "I-investigating... the cause?"
  },
  {
   "id": "S_0122:200",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ええ、まずは「さかあがり」の原理を\\n調べているんですけどね",
-  "en": ""
+  "en": "Yes. I am beginning with the\\nprinciples of the \"back hip circle.\""
  },
  {
   "id": "S_0122:202",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼくの計算上では、成功するはず\\nなんですけど…　おかしいなあ。",
-  "en": ""
+  "en": "By my calculations, I ought\\nto succeed... How very odd."
  },
  {
   "id": "S_0122:204",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そうなんだ…　がんばってね。",
-  "en": ""
+  "en": "O-oh, I see... Well, good luck."
  },
  {
   "id": "S_0122:206",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（考えるより、練習したほうが\\n　早いと思うんだけどなあ…）",
-  "en": ""
+  "en": "(I think he'd get there faster by\\npracticing than by thinking...)"
  },
  {
   "id": "S_0122:208",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ここでこうしてああして…　ブツブツ。",
-  "en": ""
+  "en": "If I do this here, and then that there...\\nMumble, mumble."
  },
  {
   "id": "S_0122:210",
@@ -809,7 +809,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "気が散るので、ちょっと向こうへ\\n行っててもらえませんか？",
-  "en": ""
+  "en": "You are breaking my concentration.\\nWould you mind going over there?"
  },
  {
   "id": "S_0122:214",
@@ -824,7 +824,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…ぼく、いつかウルトラＣ級のワザに\\n挑戦してみてみせますから！",
-  "en": ""
+  "en": "...One day I shall attempt a move\\nof Ultra-C difficulty. You will see!"
  },
  {
   "id": "S_0122:218",
@@ -839,28 +839,28 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "２人とも、こんな所で何してんの？",
-  "en": ""
+  "en": "What are you two doing over here?"
  },
  {
   "id": "S_0122:222",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Yo, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0122:224",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…あたし、今日の体育の授業で\\n鉄棒ができなかったからさ",
-  "en": ""
+  "en": "...I couldn't do the bars\\nin gym class today, see..."
  },
  {
   "id": "S_0122:226",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!かおる!!co15に教えてもらってんの。",
-  "en": ""
+  "en": "So !co11!かおる!!co15's teaching me how."
  },
  {
   "id": "S_0122:228",
@@ -875,98 +875,98 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "!co11!せつこ!!co15、運動神経はいいのに\\nなんで鉄棒だけ苦手なんだろうね？",
-  "en": ""
+  "en": "!co11!せつこ!!co15, you're so good at sports.\\nHow come you only stink at the bars?"
  },
  {
   "id": "S_0122:232",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "いいじゃない、人には得意なものと\\nそうでないものがあるの～！",
-  "en": ""
+  "en": "So what? Everybody's got stuff\\nthey're good at and stuff they're not!"
  },
  {
   "id": "S_0122:234",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ま、そうだね。",
-  "en": ""
+  "en": "Yeah, true enough."
  },
  {
   "id": "S_0122:236",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へえ、そうなんだ…\\n知らなかったなあ～。",
-  "en": ""
+  "en": "Huh, really... I never knew that."
  },
  {
   "id": "S_0122:238",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…それにしても、なんで\\nわざわざ教えてもらったりしてるの？",
-  "en": ""
+  "en": "...But why go to the trouble of\\nhaving somebody teach you?"
  },
  {
   "id": "S_0122:240",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "それがさ～、うちの父ちゃん\\nあたしが鉄棒できないの知ってて",
-  "en": ""
+  "en": "Well, get this! My old man\\nknows I can't do the bars..."
  },
  {
   "id": "S_0122:242",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "いつもバカにするんだよね～。",
-  "en": ""
+  "en": "...and he's always making fun of me for it!"
  },
  {
   "id": "S_0122:244",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "自分だって、子供のときはさかあがりが\\nできないって言ってたくせにさ～。",
-  "en": ""
+  "en": "And he told me he couldn't do\\na back hip circle as a kid either!"
  },
  {
   "id": "S_0122:246",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "まったく、あのクソおやじ！",
-  "en": ""
+  "en": "Honestly, that rotten old geezer!"
  },
  {
   "id": "S_0122:248",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…な、仲がいいんだね。",
-  "en": ""
+  "en": "...Y-you two sure are close."
  },
  {
   "id": "S_0122:250",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "カンベンしてよ、あんなおやじ～。",
-  "en": ""
+  "en": "Gimme a break! With that old geezer?"
  },
  {
   "id": "S_0122:252",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ねえ、!co11!せつこ!!co15…",
-  "en": ""
+  "en": "Hey, !co11!せつこ!!co15..."
  },
  {
   "id": "S_0122:254",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "お父さんのこと、そんなに\\n悪く言っちゃダメだよ。",
-  "en": ""
+  "en": "You shouldn't talk about your dad like that."
  },
  {
   "id": "S_0122:256",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あっ…！！　ご、ごめん！",
-  "en": ""
+  "en": "Ah...!! S-sorry!"
  },
  {
   "id": "S_0122:258",
@@ -981,21 +981,21 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "そ、そうだ…　あたし\\nもう行かなくちゃ…！",
-  "en": ""
+  "en": "Oh, r-right... I've gotta get going...!"
  },
  {
   "id": "S_0122:262",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!かおる!!co15…！　また教えてね！\\n２人とも、バイバイ！",
-  "en": ""
+  "en": "!co11!かおる!!co15...! Teach me again sometime!\\nBye-bye, you two!"
  },
  {
   "id": "S_0122:264",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "バ、バイバイ。",
-  "en": ""
+  "en": "B-bye-bye."
  },
  {
   "id": "S_0122:266",
@@ -1026,21 +1026,21 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "…あ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "...Oh, !co11!おさむ!!co15."
  },
  {
   "id": "S_0122:274",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ねえ、!co11!いく!!co15んちで\\nこの子猫、飼えない？",
-  "en": ""
+  "en": "Hey, !co11!いく!!co15, could you keep\\nthis kitten at your house?"
  },
  {
   "id": "S_0122:276",
   "box": "say",
   "speaker": "!いく!",
   "jp": "え、子猫？",
-  "en": ""
+  "en": "Huh? A kitten?"
  },
  {
   "id": "S_0122:278",
@@ -1055,21 +1055,21 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "…その中にいるの？",
-  "en": ""
+  "en": "...It's in there?"
  },
  {
   "id": "S_0122:282",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、飼い主探してるんだ。",
-  "en": ""
+  "en": "Yeah, I'm looking for somebody to take it in."
  },
  {
   "id": "S_0122:284",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ふ～ん、飼い主かあ…",
-  "en": ""
+  "en": "Hmm... Somebody to take it in..."
  },
  {
   "id": "S_0122:286",
@@ -1083,7 +1083,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "どう？",
-  "en": ""
+  "en": "What do you think?"
  },
  {
   "id": "S_0122:290",
@@ -1097,14 +1097,14 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "…あ、うち？",
-  "en": ""
+  "en": "...Oh. My house?"
  },
  {
   "id": "S_0122:294",
   "box": "say",
   "speaker": "!いく!",
   "jp": "飼えないこともないだろうけど\\nぼく、別に猫は好きじゃないから…",
-  "en": ""
+  "en": "I guess we could keep it...\\nbut I don't really like cats much..."
  },
  {
   "id": "S_0122:296",
@@ -1119,14 +1119,14 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "うん、ごめんね。",
-  "en": ""
+  "en": "Yeah. Sorry."
  },
  {
   "id": "S_0122:300",
   "box": "say",
   "speaker": "!いく!",
   "jp": "…猫っていいよね。\\nのんびりしてても怒られないし。",
-  "en": ""
+  "en": "...Cats have it good. They can laze around...\\nand nobody gets mad."
  },
  {
   "id": "S_0122:302",
@@ -1164,28 +1164,28 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、あれ…？　失敗しちゃった…",
-  "en": ""
+  "en": "H-huh...? I messed up..."
  },
  {
   "id": "S_0122:310",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "おかしいなあ…",
-  "en": ""
+  "en": "That's weird..."
  },
  {
   "id": "S_0122:312",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "毎日ちゃんと練習すれば\\nできるようになるかな？",
-  "en": ""
+  "en": "I wonder if I'd get it if I\\npracticed every single day?"
  },
  {
   "id": "S_0122:314",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふぅ…　できた…。",
-  "en": ""
+  "en": "Phew... I did it..."
  },
  {
   "id": "S_0122:316",
@@ -1200,7 +1200,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…もしかしたら、大きいほうでも\\nできるようになるかな？",
-  "en": ""
+  "en": "...Maybe I could even do it on the big bar?"
  },
  {
   "id": "S_0122:320",
@@ -1215,7 +1215,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "大きいほうじゃ、怖くて\\nまだできないや…",
-  "en": ""
+  "en": "The big bar's too scary.\\nI can't do it on that one yet..."
  },
  {
   "id": "S_0122:324",
@@ -1230,84 +1230,84 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "もう少し練習すれば、大きいほうでも\\nできるようになると思うけど…",
-  "en": ""
+  "en": "I think I could do it on the big\\nbar with a little more practice..."
  },
  {
   "id": "S_0122:328",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ、やった～！",
-  "en": ""
+  "en": "Heh heh heh, I did it!"
  },
  {
   "id": "S_0122:330",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…もっと練習すれば、むずかしいワザも\\nできるようになるかなあ…？",
-  "en": ""
+  "en": "...I wonder if I could do harder\\nmoves if I practiced more...?"
  },
  {
   "id": "S_0122:332",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やった～！　ウルトラＣ～～！！",
-  "en": ""
+  "en": "I did iiit! Ultra-Ceee!!"
  },
  {
   "id": "S_0122:334",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ひょっとして、ボクって\\nカッコイイ…？",
-  "en": ""
+  "en": "...Hey, am I actually kind of cool...?"
  },
  {
   "id": "S_0122:336",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "す、すごいです…！！",
-  "en": ""
+  "en": "Th-that was amazing...!!"
  },
  {
   "id": "S_0122:338",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…!co11!おさむ!!co15、すごすぎます！",
-  "en": ""
+  "en": "...!co11!おさむ!!co15, you are simply too amazing!"
  },
  {
   "id": "S_0122:340",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ…。",
-  "en": ""
+  "en": "Heh heh heh..."
  },
  {
   "id": "S_0122:342",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼくも、「さかあがり」ができるように\\nがんばらなくっちゃ…",
-  "en": ""
+  "en": "I too must work hard, so that\\nI can do a \"back hip circle\"..."
  },
  {
   "id": "S_0122:344",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!ともひろ!!co15…　まだ\\n　さかあがりができないんだ…）",
-  "en": ""
+  "en": "(!co11!ともひろ!!co15... still can't do a back hip circle...)"
  },
  {
   "id": "S_0122:346",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…いや～、!co11!おさむ!!co15のおかげで\\nやる気が出てきましたよ！",
-  "en": ""
+  "en": "...My, !co11!おさむ!!co15, thanks to\\nyou I feel quite motivated!"
  },
  {
   "id": "S_0122:348",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "よかったら、これどうぞ。",
-  "en": ""
+  "en": "Please accept this, if you like."
  },
  {
   "id": "S_0122:350",
@@ -1322,21 +1322,21 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co12あられ屋!co15のメダルです。\\nぼくの分まで遊んでください！",
-  "en": ""
+  "en": "It is a medal from !co12Arareya!co15.\\nPlease play a game on my behalf!"
  },
  {
   "id": "S_0122:354",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "さ～て、がんばるぞ！",
-  "en": ""
+  "en": "Now then, I shall do my best!"
  },
  {
   "id": "S_0122:356",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（やった…　メダルもらっちゃった）",
-  "en": ""
+  "en": "(All right... I got a medal!)"
  },
  {
   "id": "S_0122:358",

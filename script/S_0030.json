@@ -372,28 +372,28 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "カバンも置いたし\\n早く!co12あられ屋!co15に行こうっと。",
-  "en": ""
+  "en": "My bag's put away, so I'd\\nbetter hurry over to !co12Arareya!co15."
  },
  {
   "id": "S_0030:96",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "お弁当と水筒は持ったし\\nタオルも入ってるし…",
-  "en": ""
+  "en": "I've got my lunch and my canteen,\\nand my towel's in here too..."
  },
  {
   "id": "S_0030:98",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "準備オッケーかな。",
-  "en": ""
+  "en": "I guess I'm all set."
  },
  {
   "id": "S_0030:100",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、おやつはどうしよう…",
-  "en": ""
+  "en": "Oh, what should I do about snacks...?"
  },
  {
   "id": "S_0030:102",
@@ -407,14 +407,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あっ、みんな来ちゃった！",
-  "en": ""
+  "en": "Ah, they're here already!"
  },
  {
   "id": "S_0030:106",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "急がなきゃ！",
-  "en": ""
+  "en": "I've got to hurry!"
  },
  {
   "id": "S_0030.ws:fd0",
@@ -428,518 +428,518 @@
   "box": "say",
   "speaker": "",
   "jp": "　　　　　～遊びの記録～",
-  "en": ""
+  "en": "-- Play Records --"
  },
  {
   "id": "S_0030:110",
   "box": "say",
   "speaker": "",
   "jp": "ブランコの記録：記録なし",
-  "en": ""
+  "en": "Swing record: None yet"
  },
  {
   "id": "S_0030:112",
   "box": "say",
   "speaker": "",
   "jp": "ブランコの記録：!数２!ｃｍ",
-  "en": ""
+  "en": "Swing record: !数２! cm"
  },
  {
   "id": "S_0030:114",
   "box": "say",
   "speaker": "",
   "jp": "ブランコの記録：!数!ｍ★",
-  "en": ""
+  "en": "Swing record: !数! m★"
  },
  {
   "id": "S_0030:116",
   "box": "say",
   "speaker": "",
   "jp": "ブランコの記録：!数!ｍ",
-  "en": ""
+  "en": "Swing record: !数! m"
  },
  {
   "id": "S_0030:118",
   "box": "say",
   "speaker": "",
   "jp": "ブランコの記録：!数!ｍ!数２!ｃｍ",
-  "en": ""
+  "en": "Swing record: !数! m !数２! cm"
  },
  {
   "id": "S_0030:120",
   "box": "say",
   "speaker": "",
   "jp": "ケンケンパの成功回数：記録なし",
-  "en": ""
+  "en": "Hopscotch successes: None yet"
  },
  {
   "id": "S_0030:122",
   "box": "say",
   "speaker": "",
   "jp": "ケンケンパの成功回数：!数!回★",
-  "en": ""
+  "en": "Hopscotch successes: !数!★"
  },
  {
   "id": "S_0030:124",
   "box": "say",
   "speaker": "",
   "jp": "ケンケンパの成功回数：!数!回",
-  "en": ""
+  "en": "Hopscotch successes: !数!"
  },
  {
   "id": "S_0030:126",
   "box": "say",
   "speaker": "",
   "jp": "フラフープの回数：記録なし",
-  "en": ""
+  "en": "Hula hoop spins: None yet"
  },
  {
   "id": "S_0030:128",
   "box": "say",
   "speaker": "",
   "jp": "フラフープの回数：!数!回★",
-  "en": ""
+  "en": "Hula hoop spins: !数!★"
  },
  {
   "id": "S_0030:130",
   "box": "say",
   "speaker": "",
   "jp": "フラフープの回数：!数!回",
-  "en": ""
+  "en": "Hula hoop spins: !数!"
  },
  {
   "id": "S_0030:132",
   "box": "say",
   "speaker": "",
   "jp": "ホッピングの回数：記録なし",
-  "en": ""
+  "en": "Pogo stick hops: None yet"
  },
  {
   "id": "S_0030:134",
   "box": "say",
   "speaker": "",
   "jp": "ホッピングの回数：!数!回★",
-  "en": ""
+  "en": "Pogo stick hops: !数!★"
  },
  {
   "id": "S_0030:136",
   "box": "say",
   "speaker": "",
   "jp": "ホッピングの回数：!数!回",
-  "en": ""
+  "en": "Pogo stick hops: !数!"
  },
  {
   "id": "S_0030:138",
   "box": "say",
   "speaker": "",
   "jp": "手すりすべりの記録：ガキ大将★",
-  "en": ""
+  "en": "Banister slide record: King of the Kids★"
  },
  {
   "id": "S_0030:140",
   "box": "say",
   "speaker": "",
   "jp": "手すりすべりの記録：わんぱく少年",
-  "en": ""
+  "en": "Banister slide record: Little Rascal"
  },
  {
   "id": "S_0030:142",
   "box": "say",
   "speaker": "",
   "jp": "手すりすべりの記録：ほがらか少年",
-  "en": ""
+  "en": "Banister slide record: Sunny Boy"
  },
  {
   "id": "S_0030:144",
   "box": "say",
   "speaker": "",
   "jp": "手すりすべりの記録：もやしっ子",
-  "en": ""
+  "en": "Banister slide record: Beansprout"
  },
  {
   "id": "S_0030:146",
   "box": "say",
   "speaker": "",
   "jp": "手すりすべりの記録：へなちょこ",
-  "en": ""
+  "en": "Banister slide record: Weakling"
  },
  {
   "id": "S_0030:148",
   "box": "say",
   "speaker": "",
   "jp": "手すりすべりの記録：記録なし",
-  "en": ""
+  "en": "Banister slide record: None yet"
  },
  {
   "id": "S_0030:150",
   "box": "say",
   "speaker": "",
   "jp": "さかあがりの記録：ウルトラＣ級★",
-  "en": ""
+  "en": "Back hip circle record: Ultra C★"
  },
  {
   "id": "S_0030:152",
   "box": "say",
   "speaker": "",
   "jp": "さかあがりの記録：クラスの人気者",
-  "en": ""
+  "en": "Back hip circle record: Class Favorite"
  },
  {
   "id": "S_0030:154",
   "box": "say",
   "speaker": "",
   "jp": "さかあがりの記録：がんばり屋さん",
-  "en": ""
+  "en": "Back hip circle record: Hard Worker"
  },
  {
   "id": "S_0030:156",
   "box": "say",
   "speaker": "",
   "jp": "さかあがりの記録：もやしっ子",
-  "en": ""
+  "en": "Back hip circle record: Beansprout"
  },
  {
   "id": "S_0030:158",
   "box": "say",
   "speaker": "",
   "jp": "さかあがりの記録：へなちょこ",
-  "en": ""
+  "en": "Back hip circle record: Weakling"
  },
  {
   "id": "S_0030:160",
   "box": "say",
   "speaker": "",
   "jp": "さかあがりの記録：記録なし",
-  "en": ""
+  "en": "Back hip circle record: None yet"
  },
  {
   "id": "S_0030:162",
   "box": "say",
   "speaker": "",
   "jp": "水切りの回数：記録なし",
-  "en": ""
+  "en": "Stone skips: None yet"
  },
  {
   "id": "S_0030:164",
   "box": "say",
   "speaker": "",
   "jp": "水切りの回数：!数!回★",
-  "en": ""
+  "en": "Stone skips: !数!★"
  },
  {
   "id": "S_0030:166",
   "box": "say",
   "speaker": "",
   "jp": "水切りの回数：!数!回",
-  "en": ""
+  "en": "Stone skips: !数!"
  },
  {
   "id": "S_0030:168",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　円周率って\\nどうして３．１４なんだろ？",
-  "en": ""
+  "en": "Hmm... Why does pi have to be 3.14, anyway?"
  },
  {
   "id": "S_0030:170",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "計算するの、たいへんだから\\n３にしちゃえばいいのに…",
-  "en": ""
+  "en": "It's a pain to calculate with.\\nThey should just make it 3..."
  },
  {
   "id": "S_0030:172",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "はぁ…",
-  "en": ""
+  "en": "Sigh..."
  },
  {
   "id": "S_0030:174",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "漢字の書き取りって、めんどうだなあ。",
-  "en": ""
+  "en": "Kanji writing practice is such a bother."
  },
  {
   "id": "S_0030:176",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "同じ字ばっかりで、あきちゃうし…",
-  "en": ""
+  "en": "It's the same characters over and over.\\nI get sick of them..."
  },
  {
   "id": "S_0030:178",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えぇと…　鎌倉幕府ができたのは\\n「ヨイクニ作ろう」だったよね？",
-  "en": ""
+  "en": "Um... The Kamakura shogunate... \"In\\nforty-one ninety-two, a nation grew,\" right?"
  },
  {
   "id": "S_0030:180",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ってことは、４１９２年…",
-  "en": ""
+  "en": "...So that means the year 4192..."
  },
  {
   "id": "S_0030:182",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ…！？",
-  "en": ""
+  "en": "Huh...!?"
  },
  {
   "id": "S_0030:184",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ～ん、富士山って\\n３７７６メートルもあるのかあ…",
-  "en": ""
+  "en": "Hmm, so Mount Fuji is 3,776 meters high..."
  },
  {
   "id": "S_0030:186",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "高すぎて想像がつかないなあ。",
-  "en": ""
+  "en": "That's so high, I can't even picture it."
  },
  {
   "id": "S_0030:188",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えぇと…　今日の宿題って\\n俳句を作らなきゃいけないんだっけ。",
-  "en": ""
+  "en": "Um... For today's homework,\\nI have to write a haiku, I think."
  },
  {
   "id": "S_0030:190",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　どんなのがいいかな？",
-  "en": ""
+  "en": "Hmm... What would make a good one?"
  },
  {
   "id": "S_0030:192",
   "box": "say",
   "speaker": "",
   "jp": "　　夏休み　早くこいこい　夏休み",
-  "en": ""
+  "en": "Summer vacation, hurry up and\\nget here, please! Summer vacation!"
  },
  {
   "id": "S_0030:194",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ、できた～。",
-  "en": ""
+  "en": "Heh heh heh, all done!"
  },
  {
   "id": "S_0030:196",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　分数の足し算って\\nな～んか、ややこしいんだよね…",
-  "en": ""
+  "en": "Hmm... Adding fractions is sort of confusing..."
  },
  {
   "id": "S_0030:198",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…そうだ！",
-  "en": ""
+  "en": "...I know!"
  },
  {
   "id": "S_0030:200",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "消しゴムをバラバラに切っとけば\\n計算に使えないかなあ…？",
-  "en": ""
+  "en": "What if I cut up my eraser and\\nused the pieces to work it out...?"
  },
  {
   "id": "S_0030:202",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、う～ん…　もったいないや…",
-  "en": ""
+  "en": "H-hmm... No, that'd be a waste..."
  },
  {
   "id": "S_0030:204",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ふむふむ、地そうの中には\\n化石が埋まっていることもあるのか…",
-  "en": ""
+  "en": "...I see, so sometimes there are fossils\\nburied in the layers of the earth..."
  },
  {
   "id": "S_0030:206",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…今度、!co12空き地!co15に行って\\n掘ってみようかな？",
-  "en": ""
+  "en": "...Maybe I'll go dig in the !co12vacant lot!co15 sometime."
  },
  {
   "id": "S_0030:208",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　学校の地図記号って\\n「文」だったよね。",
-  "en": ""
+  "en": "Hmm... The map symbol for a school\\nis the character for \"letters\", right?"
  },
  {
   "id": "S_0030:210",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…これって、誰が考えたんだろ？",
-  "en": ""
+  "en": "...I wonder who came up with that?"
  },
  {
   "id": "S_0030:212",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボクだったら「遊」なのにな～。",
-  "en": ""
+  "en": "I would've picked the one for \"play\"."
  },
  {
   "id": "S_0030:214",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えぇと…　たろう君が時速２０キロで\\n歩いたとき、５ｋｍ先の家に着くのは…",
-  "en": ""
+  "en": "Um... If Taro walks at 20 km an hour,\\nhe will reach his house 5 km away in..."
  },
  {
   "id": "S_0030:216",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "S_0030:218",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ん…？　時速２０キロって\\nどのくらいなんだろ？",
-  "en": ""
+  "en": "Huh...? How fast is 20 km an hour, anyway?"
  },
  {
   "id": "S_0030:220",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "けっこう速いと思うけど…\\nたろう君って、マラソン選手？",
-  "en": ""
+  "en": "That's pretty fast, I think...\\nIs Taro a marathon runner?"
  },
  {
   "id": "S_0030:222",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えぇと…　冬になると\\n空気中の酸素が少なくなるのは…",
-  "en": ""
+  "en": "Um... In winter, there is less\\noxygen in the air because..."
  },
  {
   "id": "S_0030:224",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ？　なんでだったっけ？",
-  "en": ""
+  "en": "Huh? Why was that again?"
  },
  {
   "id": "S_0030.ws:1014",
   "box": "choice",
   "jp": "木が枯れるから",
   "ptr": "5b4c",
-  "en": ""
+  "en": "Trees wither"
  },
  {
   "id": "S_0030.ws:1024",
   "box": "choice",
   "jp": "ストーブを使うから",
   "ptr": "5b4e",
-  "en": ""
+  "en": "People use stoves"
  },
  {
   "id": "S_0030.ws:1038",
   "box": "choice",
   "jp": "雪が降るから",
   "ptr": "5b50",
-  "en": ""
+  "en": "It snows"
  },
  {
   "id": "S_0030:226",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…そうそう！　木は光合成してるから\\n枯れちゃうと酸素が減るんだよね。",
-  "en": ""
+  "en": "...That's it! Trees do photosynthesis,\\nso when they wither, there's less oxygen."
  },
  {
   "id": "S_0030:228",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ、カンペキ～！",
-  "en": ""
+  "en": "Heh heh heh, perfect!"
  },
  {
   "id": "S_0030:230",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ストーブを使うと、二酸化炭素が\\n増えるんだっけ…？",
-  "en": ""
+  "en": "Stoves make more carbon\\ndioxide, don't they...?"
  },
  {
   "id": "S_0030:232",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　ちょっとちがうような…",
-  "en": ""
+  "en": "Hmm... I don't think that's quite it..."
  },
  {
   "id": "S_0030:234",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "冬になると、雪が降るからかなあ…？",
-  "en": ""
+  "en": "Is it because it snows in winter...?"
  },
  {
   "id": "S_0030:236",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　ぜんぜんちがうような…",
-  "en": ""
+  "en": "Hmm... I think that's way off..."
  },
  {
   "id": "S_0030:238",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えぇと…　「かっぱの川流れ」と\\n同じ意味のことわざは…",
-  "en": ""
+  "en": "Um... A proverb that means the same as\\n\"Even a kappa can be swept downriver\" is..."
  },
  {
   "id": "S_0030:240",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ？　なんだっけ…？",
-  "en": ""
+  "en": "Huh? What was it again...?"
  },
  {
   "id": "S_0030.ws:104e",
   "box": "choice",
   "jp": "さるも木から落ちる",
   "ptr": "5b86",
-  "en": ""
+  "en": "Even monkeys fall from trees"
  },
  {
   "id": "S_0030.ws:1062",
   "box": "choice",
   "jp": "犬も歩けば棒にあたる",
   "ptr": "5b88",
-  "en": ""
+  "en": "A dog that walks meets the stick"
  },
  {
   "id": "S_0030.ws:1078",
   "box": "choice",
   "jp": "馬の耳に念仏",
   "ptr": "5b8a",
-  "en": ""
+  "en": "Prayers in a horse's ear"
  },
  {
   "id": "S_0030:242",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうそう！　得意な人でも\\n失敗することがあるってことだよね。",
-  "en": ""
+  "en": "That's it! It means that even an\\nexpert messes up sometimes."
  },
  {
   "id": "S_0030:244",
@@ -954,35 +954,35 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "何かをしようとする人が、不幸な目に\\n会うこともあるってことだから…",
-  "en": ""
+  "en": "That's when somebody tries to do\\nsomething and runs into bad luck..."
  },
  {
   "id": "S_0030:248",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、ちょっとちがうような…",
-  "en": ""
+  "en": "Hmm, I don't think that's quite it..."
  },
  {
   "id": "S_0030:250",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "人の話を聞かないって意味だから…",
-  "en": ""
+  "en": "That one means somebody\\ndoesn't listen to what he's told..."
  },
  {
   "id": "S_0030:252",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、ぜんぜんちがうような…",
-  "en": ""
+  "en": "Hmm, I think that's way off..."
  },
  {
   "id": "S_0030:254",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えぇと…　地球にいちばん近い惑星は…",
-  "en": ""
+  "en": "Um... The next planet out after Earth is..."
  },
  {
   "id": "S_0030:256",
@@ -997,28 +997,28 @@
   "box": "choice",
   "jp": "火星",
   "ptr": "5bc6",
-  "en": ""
+  "en": "Mars"
  },
  {
   "id": "S_0030.ws:1094",
   "box": "choice",
   "jp": "金星",
   "ptr": "5bc8",
-  "en": ""
+  "en": "Venus"
  },
  {
   "id": "S_0030.ws:109a",
   "box": "choice",
   "jp": "水星",
   "ptr": "5bca",
-  "en": ""
+  "en": "Mercury"
  },
  {
   "id": "S_0030:258",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうそう！　地球にいちばん近いのは\\n火星だったよね～。",
-  "en": ""
+  "en": "That's it! The next one after Earth is Mars."
  },
  {
   "id": "S_0030:260",
@@ -1033,21 +1033,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "金星って、地球のとなりに\\nあるんだったよね…？",
-  "en": ""
+  "en": "Venus is right next door to Earth, isn't it...?"
  },
  {
   "id": "S_0030:264",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　でも、ちがうような…",
-  "en": ""
+  "en": "Hmm... But I don't think that's it..."
  },
  {
   "id": "S_0030:266",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "水星って、太陽に\\nいちばん近いんだよね…",
-  "en": ""
+  "en": "Mercury's the one closest to the sun, isn't it...?"
  },
  {
   "id": "S_0030:268",
@@ -1062,42 +1062,42 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～と、冬の大三角形は\\nオリオン座と、おおいぬ座と…",
-  "en": ""
+  "en": "Let's see, the Winter Triangle is made\\nof Orion, the Great Dog, and..."
  },
  {
   "id": "S_0030:272",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あと１つ、なんだっけ…？",
-  "en": ""
+  "en": "What was the last one...?"
  },
  {
   "id": "S_0030.ws:10a8",
   "box": "choice",
   "jp": "こいぬ座",
   "ptr": "5be0",
-  "en": ""
+  "en": "The Little Dog"
  },
  {
   "id": "S_0030.ws:10b2",
   "box": "choice",
   "jp": "はくちょう座",
   "ptr": "5be2",
-  "en": ""
+  "en": "The Swan"
  },
  {
   "id": "S_0030.ws:10c0",
   "box": "choice",
   "jp": "こねこ座",
   "ptr": "5be4",
-  "en": ""
+  "en": "The Kitten"
  },
  {
   "id": "S_0030:274",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうそう！　こいぬ座～！",
-  "en": ""
+  "en": "That's it! The Little Dog!"
  },
  {
   "id": "S_0030:276",
@@ -1112,35 +1112,35 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　はくちょう座は\\n夏の大三角形だったような…",
-  "en": ""
+  "en": "Hmm... I think the Swan was\\nin the Summer Triangle..."
  },
  {
   "id": "S_0030:280",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "思い出せないなあ。",
-  "en": ""
+  "en": "I can't remember."
  },
  {
   "id": "S_0030:282",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ…？　こねこ座なんて\\n聞いたことないよね…",
-  "en": ""
+  "en": "Huh...? I've never heard\\nof a Kitten constellation..."
  },
  {
   "id": "S_0030:284",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　分かんないや。",
-  "en": ""
+  "en": "Hmm... I just don't know."
  },
  {
   "id": "S_0030:286",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～と、幼虫のときに\\n水の中で生活しないのは…",
-  "en": ""
+  "en": "Let's see, the one that doesn't\\nlive in water as a larva is..."
  },
  {
   "id": "S_0030:288",
@@ -1155,28 +1155,28 @@
   "box": "choice",
   "jp": "セミ",
   "ptr": "5c0a",
-  "en": ""
+  "en": "Cicada"
  },
  {
   "id": "S_0030.ws:10d8",
   "box": "choice",
   "jp": "ホタル",
   "ptr": "5c0c",
-  "en": ""
+  "en": "Firefly"
  },
  {
   "id": "S_0030.ws:10e0",
   "box": "choice",
   "jp": "トンボ",
   "ptr": "5c0e",
-  "en": ""
+  "en": "Dragonfly"
  },
  {
   "id": "S_0030:290",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうそう！　セミの幼虫は\\n土の中で生活してるんだよね。",
-  "en": ""
+  "en": "That's it! Cicada larvae live down in the soil."
  },
  {
   "id": "S_0030:292",
@@ -1191,21 +1191,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ…？　ホタルの幼虫は\\n水の中で生活してるんだよね。",
-  "en": ""
+  "en": "Huh...? But firefly larvae live\\nin the water, don't they?"
  },
  {
   "id": "S_0030:296",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　思い出せないなあ。",
-  "en": ""
+  "en": "Hmm... I can't remember."
  },
  {
   "id": "S_0030:298",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ…？　トンボの幼虫は\\n水の中で生活してるんだよね。",
-  "en": ""
+  "en": "Huh...? But dragonfly larvae\\nlive in the water, don't they?"
  },
  {
   "id": "S_0030:300",
@@ -1220,119 +1220,119 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～と、縄文時代がつづいたのは…",
-  "en": ""
+  "en": "Let's see, the Jomon period went on for..."
  },
  {
   "id": "S_0030:304",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ？　どのくらいだったっけ…？",
-  "en": ""
+  "en": "Huh? How long was it again...?"
  },
  {
   "id": "S_0030.ws:10f0",
   "box": "choice",
   "jp": "約１００００年",
   "ptr": "5c28",
-  "en": ""
+  "en": "About 10,000 years"
  },
  {
   "id": "S_0030.ws:1100",
   "box": "choice",
   "jp": "約８０００年",
   "ptr": "5c2a",
-  "en": ""
+  "en": "About 8,000 years"
  },
  {
   "id": "S_0030.ws:110e",
   "box": "choice",
   "jp": "約６０００年",
   "ptr": "5c2c",
-  "en": ""
+  "en": "About 6,000 years"
  },
  {
   "id": "S_0030:306",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うんうん！　１００００年だったよね。",
-  "en": ""
+  "en": "Yeah, yeah! It was 10,000 years."
  },
  {
   "id": "S_0030:308",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なんか、すごすぎて想像つかないや…",
-  "en": ""
+  "en": "That's so huge, I can't even imagine it..."
  },
  {
   "id": "S_0030:310",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "８０００年くらいかな…？",
-  "en": ""
+  "en": "Around 8,000 years, maybe...?"
  },
  {
   "id": "S_0030:312",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　なんか惜しい気がするなあ。",
-  "en": ""
+  "en": "Hmm... I have a feeling that's close, but no..."
  },
  {
   "id": "S_0030:314",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "６０００年くらいかな…？",
-  "en": ""
+  "en": "Around 6,000 years, maybe...?"
  },
  {
   "id": "S_0030:316",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、もっと長かったような…",
-  "en": ""
+  "en": "Hmm, I think it was longer than that..."
  },
  {
   "id": "S_0030:318",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～と、日本で２番目に長い川は…",
-  "en": ""
+  "en": "Let's see, the second-longest\\nriver in Japan is..."
  },
  {
   "id": "S_0030:320",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ？　なんだっけ…？\\nいちばん長いのは分かるんだけど…",
-  "en": ""
+  "en": "Huh? What was it again...?\\nI do know the longest one..."
  },
  {
   "id": "S_0030.ws:1124",
   "box": "choice",
   "jp": "利根川",
   "ptr": "5c5c",
-  "en": ""
+  "en": "Tone River"
  },
  {
   "id": "S_0030.ws:112c",
   "box": "choice",
   "jp": "信濃川",
   "ptr": "5c5e",
-  "en": ""
+  "en": "Shinano River"
  },
  {
   "id": "S_0030.ws:1134",
   "box": "choice",
   "jp": "石狩川",
   "ptr": "5c60",
-  "en": ""
+  "en": "Ishikari River"
  },
  {
   "id": "S_0030:322",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うんうん！　利根川だったよね。",
-  "en": ""
+  "en": "Yeah, yeah! It was the Tone River."
  },
  {
   "id": "S_0030:324",
@@ -1347,70 +1347,70 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ん？　いちばん長いのが\\n信濃川だったよね…？",
-  "en": ""
+  "en": "Hm? Wasn't the Shinano\\nRiver the longest one...?"
  },
  {
   "id": "S_0030:328",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、分かんなくなってきた…",
-  "en": ""
+  "en": "Hmm, now I'm getting mixed up..."
  },
  {
   "id": "S_0030:330",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ん？　石狩川は、流域面積が\\n２番目なんだよね…？",
-  "en": ""
+  "en": "Hm? The Ishikari River has the\\nsecond-largest drainage basin, right...?"
  },
  {
   "id": "S_0030:332",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…う～ん、流域面積ってなんだろ？",
-  "en": ""
+  "en": "...Hmm, what's a drainage basin, anyway?"
  },
  {
   "id": "S_0030:334",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えぇと…　夕方、影が出ているのは\\nどちらの方向か答えなさい…　と。",
-  "en": ""
+  "en": "Um... \"In the evening, in which\\ndirection do shadows fall?\" Okay..."
  },
  {
   "id": "S_0030:336",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ？　どっちだっけ…？",
-  "en": ""
+  "en": "Huh? Which way was it again...?"
  },
  {
   "id": "S_0030.ws:1144",
   "box": "choice",
   "jp": "東",
   "ptr": "5c7c",
-  "en": ""
+  "en": "East"
  },
  {
   "id": "S_0030.ws:1148",
   "box": "choice",
   "jp": "西",
   "ptr": "5c7e",
-  "en": ""
+  "en": "West"
  },
  {
   "id": "S_0030.ws:114c",
   "box": "choice",
   "jp": "南",
   "ptr": "5c80",
-  "en": ""
+  "en": "South"
  },
  {
   "id": "S_0030:338",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うんうん！　太陽は西に沈むから\\n影は東側に出るんだよね～。",
-  "en": ""
+  "en": "Yeah, yeah! The sun sets in the west,\\nso shadows fall to the east."
  },
  {
   "id": "S_0030:340",
@@ -1425,7 +1425,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ん？　太陽は西に沈むんだったよね？\\n…ってことは、影は…",
-  "en": ""
+  "en": "Hm? The sun sets in the west, right?\\n...So that means the shadows..."
  },
  {
   "id": "S_0030:344",
@@ -1456,56 +1456,56 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "「ヤマ・オニ・テッポウ」\\n共通する花の名前を答えなさい…　と。",
-  "en": ""
+  "en": "Um... \"Mountain, Tiger, Easter:\\nname the flower they all share.\" Okay..."
  },
  {
   "id": "S_0030:352",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、なんだろう？",
-  "en": ""
+  "en": "Hmm, what could it be?"
  },
  {
   "id": "S_0030.ws:1158",
   "box": "choice",
   "jp": "ユリ",
   "ptr": "5c90",
-  "en": ""
+  "en": "Lily"
  },
  {
   "id": "S_0030.ws:115e",
   "box": "choice",
   "jp": "バラ",
   "ptr": "5c92",
-  "en": ""
+  "en": "Rose"
  },
  {
   "id": "S_0030.ws:1164",
   "box": "choice",
   "jp": "アサガオ",
   "ptr": "5c94",
-  "en": ""
+  "en": "Morning glory"
  },
  {
   "id": "S_0030:354",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうそう！",
-  "en": ""
+  "en": "That's it!"
  },
  {
   "id": "S_0030:356",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "「ヤマユリ・オニユリ・テッポウユリ」\\nぜんぶ、ユリの種類だもんね～。",
-  "en": ""
+  "en": "\"Mountain lily, tiger lily, Easter lily.\"\\nThey're all kinds of lilies!"
  },
  {
   "id": "S_0030:358",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "バラかな…？　でも「ヤマバラ」なんて\\n聞いたことないし…",
-  "en": ""
+  "en": "A rose, maybe...?\\nBut I've never heard of a \"tiger rose\"..."
  },
  {
   "id": "S_0030:360",
@@ -1520,56 +1520,56 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "アサガオかな…？　自信ないけど…",
-  "en": ""
+  "en": "Morning glory, maybe...?\\nI'm not too sure, though..."
  },
  {
   "id": "S_0030:364",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、ぜんぜんちがう気がするなあ…",
-  "en": ""
+  "en": "Hmm, I have a feeling that's way off..."
  },
  {
   "id": "S_0030:366",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えぇと…　この中で\\nタマゴを産む動物を答えなさい…　と。",
-  "en": ""
+  "en": "Um... \"Which of these\\nanimals lays eggs?\" Okay..."
  },
  {
   "id": "S_0030:368",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、どれだっけ…？",
-  "en": ""
+  "en": "Hmm, which one was it...?"
  },
  {
   "id": "S_0030.ws:1176",
   "box": "choice",
   "jp": "カモノハシ",
   "ptr": "5cae",
-  "en": ""
+  "en": "Platypus"
  },
  {
   "id": "S_0030.ws:1182",
   "box": "choice",
   "jp": "コウモリ",
   "ptr": "5cb0",
-  "en": ""
+  "en": "Bat"
  },
  {
   "id": "S_0030.ws:118c",
   "box": "choice",
   "jp": "イルカ",
   "ptr": "5cb2",
-  "en": ""
+  "en": "Dolphin"
  },
  {
   "id": "S_0030:370",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうそう！　カモノハシって\\nほ乳類だけど、タマゴを産むんだよね。",
-  "en": ""
+  "en": "That's it! The platypus is a\\nmammal, but it still lays eggs."
  },
  {
   "id": "S_0030:372",
@@ -1584,21 +1584,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ？　コウモリって、ほ乳類だから\\nタマゴは産まないんだよね…？",
-  "en": ""
+  "en": "Huh? Bats are mammals,\\nso they don't lay eggs, do they...?"
  },
  {
   "id": "S_0030:376",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、ちょっとちがう気がするなあ…",
-  "en": ""
+  "en": "Hmm, I have a feeling that's not quite it..."
  },
  {
   "id": "S_0030:378",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ん？　イルカって、ほ乳類だよね？\\nタマゴを産むわけないか…",
-  "en": ""
+  "en": "Hm? Dolphins are mammals, aren't they?\\nNo way they'd lay eggs..."
  },
  {
   "id": "S_0030:380",
@@ -1613,42 +1613,42 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えぇと…　この中でいちばん\\n面積が広い県を答えなさい…　と。",
-  "en": ""
+  "en": "Um... \"Which of these is the largest\\n'-ken' (prefecture) by area?\" Okay..."
  },
  {
   "id": "S_0030:384",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、どれだろう？",
-  "en": ""
+  "en": "Hmm, which one is it?"
  },
  {
   "id": "S_0030.ws:119c",
   "box": "choice",
   "jp": "長野県",
   "ptr": "5cd4",
-  "en": ""
+  "en": "Nagano-ken"
  },
  {
   "id": "S_0030.ws:11a4",
   "box": "choice",
   "jp": "山形県",
   "ptr": "5cd6",
-  "en": ""
+  "en": "Yamagata-ken"
  },
  {
   "id": "S_0030.ws:11ac",
   "box": "choice",
   "jp": "北海道",
   "ptr": "5cd8",
-  "en": ""
+  "en": "Hokkaido"
  },
  {
   "id": "S_0030:386",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうそう！　長野県だよね。",
-  "en": ""
+  "en": "That's it! It's Nagano-ken."
  },
  {
   "id": "S_0030:388",
@@ -1663,28 +1663,28 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　もっと広いところが\\nほかにあったような気がするけど…",
-  "en": ""
+  "en": "Hmm... I have a feeling there\\nwas another one that's bigger..."
  },
  {
   "id": "S_0030:392",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "分かんないや。",
-  "en": ""
+  "en": "I just don't know."
  },
  {
   "id": "S_0030:394",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "北海道って、いちばん広いんだよね…？",
-  "en": ""
+  "en": "Hokkaido's the biggest of all, isn't it...?"
  },
  {
   "id": "S_0030:396",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あっ…！　いちばん広い「県」だから…\\nイジワルな問題だなあ。",
-  "en": ""
+  "en": "Ah...! It said the largest \"-ken\",\\nso... What a mean question."
  },
  {
   "id": "S_0030:398",
@@ -1707,49 +1707,49 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "今日の宿題は、もう終わったもんね～。",
-  "en": ""
+  "en": "I already finished today's homework!"
  },
  {
   "id": "S_0030:404",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "宿題は昨日やったもんね～。",
-  "en": ""
+  "en": "I already did my homework yesterday!"
  },
  {
   "id": "S_0030:406",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "宿題やろうかな…",
-  "en": ""
+  "en": "Maybe I'll do my homework..."
  },
  {
   "id": "S_0030:408",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やっぱり、あとでいいや…",
-  "en": ""
+  "en": "Nah, it can wait..."
  },
  {
   "id": "S_0030:410",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "今日は宿題ないんだっけ…",
-  "en": ""
+  "en": "I don't think I have any homework today..."
  },
  {
   "id": "S_0030.ws:1222",
   "box": "choice",
   "jp": "やる",
   "ptr": "5d5c",
-  "en": ""
+  "en": "Do it"
  },
  {
   "id": "S_0030.ws:1228",
   "box": "choice",
   "jp": "あとで…",
   "ptr": "5d5e",
-  "en": ""
+  "en": "Later..."
  },
  {
   "id": "S_0030.ws:1232",
@@ -1773,48 +1773,48 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "今日は!数!日か。\\n夏休みが待ち遠しいなあ。",
-  "en": ""
+  "en": "So today's date is !数!.\\nI can't wait for summer vacation."
  },
  {
   "id": "S_0030:414",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ、明日は日曜日か～。\\n何して遊ぼうかな～。",
-  "en": ""
+  "en": "Heh heh heh, tomorrow's Sunday.\\nWhat should I go play?"
  },
  {
   "id": "S_0030:416",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "転校なんて…　したくないのに…",
-  "en": ""
+  "en": "I don't want to change schools..."
  },
  {
   "id": "S_0030:418",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "明日は、みんなと海に行くんだっけ…",
-  "en": ""
+  "en": "Tomorrow I'm going to\\nthe sea with everybody..."
  },
  {
   "id": "S_0030:420",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ちょっと不安だけど、楽しみだなあ。",
-  "en": ""
+  "en": "...I'm a little nervous, but I can't wait."
  },
  {
   "id": "S_0030:422",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "明日は引っ越しか…\\n今日でこの家ともお別れなんだ。",
-  "en": ""
+  "en": "So we move tomorrow...\\nToday I say goodbye to this house."
  },
  {
   "id": "S_0030:424",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "引っ越しまであと!数!日か…",
-  "en": ""
+  "en": "Days left until we move: !数!..."
  }
 ]

@@ -372,7 +372,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "じゃあ、次ね！!wa030　ジャ～ンケン…",
-  "en": ""
+  "en": "Okay, next round!!wa030 Rock, paper..."
  },
  {
   "id": "S_0060.ws:fb2",
@@ -403,140 +403,140 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "グー！",
-  "en": ""
+  "en": "Rock!"
  },
  {
   "id": "S_0060:98",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "チョキ！",
-  "en": ""
+  "en": "Scissors!"
  },
  {
   "id": "S_0060:100",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "パー！",
-  "en": ""
+  "en": "Paper!"
  },
  {
   "id": "S_0060:102",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "グー！",
-  "en": ""
+  "en": "Rock!"
  },
  {
   "id": "S_0060:104",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "やった～！　あたしの勝ちね。",
-  "en": ""
+  "en": "Yaaay! I win!"
  },
  {
   "id": "S_0060:106",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あ～ん、負けちゃった…",
-  "en": ""
+  "en": "Awww, I lost..."
  },
  {
   "id": "S_0060:108",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "チョキ！",
-  "en": ""
+  "en": "Scissors!"
  },
  {
   "id": "S_0060:110",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "負けた～…　もう～！",
-  "en": ""
+  "en": "I looost... Oh, poo!"
  },
  {
   "id": "S_0060:112",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "勝った～！　ついてる～♪",
-  "en": ""
+  "en": "I wooon! It's my lucky day♪"
  },
  {
   "id": "S_0060:114",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "パー！",
-  "en": ""
+  "en": "Paper!"
  },
  {
   "id": "S_0060:116",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ラッキ～！　勝っちゃった。",
-  "en": ""
+  "en": "Luckyyy! I won!"
  },
  {
   "id": "S_0060:118",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ウソ～！　負けちゃった。",
-  "en": ""
+  "en": "No waaay! I lost!"
  },
  {
   "id": "S_0060:120",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!sp00グ!wa020リ!wa020ン!wa020ピ!wa020ー!wa020ス",
-  "en": ""
+  "en": "!sp00R!wa020A!wa020I!wa020S!wa020I!wa020N"
  },
  {
   "id": "S_0060:122",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!sp00チ!wa020ヨ!wa020コ!wa020レ!wa020イ!wa020ト",
-  "en": ""
+  "en": "!sp00S!wa020U!wa020N!wa020D!wa020A!wa020E"
  },
  {
   "id": "S_0060:124",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!sp00パ!wa020イ!wa020ナ!wa020ツ!wa020プ!wa020ル",
-  "en": ""
+  "en": "!sp00P!wa020E!wa020A!wa020N!wa020U!wa020T"
  },
  {
   "id": "S_0060:126",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!sp00グ!wa020リ!wa020ン!wa020ピ!wa020ー!wa020ス",
-  "en": ""
+  "en": "!sp00R!wa020A!wa020I!wa020S!wa020I!wa020N"
  },
  {
   "id": "S_0060:128",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!sp00チ!wa020ヨ!wa020コ!wa020レ!wa020イ!wa020ト",
-  "en": ""
+  "en": "!sp00S!wa020U!wa020N!wa020D!wa020A!wa020E"
  },
  {
   "id": "S_0060:130",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!sp00パ!wa020イ!wa020ナ!wa020ツ!wa020プ!wa020ル",
-  "en": ""
+  "en": "!sp00P!wa020E!wa020A!wa020N!wa020U!wa020T"
  },
  {
   "id": "S_0060:132",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…やった！　ゴール～！",
-  "en": ""
+  "en": "...Yaaay! I made it to the top!"
  },
  {
   "id": "S_0060:134",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "じゃあ、!co11!おさむ!!co15の負けね。",
-  "en": ""
+  "en": "So that means you lose, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0060:136",
@@ -551,14 +551,14 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!おさむ!!co15、ゴール～！\\nあーあ、負けちゃったなあ…",
-  "en": ""
+  "en": "!co11!おさむ!!co15 makes it to the top! Awww, I lost..."
  },
  {
   "id": "S_0060:140",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…でも、楽しかったからいっか。",
-  "en": ""
+  "en": "...But it was fun, so who cares!"
  },
  {
   "id": "S_0060:142",
@@ -573,21 +573,21 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…「階段登り」もう１回やる？",
-  "en": ""
+  "en": "...Wanna play the step game one more time?"
  },
  {
   "id": "S_0060.ws:f8a",
   "box": "choice",
   "jp": "うん、勝負しよう",
   "ptr": "6634",
-  "en": ""
+  "en": "Yeah, let's play"
  },
  {
   "id": "S_0060.ws:f9c",
   "box": "choice",
   "jp": "別にいいや…",
   "ptr": "6636",
-  "en": ""
+  "en": "No, that's okay..."
  },
  {
   "id": "S_0060:146",
@@ -602,77 +602,77 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ふーん…　ま、いいけど。",
-  "en": ""
+  "en": "Hmm... Well, suit yourself."
  },
  {
   "id": "S_0060:150",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、勝負しよう！",
-  "en": ""
+  "en": "Yeah, let's play!"
  },
  {
   "id": "S_0060:152",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "んふふ～、負けないもんね～。",
-  "en": ""
+  "en": "Hee hee hee, I'm not gonna lose!"
  },
  {
   "id": "S_0060:154",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!みよ!!co15、何してるの？",
-  "en": ""
+  "en": "!co11!みよ!!co15, what are you doing?"
  },
  {
   "id": "S_0060:156",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あ、!co11!おさむ!!co15…",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15..."
  },
  {
   "id": "S_0060:158",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…ねえ、ちょうどよかった。\\n一緒に「階段のぼり」しない？",
-  "en": ""
+  "en": "...Hey, perfect timing!\\nWanna play the step game with me?"
  },
  {
   "id": "S_0060:160",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "「階段のぼり」？",
-  "en": ""
+  "en": "The step game?"
  },
  {
   "id": "S_0060:162",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "うん、グー・チョキ・パーで\\n勝負するやつ。",
-  "en": ""
+  "en": "Yeah, the one you play\\nwith rock, paper, scissors!"
  },
  {
   "id": "S_0060:164",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ～、あれね。別にいいけど…",
-  "en": ""
+  "en": "Ohhh, that one. I guess I don't mind..."
  },
  {
   "id": "S_0060:166",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…でも、!co11!みよ!!co15\\n今日はレッスンじゃないの？",
-  "en": ""
+  "en": "...But !co11!みよ!!co15, don't\\nyou have a lesson today?"
  },
  {
   "id": "S_0060:168",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "まあ、いいじゃない。ほらほら！",
-  "en": ""
+  "en": "Oh, never mind that. Come on, come on!"
  },
  {
   "id": "S_0060:170",
@@ -687,35 +687,35 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…じゃあ、ちょっとだけ説明するね。",
-  "en": ""
+  "en": "...Okay, I'll explain it real quick!"
  },
  {
   "id": "S_0060:174",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "グーで勝ったら「グリンピース」",
-  "en": ""
+  "en": "If you win with rock, it's \"raisin\"..."
  },
  {
   "id": "S_0060:176",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "チョキで勝ったら「チョコレート」",
-  "en": ""
+  "en": "If you win with scissors, it's \"sundae\"..."
  },
  {
   "id": "S_0060:178",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "パーで勝ったら「パイナップル」で…",
-  "en": ""
+  "en": "If you win with paper, it's \"peanut\"..."
  },
  {
   "id": "S_0060:180",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…あそこの、おどり場まで\\n先に着いたほうが勝ちだからね。",
-  "en": ""
+  "en": "...and whoever gets up to that\\nlanding over there first wins!"
  },
  {
   "id": "S_0060:182",
@@ -730,63 +730,63 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "じゃあ、いくよ～！　ジャ～ンケン…",
-  "en": ""
+  "en": "Okay, here we gooo! Rock, paper..."
  },
  {
   "id": "S_0060:186",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…あたしね、ホントは今日\\nレッスンがあったんだけど…",
-  "en": ""
+  "en": "...You know, I really did\\nhave a lesson today, but..."
  },
  {
   "id": "S_0060:188",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ママとケンカしちゃってさ～。",
-  "en": ""
+  "en": "I kinda had a fight with Mama."
  },
  {
   "id": "S_0060:190",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうだったんだ…",
-  "en": ""
+  "en": "Oh, so that's why..."
  },
  {
   "id": "S_0060:192",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あたしは、これでも\\nけっこうがんばってるんだけど",
-  "en": ""
+  "en": "I'm already trying pretty\\nhard, you know? But..."
  },
  {
   "id": "S_0060:194",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ママは、もっともっと\\nがんばれって言うんだよ～。",
-  "en": ""
+  "en": "Mama keeps telling me to try\\neven harder and harderrr!"
  },
  {
   "id": "S_0060:196",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっか…　たいへんだね。",
-  "en": ""
+  "en": "I see... That sounds tough."
  },
  {
   "id": "S_0060:198",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…でも、おかげで\\nなんかスッキリしちゃった。",
-  "en": ""
+  "en": "...But thanks to you, I feel all better now!"
  },
  {
   "id": "S_0060:200",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!おさむ!!co15、ありがとう！",
-  "en": ""
+  "en": "Thank you, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0060:202",
@@ -801,7 +801,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…そうだ。これ、いる？",
-  "en": ""
+  "en": "...Oh, I know! Want this?"
  },
  {
   "id": "S_0060:206",
@@ -824,84 +824,84 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…あたし、ママと仲直りしてくるね。",
-  "en": ""
+  "en": "...I'm gonna go make up with Mama!"
  },
  {
   "id": "S_0060:212",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!おさむ!!co15、バイバイ！",
-  "en": ""
+  "en": "Bye-bye, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0060:214",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "また、遊ぼうね。",
-  "en": ""
+  "en": "Let's play again, okay?"
  },
  {
   "id": "S_0060:216",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あ、!co11!おさむ!!co15。やっほ～。",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15! Yoo-hoo!"
  },
  {
   "id": "S_0060:218",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "や、やっほー…　!co11!みよ!!co15\\n今日はレッスン休みなの？",
-  "en": ""
+  "en": "Y-yoo-hoo... !co11!みよ!!co15, no lesson today?"
  },
  {
   "id": "S_0060:220",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "うん、そうだよ～。",
-  "en": ""
+  "en": "Nope, I've got the day off!"
  },
  {
   "id": "S_0060:222",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…そっか。",
-  "en": ""
+  "en": "...Oh, okay."
  },
  {
   "id": "S_0060:224",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!みよ!!co15、いつも\\nレッスンでたいへんだよね～。",
-  "en": ""
+  "en": "You've always got lessons,\\n!co11!みよ!!co15. It must be tough."
  },
  {
   "id": "S_0060:226",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "え、そんなことないよ～。",
-  "en": ""
+  "en": "Huh? No, it's not like that at aaall!"
  },
  {
   "id": "S_0060:228",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "アイドルになるために\\n好きなことしてるだけだもん。",
-  "en": ""
+  "en": "I'm just doing what I love so I can be an idol!"
  },
  {
   "id": "S_0060:230",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "アイドルかあ…",
-  "en": ""
+  "en": "An idol, huh..."
  },
  {
   "id": "S_0060:232",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "うん、あたし「シュガーレス」みたいな\\nアイドルになりたいんだよね～。",
-  "en": ""
+  "en": "Yeah! I wanna be an idol just like Sugarless!"
  },
  {
   "id": "S_0060:234",
@@ -916,14 +916,14 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ちょっと歌ってみるから見ててね。",
-  "en": ""
+  "en": "I'm gonna sing a little, so watch me, okay?"
  },
  {
   "id": "S_0060:238",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ！？",
-  "en": ""
+  "en": "Huh!?"
  },
  {
   "id": "S_0060.ws:1126",
@@ -939,7 +939,7 @@
   "speaker": "!みよ!",
   "jp": "　キラめく!wa010思いは～!wa020　星に!wa010なって～♪",
   "ptr": "3d1b",
-  "en": ""
+  "en": "My sparkling !wa010feelings!wa020 turn into !wa010stars♪"
  },
  {
   "id": "S_0060.ws:1164",
@@ -955,7 +955,7 @@
   "speaker": "!みよ!",
   "jp": "　あなたに～!wa010　振りそそぐ～♪",
   "ptr": "3d2f",
-  "en": ""
+  "en": "And they shower !wa010down on you♪"
  },
  {
   "id": "S_0060.ws:1190",
@@ -971,7 +971,7 @@
   "speaker": "!みよ!",
   "jp": "　シュー!wa020ティング!wa020スタ～♪",
   "ptr": "3d43",
-  "en": ""
+  "en": "Shoo!wa020ting !wa020staaar♪"
  },
  {
   "id": "S_0060:240",
@@ -986,49 +986,49 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ねっ、どう？　どう？",
-  "en": ""
+  "en": "So, how was it? How was it?"
  },
  {
   "id": "S_0060.ws:10ce",
   "box": "choice",
   "jp": "とっても良かったよ",
   "ptr": "6776",
-  "en": ""
+  "en": "It was really good"
  },
  {
   "id": "S_0060.ws:10e2",
   "box": "choice",
   "jp": "歌詞がイマイチかな…",
   "ptr": "6778",
-  "en": ""
+  "en": "The lyrics need work..."
  },
  {
   "id": "S_0060.ws:10f8",
   "box": "choice",
   "jp": "よく分かんないや…",
   "ptr": "677a",
-  "en": ""
+  "en": "I can't really tell..."
  },
  {
   "id": "S_0060:244",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "とっても良かったよ。",
-  "en": ""
+  "en": "It was really good."
  },
  {
   "id": "S_0060:246",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ホントに…！？　やった～！",
-  "en": ""
+  "en": "You mean it...!? Yaaay!"
  },
  {
   "id": "S_0060:248",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!おさむ!!co15、ありがとう～。",
-  "en": ""
+  "en": "Thank youuu, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0060:250",
@@ -1043,49 +1043,49 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…あたし、もっといっぱい\\nレッスンがんばって",
-  "en": ""
+  "en": "...I'm gonna work way,\\nway harder at my lessons..."
  },
  {
   "id": "S_0060:254",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ぜったいアイドルになるね！",
-  "en": ""
+  "en": "...and I'm gonna be an idol, no matter what!"
  },
  {
   "id": "S_0060:256",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…ちょっと、つらいときもあるけど\\nあとで後悔したくないし…",
-  "en": ""
+  "en": "...It gets kinda rough sometimes,\\nbut I don't wanna be sorry later..."
  },
  {
   "id": "S_0060:258",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ちゃんと最後までやり通さないとね。",
-  "en": ""
+  "en": "So I've gotta see it through to the very end!"
  },
  {
   "id": "S_0060:260",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、がんばってね！",
-  "en": ""
+  "en": "Yeah, good luck!"
  },
  {
   "id": "S_0060:262",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…な～んちゃって、ちょっと\\nマジメなこと言っちゃったね～。",
-  "en": ""
+  "en": "...Just kidding! Hee hee, I got a\\nteensy bit serious there, huh?"
  },
  {
   "id": "S_0060:264",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!おさむ!!co15、バイバ～イ！",
-  "en": ""
+  "en": "Bye-byeee, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0060:266",
@@ -1100,63 +1100,63 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!みよ!!co15…　ホントに\\n　アイドルになりたいんだなあ）",
-  "en": ""
+  "en": "(!co11!みよ!!co15... She really does\\nwant to be an idol, doesn't she.)"
  },
  {
   "id": "S_0060:270",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "歌詞がイマイチかな…",
-  "en": ""
+  "en": "I guess the lyrics need work..."
  },
  {
   "id": "S_0060:272",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "え～、歌詞のことなんて聞いてないよ。",
-  "en": ""
+  "en": "Whaaat? I didn't ask you about the lyrics!"
  },
  {
   "id": "S_0060:274",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あたしの歌とダンスのこと\\n聞きたかったのに～。",
-  "en": ""
+  "en": "I wanted to hear about\\nmy singing and dancing!"
  },
  {
   "id": "S_0060:276",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そっか…　そうだよね。",
-  "en": ""
+  "en": "O-oh... Right, of course."
  },
  {
   "id": "S_0060:278",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!おさむ!!co15のイジワル～。",
-  "en": ""
+  "en": "You're such a meanie, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0060:280",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ご、ごめん…",
-  "en": ""
+  "en": "S-sorry..."
  },
  {
   "id": "S_0060:282",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "よく分かんないや…",
-  "en": ""
+  "en": "I can't really tell..."
  },
  {
   "id": "S_0060:284",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "え～、つまんないの～。",
-  "en": ""
+  "en": "Awww, you're no fun!"
  },
  {
   "id": "S_0060:286",
@@ -1171,7 +1171,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…ま、いいや。\\n他の人に見てもらおうっと。",
-  "en": ""
+  "en": "...Oh well!\\nI'll go get somebody else to watch me!"
  },
  {
   "id": "S_0060:290",
@@ -1186,91 +1186,91 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ？　!co11!まゆみ!!co15じゃないか。",
-  "en": ""
+  "en": "Huh? Isn't that !co11!まゆみ!!co15?"
  },
  {
   "id": "S_0060:294",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あっ、お兄ちゃん！",
-  "en": ""
+  "en": "Ah, Onii-chan!"
  },
  {
   "id": "S_0060:296",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!のりこ!!co15も一緒に…\\n２人で何やってんの？",
-  "en": ""
+  "en": "And !co11!のりこ!!co15's with you...\\nWhat are you two up to?"
  },
  {
   "id": "S_0060:298",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "な、何って\\nただ遊んでるだけだよ…？",
-  "en": ""
+  "en": "Wh-what do you mean?\\nWe're just playing, that's all..."
  },
  {
   "id": "S_0060:300",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ねえ、!co11!のりこ!!co15？",
-  "en": ""
+  "en": "Right, !co11!のりこ!!co15?"
  },
  {
   "id": "S_0060:302",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "う、うん…",
-  "en": ""
+  "en": "M-mm-hm..."
  },
  {
   "id": "S_0060:304",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（たしかに\\n　なんか変だなぁ、この２人…）",
-  "en": ""
+  "en": "(They really are acting kind\\nof funny, these two...)"
  },
  {
   "id": "S_0060:306",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "２人とも\\nなんだか手が汚れてるじゃないか。",
-  "en": ""
+  "en": "Hey, you've both got dirty hands."
  },
  {
   "id": "S_0060:308",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いったい…？",
-  "en": ""
+  "en": "What on earth...?"
  },
  {
   "id": "S_0060:310",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "な、なんでもないもん！\\n!co11!のりこ!!co15、行こ！",
-  "en": ""
+  "en": "I-it's nothing! Come on, !co11!のりこ!!co15, let's go!"
  },
  {
   "id": "S_0060:312",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "う、うん！",
-  "en": ""
+  "en": "M-mm-hm!"
  },
  {
   "id": "S_0060:314",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "お、おい。",
-  "en": ""
+  "en": "H-hey, wait."
  },
  {
   "id": "S_0060:316",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なんだよ、変なやつらだなあ…",
-  "en": ""
+  "en": "What's with them? They're so weird..."
  },
  {
   "id": "S_0060:318",
@@ -1285,14 +1285,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "や、やっほー…",
-  "en": ""
+  "en": "Y-yoo-hoo..."
  },
  {
   "id": "S_0060:322",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あははは、何やってんの～？\\nダンボールなんか持って。",
-  "en": ""
+  "en": "Ahahaha, what are you dooing?\\nWhy've you got a cardboard box?"
  },
  {
   "id": "S_0060:324",
@@ -1307,14 +1307,14 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "えっ、子猫？",
-  "en": ""
+  "en": "Huh, a kitten?"
  },
  {
   "id": "S_0060:328",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あ、もしかして…　その中にいるの！？",
-  "en": ""
+  "en": "Oh, don't tell me... Is it in there!?"
  },
  {
   "id": "S_0060:330",
@@ -1329,14 +1329,14 @@
   "box": "say",
   "speaker": "子猫",
   "jp": "にゃ～",
-  "en": ""
+  "en": "Mew!"
  },
  {
   "id": "S_0060:334",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "わあ～！　見せて見せて～！",
-  "en": ""
+  "en": "Oooh! Lemme see, lemme see!"
  },
  {
   "id": "S_0060:336",
@@ -1351,21 +1351,21 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "うわぁ～！　カワイイ～！\\nちっちゃ～い♪",
-  "en": ""
+  "en": "Oh wooow! It's so cuuute! It's so teeny♪"
  },
  {
   "id": "S_0060:340",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ねえ、!co11!みよ!!co15ちで\\nこの子猫、飼えない？",
-  "en": ""
+  "en": "Hey, !co11!みよ!!co15, could you\\nkeep this kitten at your house?"
  },
  {
   "id": "S_0060:342",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "え？　あ、飼い主探してるんだっけ…",
-  "en": ""
+  "en": "Huh? Oh, right, you're looking for an owner..."
  },
  {
   "id": "S_0060:344",
@@ -1380,35 +1380,35 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "う～ん…　あたしは飼いたいけど\\nたぶんダメだと思うなあ。",
-  "en": ""
+  "en": "Hmmm... I'd love to, but I don't think I can."
  },
  {
   "id": "S_0060:348",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "うちのママ、猫ちゃん嫌いだからさ～…",
-  "en": ""
+  "en": "'Cause my mama can't stand kitties..."
  },
  {
   "id": "S_0060:350",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっか…　じゃあムリかもね。",
-  "en": ""
+  "en": "Oh... Then I guess it's no good."
  },
  {
   "id": "S_0060:352",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "うん、ごめんね。",
-  "en": ""
+  "en": "Yeah, sorry!"
  },
  {
   "id": "S_0060:354",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "うちのママ、猫ちゃん嫌いなんだよね…",
-  "en": ""
+  "en": "See, my mama just can't stand kitties..."
  },
  {
   "id": "S_0060:356",
@@ -1423,7 +1423,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "みんな、!co12神社!co15のほうへ\\n行ってたよな…",
-  "en": ""
+  "en": "They all went off toward\\nthe !co12shrine!co15, didn't they..."
  },
  {
   "id": "S_0060:360",
@@ -1461,63 +1461,63 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "この手すり…",
-  "en": ""
+  "en": "This banister..."
  },
  {
   "id": "S_0060:368",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "上からすべったら、楽しいだろうなあ…",
-  "en": ""
+  "en": "I bet it'd be fun to slide down it from the top..."
  },
  {
   "id": "S_0060:370",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ちょっと、やってみようっと。",
-  "en": ""
+  "en": "I think I'll give it a try."
  },
  {
   "id": "S_0060:372",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やった～！　大成功～～！！",
-  "en": ""
+  "en": "Hooray! A huge successss!!"
  },
  {
   "id": "S_0060:374",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ、楽しい～！",
-  "en": ""
+  "en": "Heh heh heh, that was fun!"
  },
  {
   "id": "S_0060:376",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "惜しい～！　あともう少し！",
-  "en": ""
+  "en": "Sooo close! Just a little more!"
  },
  {
   "id": "S_0060:378",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ありゃ、失敗。",
-  "en": ""
+  "en": "...Oops, I blew it."
  },
  {
   "id": "S_0060:380",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、もう少しなんだけどなあ…",
-  "en": ""
+  "en": "Hmm, just a little bit further..."
  },
  {
   "id": "S_0060:382",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やった～！　また少し進んだぞ～！",
-  "en": ""
+  "en": "Hooray! I got a little further again!"
  },
  {
   "id": "S_0060:384",
@@ -1532,21 +1532,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、まだまだかな。",
-  "en": ""
+  "en": "Hmm, I guess I've still got a long way to go."
  },
  {
   "id": "S_0060:388",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やった…！　前より少し進んでる！",
-  "en": ""
+  "en": "Yes...! I got a little further than last time!"
  },
  {
   "id": "S_0060:390",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "もっと練習すれば、最後まで\\n行けるようになるかも…",
-  "en": ""
+  "en": "If I practice more, maybe I can\\nmake it all the way down..."
  },
  {
   "id": "S_0060:392",
@@ -1561,21 +1561,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、もっと練習しないと…",
-  "en": ""
+  "en": "Hmm, I have to practice more..."
  },
  {
   "id": "S_0060:396",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、うまくいかないなあ…",
-  "en": ""
+  "en": "Hmm, it's just not working..."
  },
  {
   "id": "S_0060:398",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "毎日ちゃんと練習すれば\\nもっとうまくできるようになるかな？",
-  "en": ""
+  "en": "If I practice every single day,\\nI wonder if I'll get better at it."
  },
  {
   "id": "S_0060:400",

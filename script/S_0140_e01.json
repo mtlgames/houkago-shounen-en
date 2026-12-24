@@ -420,154 +420,154 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "何か、気になったことなどがあれば\\n発表してください。",
-  "en": ""
+  "en": "If anything has been on your\\nmind, please tell the class."
  },
  {
   "id": "S_0140_e01:108",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "はい、先生！",
-  "en": ""
+  "en": "Yes, Sensei!"
  },
  {
   "id": "S_0140_e01:110",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "どうしましたか、!co11委員長さん!co15？",
-  "en": ""
+  "en": "What is it, !co11Class Rep!co15?"
  },
  {
   "id": "S_0140_e01:112",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "男子が、学校にオモチャを\\n持ってきています！",
-  "en": ""
+  "en": "The boys are bringing toys to school!"
  },
  {
   "id": "S_0140_e01:114",
   "box": "say",
   "speaker": "女子",
   "jp": "え～！",
-  "en": ""
+  "en": "Whaaat!?"
  },
  {
   "id": "S_0140_e01:116",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "車の消しゴムを持ってきて\\n休み時間に遊んでるんですけど",
-  "en": ""
+  "en": "They bring in erasers shaped like\\ncars and play with them at recess."
  },
  {
   "id": "S_0140_e01:118",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "あれって、オモチャだと思います！",
-  "en": ""
+  "en": "In my opinion, those are toys!"
  },
  {
   "id": "S_0140_e01:120",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんだよ、!co11委員長!co15。\\n!co13スー消し!co15のことか？",
-  "en": ""
+  "en": "What's the big idea, !co11Class Rep!co15?\\nYou mean our !co13car erasers!co15?"
  },
  {
   "id": "S_0140_e01:122",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "バカじゃねえの～。\\n消しゴムだから、文房具だろ？",
-  "en": ""
+  "en": "Are ya stupid? They're erasers,\\nso they're school supplies, right?"
  },
  {
   "id": "S_0140_e01:124",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "え～？　あんなの\\nどこが文房具なのよ？",
-  "en": ""
+  "en": "Huh? How are those things school supplies?"
  },
  {
   "id": "S_0140_e01:126",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "はいはい、みんな静かに。",
-  "en": ""
+  "en": "Now, now, quiet down, everyone."
  },
  {
   "id": "S_0140_e01:128",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "たしかに、消しゴムという名前なので\\n文房具かもしれないわね。",
-  "en": ""
+  "en": "It's true, they are called erasers,\\nso perhaps they are school supplies."
  },
  {
   "id": "S_0140_e01:130",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ホラ、見ろ～。",
-  "en": ""
+  "en": "Ha! See? Told ya!"
  },
  {
   "id": "S_0140_e01:132",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "で、でも！　消しゴムとしては\\n使ってないじゃない！",
-  "en": ""
+  "en": "B-but! You aren't using them as erasers!"
  },
  {
   "id": "S_0140_e01:134",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…じゃあ、その車の消しゴムを\\n持ってきても良いかどうか",
-  "en": ""
+  "en": "...Then let's decide whether you may\\nbring those car erasers to school"
  },
  {
   "id": "S_0140_e01:136",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "多数決にしたいと思います。",
-  "en": ""
+  "en": "by a majority vote."
  },
  {
   "id": "S_0140_e01:138",
   "box": "say",
   "speaker": "女子",
   "jp": "賛成～！",
-  "en": ""
+  "en": "All in favor!"
  },
  {
   "id": "S_0140_e01:140",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "クソ…　しょうがねえな。",
-  "en": ""
+  "en": "Dang it... Guess we got no choice."
  },
  {
   "id": "S_0140_e01:142",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "はい、じゃあ…　みんな目をつぶって。",
-  "en": ""
+  "en": "All right, then... Everyone, close your eyes."
  },
  {
   "id": "S_0140_e01:144",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "文房具か、オモチャか\\nどちらだと思うか手を上げてください。",
-  "en": ""
+  "en": "School supplies or toys? Raise your\\nhand for the one you think they are."
  },
  {
   "id": "S_0140_e01.ws:f72",
   "box": "choice",
   "jp": "文房具に決まってるよ！",
   "ptr": "54ac",
-  "en": ""
+  "en": "School supplies, of course!"
  },
  {
   "id": "S_0140_e01.ws:f8a",
   "box": "choice",
   "jp": "どう考えてもオモチャ！",
   "ptr": "54ae",
-  "en": ""
+  "en": "Toys, any way you look at it!"
  },
  {
   "id": "S_0140_e01.ws:fac",
@@ -583,84 +583,84 @@
   "speaker": "!おさむ!",
   "jp": "（…う～ん、どっちかな？）",
   "ptr": "33fb",
-  "en": ""
+  "en": "(...Hmm, which is it?)"
  },
  {
   "id": "S_0140_e01:146",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（…やっぱり、消しゴムだから\\n　文房具に決まってるよ！）",
-  "en": ""
+  "en": "(...They're erasers, so I guess\\nthey're school supplies, of course!)"
  },
  {
   "id": "S_0140_e01:148",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "ひい、ふう、みい…",
-  "en": ""
+  "en": "One, two, three..."
  },
  {
   "id": "S_0140_e01:150",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…はい、分かりました。\\nみんな、もう目を開けてもいいわよ。",
-  "en": ""
+  "en": "...All right, I've got it.\\nYou can open your eyes now, everyone."
  },
  {
   "id": "S_0140_e01:152",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "せ、先生！　どっち！？\\nあれって、オモチャだと思います！",
-  "en": ""
+  "en": "S-Sensei! Which is it!?\\nIn my opinion, those are toys!"
  },
  {
   "id": "S_0140_e01:154",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "結果は…!wa060　　　文房具です！",
-  "en": ""
+  "en": "And the result is...!wa060   school supplies!"
  },
  {
   "id": "S_0140_e01:156",
   "box": "say",
   "speaker": "女子",
   "jp": "え～！！",
-  "en": ""
+  "en": "Whaaat!?"
  },
  {
   "id": "S_0140_e01:158",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "よっしゃ～！　オレたちの勝ちだな！",
-  "en": ""
+  "en": "All riiight! Score one for us!"
  },
  {
   "id": "S_0140_e01:160",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ガハハ！　だから言ったじゃねえか～！",
-  "en": ""
+  "en": "Gahaha! What'd I tell ya!?"
  },
  {
   "id": "S_0140_e01:162",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "で、でも！　やっぱりおかしいわよ…！\\n遊びに使ってるのに…",
-  "en": ""
+  "en": "B-but! It still isn't right...!\\nYou use them to play with..."
  },
  {
   "id": "S_0140_e01:164",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんだよ、!co11委員長!co15。\\n多数決なんだから、もんく言うなよ～。",
-  "en": ""
+  "en": "C'mon, !co11Class Rep!co15.\\nIt was a majority vote, so quit your gripin'."
  },
  {
   "id": "S_0140_e01:166",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "だ、だって…",
-  "en": ""
+  "en": "B-but..."
  },
  {
   "id": "S_0140_e01:168",
@@ -675,42 +675,42 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…たしかに、!co11委員長さん!co15の\\n言うことも一理あると思うわ。",
-  "en": ""
+  "en": "...It's true, I think !co11Class Rep!co15 does have a point."
  },
  {
   "id": "S_0140_e01:172",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "でも、多数決で決まったことなので\\n学校へ持ってきても良いことにします。",
-  "en": ""
+  "en": "But the majority has decided,\\nso you may bring them to school."
  },
  {
   "id": "S_0140_e01:174",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへへ、やったぜ～！",
-  "en": ""
+  "en": "Heh heh heh, we did iiit!"
  },
  {
   "id": "S_0140_e01:176",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "ただし！　授業中に遊んだりしてたら\\nすぐに先生が没収しますからね。",
-  "en": ""
+  "en": "However! If I catch you playing with\\nthem in class, I'll take them away at once."
  },
  {
   "id": "S_0140_e01:178",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "いいですか？",
-  "en": ""
+  "en": "Is that clear?"
  },
  {
   "id": "S_0140_e01:180",
   "box": "say",
   "speaker": "男子",
   "jp": "は～い！",
-  "en": ""
+  "en": "Yes, Sensei!"
  },
  {
   "id": "S_0140_e01:182",
@@ -725,14 +725,14 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "は、はい…",
-  "en": ""
+  "en": "Y-yes, Sensei..."
  },
  {
   "id": "S_0140_e01:186",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（消しゴムとしては使ってないし\\n　どう考えてもオモチャだよなあ…）",
-  "en": ""
+  "en": "(We don't use them as erasers.\\nAny way you look at it, they're toys...)"
  },
  {
   "id": "S_0140_e01:188",
@@ -755,63 +755,63 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "せ、先生！　どっちだった！？",
-  "en": ""
+  "en": "S-Sensei! Which one won!?"
  },
  {
   "id": "S_0140_e01:194",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "結果は…!wa060　　　オモチャです！",
-  "en": ""
+  "en": "And the result is...!wa060   toys!"
  },
  {
   "id": "S_0140_e01:196",
   "box": "say",
   "speaker": "男子",
   "jp": "え～！！",
-  "en": ""
+  "en": "Whaaat!?"
  },
  {
   "id": "S_0140_e01:198",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "げっ！　ホントかよ～！？",
-  "en": ""
+  "en": "Yikes! You gotta be kiddin'!"
  },
  {
   "id": "S_0140_e01:200",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ほら、だから言ったじゃない。",
-  "en": ""
+  "en": "There, what did I tell you?"
  },
  {
   "id": "S_0140_e01:202",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "遊びに使ってるんだから\\nオモチャに決まってるわよ。",
-  "en": ""
+  "en": "You use them to play with,\\nso of course they are toys."
  },
  {
   "id": "S_0140_e01:204",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ク、クソ～…　!co11!ちかこ!!co15め…",
-  "en": ""
+  "en": "D-dang it... That !co11!ちかこ!!co15..."
  },
  {
   "id": "S_0140_e01:206",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ま、当然の結果じゃない？\\nあの消しゴム、ぜんぜん消えないし。",
-  "en": ""
+  "en": "Well, what did you expect?\\nThose erasers don't erase a thing!"
  },
  {
   "id": "S_0140_e01:208",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "でしょ？　それで文房具だなんて\\nムリがあるのよ。",
-  "en": ""
+  "en": "Exactly! Calling those school\\nsupplies is simply ridiculous."
  },
  {
   "id": "S_0140_e01:210",
@@ -826,14 +826,14 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "じゃあ、多数決で決まったことなので\\n!co13スー消し!co15は",
-  "en": ""
+  "en": "Well, the majority has decided,\\nso as for those !co13car erasers!co15,"
  },
  {
   "id": "S_0140_e01:214",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "今度から、学校へ持ってきては\\nいけないことにします。",
-  "en": ""
+  "en": "from now on, you may not\\nbring them to school anymore."
  },
  {
   "id": "S_0140_e01:216",
@@ -863,7 +863,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "は～い。",
-  "en": ""
+  "en": "Yes, Sensei!"
  },
  {
   "id": "S_0140_e01:224",
@@ -894,56 +894,56 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あ…　はい、先生！",
-  "en": ""
+  "en": "Ah... Excuse me, Sensei!"
  },
  {
   "id": "S_0140_e01:232",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "はい、!co11!ともひろ!!co15。\\nどうしましたか？",
-  "en": ""
+  "en": "Yes, !co11!ともひろ!!co15. What is it?"
  },
  {
   "id": "S_0140_e01:234",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あのー…　!co11!だいすけ!!co15の机から\\n変なニオイがするんですけど",
-  "en": ""
+  "en": "Well... There is a peculiar odor\\ncoming from !co11!だいすけ!!co15's desk."
  },
  {
   "id": "S_0140_e01:236",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "たぶん、前に給食で出た納豆を\\n入れてると思うんですよね～…",
-  "en": ""
+  "en": "I deduce that he has put the natto\\nfrom a past school lunch in there..."
  },
  {
   "id": "S_0140_e01:238",
   "box": "say",
   "speaker": "みんな",
   "jp": "え～！！",
-  "en": ""
+  "en": "Whaaat!?"
  },
  {
   "id": "S_0140_e01:240",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "何やってんだよ、!co11!だいすけ!!co15～。",
-  "en": ""
+  "en": "What the heck are ya doin', !co11!だいすけ!!co15?"
  },
  {
   "id": "S_0140_e01:242",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "うぅ…",
-  "en": ""
+  "en": "Uuugh..."
  },
  {
   "id": "S_0140_e01:244",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "まあ、!co11!だいすけ!!co15。\\nまた給食を残しちゃったのね？",
-  "en": ""
+  "en": "Oh, !co11!だいすけ!!co15.\\nYou left some of your lunch again?"
  },
  {
   "id": "S_0140_e01:246",
@@ -958,63 +958,63 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ま、おそらく１ヶ月くらいは\\n経過しているでしょうね。",
-  "en": ""
+  "en": "Hmm, I would estimate that\\nabout one month has elapsed."
  },
  {
   "id": "S_0140_e01:250",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そんなに…！？",
-  "en": ""
+  "en": "Th-that long...!?"
  },
  {
   "id": "S_0140_e01:252",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "げ～！！　ホントかよ？",
-  "en": ""
+  "en": "Eeeww!! Are you serious?"
  },
  {
   "id": "S_0140_e01:254",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "はいはい、静かに！",
-  "en": ""
+  "en": "Now, now, quiet!"
  },
  {
   "id": "S_0140_e01:256",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "残しちゃったものはしょうがないわね。",
-  "en": ""
+  "en": "Well, what's left is left. It can't be helped."
  },
  {
   "id": "S_0140_e01:258",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "その納豆は、先生が処分してあげるから",
-  "en": ""
+  "en": "I'll get rid of that natto for you,"
  },
  {
   "id": "S_0140_e01:260",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "今度からは、残さないように\\nがんばって食べようね。",
-  "en": ""
+  "en": "but from now on, do your\\nbest to eat it all up, okay?"
  },
  {
   "id": "S_0140_e01:262",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "は、はい…",
-  "en": ""
+  "en": "Y-yes, Sensei..."
  },
  {
   "id": "S_0140_e01:264",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "はい、じゃあ今日はもう\\nこれでおしまい。",
-  "en": ""
+  "en": "All right, that's it for today."
  },
  {
   "id": "S_0140_e01:266",
@@ -1029,7 +1029,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "は～い！",
-  "en": ""
+  "en": "Yes, Sensei!"
  },
  {
   "id": "S_0140_e01:270",
@@ -1044,21 +1044,21 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "そろそろ花火で遊ぶ人も\\nいると思いますが…",
-  "en": ""
+  "en": "I imagine some of you will be\\nplaying with fireworks soon..."
  },
  {
   "id": "S_0140_e01:274",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "花火をするときは\\nちゃんと、バケツを用意してから",
-  "en": ""
+  "en": "When you do, always have a\\nbucket of water ready first,"
  },
  {
   "id": "S_0140_e01:276",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "おうちの人と一緒に\\nルールを守って遊びましょうね。",
-  "en": ""
+  "en": "and follow the rules, together\\nwith someone from your family."
  },
  {
   "id": "S_0140_e01:278",
@@ -1073,7 +1073,7 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "はい、じゃあ今日は\\nこれでおしまい。",
-  "en": ""
+  "en": "All right, that's it for today."
  },
  {
   "id": "S_0140_e01:282",
@@ -1096,28 +1096,28 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "クラスの学級文庫ですが…",
-  "en": ""
+  "en": "It's about our class library..."
  },
  {
   "id": "S_0140_e01:288",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "最近、ページがやぶれたり\\n汚れてしまったりしているようです。",
-  "en": ""
+  "en": "Lately, some of the books have\\nbeen getting torn pages and stains."
  },
  {
   "id": "S_0140_e01:290",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "せっかくみんなが、おうちから\\n持ってきてくれた本なので",
-  "en": ""
+  "en": "You were all kind enough to\\nbring those books from home,"
  },
  {
   "id": "S_0140_e01:292",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "ちゃんと、大事に\\n使うようにしてくださいね。",
-  "en": ""
+  "en": "so please treat them with care."
  },
  {
   "id": "S_0140_e01:294",
@@ -1196,210 +1196,210 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "最近、机に穴をあけて\\n遊んでる人がいるんですけど",
-  "en": ""
+  "en": "Lately, some people have been\\nmaking holes in their desks for fun,"
  },
  {
   "id": "S_0140_e01:314",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "良くないと思いま～す！",
-  "en": ""
+  "en": "and I don't think that is right!"
  },
  {
   "id": "S_0140_e01:316",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "げっ…！",
-  "en": ""
+  "en": "Urk...!"
  },
  {
   "id": "S_0140_e01:318",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!かずゆき!!co15、この前\\n穴あけてたよね？",
-  "en": ""
+  "en": "!co11!かずゆき!!co15, weren't you making\\na hole the other daaay?"
  },
  {
   "id": "S_0140_e01:320",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "し、知らねえよ…！",
-  "en": ""
+  "en": "Beats me what you're talkin' about...!"
  },
  {
   "id": "S_0140_e01:322",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!あつし!!co15だってあけてたぜ。",
-  "en": ""
+  "en": "!co11!あつし!!co15 made one too, y'know."
  },
  {
   "id": "S_0140_e01:324",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "お、俺はその…",
-  "en": ""
+  "en": "W-well, I was just..."
  },
  {
   "id": "S_0140_e01:326",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ、２人とも？",
-  "en": ""
+  "en": "Huh? Both of you?"
  },
  {
   "id": "S_0140_e01:328",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "…もう～、あんたたち\\n机に穴あけて、何が楽しいわけ？",
-  "en": ""
+  "en": "...Oh, brother. What's so fun about\\npoking holes in your desks, you guys?"
  },
  {
   "id": "S_0140_e01:330",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "お、お前には関係ねえだろ…！",
-  "en": ""
+  "en": "N-none of your beeswax...!"
  },
  {
   "id": "S_0140_e01:332",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "何よ！",
-  "en": ""
+  "en": "What was that!?"
  },
  {
   "id": "S_0140_e01:334",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ゴルフゲームがどうとかって\\n言ってたよね…？",
-  "en": ""
+  "en": "They were saying something about\\na golf game, weren't theeey...?"
  },
  {
   "id": "S_0140_e01:336",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あ～、消しゴム丸めてたもんね。\\n穴に入れて遊んでるの？",
-  "en": ""
+  "en": "Ohhh, you were rolling bits of eraser into balls.\\nDo you shoot them in the hooole?"
  },
  {
   "id": "S_0140_e01:338",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ま、まあな！　楽しそうだろ？",
-  "en": ""
+  "en": "Y-yeah, that's it! Sounds like fun, huh?"
  },
  {
   "id": "S_0140_e01:340",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "はあ～…　何それ？\\nホント子供だよね、男子って。",
-  "en": ""
+  "en": "Sheesh... What the heck?\\nBoys really are such babies."
  },
  {
   "id": "S_0140_e01:342",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "う、うるせえな…\\n自分の机なんだから、別にいいだろ。",
-  "en": ""
+  "en": "Sh-shut up... It's my own desk, so who cares?"
  },
  {
   "id": "S_0140_e01:344",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "はいはい、しーずーかーに！",
-  "en": ""
+  "en": "Now, now. Quiii! Ettt! Pleeease!"
  },
  {
   "id": "S_0140_e01:346",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…たしかに、穴をあけるのは\\n良くないわね。",
-  "en": ""
+  "en": "...It's true, making holes\\nis not a good thing to do."
  },
  {
   "id": "S_0140_e01:348",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "いいですか、!co11!かずゆき!!co15。\\nいまは自分の机かもしれないけど",
-  "en": ""
+  "en": "Listen, !co11!かずゆき!!co15.\\nIt may be your desk right now,"
  },
  {
   "id": "S_0140_e01:350",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "来年になったら、いまの５年生が\\nその机を使うことになるんですよ。",
-  "en": ""
+  "en": "but next year, one of our\\nfifth-graders is going to be using it."
  },
  {
   "id": "S_0140_e01:352",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あ！　そっか…",
-  "en": ""
+  "en": "Oh! Yeah, I guess so..."
  },
  {
   "id": "S_0140_e01:354",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!あつし!!co15も、分かるわね？",
-  "en": ""
+  "en": "You understand too, don't you, !co11!あつし!!co15?"
  },
  {
   "id": "S_0140_e01:356",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "は、はい…",
-  "en": ""
+  "en": "Y-yes, Sensei..."
  },
  {
   "id": "S_0140_e01:358",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ほら～、だから言ったじゃない。",
-  "en": ""
+  "en": "Seee? What did I tell you?"
  },
  {
   "id": "S_0140_e01:360",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…あけちゃったものは\\nもう、しょうがないけど",
-  "en": ""
+  "en": "...What's done is done,\\nand it can't be helped now,"
  },
  {
   "id": "S_0140_e01:362",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "これからは、ぜったい\\n机に穴をあけたりしないように！",
-  "en": ""
+  "en": "but from now on, absolutely\\nno more holes in the desks!"
  },
  {
   "id": "S_0140_e01:364",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "約束できますね？",
-  "en": ""
+  "en": "Can you promise me that?"
  },
  {
   "id": "S_0140_e01:366",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "はい…",
-  "en": ""
+  "en": "Yes, Sensei..."
  },
  {
   "id": "S_0140_e01:368",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "分かりました…",
-  "en": ""
+  "en": "Got it..."
  },
  {
   "id": "S_0140_e01:370",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "はい、じゃあ今日はもう\\nここまでにしましょう。",
-  "en": ""
+  "en": "All right, let's stop here for today."
  },
  {
   "id": "S_0140_e01:372",
@@ -1430,14 +1430,14 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "何か、困ったことなどがあれば\\n発表してください。",
-  "en": ""
+  "en": "If anything has been troubling you,\\nplease tell the class."
  },
  {
   "id": "S_0140_e01:380",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "は～い、先生！",
-  "en": ""
+  "en": "Yes, Sensei!"
  },
  {
   "id": "S_0140_e01:382",
@@ -1452,7 +1452,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "はい、!co11!かずゆき!!co15が\\nスカートめくりするので困ってます！",
-  "en": ""
+  "en": "!co11!かずゆき!!co15 keeps flipping up\\nour skirts, and it has to stop!"
  },
  {
   "id": "S_0140_e01:386",
@@ -1467,126 +1467,126 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…まあ、ホントなの？",
-  "en": ""
+  "en": "...Goodness, is that true?"
  },
  {
   "id": "S_0140_e01:390",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "えっ？　い、いや～…",
-  "en": ""
+  "en": "Huh? N-nah, I..."
  },
  {
   "id": "S_0140_e01:392",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!みよ!!co15、あんた\\n１回やられたことあったよね？",
-  "en": ""
+  "en": "!co11!みよ!!co15, he got you once, didn't he?"
  },
  {
   "id": "S_0140_e01:394",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "う～ん、３回くらいあるよ。",
-  "en": ""
+  "en": "Ummm, more like three times!"
  },
  {
   "id": "S_0140_e01:396",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "えっ、そんなに！？",
-  "en": ""
+  "en": "What, that many!?"
  },
  {
   "id": "S_0140_e01:398",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ちょっと、!co11!かずゆき!!co15！\\nあんた、バッカじゃないの？",
-  "en": ""
+  "en": "Hey, !co11!かずゆき!!co15! What are ya, some kinda dummy?"
  },
  {
   "id": "S_0140_e01:400",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!みよ!!co15にあやまりなさいよ！",
-  "en": ""
+  "en": "Say you're sorry to !co11!みよ!!co15!"
  },
  {
   "id": "S_0140_e01:402",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "え～、なんでだよ？",
-  "en": ""
+  "en": "Aw, what for?"
  },
  {
   "id": "S_0140_e01:404",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "じゃあ、女子全員に\\nあやまるっていうのはどう？",
-  "en": ""
+  "en": "Then how about you apologize\\nto every girl in the class?"
  },
  {
   "id": "S_0140_e01:406",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "な、なんだそりゃ？",
-  "en": ""
+  "en": "Wh-what kinda deal is that?"
  },
  {
   "id": "S_0140_e01:408",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "だって、他にも\\nスカートめくられた人いるよね？",
-  "en": ""
+  "en": "Well, there are other girls whose\\nskirts you flipped, aren't there?"
  },
  {
   "id": "S_0140_e01:410",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "い、いや～…　それは…",
-  "en": ""
+  "en": "N-nah... I mean, that's..."
  },
  {
   "id": "S_0140_e01:412",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!かずゆき!!co15…　なんか\\n　かわいそうだなあ…）",
-  "en": ""
+  "en": "(!co11!かずゆき!!co15... I kind of feel sorry for him...)"
  },
  {
   "id": "S_0140_e01:414",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "…じゃあ、多数決で決めようよ！\\n先生、いいよね？",
-  "en": ""
+  "en": "...Then let's take a vote! May we, Sensei?"
  },
  {
   "id": "S_0140_e01:416",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "そうね…　分かったわ。",
-  "en": ""
+  "en": "Let me see... All right."
  },
  {
   "id": "S_0140_e01:418",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!かずゆき!!co15があやまったほうが\\nいいと思う人は、手を上げてください。",
-  "en": ""
+  "en": "If you think !co11!かずゆき!!co15 should\\napologize, please raise your hand."
  },
  {
   "id": "S_0140_e01:420",
   "box": "say",
   "speaker": "女子",
   "jp": "は～い！",
-  "en": ""
+  "en": "Meee!"
  },
  {
   "id": "S_0140_e01:422",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（う～ん、これはどう考えても\\n　!co11!かずゆき!!co15が不利だなあ…）",
-  "en": ""
+  "en": "(Hmm, any way you look at it,\\nthe odds are against !co11!かずゆき!!co15...)"
  },
  {
   "id": "S_0140_e01:424",
@@ -1601,63 +1601,63 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…はい、というわけで\\n手を上げた人が多かったみたいね。",
-  "en": ""
+  "en": "...Well, there you have it.\\nIt looks like most hands went up."
  },
  {
   "id": "S_0140_e01:428",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "!co11!かずゆき!!co15、あやまってよね！",
-  "en": ""
+  "en": "!co11!かずゆき!!co15, apologize this instant!"
  },
  {
   "id": "S_0140_e01:430",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ク、クソ…　しょうがねえな～。",
-  "en": ""
+  "en": "D-dang it... Fine, have it your way."
  },
  {
   "id": "S_0140_e01:432",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へいへい、スカートめくって\\nすいませんでした～。",
-  "en": ""
+  "en": "Yeah, yeah, I'm sooo sorry\\nfor flippin' up your skirts."
  },
  {
   "id": "S_0140_e01:434",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "もう～、何よそれ！",
-  "en": ""
+  "en": "Honestly! You call that an apology!?"
  },
  {
   "id": "S_0140_e01:436",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…ふふふ、!co11委員長さん!co15。\\nもう許してあげてもいいんじゃない？",
-  "en": ""
+  "en": "...Hehe, !co11Class Rep!co15. Don't you\\nthink you could forgive him now?"
  },
  {
   "id": "S_0140_e01:438",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そうだそうだ～！\\nちゃんと、あやまったじゃねえか。",
-  "en": ""
+  "en": "Yeah, yeah! I said I was sorry, fair and square!"
  },
  {
   "id": "S_0140_e01:440",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…はいはい、じゃあ今日はもう\\nこれでおしまいね。",
-  "en": ""
+  "en": "...Now, now, let's leave it at that for today."
  },
  {
   "id": "S_0140_e01:442",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11委員長さん!co15、号令お願いします。",
-  "en": ""
+  "en": "!co11Class Rep!co15, would you lead us, please?"
  },
  {
   "id": "S_0140_e01:444",
@@ -1712,133 +1712,133 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "牛乳飲んでるときに\\n笑わせる人がいて困ってます！",
-  "en": ""
+  "en": "Some people make us laugh while we're\\ndrinking our milk, and it has to stop!"
  },
  {
   "id": "S_0140_e01:458",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あははは、なんだそれ？\\n困るようなことか？",
-  "en": ""
+  "en": "Ahahaha, what the heck?\\nThat's what's buggin' you?"
  },
  {
   "id": "S_0140_e01:460",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "だ、だって床にこぼしたりしたら\\n汚いじゃない！",
-  "en": ""
+  "en": "B-but if it spills on the floor,\\nit makes a filthy mess!"
  },
  {
   "id": "S_0140_e01:462",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "う～ん、そりゃそうだけど…",
-  "en": ""
+  "en": "Hmmm, well, sure, but..."
  },
  {
   "id": "S_0140_e01:464",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…でも、笑うほうも\\n悪いんじゃないか？",
-  "en": ""
+  "en": "...Hey, isn't it their own fault for laughing?"
  },
  {
   "id": "S_0140_e01:466",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そうそう、笑わずにガマンするのが\\nおもしろいんじゃないか。",
-  "en": ""
+  "en": "Right, right! Tryin' not to\\ncrack up is the whole fun of it!"
  },
  {
   "id": "S_0140_e01:468",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "え～、何よそれ。\\n笑わせなきゃ笑わないわよ。",
-  "en": ""
+  "en": "Oh, come off it. We wouldn't\\nlaugh if you didn't make us."
  },
  {
   "id": "S_0140_e01:470",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ねえ、!co11!はるみ!!co15？",
-  "en": ""
+  "en": "Right, !co11!はるみ!!co15?"
  },
  {
   "id": "S_0140_e01:472",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "うん…　そうね。",
-  "en": ""
+  "en": "Yes... I suppose so."
  },
  {
   "id": "S_0140_e01:474",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "おもしろかったら\\n笑っちゃうかもしれないけど…",
-  "en": ""
+  "en": "If it were funny, I might end up laughing, but..."
  },
  {
   "id": "S_0140_e01:476",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "そんなに、おもしろくないよね？",
-  "en": ""
+  "en": "it isn't really all that funny, is it?"
  },
  {
   "id": "S_0140_e01:478",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "げ…",
-  "en": ""
+  "en": "Urk..."
  },
  {
   "id": "S_0140_e01:480",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（しょ、正直だなあ…\\n　!co11!はるみ!!co15…）",
-  "en": ""
+  "en": "(Sh-she sure is honest...\\nThat's !co11!はるみ!!co15 for you...)"
  },
  {
   "id": "S_0140_e01:482",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…とにかく、楽しいのは分かるけど",
-  "en": ""
+  "en": "...Anyway, I know that you're having fun,"
  },
  {
   "id": "S_0140_e01:484",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "せっかく農家の人たちが\\n作ってくれた牛乳なんですから",
-  "en": ""
+  "en": "but the farmers went to a lot\\nof trouble to give us that milk,"
  },
  {
   "id": "S_0140_e01:486",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "みんな、おいしく\\n飲めるようにしましょうね。",
-  "en": ""
+  "en": "so let's make sure everyone\\ncan enjoy drinking it."
  },
  {
   "id": "S_0140_e01:488",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "そういうこと！",
-  "en": ""
+  "en": "You heard her!"
  },
  {
   "id": "S_0140_e01:490",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!かずゆき!!co15たちもほどほどにね。",
-  "en": ""
+  "en": "!co11!かずゆき!!co15, you and your\\nfriends don't overdo it, either."
  },
  {
   "id": "S_0140_e01:492",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へ～い。",
-  "en": ""
+  "en": "Yes, ma'aaam."
  },
  {
   "id": "S_0140_e01:494",
@@ -1877,168 +1877,168 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "今日は、クラスのお友だちがした\\n「いいこと」についてお話しましょう。",
-  "en": ""
+  "en": "Today, let's talk about the good\\ndeeds our classmates have done."
  },
  {
   "id": "S_0140_e01:504",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "誰がこんなことしてくれた、など\\n何かあれば、発表してください。",
-  "en": ""
+  "en": "If somebody did something nice\\nfor you, please tell the class."
  },
  {
   "id": "S_0140_e01:506",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "は～い、先生！",
-  "en": ""
+  "en": "Ooh, ooh, Sensei!"
  },
  {
   "id": "S_0140_e01:508",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "はい、!co11!みよ!!co15。",
-  "en": ""
+  "en": "Yes, !co11!みよ!!co15."
  },
  {
   "id": "S_0140_e01:510",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "この前、授業中に落としたエンピツを\\n!co11!ひでき!!co15が拾ってくれたよ～。",
-  "en": ""
+  "en": "I dropped my pencil in class the other day,\\nand !co11!ひでき!!co15 picked it up for meee!"
  },
  {
   "id": "S_0140_e01:512",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "ふふふ、それは親切でしたね。",
-  "en": ""
+  "en": "Hehe, that was very kind of him."
  },
  {
   "id": "S_0140_e01:514",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…あ、そういえば私も\\n図書館の本を運んでたとき",
-  "en": ""
+  "en": "...Ah, now that I think of it...\\nWhen I was carrying library books,"
  },
  {
   "id": "S_0140_e01:516",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "!co11!ひでき!!co15が持ってくれたわ。",
-  "en": ""
+  "en": "!co11!ひでき!!co15 bore them for me..."
  },
  {
   "id": "S_0140_e01:518",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "へえ～、!co11!ひでき!!co15って\\nホント親切だよね～。",
-  "en": ""
+  "en": "Wow, !co11!ひでき!!co15 really is a nice guy, huh?"
  },
  {
   "id": "S_0140_e01:520",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "今日も、!co12廊下!co15に落ちてたゴミ\\n拾ってたわよね？",
-  "en": ""
+  "en": "And he picked up some litter in\\nthe !co12hallway!co15 today, didn't he?"
  },
  {
   "id": "S_0140_e01:522",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "うんうん。",
-  "en": ""
+  "en": "Yeah, yeah."
  },
  {
   "id": "S_0140_e01:524",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "あら、そうなの。\\nえらいわね、!co11!ひでき!!co15。",
-  "en": ""
+  "en": "Oh, did he? Good for you, !co11!ひでき!!co15."
  },
  {
   "id": "S_0140_e01:526",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…ま、当然のことをしたまでだよ。",
-  "en": ""
+  "en": "...Well, I merely did what anyone ought to."
  },
  {
   "id": "S_0140_e01:528",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんだよ、さっきから\\n!co11!ひでき!!co15ばっかりじゃねえか。",
-  "en": ""
+  "en": "What gives? It's been nothin'\\nbut !co11!ひでき!!co15 this whole time!"
  },
  {
   "id": "S_0140_e01:530",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "だって、誰かさんとちがって\\nやさしいもん。",
-  "en": ""
+  "en": "Well, he's nice, unlike a certain somebody."
  },
  {
   "id": "S_0140_e01:532",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…誰かさんって、もちろん\\n!co11!たけし!!co15のことだろ？",
-  "en": ""
+  "en": "...That certain somebody's\\ngotta be !co11!たけし!!co15, right?"
  },
  {
   "id": "S_0140_e01:534",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "あんたもよ！",
-  "en": ""
+  "en": "I mean you, too!"
  },
  {
   "id": "S_0140_e01:536",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "な、なんだと！？",
-  "en": ""
+  "en": "Wh-what'd you say!?"
  },
  {
   "id": "S_0140_e01:538",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "あ、ぼく…　この前",
-  "en": ""
+  "en": "Oh, I... The other day..."
  },
  {
   "id": "S_0140_e01:540",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "自転車のチェーンが、はずれちゃって\\n!co11!たけし!!co15に直してもらったよ。",
-  "en": ""
+  "en": "m-my bicycle chain came off,\\nand !co11!たけし!!co15 fixed it for me."
  },
  {
   "id": "S_0140_e01:542",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "へえ～、!co11!たけし!!co15が？\\nいいとこあるじゃない！",
-  "en": ""
+  "en": "Whoa, !co11!たけし!!co15 did?\\nSo you've got a good side after all!"
  },
  {
   "id": "S_0140_e01:544",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "べ、別に…　ちょっと\\nヒマだっただけだよ！",
-  "en": ""
+  "en": "I-it was nothin'...\\nI just had time to kill, that's all!"
  },
  {
   "id": "S_0140_e01:546",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（ふ～ん…　!co11!たけし!!co15も\\n　手伝ってあげたりするんだなあ…）",
-  "en": ""
+  "en": "(Huh... So even !co11!たけし!!co15 helps\\npeople out sometimes...)"
  },
  {
   "id": "S_0140_e01:548",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "ふふふ…　じゃあ今日はもう\\nこのへんにしておきましょうか。",
-  "en": ""
+  "en": "Hehe... Well then, shall we\\nleave it there for today?"
  },
  {
   "id": "S_0140_e01:550",
@@ -2061,28 +2061,28 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "いつも先生が口をすっぱくして\\n言っているように…",
-  "en": ""
+  "en": "As I'm always telling you,\\nuntil I'm blue in the face..."
  },
  {
   "id": "S_0140_e01:556",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co12廊下!co15は走ってはいけません！",
-  "en": ""
+  "en": "no running in the !co12hallway!co15!"
  },
  {
   "id": "S_0140_e01:558",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "今日、校長先生から\\n注意を受けてしまいました…",
-  "en": ""
+  "en": "Today, I got a talking-to\\nfrom the principal about it..."
  },
  {
   "id": "S_0140_e01:560",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "特に男子は気をつけましょうね！",
-  "en": ""
+  "en": "Boys, that goes for you especially!"
  },
  {
   "id": "S_0140_e01:562",

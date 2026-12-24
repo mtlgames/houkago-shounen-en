@@ -134,7 +134,7 @@ def story(synopsis):
 
 def encodable(char):
     """The font's own letters, and the Japanese font's symbols that English text may use."""
-    return " " <= char <= "~" or char in "♪★☆○×△♥"
+    return " " <= char <= "~" or char in "♪★☆○◇×△♥"
 # ---- end of ADAPTER ----
 
 

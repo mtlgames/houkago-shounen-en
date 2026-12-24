@@ -1235,49 +1235,49 @@
   "id": "ovl5:02082b94",
   "jp": "いきおい良く投げることができ",
   "ptr": "02081274",
-  "en": ""
+  "en": "to throw it with force."
  },
  {
   "id": "ovl5:02082bb4",
   "jp": "遊び方を工夫してみましょう。",
   "ptr": "020811d0 020811f0",
-  "en": ""
+  "en": "and type of the menko you use."
  },
  {
   "id": "ovl5:02082fd4",
   "jp": "使うめんこの強さ・種類によって",
   "ptr": "020811cc 020811ec",
-  "en": ""
+  "en": "Try different tactics to suit the strength"
  },
  {
   "id": "ovl5:02082ff4",
   "jp": "自分のめんこにタッチしてつかみ",
   "ptr": "02081260",
-  "en": ""
+  "en": "Touch your menko to pick it up, then"
  },
  {
   "id": "ovl5:02083038",
   "jp": "相手のめんこをc02ひっくり返すか、",
   "ptr": "020811bc 020811dc",
-  "en": ""
+  "en": "c02Flip your rival's menko over,"
  },
  {
   "id": "ovl5:0208305c",
   "jp": "めんこをすべらせることもできます。",
   "ptr": "0208127c",
-  "en": ""
+  "en": "to make the menko slide."
  },
  {
   "id": "ovl5:02083080",
   "jp": "はじっこに投げて誘い出すのもあり？",
   "ptr": "020811d8 020811f8",
-  "en": ""
+  "en": "near the edge on purpose, as a lure?"
  },
  {
   "id": "ovl5:020830a4",
   "jp": "c02線の外に出すことができれば勝ち！",
   "ptr": "020811c0 020811e0",
-  "en": ""
+  "en": "c02or knock it over the line, to win!"
  },
  {
   "id": "ovl5:020830c8",
@@ -1290,31 +1290,31 @@
   "id": "ovl5:020830f0",
   "jp": "なかなか決着がつかないときは、わざと",
   "ptr": "020811d4 020811f4",
-  "en": ""
+  "en": "If nobody can win, why not throw yours"
  },
  {
   "id": "ovl5:02083118",
   "jp": "地面に向かって投げることができます。",
   "ptr": "02081268",
-  "en": ""
+  "en": "at the ground."
  },
  {
   "id": "ovl5:02083140",
   "jp": "c02タッチペンを離すc14ことで、めんこを",
   "ptr": "02081264",
-  "en": ""
+  "en": "c02lift the stylusc14 to throw the menko"
  },
  {
   "id": "ovl5:02083168",
   "jp": "めんこがc02高い位置にあるときに離すc14と",
   "ptr": "02081270",
-  "en": ""
+  "en": "c02Let go while the menko is up highc14"
  },
  {
   "id": "ovl5:02083194",
   "jp": "タッチペンをc02スライドさせてから離すc14と",
   "ptr": "02081278",
-  "en": ""
+  "en": "c02Slide the stylus before you let goc14"
  },
  {
   "id": "ovl5:020831c0",

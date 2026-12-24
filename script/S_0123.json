@@ -372,7 +372,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "じいちゃん、早く元気に\\nならないかなあ…",
-  "en": ""
+  "en": "I hope Grandpa... gets better soon..."
  },
  {
   "id": "S_0123:96",
@@ -387,126 +387,126 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!いく!!co15、何してるの？",
-  "en": ""
+  "en": "!co11!いく!!co15, what are you doing?"
  },
  {
   "id": "S_0123:100",
   "box": "say",
   "speaker": "!いく!",
   "jp": "……？　…あ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "......? ...Oh, !co11!おさむ!!co15."
  },
  {
   "id": "S_0123:102",
   "box": "say",
   "speaker": "!いく!",
   "jp": "空をね、見てたんだ…",
-  "en": ""
+  "en": "The sky... I was looking at it..."
  },
  {
   "id": "S_0123:104",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そら？",
-  "en": ""
+  "en": "The sky?"
  },
  {
   "id": "S_0123:106",
   "box": "say",
   "speaker": "!いく!",
   "jp": "うん、ヒコーキ雲がキレイだったから…",
-  "en": ""
+  "en": "Yeah. There was a pretty vapor trail...\\nfrom an airplane..."
  },
  {
   "id": "S_0123:108",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふーん…　ヒコーキ雲か。",
-  "en": ""
+  "en": "Huh... A vapor trail."
  },
  {
   "id": "S_0123:110",
   "box": "say",
   "speaker": "!いく!",
   "jp": "…ねえ、!co11!おさむ!!co15は\\n大人になったら何になりたい？",
-  "en": ""
+  "en": "...Hey, !co11!おさむ!!co15. What do you\\nwant to be... when you grow up?"
  },
  {
   "id": "S_0123:112",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ？　将来の夢？",
-  "en": ""
+  "en": "Huh? You mean my dream for the future?"
  },
  {
   "id": "S_0123:114",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co13!夢!!co15だけど…？",
-  "en": ""
+  "en": "It's !co13!夢!!co15, I guess...?"
  },
  {
   "id": "S_0123:116",
   "box": "say",
   "speaker": "!いく!",
   "jp": "へえ…　そうなんだ。\\n!co11!おさむ!!co15らしいね。",
-  "en": ""
+  "en": "Oh... I see. That's just like you, !co11!おさむ!!co15."
  },
  {
   "id": "S_0123:118",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…どうしたの？　急に。",
-  "en": ""
+  "en": "...Why do you ask, all of a sudden?"
  },
  {
   "id": "S_0123:120",
   "box": "say",
   "speaker": "!いく!",
   "jp": "うん…　ぼくはね\\nパイロットになりたいんだけど…",
-  "en": ""
+  "en": "Well... Me, I want to be a pilot..."
  },
  {
   "id": "S_0123:122",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ヒコーキに乗って、色んな国に\\n行ってみたいんだ。",
-  "en": ""
+  "en": "I want to get in an airplane...\\nand go to all kinds of countries."
  },
  {
   "id": "S_0123:124",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へえ～、パイロットか…\\nカッコイイね。",
-  "en": ""
+  "en": "Wow, a pilot... That's cool."
  },
  {
   "id": "S_0123:126",
   "box": "say",
   "speaker": "!いく!",
   "jp": "うん。ぼくのじいちゃん\\n昔はパイロットだったんだよ。",
-  "en": ""
+  "en": "Yeah. My grandpa...\\nused to be a pilot, a long time ago."
  },
  {
   "id": "S_0123:128",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "おじいちゃんが？　すごいね～！",
-  "en": ""
+  "en": "Your grandpa? That's amazing!"
  },
  {
   "id": "S_0123:130",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ぼく、一緒に世界中を飛ぼうって\\nじいちゃんと約束したんだ…",
-  "en": ""
+  "en": "I promised Grandpa...\\nwe'd fly all around the world together..."
  },
  {
   "id": "S_0123:132",
   "box": "say",
   "speaker": "!いく!",
   "jp": "…でも、最近じいちゃん\\nあんまり元気がなくて…",
-  "en": ""
+  "en": "...But lately, Grandpa...\\nhasn't been doing so well..."
  },
  {
   "id": "S_0123:134",
@@ -521,14 +521,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!いく!!co15\\n　さみしそうだなあ…）",
-  "en": ""
+  "en": "(!co11!いく!!co15 looks so lonely...)"
  },
  {
   "id": "S_0123:138",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…あら、!co11!おさむ!!co15。\\nこんな所で会うなんて、奇遇ね。",
-  "en": ""
+  "en": "...My, !co11!おさむ!!co15. To meet you in a\\nplace like this... What a coincidence."
  },
  {
   "id": "S_0123:140",
@@ -543,63 +543,63 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…!co11!おさむ!!co15って、いつも\\nヒマそうでいいわよね。",
-  "en": ""
+  "en": "...How nice it must be, !co11!おさむ!!co15,\\nto always have so much time to kill."
  },
  {
   "id": "S_0123:144",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　そ、そんなことはないけど…",
-  "en": ""
+  "en": "Huh? N-no, I wouldn't say that..."
  },
  {
   "id": "S_0123:146",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!まこと!!co15も、けっこう\\n　ヒマそうに見えるけどね…）",
-  "en": ""
+  "en": "(You look like you've got plenty\\nof time yourself, !co11!まこと!!co15...)"
  },
  {
   "id": "S_0123:148",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…ねえ、!co11!おさむ!!co15。\\n焼却炉のウワサ、知ってる？",
-  "en": ""
+  "en": "...Say, !co11!おさむ!!co15. Have you heard\\nthe rumor about the incinerator?"
  },
  {
   "id": "S_0123:150",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ？　あ、焼却炉って…　!co12校舎裏!co15の？",
-  "en": ""
+  "en": "Huh? Oh, the incinerator...\\nThe one !co12behind the school!co15?"
  },
  {
   "id": "S_0123:152",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ええ、七不思議の１つなんだけど…",
-  "en": ""
+  "en": "Yes. It is one of the Seven Mysteries..."
  },
  {
   "id": "S_0123:154",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ずっと昔、あの焼却炉でね\\n事故があったんですって…",
-  "en": ""
+  "en": "Long, long ago, they say, there was\\nan accident at that incinerator..."
  },
  {
   "id": "S_0123:156",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "じ、事故…？",
-  "en": ""
+  "en": "A-an accident...?"
  },
  {
   "id": "S_0123:158",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ええ…　あやまって\\n人が焼かれてしまう事故がね。",
-  "en": ""
+  "en": "Yes... An accident in which\\na person... was burned."
  },
  {
   "id": "S_0123:160",
@@ -614,56 +614,56 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "だから、あの焼却炉には\\nいまでもその人の霊がいて…",
-  "en": ""
+  "en": "And so, that person's spirit haunts\\nthe incinerator to this very day..."
  },
  {
   "id": "S_0123:164",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "近づくと、引きずり込まれるんだって…",
-  "en": ""
+  "en": "They say if you go near... it drags you in."
  },
  {
   "id": "S_0123:166",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うわ…　怖いね…",
-  "en": ""
+  "en": "U-ugh... That's scary..."
  },
  {
   "id": "S_0123:168",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…くふふ、ホントかどうか\\n知りたいと思わない？",
-  "en": ""
+  "en": "...Kufufu. Don't you want to know if it's true?"
  },
  {
   "id": "S_0123:170",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、う～ん…　知りたいような\\n知りたくないような…",
-  "en": ""
+  "en": "U-um... I sort of do, and I sort of don't..."
  },
  {
   "id": "S_0123:172",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "!co11!おさむ!!co15、調べてきてよ。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, go and investigate it for me."
  },
  {
   "id": "S_0123:174",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "な、なんでボクが…！？",
-  "en": ""
+  "en": "Wh-why me...!?"
  },
  {
   "id": "S_0123:176",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "いいじゃない、男の子なんだし。\\n…じゃあ、頼んだわよ。",
-  "en": ""
+  "en": "Why not? You're a boy, after all.\\n...I'm counting on you, then."
  },
  {
   "id": "S_0123:178",
@@ -678,14 +678,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（そんなに知りたいなら\\n　自分で調べればいいのに…）",
-  "en": ""
+  "en": "(If you want to know that badly,\\ngo look into it yourself...)"
  },
  {
   "id": "S_0123:182",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "焼却炉のウワサ…\\nホントかどうか調べてきてね。",
-  "en": ""
+  "en": "The rumor of the incinerator...\\nGo and find out if it is true."
  },
  {
   "id": "S_0123:184",
@@ -700,7 +700,7 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "焼却炉の真相、何か分かった？",
-  "en": ""
+  "en": "The truth about the incinerator...\\nHave you learned anything?"
  },
  {
   "id": "S_0123:188",
@@ -739,14 +739,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!まこと!!co15、焼却炉の\\n真相が分かったよ。",
-  "en": ""
+  "en": "!co11!まこと!!co15, I found out the\\ntruth about the incinerator."
  },
  {
   "id": "S_0123:198",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…あら、本当に行ってきてくれたの？",
-  "en": ""
+  "en": "...My, you actually went and did it?"
  },
  {
   "id": "S_0123:200",
@@ -761,35 +761,35 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "実はね、近づくと危ないから\\n!co11!井上先生!!co15が作った話なんだって。",
-  "en": ""
+  "en": "See, it's dangerous to go near,\\nso !co11!井上先生!!co15 made the story up."
  },
  {
   "id": "S_0123:204",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "え、作り話…？",
-  "en": ""
+  "en": "What, a made-up story...?"
  },
  {
   "id": "S_0123:206",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、事故とか霊の話とか\\nぜんぶウソなんだって。",
-  "en": ""
+  "en": "Yeah. The accident, the spirit,\\nshe says it was all a lie."
  },
  {
   "id": "S_0123:208",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "はあ…　な～んだ、つまんないの。",
-  "en": ""
+  "en": "Haah... Oh. How dull."
  },
  {
   "id": "S_0123:210",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "やっぱり、真実なんて\\nいつもそんなものよね。",
-  "en": ""
+  "en": "I might have known.\\nThe truth is always such a letdown."
  },
  {
   "id": "S_0123:212",
@@ -804,14 +804,14 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…それにしても、!co11!おさむ!!co15って\\nホントにヒマな人よね。",
-  "en": ""
+  "en": "...Even so, !co11!おさむ!!co15,\\nyou really do have time to kill."
  },
  {
   "id": "S_0123:216",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ、そんなことないけど…",
-  "en": ""
+  "en": "Huh? No, I don't..."
  },
  {
   "id": "S_0123:218",
@@ -834,21 +834,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（せ、せっかく調べてきたのに…）",
-  "en": ""
+  "en": "(A-after I went to all that trouble to find out...)"
  },
  {
   "id": "S_0123:224",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "あんた、もうすぐ\\n転校しちゃうのね…",
-  "en": ""
+  "en": "So you'll be changing schools soon..."
  },
  {
   "id": "S_0123:226",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "オススメの本\\nまだ、いっぱいあったんだけどな…",
-  "en": ""
+  "en": "And I still had so many books\\nto recommend to you..."
  },
  {
   "id": "S_0123:228",
@@ -863,21 +863,21 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "私がいま書いてる小説",
-  "en": ""
+  "en": "The novel I am writing now..."
  },
  {
   "id": "S_0123:232",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "あんたが転校するまでには\\n間に合わないわね…",
-  "en": ""
+  "en": "It won't be finished in time,\\nbefore you change schools..."
  },
  {
   "id": "S_0123:234",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "あれ、!co11!おさむ!!co15…？",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15...?"
  },
  {
   "id": "S_0123:236",
@@ -892,140 +892,140 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…まだこんな所にいたの。",
-  "en": ""
+  "en": "...Still here, are you?"
  },
  {
   "id": "S_0123:240",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "準備とか、あるんじゃないの？\\n明日、引っ越しでしょ。",
-  "en": ""
+  "en": "Don't you have to get ready?\\nYou're moving tomorrow."
  },
  {
   "id": "S_0123:242",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…うん、大丈夫だよ。",
-  "en": ""
+  "en": "...Yeah, it's okay."
  },
  {
   "id": "S_0123:244",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "そう…　ならいいけど。",
-  "en": ""
+  "en": "I see... Very well, then."
  },
  {
   "id": "S_0123:246",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ホントは…",
-  "en": ""
+  "en": "To tell the truth..."
  },
  {
   "id": "S_0123:248",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "!co11!おさむ!!co15が転校する前に\\n小説書き終えて",
-  "en": ""
+  "en": "I wanted to finish my novel before\\nyou changed schools, !co11!おさむ!!co15..."
  },
  {
   "id": "S_0123:250",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "読んでもらいたかったんだけどなぁ…。",
-  "en": ""
+  "en": "...and have you read it..."
  },
  {
   "id": "S_0123:252",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうか…。\\nまだ、とても書き終えないの？",
-  "en": ""
+  "en": "Oh... You're still nowhere near done writing it?"
  },
  {
   "id": "S_0123:254",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "う～ん、まだまだ。",
-  "en": ""
+  "en": "Hmm. Nowhere near."
  },
  {
   "id": "S_0123:256",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "インスピレーションが\\nどんどん沸いちゃって…。",
-  "en": ""
+  "en": "The inspiration... just keeps gushing forth..."
  },
  {
   "id": "S_0123:258",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へぇ～、すごいねぇ。\\n大長編になるのかな？",
-  "en": ""
+  "en": "Wow, that's amazing.\\nIs it going to be a giant epic?"
  },
  {
   "id": "S_0123:260",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ううん。インスピレーションが\\n沸きすぎちゃって…",
-  "en": ""
+  "en": "No. There is so much\\ninspiration gushing forth..."
  },
  {
   "id": "S_0123:262",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "まだぜんぜん書き出せないの。",
-  "en": ""
+  "en": "...that I haven't been able\\nto write a single word."
  },
  {
   "id": "S_0123:264",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、…そうなんだ…。",
-  "en": ""
+  "en": "Oh... I see..."
  },
  {
   "id": "S_0123:266",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（構想がまとまるまで\\n　まだだいぶかかりそうだな…）",
-  "en": ""
+  "en": "(Sounds like it'll take a good while\\nbefore she has it worked out...)"
  },
  {
   "id": "S_0123:268",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "でもさぁ、また遊びに来るでしょ？",
-  "en": ""
+  "en": "But you will come back to visit, won't you?"
  },
  {
   "id": "S_0123:270",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん。…もちろん。",
-  "en": ""
+  "en": "Yeah. ...Of course."
  },
  {
   "id": "S_0123:272",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "そのころには、きっと書き上げてるよ。",
-  "en": ""
+  "en": "I'm sure I will have finished writing it by then."
  },
  {
   "id": "S_0123:274",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、そうだね。\\nその時は、きっと読ませてね。",
-  "en": ""
+  "en": "Yeah, I bet. Let me read it when I come, okay?"
  },
  {
   "id": "S_0123:276",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふ\\n期待してちょうだいな！",
-  "en": ""
+  "en": "Kufufu... You may look forward to it!"
  },
  {
   "id": "S_0123:278",
@@ -1040,14 +1040,14 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…まだこんな所にいたの？\\n準備とか、あるんじゃないの？",
-  "en": ""
+  "en": "...Still here, are you?\\nDon't you have to get ready?"
  },
  {
   "id": "S_0123:282",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "明日、引っ越しでしょ。",
-  "en": ""
+  "en": "You're moving tomorrow."
  },
  {
   "id": "S_0123:284",
@@ -1062,14 +1062,14 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふ…、まぁ、毎日通った学校も\\nこれで見納めだもんね。",
-  "en": ""
+  "en": "Kufufu... Well, it is your last look at\\nthe school you came to each day."
  },
  {
   "id": "S_0123:288",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ゆっくりと感傷にひたるのも…\\nロマンチックかなぁ？",
-  "en": ""
+  "en": "To steep yourself slowly in sentiment...\\nHow romantic, perhaps?"
  },
  {
   "id": "S_0123:290",
@@ -1083,14 +1083,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（どうしても、物語に\\n　しちゃうんだよなぁ…）",
-  "en": ""
+  "en": "(She just can't help turning\\neverything into a story...)"
  },
  {
   "id": "S_0123:294",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "!co11!おさむ!!co15、またいつか\\n遊びに来てね。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, come back and visit us someday."
  },
  {
   "id": "S_0123.ws:11d2",
@@ -1104,77 +1104,77 @@
   "box": "say",
   "speaker": "",
   "jp": "　　　～ブランコジャンプのコツ～",
-  "en": ""
+  "en": "-- Swing Jump Tips --"
  },
  {
   "id": "S_0123:298",
   "box": "say",
   "speaker": "",
   "jp": "ブランコが高い位置にあるときに\\n!co13タイミングよくＡボタンを押す!co15と",
-  "en": ""
+  "en": "When the swing is up high, !co13press\\nthe A Button at the right moment!co15"
  },
  {
   "id": "S_0123:300",
   "box": "say",
   "speaker": "",
   "jp": "より遠くまで飛ぶことができます。",
-  "en": ""
+  "en": "and you can jump even farther."
  },
  {
   "id": "S_0123:302",
   "box": "say",
   "speaker": "",
   "jp": "めざせ新記録！",
-  "en": ""
+  "en": "Go for a new record!"
  },
  {
   "id": "S_0123:304",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いまのは…　!数２!ｃｍくらいかな。",
-  "en": ""
+  "en": "I'd say that was... about !数２! cm."
  },
  {
   "id": "S_0123:306",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いまのは…　!数!ｍくらいかな。",
-  "en": ""
+  "en": "I'd say that was... about !数! m."
  },
  {
   "id": "S_0123:308",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いまのは…　!数!ｍ!数２!ｃｍくらいかな。",
-  "en": ""
+  "en": "I'd say that was... about !数! m !数２! cm."
  },
  {
   "id": "S_0123:310",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、まあまあかな…？",
-  "en": ""
+  "en": "Hmm, not too bad, I guess...?"
  },
  {
   "id": "S_0123:312",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やった！　新記録！",
-  "en": ""
+  "en": "Yes! A new record!"
  },
  {
   "id": "S_0123:314",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ、やった～！　最高記録だ～！",
-  "en": ""
+  "en": "Heh heh heh, I did it! My best record ever!"
  },
  {
   "id": "S_0123:316",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "惜しいなあ…",
-  "en": ""
+  "en": "Aw, so close..."
  },
  {
   "id": "S_0123:318",
@@ -1189,7 +1189,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "はぁ…　ぜんぜんダメだ…",
-  "en": ""
+  "en": "Haah... That was terrible..."
  },
  {
   "id": "S_0123:322",

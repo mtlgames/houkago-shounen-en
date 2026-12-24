@@ -33,19 +33,19 @@
   "id": "ovl1:020be690",
   "jp": "＜はやい＞",
   "ptr": "020b22f4 020b230c",
-  "en": ""
+  "en": "< Fast >"
  },
  {
   "id": "ovl1:020be69c",
   "jp": "＜ふつう＞",
   "ptr": "020b22f0 020b2308",
-  "en": ""
+  "en": "< Normal >"
  },
  {
   "id": "ovl1:020be6a8",
   "jp": "＜ゆっくり＞",
   "ptr": "020b22ec 020b2304",
-  "en": ""
+  "en": "< Slow >"
  },
  {
   "id": "ovl1:020becd8",
@@ -57,37 +57,37 @@
   "id": "ovl1:020becf0",
   "jp": "設定を変更しました",
   "ptr": "0208bfd4 02095698",
-  "en": ""
+  "en": "Settings changed."
  },
  {
   "id": "ovl1:020bed04",
   "jp": "持ち物はありません",
   "ptr": "02090d34",
-  "en": ""
+  "en": "You have no items."
  },
  {
   "id": "ovl1:020bed18",
   "jp": "物語中の時間の",
   "ptr": "02092020",
-  "en": ""
+  "en": "Choose how fast"
  },
  {
   "id": "ovl1:020bed28",
   "jp": "進み方を選択す",
   "ptr": "02092024",
-  "en": ""
+  "en": "time passes"
  },
  {
   "id": "ovl1:020bed38",
   "jp": "ることができま",
   "ptr": "02092028",
-  "en": ""
+  "en": "in the"
  },
  {
   "id": "ovl1:020bed48",
   "jp": "す。",
   "ptr": "0209202c",
-  "en": ""
+  "en": "story."
  },
  {
   "id": "ovl1:020bed50",
@@ -1013,955 +1013,955 @@
   "id": "ovl1:020bfb8c",
   "jp": "色とりどりの@３つぶ入り@ラムネ。",
   "ptr": "020bf010",
-  "en": ""
+  "en": "Colorful ramune@candy. Three to a@pack."
  },
  {
   "id": "ovl1:020bfbb0",
   "jp": "きなこの味が@やみつきになる@おやつ。",
   "ptr": "020bf004",
-  "en": ""
+  "en": "A snack whose@kinako taste gets@you hooked."
  },
  {
   "id": "ovl1:020bfbd8",
   "jp": "c*03cに@もらった昭和町@商店の割引券。",
   "ptr": "020bf31c",
-  "en": ""
+  "en": "A Showa-cho@Store discount@coupon from@c*03c."
  },
  {
   "id": "ovl1:020bfc00",
   "jp": "息を切らせて@ボクを見送りに来てくれた。",
   "ptr": "020bf1f0",
-  "en": ""
+  "en": "Came running, all@out of breath, to@see me off."
  },
  {
   "id": "ovl1:020bfc28",
   "jp": "学校の黒板に@置いてあった@白いチョーク。",
   "ptr": "020bf358",
-  "en": ""
+  "en": "White chalk that@was lying by the@school blackboard."
  },
  {
   "id": "ovl1:020bfc54",
   "jp": "昭和町の風景を描いた水彩画。とっても上手。",
   "ptr": "020bf1fc",
-  "en": ""
+  "en": "A watercolor of the@Showa-cho scenery.@It's really good."
  },
  {
   "id": "ovl1:020bfc80",
   "jp": "これをcあられ屋@のおばあちゃんc@に渡すと…",
   "ptr": "020bf378 020bf37c 020bf380 020bf384 020bf388",
-  "en": ""
+  "en": "If I give this to {the@Arareya granny}..."
  },
  {
   "id": "ovl1:020bfcac",
   "jp": "クラスのマドンナ@みたいな存在。@男子に人気。",
   "ptr": "020beeac",
-  "en": ""
+  "en": "Like the belle of the@class. Popular with the@boys."
  },
  {
   "id": "ovl1:020bfcdc",
   "jp": "いつも明るくて@元気いっぱいの@クラスメート。",
   "ptr": "020bee28",
-  "en": ""
+  "en": "A classmate who's@always cheerful and@full of energy."
  },
  {
   "id": "ovl1:020bfd0c",
   "jp": "乱暴者でクラスの@ガキ大将きどりの@イヤなやつ。",
   "ptr": "020bee08",
-  "en": ""
+  "en": "A bully who acts like@the boss of the class. A@real jerk."
  },
  {
   "id": "ovl1:020bfd3c",
   "jp": "人気マンガ「鋼鉄@マシンダン」の@主役ロボット。",
   "ptr": "020bf04c",
-  "en": ""
+  "en": "The main robot of@the hit manga@\"Steel Machindan\"."
  },
  {
   "id": "ovl1:020bfd6c",
   "jp": "勉強もスポーツも@できる、ちょっと@キザなやつ。",
   "ptr": "020bee38",
-  "en": ""
+  "en": "Good at both@schoolwork and sports.@Kind of a show-off."
  },
  {
   "id": "ovl1:020bfd9c",
   "jp": "クラスでいちばん@背が高くて、男子@よりも力持ち？",
   "ptr": "020bee48",
-  "en": ""
+  "en": "The tallest in the@class. Stronger than@the boys, even?"
  },
  {
   "id": "ovl1:020bfdd0",
   "jp": "モチモチして@おもちっぽい@おやつ。@１２つぶ入り。",
   "ptr": "020bf008",
-  "en": ""
+  "en": "A chewy snack,@kind of like rice@cake. 12 pieces."
  },
  {
   "id": "ovl1:020bfe04",
   "jp": "思わず食べたく@なっちゃう@ニオイつきの@消しゴム。",
   "ptr": "020bf02c",
-  "en": ""
+  "en": "A scented eraser@that makes you@want to eat it."
  },
  {
   "id": "ovl1:020bfe38",
   "jp": "からみあった@２つの棒が@はずれそうで@はずれない…",
   "ptr": "020bf030",
-  "en": ""
+  "en": "Two tangled rods@that look like they'll@come apart, but@don't..."
  },
  {
   "id": "ovl1:020bfe6c",
   "jp": "なんだか平たい@マシン。@軽いのは屋根が@ないから？",
   "ptr": "020bf178",
-  "en": ""
+  "en": "A machine that's@sort of flat. Is it@light because it has@no roof?"
  },
  {
   "id": "ovl1:020bfea0",
   "jp": "だんだん海が@近づいてきた。c*03cが@とてもつらそう…",
   "ptr": "020bf214 020bf218",
-  "en": ""
+  "en": "The sea's getting@closer. c*03c looks@worn out..."
  },
  {
   "id": "ovl1:020bfed4",
   "jp": "ギンガムの@パイロット。@正義の熱血漢で@空手の達人。",
   "ptr": "020bf050",
-  "en": ""
+  "en": "Gingam's pilot. A@hot-blooded hero@and karate master."
  },
  {
   "id": "ovl1:020bff08",
   "jp": "飲みすぎると@骨がとけるって@言うけど…@ホントかな？",
   "ptr": "020bf348",
-  "en": ""
+  "en": "They say too much@of it melts your@bones... Is that@true?"
  },
  {
   "id": "ovl1:020bff3c",
   "jp": "お母さんに頼ま@れたハガキ。@忘れずに出して@おこう。",
   "ptr": "020bf35c",
-  "en": ""
+  "en": "A postcard Mom@asked me to mail.@Better not forget."
  },
  {
   "id": "ovl1:020bff70",
   "jp": "ちょっと怖かったけど、幽霊@なんてどこにもいなかった。",
   "ptr": "020bf1ec",
-  "en": ""
+  "en": "It was a bit scary,@but there was no@ghost anywhere."
  },
  {
   "id": "ovl1:020bffa8",
   "jp": "工作が得意で@ハカセのような@クラスメート。@ガリベン。",
   "ptr": "020bedf8",
-  "en": ""
+  "en": "A classmate who's@good at making things,@like a little professor.@A total grind."
  },
  {
   "id": "ovl1:020bffe0",
   "jp": "廊下で見つけた@消しゴム。@中に名前が書い@てあるけど…",
   "ptr": "020bf328",
-  "en": ""
+  "en": "An eraser I found@in the hallway.@There's a name@inside, but..."
  },
  {
   "id": "ovl1:020c0018",
   "jp": "おいしそうな@コロッケ。@見てるとおなか@がすいてくる。",
   "ptr": "020bf340",
-  "en": ""
+  "en": "A tasty-looking@croquette. Just@looking at it makes@me hungry."
  },
  {
   "id": "ovl1:020c0050",
   "jp": "だんだん遠のく昭和町の風景。いつまでも手を振っていた…",
   "ptr": "020bf200",
-  "en": ""
+  "en": "Showa-cho, farther@and farther away.@Waving on and on..."
  },
  {
   "id": "ovl1:020c0088",
   "jp": "ひみつ基地で@記念に撮った@思い出の写真。…なんの記念？",
   "ptr": "020bf21c 020bf220 020bf224 020bf228 020bf22c 020bf230",
-  "en": ""
+  "en": "A souvenir photo@from the secret@base. ...Souvenir of@what?"
  },
  {
   "id": "ovl1:020c00c0",
   "jp": "５年生のときに@転校してきた@元気いっぱいの@明るい女子。",
   "ptr": "020bee98",
-  "en": ""
+  "en": "Transferred here in 5th@grade. A cheerful girl,@full of energy."
  },
  {
   "id": "ovl1:020c00f8",
   "jp": "フルーツ味の@ひとくちガム。@小さなガムが@４つ入ってる。",
   "ptr": "020bf00c",
-  "en": ""
+  "en": "Fruity bite-size@gum. Four little@pieces inside."
  },
  {
   "id": "ovl1:020c0130",
   "jp": "裏山で見つけた@小さな花。女子@にあげたら@よろこびそう。",
   "ptr": "020bf330",
-  "en": ""
+  "en": "A little flower from@the back hill. A girl@might like it."
  },
  {
   "id": "ovl1:020c0168",
   "jp": "やき鳥みたいな@串のおやつ。@味はもちろん@甘いカステラ。",
   "ptr": "020bf018",
-  "en": ""
+  "en": "A snack on a stick,@like yakitori. It's@sweet castella, of@course."
  },
  {
   "id": "ovl1:020c01a0",
   "jp": "cまゆみcが学校で@拾った指輪。@ジャンケンで@勝ち取った。",
   "ptr": "020bf33c",
-  "en": ""
+  "en": "{Mayumi's} ring,@found at school. I@won it at rock,@paper, scissors."
  },
  {
   "id": "ovl1:020c01d8",
   "jp": "クラスではあん@まり人気がない@パン。おいしい@のになあ…",
   "ptr": "020bf344",
-  "en": ""
+  "en": "A bread my class@isn't crazy about.@It's so good,@though..."
  },
  {
   "id": "ovl1:020c0210",
   "jp": "文字ばっかりの@難しそうな本。@読むと頭が@痛くなりそう。",
   "ptr": "020bf338",
-  "en": ""
+  "en": "A hard-looking@book, all words.@Reading it might@hurt my head."
  },
  {
   "id": "ovl1:020c0248",
   "jp": "ボールを投げ入れると、カミナリが落ちてくる恐怖のおやじ。",
   "ptr": "020bf1e0",
-  "en": ""
+  "en": "Throw a ball in, and@this terror of an old@man thunders at@you."
  },
  {
   "id": "ovl1:020c0284",
   "jp": "魔法のランプと@空飛ぶ座布団で@世界中を旅する@少年の物語。",
   "ptr": "020bf05c",
-  "en": ""
+  "en": "A boy travels the@world with a magic@lamp and a flying@cushion."
  },
  {
   "id": "ovl1:020c02c0",
   "jp": "cカミナリ親父cの@家から取り返し@たボール。@怖かったなあ…",
   "ptr": "020bf314",
-  "en": ""
+  "en": "The ball I got back@from {Old Man@Thunder's} house.@That was scary..."
  },
  {
   "id": "ovl1:020c02fc",
   "jp": "ゴミ捨て場に@落ちてた切手。@あまり見たこと@ない絵だけど…",
   "ptr": "020bf318",
-  "en": ""
+  "en": "A stamp from the@garbage dump.@You don't see this@picture much..."
  },
  {
   "id": "ovl1:020c0338",
   "jp": "シュガーなんと@かっていうアイ@ドルグループの@ブロマイド。",
   "ptr": "020bf334",
-  "en": ""
+  "en": "A star photo of@that idol group,@Sugar-something."
  },
  {
   "id": "ovl1:020c0374",
   "jp": "すっぱさがクセ@になるおやつ。@ザリガニ釣りの@エサにも○。",
   "ptr": "020beff0 020bf34c",
-  "en": ""
+  "en": "So sour you can't@stop eating it.@Good crayfish bait,@too!"
  },
  {
   "id": "ovl1:020c03b0",
   "jp": "いつも本ばっかり@読んでいて@何を考えているか@分からない。",
   "ptr": "020bee5c",
-  "en": ""
+  "en": "Always reading books. I@can't tell what she's@thinking."
  },
  {
   "id": "ovl1:020c03ec",
   "jp": "ベトベトして@歯にくっつくけ@ど、とってもお@いしいおやつ。",
   "ptr": "020beff4 020bf350",
-  "en": ""
+  "en": "Sticky, and it gets@stuck in your teeth,@but it's really good."
  },
  {
   "id": "ovl1:020c0428",
   "jp": "軽くて滑りやすい@レース向きの車。@コースアウトに@ご用心。",
   "ptr": "020bf14c",
-  "en": ""
+  "en": "A light, slippery car@made for racing.@Don't slide off the@course!"
  },
  {
   "id": "ovl1:020c0464",
   "jp": "５枚あつめて@おもちゃのカン@ヅメに応募しよ@う。あと何枚？",
   "ptr": "020bf364 020bf368 020bf36c 020bf370 020bf374",
-  "en": ""
+  "en": "Collect five and@send off for a Toy@Can. How many to@go?"
  },
  {
   "id": "ovl1:020c04a0",
   "jp": "引っ越しの前日cまゆみcと一緒に撮ってもらった思い出の写真。",
   "ptr": "020bf234",
-  "en": ""
+  "en": "{Mayumi's} and my@keepsake photo@from the day before@we moved."
  },
  {
   "id": "ovl1:020c04dc",
   "jp": "海をめざして@ボクらの冒険がはじまった。@c*03cだけつらそう…",
   "ptr": "020bf204 020bf208",
-  "en": ""
+  "en": "Off to the sea! Our@adventure began.@Only c*03c looked@beat..."
  },
  {
   "id": "ovl1:020c0518",
   "jp": "カリカリあられ@に、こうばしい@ソースの香りが@ベストマッチ！",
   "ptr": "020bf024",
-  "en": ""
+  "en": "Crunchy arare and@savory sauce: a@perfect match!"
  },
  {
   "id": "ovl1:020c0554",
   "jp": "体が弱くて、まだ@一度も学校に@来たことがない@クラスメート。",
   "ptr": "020bee18",
-  "en": ""
+  "en": "A classmate too frail@to have ever come to@school yet."
  },
  {
   "id": "ovl1:020c0590",
   "jp": "ボクのクツ箱に@入ってた人形。@誰かまちがえて@入れたのかな？",
   "ptr": "020bf320",
-  "en": ""
+  "en": "A doll from my@shoe locker. Did@somebody put it@there by mistake?"
  },
  {
   "id": "ovl1:020c05cc",
   "jp": "正面から見ると@カエルに似てる？@低い姿勢で@当たり負けない！",
   "ptr": "020bf150",
-  "en": ""
+  "en": "Looks like a frog@from the front? So@low, it won't lose a@shove!"
  },
  {
   "id": "ovl1:020c0608",
   "jp": "あたりの強さは@最強のクラス！@あつかいにくい@のが玉にキズ。",
   "ptr": "020bf15c",
-  "en": ""
+  "en": "One of the hardest@hitters! Too bad it's@hard to handle."
  },
  {
   "id": "ovl1:020c0644",
   "jp": "未来的なボディー@のすごいヤツ！@バランスの良い@万能タイプ。",
   "ptr": "020bf160",
-  "en": ""
+  "en": "An amazing car@with a futuristic@body! A balanced@all-rounder."
  },
  {
   "id": "ovl1:020c0680",
   "jp": "大人気放送中の@刑事ドラマに@登場するマシン。@滑りやすさが◎",
   "ptr": "020bf170",
-  "en": ""
+  "en": "The machine from@the hit cop show@on TV now. Slides@like a dream."
  },
  {
   "id": "ovl1:020c06bc",
   "jp": "とても気が弱い@泣き虫なやつで@いつもみんなに@からかわれてる。",
   "ptr": "020bedd8",
-  "en": ""
+  "en": "Really timid and a@crybaby. Everybody's@always teasing him."
  },
  {
   "id": "ovl1:020c06fc",
   "jp": "ＴＶギャグアニメ@「天才ドジオ」の@名物シーン。@とても痛そう。",
   "ptr": "020bf060",
-  "en": ""
+  "en": "A famous scene@from the TV gag@anime \"Dojio the@Genius\". Looks@painful."
  },
  {
   "id": "ovl1:020c073c",
   "jp": "一緒にひみつ基地@を作った仲間。@落語家になりたい@らしいけど…",
   "ptr": "020bedcc",
-  "en": ""
+  "en": "We built the secret@base together. Says he@wants to be a rakugo@storyteller, but..."
  },
  {
   "id": "ovl1:020c077c",
   "jp": "ほろ苦さは@ちょっとだけ@大人の気分。@お風呂あがりに@飲みたい。",
   "ptr": "020bf038",
-  "en": ""
+  "en": "A bit bitter, a bit@grown-up. I want@one after my bath."
  },
  {
   "id": "ovl1:020c07bc",
   "jp": "いつも、ボンヤリ@何かを考えてる。@よく分からない@クラスメート。",
   "ptr": "020bee70",
-  "en": ""
+  "en": "Always daydreaming@about something. A@classmate I don't@really get."
  },
  {
   "id": "ovl1:020c07fc",
   "jp": "ギンガムに登場@するナゾのロボ。@よろい武者風の@デザインが人気。",
   "ptr": "020bf078",
-  "en": ""
+  "en": "The mystery robot@in Gingam. Its@samurai armor look@is a hit."
  },
  {
   "id": "ovl1:020c083c",
   "jp": "一緒にひみつ基地@を作った仲間。@いつもみんなを@笑わせてくれる。",
   "ptr": "020bedc0",
-  "en": ""
+  "en": "We built the secret@base together. Always@makes everybody laugh."
  },
  {
   "id": "ovl1:020c087c",
   "jp": "スピード重視の@レーサーカー。@このカッコ良さは@時代を超える！？",
   "ptr": "020bf164",
-  "en": ""
+  "en": "A racer built for@speed. Will its cool@looks never go out@of style!?"
  },
  {
   "id": "ovl1:020c08bc",
   "jp": "最強のあたりと@ヘビー級ボディで@どんなライバルも@けちらせるぞ！",
   "ptr": "020bf17c",
-  "en": ""
+  "en": "With the hardest hit@and a heavyweight@body, it'll send any@rival flying!"
  },
  {
   "id": "ovl1:020c08fc",
   "jp": "少しだけ不安もあったけど@みんなとなら@たどり着けると信じていた。",
   "ptr": "020bf20c 020bf210",
-  "en": ""
+  "en": "I was a little@worried, but I@believed we'd all@make it."
  },
  {
   "id": "ovl1:020c0940",
   "jp": "マンガ「おいら@バンカラ」の@主人公。@柔道の達人で@ケンカも強い。",
   "ptr": "020bf06c",
-  "en": ""
+  "en": "The hero of the@manga \"I'm a@Roughneck\". A judo@master, tough in a@fight."
  },
  {
   "id": "ovl1:020c0984",
   "jp": "ＴＶアニメ。@地球の平和を@守るため@メカ怪獣と戦う@巨大ロボット。",
   "ptr": "020bf07c",
-  "en": ""
+  "en": "TV anime. A giant@robot fights mecha@monsters to keep@Earth at peace."
  },
  {
   "id": "ovl1:020c09c8",
   "jp": "これを聞くと@勉強に集中でき@るらしい。@…これで宿題も@カンペキ？",
   "ptr": "020bf324",
-  "en": ""
+  "en": "They say hearing@this helps you@study. ...So@homework's a@cinch now?"
  },
  {
   "id": "ovl1:020c0a0c",
   "jp": "海へ冒険した@ときの写真。@このときはまだ帰りのことを@考えてない。",
   "ptr": "020bf1f4",
-  "en": ""
+  "en": "On our trip to the@sea. Nobody was@thinking of the way@home yet."
  },
  {
   "id": "ovl1:020c0a50",
   "jp": "クラスの委員長。@マジメで、いつも@ボクたちのことを@注意してくる。",
   "ptr": "020bee84",
-  "en": ""
+  "en": "The Class Rep. Serious,@and always getting@after us."
  },
  {
   "id": "ovl1:020c0a94",
   "jp": "一緒にひみつ基地@を作った仲間。@ボクたちの中では@リーダー的存在。",
   "ptr": "020bede8",
-  "en": ""
+  "en": "We built the secret@base together. He's@sort of the leader of@our gang."
  },
  {
   "id": "ovl1:020c0ad8",
   "jp": "バランスの取れた@使いやすい車。@黒い色で強そうな@気分になれる！？",
   "ptr": "020bf144",
-  "en": ""
+  "en": "A balanced, easy@car. Does the black@make you feel@tough!?"
  },
  {
   "id": "ovl1:020c0b1c",
   "jp": "四角い箱みたい。@カッシリとした@重たいボディーで@すもう向きの車。",
   "ptr": "020bf154",
-  "en": ""
+  "en": "Like a square box.@A solid, heavy body@made for sumo."
  },
  {
   "id": "ovl1:020c0b60",
   "jp": "やっとの思いで@手に入れた！@ずっしり重い@マシンダンＶの@ロボット。",
   "ptr": "020bf034",
-  "en": ""
+  "en": "I finally got it! A@good, heavy robot@of Machindan V."
  },
  {
   "id": "ovl1:020c0ba4",
   "jp": "遠足のおやつに@持っていくと@リュックの中で@ボロボロになる@おやつ。",
   "ptr": "020beff8 020bf354",
-  "en": ""
+  "en": "Take it on a field@trip and it crumbles@in your backpack."
  },
  {
   "id": "ovl1:020c0be8",
   "jp": "人気ギャグマンガ@「どんぐり君」の@主人公は、帽子が@トレードマーク。",
   "ptr": "020bf08c",
-  "en": ""
+  "en": "The hero of the hit@gag manga@\"Donguri-kun\". The@hat is his@trademark."
  },
  {
   "id": "ovl1:020c0c2c",
   "jp": "お母さんから@送られてきた@１枚の絵葉書。昭和町の風景がとてもキレイ。",
   "ptr": "020bf1f8",
-  "en": ""
+  "en": "A postcard Mom@sent me. The@Showa-cho scenery@is so pretty."
  },
  {
   "id": "ovl1:020c0c74",
   "jp": "特撮ヒーロー。@犯罪組織と戦う@宇宙の刑事。@変身シーンが@カッコイイ。",
   "ptr": "020bf058",
-  "en": ""
+  "en": "Live-action hero. A@space cop against a@crime ring. Cool@transformation!"
  },
  {
   "id": "ovl1:020c0cbc",
   "jp": "サクサクとした@歯ごたえと@ラーメン風味で@お父さんにも@人気のおやつ。",
   "ptr": "020bf01c",
-  "en": ""
+  "en": "A crunchy,@ramen-flavored@snack. Dad's a fan,@too."
  },
  {
   "id": "ovl1:020c0d04",
   "jp": "重い！強い！@滑らない！の@３拍子そろった@すもう向き車。@めざせ横綱！",
   "ptr": "020bf16c",
-  "en": ""
+  "en": "Heavy! Strong! No@sliding! A sumo car@with all three. Go@for yokozuna!"
  },
  {
   "id": "ovl1:020c0d4c",
   "jp": "みんなと初めて一緒に行った@おてんと参り。夕日がとってもキレイだった…",
   "ptr": "020bf1dc",
-  "en": ""
+  "en": "Our first Sun@Pilgrimage together.@The sunset was so@pretty..."
  },
  {
   "id": "ovl1:020c0d94",
   "jp": "トンネルの奥に落ちていたブリキのおもちゃ。いったい誰が@置いたんだろ？",
   "ptr": "020bf1e8",
-  "en": ""
+  "en": "A tin toy from deep@in the tunnel. Who@could've left it@there?"
  },
  {
   "id": "ovl1:020c0ddc",
   "jp": "みんなと一緒に行った、最後のおてんと参り。この日も夕日がキレイだった…",
   "ptr": "020bf1e4",
-  "en": ""
+  "en": "Our last Sun@Pilgrimage together.@Another pretty@sunset..."
  },
  {
   "id": "ovl1:020c0e24",
   "jp": "金１枚、銀５枚@エンゼルマーク@で、おもちゃの@カンヅメを@手に入れよう！",
   "ptr": "020beffc",
-  "en": ""
+  "en": "Get a Toy Can@with Angel Marks:@one gold or five@silver!"
  },
  {
   "id": "ovl1:020c0e6c",
   "jp": "ヒモのくじつき@大・小のアメ。@おっきいのが@出ると、ちょっ@とうれしい。",
   "ptr": "020bf000",
-  "en": ""
+  "en": "Pull a string for a@big or small candy.@A big one's kind of@nice."
  },
  {
   "id": "ovl1:020c0eb4",
   "jp": "ＴＶアニメ。@赤い１号と青い@２号が合体して@ビッグガンダーに@変形する。",
   "ptr": "020bf070",
-  "en": ""
+  "en": "TV anime. Red No.@1 and blue No. 2@combine to form@Big Gunder."
  },
  {
   "id": "ovl1:020c0efc",
   "jp": "水にとかすと@ジュースになる@粉のおかし。@そのまま食べて@も、おいしい？",
   "ptr": "020bf014",
-  "en": ""
+  "en": "Powder that turns@water into juice. Is@it good just as it is,@too?"
  },
  {
   "id": "ovl1:020c0f44",
   "jp": "チューブの中に@入ったゼリー。@どうやって@チューブに入れ@てるんだろう？",
   "ptr": "020bf020",
-  "en": ""
+  "en": "Jelly inside a tube.@How do they get it@in there?"
  },
  {
   "id": "ovl1:020c0f8c",
   "jp": "コインのような@チョコレート。@包みがキレイで@はがすのが@もったいない。",
   "ptr": "020bf028",
-  "en": ""
+  "en": "Chocolate like a@coin. The@wrapper's too@pretty to peel off."
  },
  {
   "id": "ovl1:020c0fd4",
   "jp": "エンゼルマーク@で手に入れた@夢のカンヅメ。@どんなおもちゃ@が入ってる？",
   "ptr": "020bf03c",
-  "en": ""
+  "en": "The can of dreams@I got with Angel@Marks. What toys@are inside?"
  },
  {
   "id": "ovl1:020c101c",
   "jp": "裏山のてっぺん@で拾った紙のグ@ライダー。どこ@から飛んできた@んだろう？",
   "ptr": "020bf32c",
-  "en": ""
+  "en": "A paper glider@from the top of@the back hill.@Where did it fly in@from?"
  },
  {
   "id": "ovl1:020c1064",
   "jp": "赤いボディーに@リアウイングが@カッコイイ！@バランスの良い@万能タイプ。",
   "ptr": "020bf130",
-  "en": ""
+  "en": "A red body and a@cool rear wing! A@balanced@all-rounder."
  },
  {
   "id": "ovl1:020c10ac",
   "jp": "ついに当たった@金のエンゼル@マーク！　おも@ちゃのカンヅメ@に応募しよう♪",
   "ptr": "020bf360",
-  "en": ""
+  "en": "A Gold Angel Mark@at last! Time to@send off for a Toy@Can♪"
  },
  {
   "id": "ovl1:020c10f8",
   "jp": "大ヒット映画@「マッチョマック@ス」で、主人公が@乗っている車。@性能は◎。",
   "ptr": "020bf138",
-  "en": ""
+  "en": "The hero drives it in@the hit movie@\"Macho Max\".@Great performance."
  },
  {
   "id": "ovl1:020c1144",
   "jp": "なめらかな@ボディーに秘めら@れた普通の性能。@器用ビンボウと@呼ばないで！",
   "ptr": "020bf168",
-  "en": ""
+  "en": "A smooth body@hides average@performance. Don't@say \"master of@none\"!"
  },
  {
   "id": "ovl1:020c1190",
   "jp": "未来からやって@来た少年Ｊが@仲間のロボット@「流星号」と共に@悪と戦う物語。",
   "ptr": "020bf044",
-  "en": ""
+  "en": "J, a boy from the@future, fights evil@with his robot pal,@Meteor."
  },
  {
   "id": "ovl1:020c11dc",
   "jp": "ガンダーロボの@仲間ロボット。@武器は使わず@素手のみで戦う@とても渋いやつ。",
   "ptr": "020bf068",
-  "en": ""
+  "en": "Gunder Robo's@robot pal. A real@cool customer who@fights barehanded."
  },
  {
   "id": "ovl1:020c1228",
   "jp": "特撮ヒーロー。@すべてがナゾの@宇宙忍者。@何時に放送されて@いるのかもナゾ。",
   "ptr": "020bf074",
-  "en": ""
+  "en": "Live-action hero. A@space ninja, all@mystery. Even his@time slot is one."
  },
  {
   "id": "ovl1:020c1274",
   "jp": "ＴＶアニメ@「カッチャメン」@の仲間のひとり。@主人公より人気が@あるらしい。",
   "ptr": "020bf084",
-  "en": ""
+  "en": "One of the team in@the TV anime@\"Katchamen\". More@popular than the@hero."
  },
  {
   "id": "ovl1:020c12c0",
   "jp": "小さくて軽い車。@性能の低さは@あつかいやすさと@カワイイ見た目で@カバーだ！",
   "ptr": "020bf140",
-  "en": ""
+  "en": "A small, light car.@Weak, but easy to@handle, and cute to@make up for it!"
  },
  {
   "id": "ovl1:020c130c",
   "jp": "うしろ半分が@トラックみたいな@変わった車。@性能は高いけど@あつかいにくい。",
   "ptr": "020bf158",
-  "en": ""
+  "en": "An odd car, half@truck in back. Good@performance, but@hard to handle."
  },
  {
   "id": "ovl1:020c1358",
   "jp": "とても気が弱い@泣き虫なやつで@いつもみんなに@からかわれてる。@金魚の飼育係。",
   "ptr": "020beddc",
-  "en": ""
+  "en": "Really timid and a@crybaby. Everybody's@always teasing him. He@takes care of the@goldfish."
  },
  {
   "id": "ovl1:020c13a8",
   "jp": "愛する人を守る@ため、悪の怪人と@戦うヒーロー。@登場シーンは@もちろん夜だけ。",
   "ptr": "020bf054",
-  "en": ""
+  "en": "He fights evil@monsters for the@one he loves. Only@at night, of course."
  },
  {
   "id": "ovl1:020c13f8",
   "jp": "海外で放送された@人気アニメ。@仲間をもあざむく@作戦で次々に@事件を解決する。",
   "ptr": "020bf088",
-  "en": ""
+  "en": "A hit anime abroad.@They crack case@after case, fooling@even friends."
  },
  {
   "id": "ovl1:020c1448",
   "jp": "流れるような@ボディーラインが@大人っぽい。@バランスが良くて@あつかいやすい。",
   "ptr": "020bf134",
-  "en": ""
+  "en": "Flowing body lines,@very grown-up.@Balanced and easy@to handle."
  },
  {
   "id": "ovl1:020c1498",
   "jp": "必殺技・スペクト@ル光線を武器に@巨大化変身して@宇宙の怪獣と戦う@特撮ヒーロー。",
   "ptr": "020bf064",
-  "en": ""
+  "en": "Live-action hero.@Grows giant and@beats space@monsters with his@Spectral Ray."
  },
  {
   "id": "ovl1:020c14e8",
   "jp": "長～いボディーの@変なマシン。@カプセルの中で@曲がってたせいか@あつかいにくい…",
   "ptr": "020bf13c",
-  "en": ""
+  "en": "An odd, looong@machine. Hard to@handle... Did its@capsule bend it?"
  },
  {
   "id": "ovl1:020c1538",
   "jp": "軽くて、あつかい@やすい！　まさに@レース向きの車。@スピードの@出しすぎに注意。",
   "ptr": "020bf148",
-  "en": ""
+  "en": "Light and easy to@handle! Just right@for racing. Watch@your speed."
  },
  {
   "id": "ovl1:020c1588",
   "jp": "乱暴者でクラスの@ガキ大将きどりの@イヤなやつ。@c委員長cたちとは@幼なじみらしい。",
   "ptr": "020bee0c",
-  "en": ""
+  "en": "A bully who acts like@the boss of the class. A@real jerk. Grew up with@the {Class Rep} and her@friends, it seems."
  },
  {
   "id": "ovl1:020c15dc",
   "jp": "必殺技・イナズマ@チョップを武器に@ひみつ結社と戦う@特撮ヒーロー。@男子に大人気。",
   "ptr": "020bf040",
-  "en": ""
+  "en": "Live-action hero.@Fights a secret@society with@Lightning Chop.@Boys love him."
  },
  {
   "id": "ovl1:020c1630",
   "jp": "人気ＴＶアニメ。@宇宙から来た@侵略者と戦うため@ドクターハカセに@よって作られた。",
   "ptr": "020bf048",
-  "en": ""
+  "en": "Hit TV anime. Built@by Doctor@Professor to fight@invaders from@space."
  },
  {
   "id": "ovl1:020c1684",
   "jp": "超人ライダーに@登場する怪人。@ライダーのジャマ@ばかりしているが@いつも失敗する。",
   "ptr": "020bf080",
-  "en": ""
+  "en": "A monster in Super@Rider. Always gets@in Rider's way,@always fails."
  },
  {
   "id": "ovl1:020c16d8",
   "jp": "人気ＴＶアニメ@「レースの狼」の@主人公が乗ってる@マシン。軽くて@あつかいやすい。",
   "ptr": "020bf174",
-  "en": ""
+  "en": "The hero's machine@in the hit TV anime@\"Racing Wolf\".@Light and easy."
  },
  {
   "id": "ovl1:020c172c",
   "jp": "工作が得意で@ハカセのような@クラスメート。@ガリベン。@がんばり屋だけど@少し変わり者。",
   "ptr": "020bedfc",
-  "en": ""
+  "en": "A classmate who's@good at making things,@like a little professor.@A total grind. A hard@worker, but a bit of an@oddball."
  },
  {
   "id": "ovl1:020c1784",
   "jp": "クラスのマドンナ@みたいな存在。@男子に人気。@神社の子猫を@飼ってくれること@になったらしい。",
   "ptr": "020beeb4",
-  "en": ""
+  "en": "Like the belle of the@class. Popular with the@boys. It sounds like@she'll be taking in the@kitten from the shrine."
  },
  {
   "id": "ovl1:020c17e0",
   "jp": "いつも明るくて@元気いっぱいの@クラスメート。@おけいこごとを@たくさん習ってる@みたいだけど…",
   "ptr": "020bee2c",
-  "en": ""
+  "en": "A classmate who's@always cheerful and@full of energy. Seems@to take lots of lessons,@but..."
  },
  {
   "id": "ovl1:020c183c",
   "jp": "クラスでいちばん@背が高くて、男子@よりも力持ち？@花が好きっていう@意外なところも@あるらしい。",
   "ptr": "020bee4c",
-  "en": ""
+  "en": "The tallest in the@class. Stronger than@the boys, even? I hear@she likes flowers,@which is a surprise."
  },
  {
   "id": "ovl1:020c189c",
   "jp": "いつも歌ったり@おどったりして@元気いっぱいの@クラスメート。@将来、アイドルに@なりたいらしい。",
   "ptr": "020bee30",
-  "en": ""
+  "en": "A classmate who's@always singing and@dancing, full of energy.@Wants to be an idol@someday, I hear."
  },
  {
   "id": "ovl1:020c18fc",
   "jp": "５年生のときに@転校してきた@元気いっぱいの@明るい女子。@将来の夢は@スチュワーデス@なんだって。",
   "ptr": "020bee9c",
-  "en": ""
+  "en": "Transferred here in 5th@grade. A cheerful girl,@full of energy. Her@dream for the future is@to be a stewardess."
  },
  {
   "id": "ovl1:020c195c",
   "jp": "クラスのマドンナ@みたいな存在。@男子に人気。@妹のcのりちゃんcの@こと、心配してる@みたいだけど…",
   "ptr": "020beeb0",
-  "en": ""
+  "en": "Like the belle of the@class. Popular with the@boys. She seems@worried about her@little sister@{Nori-chan}, but..."
  },
  {
   "id": "ovl1:020c19bc",
   "jp": "一緒にひみつ基地@を作った仲間。@落語家になりたい@らしいけど…@おもしろい話は聞@いたことがない。",
   "ptr": "020bedd0",
-  "en": ""
+  "en": "We built the secret@base together. Says he@wants to be a rakugo@storyteller, but... I've@never heard him tell a@funny story."
  },
  {
   "id": "ovl1:020c1a1c",
   "jp": "クラスの委員長。@マジメで、いつも@ボクたちのことを@注意してくる。@ピアノが弾ける。@少しビックリ。",
   "ptr": "020bee88",
-  "en": ""
+  "en": "The Class Rep. Serious,@and always getting@after us. She can play@the piano. Kind of a@surprise."
  },
  {
   "id": "ovl1:020c1a80",
   "jp": "勉強もスポーツも@できる、ちょっと@キザなやつ。@バイオリンを習っ@てるなんて、やっ@ぱりキザなやつ。",
   "ptr": "020bee3c",
-  "en": ""
+  "en": "Good at both@schoolwork and sports.@Kind of a show-off. He@even takes violin@lessons. Yep, a@show-off."
  },
  {
   "id": "ovl1:020c1ae4",
   "jp": "工作が得意で@ハカセのような@クラスメート。@ガリベン。@がんばり屋だけど@少し変わり者。@推理小説が好き。",
   "ptr": "020bee00",
-  "en": ""
+  "en": "A classmate who's@good at making things,@like a little professor.@A total grind. A hard@worker, but a bit of an@oddball. Likes mystery@novels."
  },
  {
   "id": "ovl1:020c1b4c",
   "jp": "体が弱くて、まだ@一度も学校に@来たことがない@クラスメート。@絵がとても上手。@なんだか仲良く@なれそう。",
   "ptr": "020bee1c",
-  "en": ""
+  "en": "A classmate too frail@to have ever come to@school yet. He draws@really well. I think we@could be friends."
  },
  {
   "id": "ovl1:020c1bb4",
   "jp": "いつも、空を見て@ばかりいるけど@大人になったら@パイロットに@なりたいみたい。@おじいちゃんが@心配だけど…",
   "ptr": "020bee78",
-  "en": ""
+  "en": "Always looking at the@sky. Seems he wants to@be a pilot when he@grows up. I'm worried@about his grandpa,@though..."
  },
  {
   "id": "ovl1:020c1c20",
   "jp": "５年生のときに@転校してきた@元気いっぱいの@明るい女子。@お父さんがいない@のって…　何か@あったのかな…？",
   "ptr": "020beea0",
-  "en": ""
+  "en": "Transferred here in 5th@grade. A cheerful girl,@full of energy. She has@no dad... Did@something happen, I@wonder...?"
  },
  {
   "id": "ovl1:020c1c8c",
   "jp": "いつも、ボンヤリ@何かを考えてる。@よく分からない@クラスメート。@大人になったら@パイロットに@なりたいらしい。",
   "ptr": "020bee74",
-  "en": ""
+  "en": "Always daydreaming@about something. A@classmate I don't@really get. Wants to be@a pilot when he grows@up, I hear."
  },
  {
   "id": "ovl1:020c1cfc",
   "jp": "クラスの委員長。@マジメで、いつも@ボクたちのことを@注意してくる。@ピアノが弾ける。@少しビックリ。@体育は苦手。",
   "ptr": "020bee8c",
-  "en": ""
+  "en": "The Class Rep. Serious,@and always getting@after us. She can play@the piano. Kind of a@surprise. Bad at P.E."
  },
  {
   "id": "ovl1:020c1d6c",
   "jp": "いつも、むずかし@そうな本ばっかり@読んでいる。@町の七不思議を@集めてるけど…@あれってどこまで@ホントなのかな？",
   "ptr": "020bee64",
-  "en": ""
+  "en": "Always reading@hard-looking books.@She collects the@town's Seven@Mysteries, but... how@much of that is true?"
  },
  {
   "id": "ovl1:020c1ddc",
   "jp": "乱暴者でクラスの@ガキ大将きどりの@イヤなやつ。@c委員長cたちとは@幼なじみらしい。@実はかわいい妹が@いるんだって。",
   "ptr": "020bee10",
-  "en": ""
+  "en": "A bully who acts like@the boss of the class. A@real jerk. Grew up with@the {Class Rep} and her@friends, it seems. Has@a cute little sister,@actually."
  },
  {
   "id": "ovl1:020c1e50",
   "jp": "一緒にひみつ基地@を作った仲間。@いつもみんなを@笑わせてくれるけ@ど、ふざけすぎて@先生やc委員長cに@よく注意される。",
   "ptr": "020bedc4",
-  "en": ""
+  "en": "We built the secret@base together. Always@makes everybody laugh,@but he clowns around@too much, so our@teacher and the {Class@Rep} often scold him."
  },
  {
   "id": "ovl1:020c1ec4",
   "jp": "体が弱くて、まだ@一度も学校に@来たことがない@クラスメート。@絵がとても上手。@おばさんが作る@おやつはとっても@おいしい。",
   "ptr": "020bee20",
-  "en": ""
+  "en": "A classmate too frail@to have ever come to@school yet. He draws@really well. The snacks@his mom makes are@delicious."
  },
  {
   "id": "ovl1:020c1f3c",
   "jp": "いつも本ばっかり@読んでいて@何を考えているか@分からない。@町の七不思議を@集めてるけど…@あれってどこまで@ホントなのかな？",
   "ptr": "020bee60",
-  "en": ""
+  "en": "Always reading books. I@can't tell what she's@thinking. She collects@the town's Seven@Mysteries, but... how@much of that is true?"
  },
  {
   "id": "ovl1:020c1fb8",
   "jp": "５年生のときに@転校してきた@元気いっぱいの@明るい女子。@お父さんがいない@のって…　きっと@悲しいことがあっ@たんだろうな…",
   "ptr": "020beea4",
-  "en": ""
+  "en": "Transferred here in 5th@grade. A cheerful girl,@full of energy. She has@no dad... Something@sad must have@happened..."
  },
  {
   "id": "ovl1:020c2034",
   "jp": "とても気が弱い@泣き虫なやつで@いつもみんなに@からかわれてる。@金魚の飼育係。@好き嫌いが多くて@いつも残って@給食を食べてる。",
   "ptr": "020bede0",
-  "en": ""
+  "en": "Really timid and a@crybaby. Everybody's@always teasing him. He@takes care of the@goldfish. Such a picky@eater, he's always left@behind finishing his@lunch."
  },
  {
   "id": "ovl1:020c20b0",
   "jp": "いつも、むずかし@そうな本ばっかり@読んでいる。@小説を書くために@町の七不思議を@集めたらしい。@…どんな小説が@書けるんだろう？",
   "ptr": "020bee6c",
-  "en": ""
+  "en": "Always reading@hard-looking books. I@hear she collected the@town's Seven Mysteries@to write a novel.@...What kind of novel@will it be?"
  },
  {
   "id": "ovl1:020c2130",
   "jp": "いつも、空を見て@ばかりいるけど@大人になったら@パイロットに@なりたいみたい。@おじいちゃんとの@約束を守るために@がんばってる。",
   "ptr": "020bee80",
-  "en": ""
+  "en": "Always looking at the@sky. Seems he wants to@be a pilot when he@grows up. He's@working hard to keep@his promise to his@grandpa."
  },
  {
   "id": "ovl1:020c21b0",
   "jp": "一緒にひみつ基地@を作った仲間。@落語家になりたい@らしいけど…@おもしろい話は聞@いたことがない。@食いしん坊って@言うと少し怒る。",
   "ptr": "020bedd4",
-  "en": ""
+  "en": "We built the secret@base together. Says he@wants to be a rakugo@storyteller, but... I've@never heard him tell a@funny story. Gets a bit@mad if you call him a@glutton."
  },
  {
   "id": "ovl1:020c2230",
   "jp": "クラスのマドンナ@みたいな存在。@男子に人気。@神社の子猫を@飼ってくれること@になった。@なんだか前よりも@なかよくなった@気がする…",
   "ptr": "020beeb8",
-  "en": ""
+  "en": "Like the belle of the@class. Popular with the@boys. She's taking in@the kitten from the@shrine. I feel like@we're closer than@before, somehow..."
  },
  {
   "id": "ovl1:020c22b4",
   "jp": "クラスでいちばん@背が高くて、男子@より力持ちだけど@やさしい女の子。@弟が生まれたって@言ってたけど@とってもうれしそ@うだったなあ…",
   "ptr": "020bee54",
-  "en": ""
+  "en": "The tallest in the class@and stronger than the@boys, but a kind girl.@She told me her baby@brother was born. She@looked so happy..."
  },
  {
   "id": "ovl1:020c2338",
   "jp": "クラスの委員長。@マジメなだけだと@思ってたけど…@ホントは意外と@おっちょこちょい@だったりもする。@なんだかとっても@仲良くなれそう。",
   "ptr": "020bee90",
-  "en": ""
+  "en": "The Class Rep. I@thought she was@nothing but serious,@but... she's actually@kind of a scatterbrain,@too. I think we could be@really good friends."
  },
  {
   "id": "ovl1:020c23bc",
   "jp": "一緒にひみつ基地@を作った仲間。@ボクたちの中では@リーダー的存在。@少年野球では大活@躍していて、将来@プロ野球選手に@なりたいらしい。",
   "ptr": "020bedec",
-  "en": ""
+  "en": "We built the secret@base together. He's@sort of the leader of@our gang. He's a star@in youth baseball and@wants to go pro@someday, I hear."
  },
  {
   "id": "ovl1:020c2440",
   "jp": "一緒にひみつ基地@を作った仲間。@少年野球では大活@躍していて、将来@プロ野球選手に@なりたいらしい。@たまに晩ごはんの@買い物をしてる。",
   "ptr": "020bedf0",
-  "en": ""
+  "en": "We built the secret@base together. He's a@star in youth baseball@and wants to go pro@someday, I hear.@Sometimes he does the@shopping for dinner."
  },
  {
   "id": "ovl1:020c24c4",
   "jp": "５年生のときに@転校してきた@元気いっぱいの@明るい女子。@ボクが転校しても@文通しようって@約束したけど…@どんなことを書け@ばいいのかな？",
   "ptr": "020beea8",
-  "en": ""
+  "en": "Transferred here in 5th@grade. A cheerful girl,@full of energy. We@promised to be pen pals@after I move, but...@what should I write?"
  },
  {
   "id": "ovl1:020c254c",
   "jp": "クラスでいちばん@背が高くて、男子@より力持ちだけど@やさしい女の子。@もうすぐ弟か妹が@できるんだって。@少しはお姉ちゃん@らしくなるかな？",
   "ptr": "020bee50",
-  "en": ""
+  "en": "The tallest in the class@and stronger than the@boys, but a kind girl.@She'll have a baby@brother or sister soon.@Will she act more like a@big sister?"
  },
  {
   "id": "ovl1:020c25d4",
   "jp": "いつも、空を見て@ばかりいるけど@大人になったら@パイロットに@なりたいみたい。@おじいちゃんが@いなくなってから@落ち込んでる@みたいだけど…",
   "ptr": "020bee7c",
-  "en": ""
+  "en": "Always looking at the@sky. Seems he wants to@be a pilot when he@grows up. He's been@down ever since his@grandpa's been gone..."
  },
  {
   "id": "ovl1:020c2660",
   "jp": "クラスのマドンナ@みたいな存在。@男子に人気。@なかよくなれたと@思ってたのに…@最近、あんまり@話してくれなく@なっちゃった。@なんでだろう…？",
   "ptr": "020beebc",
-  "en": ""
+  "en": "Like the belle of the@class. Popular with the@boys. I thought we'd@become friends, but...@she hardly talks to me@lately. I wonder@why...?"
  },
  {
   "id": "ovl1:020c26ec",
   "jp": "体が弱くて、まだ@一度も学校に@来たことがない@クラスメート。@絵がとても上手な@ボクたちの仲間。@もっといっぱい@一緒に遊べたら@いいのになあ…",
   "ptr": "020bee24",
-  "en": ""
+  "en": "A classmate too frail@to have ever come to@school yet. He draws@really well, and he's@one of our gang. I wish@we could play together@a lot more..."
  },
  {
   "id": "ovl1:020c2778",
   "jp": "乱暴者でクラスの@ガキ大将きどりの@イヤなやつ。@c委員長cたちとは@幼なじみらしい。@実はかわいい妹が@いるんだって。@c*16cとは@永遠のライバル。",
   "ptr": "020bee14",
-  "en": ""
+  "en": "A bully who acts like@the boss of the class. A@real jerk. Grew up with@the {Class Rep} and her@friends, it seems. Has@a cute little sister,@actually. c*16c's@eternal rival."
  },
  {
   "id": "ovl1:020c2804",
   "jp": "いつも歌ったり@おどったりして@元気いっぱいの@クラスメート。@「シュガーレス」@みたいなアイドル@になるために歌と@ダンスを研究@してるんだって。",
   "ptr": "020bee34",
-  "en": ""
+  "en": "A classmate who's@always singing and@dancing, full of energy.@She studies songs and@dances to become an@idol like \"Sugarless\"."
  },
  {
   "id": "ovl1:020c2894",
   "jp": "ボクの転校のこと@ずっと前から@知ってたって@言ってたけど…@なんで、ちゃんと@話すことができな@かったんだろう…@やっぱり、もう@会えないのかな…",
   "ptr": "020beec0",
-  "en": ""
+  "en": "She said she'd known@for a long time that I@was moving... Why@couldn't I talk to her@about it properly...?@Maybe I'll never see@her again..."
  },
  {
   "id": "ovl1:020c2924",
   "jp": "工作が得意で@ハカセのような@クラスメート。@ガリベン。@がんばり屋だけど@少し変わり者。@推理小説が好き。@c*06cと@一緒にいることが@多いみたい。",
   "ptr": "020bee04",
-  "en": ""
+  "en": "A classmate who's@good at making things,@like a little professor.@A total grind. A hard@worker, but a bit of an@oddball. Likes mystery@novels. Often with@c*06c, it seems."
  },
  {
   "id": "ovl1:020c29b4",
   "jp": "クラスの委員長。@マジメなだけだと@思ってたけど…@ホントは意外と@おっちょこちょい@だったりもする。@うれしいときは@鼻歌を歌うという@クセも発見。",
   "ptr": "020bee94",
-  "en": ""
+  "en": "The Class Rep. I@thought she was@nothing but serious,@but... she's actually@kind of a scatterbrain,@too. I also found out@she hums when she's@happy."
  },
  {
   "id": "ovl1:020c2a44",
   "jp": "一緒にひみつ基地@を作った仲間。@将来の夢は@プロ野球選手。@たまに晩ごはんの@買い物をしてる。@３年のとき、焼却@炉にイタズラして@怒られたらしい。",
   "ptr": "020bedf4",
-  "en": ""
+  "en": "We built the secret@base together. His@dream for the future is@to be a pro baseball@player. Sometimes he@does the shopping for@dinner. In 3rd grade@he got yelled at for@messing with the@incinerator."
  },
  {
   "id": "ovl1:020c2ad4",
   "jp": "いつも、むずかし@そうな本ばっかり@読んでいる。@将来は、小説家に@なりたいらしい。@町の七不思議を@集めてるけど…@あれってどこまで@ホントなのかな？",
   "ptr": "020bee68",
-  "en": ""
+  "en": "Always reading@hard-looking books.@Wants to be a novelist@someday, I hear. She@collects the town's@Seven Mysteries, but...@how much of that is@true?"
  },
  {
   "id": "ovl1:020c2b68",
   "jp": "勉強もスポーツも@できる、ちょっと@キザなやつ。@バイオリンを習っ@てるなんて、やっ@ぱりキザなやつ。@幼稚園のときの@c戸田先生cが好き@だったらしい。",
   "ptr": "020bee40",
-  "en": ""
+  "en": "Good at both@schoolwork and sports.@Kind of a show-off. He@even takes violin@lessons. Yep, a@show-off. Had a crush@on {Toda-sensei} back@in kindergarten, it@seems."
  },
  {
   "id": "ovl1:020c2bfc",
   "jp": "一緒にひみつ基地@を作った仲間。@いつもみんなを@笑わせてくれるけ@ど、ふざけすぎて@先生やc委員長cに@よく注意される。@うわばきに変な@ラクガキしてる。",
   "ptr": "020bedc8",
-  "en": ""
+  "en": "We built the secret@base together. Always@makes everybody laugh,@but he clowns around@too much, so our@teacher and the {Class@Rep} often scold him.@Has weird doodles on@his school slippers."
  },
  {
   "id": "ovl1:020c2c90",
   "jp": "とても気が弱い@泣き虫なやつで@いつもみんなに@からかわれてる。@金魚の飼育係。@好き嫌いが多くて@いつも残って@給食を食べてる。@c委員長cたちとは@幼なじみらしい。",
   "ptr": "020bede4",
-  "en": ""
+  "en": "Really timid and a@crybaby. Everybody's@always teasing him. He@takes care of the@goldfish. Such a picky@eater, he's always left@behind finishing his@lunch. Grew up with the@{Class Rep} and her@friends, it seems."
  },
  {
   "id": "ovl1:020c2d30",
   "jp": "クラスでいちばん@背が高くて、男子@より力持ちだけど@やさしい女の子。@弟が生まれてから@お姉ちゃんらしく@できるかどうか@悩んでたけど@すっかり元気に@なったみたい。",
   "ptr": "020bee58",
-  "en": ""
+  "en": "The tallest in the class@and stronger than the@boys, but a kind girl.@She worried about@being a good big sister@once her brother was@born, but she seems@all cheered up now."
  },
  {
   "id": "ovl1:020c2dd0",
   "jp": "勉強もスポーツも@できる、ちょっと@キザなやつ。@バイオリンを習っ@てるなんて、やっ@ぱりキザなやつ。@次はcきよみ先生cが@好きなんだとか。@年上なら誰でも@いいってこと…？",
   "ptr": "020bee44",
-  "en": ""
+  "en": "Good at both@schoolwork and sports.@Kind of a show-off. He@even takes violin@lessons. Yep, a@show-off. Now he likes@{Kiyomi-sensei}, I@hear. So anyone older@will do...?"
  },
  {
   "id": "ovl1:020c2e7c",
@@ -1994,67 +1994,67 @@
   "id": "ovl1:020c2f54",
   "jp": "セーブしますか？",
   "ptr": "020b2ad0 020b2adc",
-  "en": ""
+  "en": "Save your game?"
  },
  {
   "id": "ovl1:020c2f68",
   "jp": "セーブを行わずに",
   "ptr": "020b2ab8 020b2ac0",
-  "en": ""
+  "en": "You have not saved."
  },
  {
   "id": "ovl1:020c2f7c",
   "jp": "ここまでのプレイを",
   "ptr": "020b2ad8",
-  "en": ""
+  "en": "This is how far you have played."
  },
  {
   "id": "ovl1:020c2f90",
   "jp": "次の日へ進みますか？",
   "ptr": "020b2abc",
-  "en": ""
+  "en": "Go on to the next day anyway?"
  },
  {
   "id": "ovl1:020c3008",
   "jp": "ものがたりを終了しますか？",
   "ptr": "020b2ac4",
-  "en": ""
+  "en": "End the story anyway?"
  },
  {
   "id": "ovl1:020c3024",
   "jp": "６年%s組",
   "ptr": "0209ad24",
-  "en": ""
+  "en": "6-%s"
  },
  {
   "id": "ovl1:020c3030",
   "jp": "%s月%s%s日",
   "ptr": "0209ad2c",
-  "en": ""
+  "en": "%s/%s%s"
  },
  {
   "id": "ovl1:020c303c",
   "jp": "%s月%s日",
   "ptr": "0209ad30",
-  "en": ""
+  "en": "%s/%s"
  },
  {
   "id": "ovl1:020c304c",
   "jp": "データを書きこめませんでした",
   "ptr": "0209bd24",
-  "en": ""
+  "en": "The data could not be written."
  },
  {
   "id": "ovl1:020c306c",
   "jp": "電源を切ってＤＳカードを",
   "ptr": "0209bd1c",
-  "en": ""
+  "en": "Please turn the power off"
  },
  {
   "id": "ovl1:020c3088",
   "jp": "差し込みなおしてください",
   "ptr": "0209bd20",
-  "en": ""
+  "en": "and reinsert the DS Card."
  },
  {
   "id": "ovl1:020c30a4",
@@ -2067,7 +2067,7 @@
   "id": "ovl1:020c30b8",
   "jp": "タイトルに戻りますか？",
   "ptr": "0209bd30",
-  "en": ""
+  "en": "Return to the title screen?"
  },
  {
   "id": "ovl1:020c3cf0",
@@ -2361,61 +2361,61 @@
   "id": "ovl1:020c413c",
   "jp": "を買うのかい？",
   "ptr": "020a5218",
-  "en": ""
+  "en": ", is it, dearie?"
  },
  {
   "id": "ovl1:020c414c",
   "jp": "おや？　",
   "ptr": "020a5220",
-  "en": ""
+  "en": "Oh? \""
  },
  {
   "id": "ovl1:020c4158",
   "jp": "は",
   "ptr": "020a5224",
-  "en": ""
+  "en": "\"?"
  },
  {
   "id": "ovl1:020c415c",
   "jp": "もうコレクションに入ってるけど…",
   "ptr": "020a5228",
-  "en": ""
+  "en": "It's in your collection..."
  },
  {
   "id": "ovl1:020c4180",
   "jp": "おや、景品と交換するのかい？",
   "ptr": "020a522c",
-  "en": ""
+  "en": "Oh? Trading for a prize, are you?"
  },
  {
   "id": "ovl1:020c41a0",
   "jp": "ごめんね、それは売切れだよ",
   "ptr": "020a5234",
-  "en": ""
+  "en": "Sorry, dearie, that's sold out."
  },
  {
   "id": "ovl1:020c41bc",
   "jp": "お金が足りないみたいだねえ…",
   "ptr": "020a5238",
-  "en": ""
+  "en": "Looks like you're short on money, eh..."
  },
  {
   "id": "ovl1:020c41dc",
   "jp": "おや？　すでに１つ持ってるよ",
   "ptr": "020a523c",
-  "en": ""
+  "en": "Eh? You already have one of those."
  },
  {
   "id": "ovl1:020c41fc",
   "jp": "メダルが足りないみたいだねえ…",
   "ptr": "020a5244",
-  "en": ""
+  "en": "Looks like you're short on medals, eh..."
  },
  {
   "id": "ovl1:020c421c",
   "jp": "先にメダルゲームで遊んでごらん。",
   "ptr": "020a5248",
-  "en": ""
+  "en": "Go play the medal game first, my boy."
  },
  {
   "id": "ovl1:020c429c",
@@ -2458,25 +2458,25 @@
   "id": "ovl1:020c43d0",
   "jp": "中断すると、投入したメダルが",
   "ptr": "020ac64c",
-  "en": ""
+  "en": "If you quit, the medals you put in"
  },
  {
   "id": "ovl1:020c43f0",
   "jp": "なくなっていまいます",
   "ptr": "020ac640",
-  "en": ""
+  "en": "will be lost."
  },
  {
   "id": "ovl1:020c4408",
   "jp": "中断しますか？",
   "ptr": "020ac644",
-  "en": ""
+  "en": "Do you want to quit?"
  },
  {
   "id": "ovl1:020c4450",
   "jp": "中断すると、投入した１０円が",
   "ptr": "020adda4",
-  "en": ""
+  "en": "If you quit, the 10 yen you put in"
  },
  {
   "id": "ovl1:020c4470",

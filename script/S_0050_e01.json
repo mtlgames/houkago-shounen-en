@@ -372,455 +372,455 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12自宅前!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen !co12outside your house!co15."
  },
  {
   "id": "S_0050_e01:96",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12居間!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen in your !co12living room!co15."
  },
  {
   "id": "S_0050_e01:98",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12あられ屋前!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling\\nsomething will happen !co12outside Arareya!co15."
  },
  {
   "id": "S_0050_e01:100",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12あられ屋!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling\\nsomething will happen in !co12Arareya!co15."
  },
  {
   "id": "S_0050_e01:102",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12千願階段!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen on the !co12Sengan Steps!co15."
  },
  {
   "id": "S_0050_e01:104",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12千願神社!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen at !co12Sengan Shrine!co15."
  },
  {
   "id": "S_0050_e01:106",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12昭和町商店!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen at the !co12Showa-cho Store!co15."
  },
  {
   "id": "S_0050_e01:108",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12一丁目通!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen on !co121-Chome Street!co15."
  },
  {
   "id": "S_0050_e01:110",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12空き地!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling\\nsomething will happen in the !co12vacant lot!co15."
  },
  {
   "id": "S_0050_e01:112",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12通学路!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen on the !co12road to school!co15."
  },
  {
   "id": "S_0050_e01:114",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12校庭（右）!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something will\\nhappen on the !co12right side of the schoolyard!co15."
  },
  {
   "id": "S_0050_e01:116",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12校庭（左）!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something will\\nhappen on the !co12left side of the schoolyard!co15."
  },
  {
   "id": "S_0050_e01:118",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12学校の鉄棒!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen at the !co12school's horizontal bars!co15."
  },
  {
   "id": "S_0050_e01:120",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12学校のブランコ!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen at the !co12school swings!co15."
  },
  {
   "id": "S_0050_e01:122",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12下駄箱!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen at the !co12shoe lockers!co15."
  },
  {
   "id": "S_0050_e01:124",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12教室!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling\\nsomething will happen in the !co12classroom!co15."
  },
  {
   "id": "S_0050_e01:126",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12廊下!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling\\nsomething will happen in the !co12hallway!co15."
  },
  {
   "id": "S_0050_e01:128",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12校舎裏!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen !co12behind the school!co15."
  },
  {
   "id": "S_0050_e01:130",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12ニュータウン!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling\\nsomething will happen in !co12New Town!co15."
  },
  {
   "id": "S_0050_e01:132",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12あぜ道!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen on the !co12paddy path!co15."
  },
  {
   "id": "S_0050_e01:134",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12昭和駅前!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen !co12outside Showa Station!co15."
  },
  {
   "id": "S_0050_e01:136",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12昭和駅ホーム!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen on the !co12Showa Station platform!co15."
  },
  {
   "id": "S_0050_e01:138",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12元町通り!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen on !co12Motomachi Street!co15."
  },
  {
   "id": "S_0050_e01:140",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12堤防（土手）!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen on the !co12embankment!co15."
  },
  {
   "id": "S_0050_e01:142",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12堤防（河原）!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling\\nsomething will happen on the !co12riverbank!co15."
  },
  {
   "id": "S_0050_e01:144",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12河川敷!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling\\nsomething will happen at the !co12riverside!co15."
  },
  {
   "id": "S_0050_e01:146",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12ひみつ基地!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen at the !co12secret base!co15."
  },
  {
   "id": "S_0050_e01:148",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12裏山の入り口!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen at the !co12foot of the back hill!co15."
  },
  {
   "id": "S_0050_e01:150",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12山道（下）!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen on the !co12lower hill path!co15."
  },
  {
   "id": "S_0050_e01:152",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12山道（上）!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling something\\nwill happen on the !co12upper hill path!co15."
  },
  {
   "id": "S_0050_e01:154",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12山頂!co15で\\n何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "...Around noon, I've a feeling\\nsomething will happen on the !co12summit!co15."
  },
  {
   "id": "S_0050_e01:156",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "何かは、分からないけど…",
-  "en": ""
+  "en": "I couldn't tell you what, mind you..."
  },
  {
   "id": "S_0050_e01:158",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…ま、ばあちゃんのカンだけどねえ。",
-  "en": ""
+  "en": "...Well, it's only Granny's hunch, eh."
  },
  {
   "id": "S_0050_e01:160",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12自宅前!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look !co12outside your house!co15."
  },
  {
   "id": "S_0050_e01:162",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12居間!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look in your !co12living room!co15."
  },
  {
   "id": "S_0050_e01:164",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12あられ屋前!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look !co12outside Arareya!co15."
  },
  {
   "id": "S_0050_e01:166",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12あられ屋!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time,\\ngo and have a look in !co12Arareya!co15."
  },
  {
   "id": "S_0050_e01:168",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12千願階段!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look on the !co12Sengan Steps!co15."
  },
  {
   "id": "S_0050_e01:170",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12千願神社!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look at !co12Sengan Shrine!co15."
  },
  {
   "id": "S_0050_e01:172",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12昭和町商店!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and have\\na look at the !co12Showa-cho Store!co15."
  },
  {
   "id": "S_0050_e01:174",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12一丁目通!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look on !co121-Chome Street!co15."
  },
  {
   "id": "S_0050_e01:176",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12空き地!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look in the !co12vacant lot!co15."
  },
  {
   "id": "S_0050_e01:178",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12通学路!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look on the !co12road to school!co15."
  },
  {
   "id": "S_0050_e01:180",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12校庭（右）!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and have a\\nlook on the !co12right side of the schoolyard!co15."
  },
  {
   "id": "S_0050_e01:182",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12校庭（左）!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and have a\\nlook on the !co12left side of the schoolyard!co15."
  },
  {
   "id": "S_0050_e01:184",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12学校の鉄棒!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and have\\na look at the !co12school's horizontal bars!co15."
  },
  {
   "id": "S_0050_e01:186",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12学校のブランコ!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look at the !co12school swings!co15."
  },
  {
   "id": "S_0050_e01:188",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12下駄箱!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look at the !co12shoe lockers!co15."
  },
  {
   "id": "S_0050_e01:190",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12教室!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look in the !co12classroom!co15."
  },
  {
   "id": "S_0050_e01:192",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12廊下!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time,\\ngo and have a look in the !co12hallway!co15."
  },
  {
   "id": "S_0050_e01:194",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12校舎裏!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look !co12behind the school!co15."
  },
  {
   "id": "S_0050_e01:196",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12ニュータウン!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time,\\ngo and have a look in !co12New Town!co15."
  },
  {
   "id": "S_0050_e01:198",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12あぜ道!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look on the !co12paddy path!co15."
  },
  {
   "id": "S_0050_e01:200",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12昭和駅前!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look !co12outside Showa Station!co15."
  },
  {
   "id": "S_0050_e01:202",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12昭和駅ホーム!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and have a\\nlook on the !co12Showa Station platform!co15."
  },
  {
   "id": "S_0050_e01:204",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12元町通り!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look on !co12Motomachi Street!co15."
  },
  {
   "id": "S_0050_e01:206",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12堤防（土手）!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look on the !co12embankment!co15."
  },
  {
   "id": "S_0050_e01:208",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12堤防（河原）!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look on the !co12riverbank!co15."
  },
  {
   "id": "S_0050_e01:210",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12河川敷!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time,\\ngo and have a look at the !co12riverside!co15."
  },
  {
   "id": "S_0050_e01:212",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12ひみつ基地!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look at the !co12secret base!co15."
  },
  {
   "id": "S_0050_e01:214",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12裏山の入り口!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and have\\na look at the !co12foot of the back hill!co15."
  },
  {
   "id": "S_0050_e01:216",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12山道（下）!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look on the !co12lower hill path!co15."
  },
  {
   "id": "S_0050_e01:218",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12山道（上）!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time, go and\\nhave a look on the !co12upper hill path!co15."
  },
  {
   "id": "S_0050_e01:220",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12山頂!co15へ、行ってごらん。",
-  "en": ""
+  "en": "...When it's snack time,\\ngo and have a look on the !co12summit!co15."
  },
  {
   "id": "S_0050_e01:222",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "何かが起きそうな気がするよ。",
-  "en": ""
+  "en": "I've a feeling something will happen there."
  },
  {
   "id": "S_0050_e01:224",
@@ -835,224 +835,224 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12自宅前!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look !co12outside your house!co15, eh?"
  },
  {
   "id": "S_0050_e01:228",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12居間!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look in your !co12living room!co15, eh?"
  },
  {
   "id": "S_0050_e01:230",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12あられ屋前!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look !co12outside Arareya!co15, eh?"
  },
  {
   "id": "S_0050_e01:232",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12あられ屋!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go\\nand have a look in !co12Arareya!co15, eh?"
  },
  {
   "id": "S_0050_e01:234",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12千願階段!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look on the !co12Sengan Steps!co15, eh?"
  },
  {
   "id": "S_0050_e01:236",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12千願神社!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look at !co12Sengan Shrine!co15, eh?"
  },
  {
   "id": "S_0050_e01:238",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12昭和町商店!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and have\\na look at the !co12Showa-cho Store!co15, eh?"
  },
  {
   "id": "S_0050_e01:240",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12一丁目通り!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look on !co121-Chome Street!co15, eh?"
  },
  {
   "id": "S_0050_e01:242",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12空き地!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look in the !co12vacant lot!co15, eh?"
  },
  {
   "id": "S_0050_e01:244",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12通学路!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look on the !co12road to school!co15, eh?"
  },
  {
   "id": "S_0050_e01:246",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12校庭（右）!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and have a\\nlook on the !co12right side of the schoolyard!co15, eh?"
  },
  {
   "id": "S_0050_e01:248",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12校庭（左）!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and have a\\nlook on the !co12left side of the schoolyard!co15, eh?"
  },
  {
   "id": "S_0050_e01:250",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12学校の鉄棒!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and have a\\nlook at the !co12school's horizontal bars!co15, eh?"
  },
  {
   "id": "S_0050_e01:252",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12学校のブランコ!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look at the !co12school swings!co15, eh?"
  },
  {
   "id": "S_0050_e01:254",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12下駄箱!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look at the !co12shoe lockers!co15, eh?"
  },
  {
   "id": "S_0050_e01:256",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12教室!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look in the !co12classroom!co15, eh?"
  },
  {
   "id": "S_0050_e01:258",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12廊下!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look in the !co12hallway!co15, eh?"
  },
  {
   "id": "S_0050_e01:260",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12校舎裏!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look !co12behind the school!co15, eh?"
  },
  {
   "id": "S_0050_e01:262",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12ニュータウン!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look in !co12New Town!co15, eh?"
  },
  {
   "id": "S_0050_e01:264",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12あぜ道!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look on the !co12paddy path!co15, eh?"
  },
  {
   "id": "S_0050_e01:266",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12昭和駅前!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and have\\na look !co12outside Showa Station!co15, eh?"
  },
  {
   "id": "S_0050_e01:268",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12昭和駅ホーム!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and have a\\nlook on the !co12Showa Station platform!co15, eh?"
  },
  {
   "id": "S_0050_e01:270",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12元町通り!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look on !co12Motomachi Street!co15, eh?"
  },
  {
   "id": "S_0050_e01:272",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12堤防（土手）!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look on the !co12embankment!co15, eh?"
  },
  {
   "id": "S_0050_e01:274",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12堤防（河原）!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look on the !co12riverbank!co15, eh?"
  },
  {
   "id": "S_0050_e01:276",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12河川敷!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look at the !co12riverside!co15, eh?"
  },
  {
   "id": "S_0050_e01:278",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12ひみつ基地!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look at the !co12secret base!co15, eh?"
  },
  {
   "id": "S_0050_e01:280",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12裏山の入り口!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and have\\na look at the !co12foot of the back hill!co15, eh?"
  },
  {
   "id": "S_0050_e01:282",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12山道（下）!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look on the !co12lower hill path!co15, eh?"
  },
  {
   "id": "S_0050_e01:284",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12山道（上）!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look on the !co12upper hill path!co15, eh?"
  },
  {
   "id": "S_0050_e01:286",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12山頂!co15に\\n行ってみたらどうだい？",
-  "en": ""
+  "en": "...Come evening, why not go and\\nhave a look on the !co12summit!co15, eh?"
  },
  {
   "id": "S_0050_e01:288",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "何かあるかもしれないよ。",
-  "en": ""
+  "en": "There may be something there."
  },
  {
   "id": "S_0050_e01:290",
@@ -1067,224 +1067,224 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12自宅前!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to\\nhave a look !co12outside your house!co15."
  },
  {
   "id": "S_0050_e01:294",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12居間!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to\\nhave a look in your !co12living room!co15."
  },
  {
   "id": "S_0050_e01:296",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12あられ屋前!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well\\nto have a look !co12outside Arareya!co15."
  },
  {
   "id": "S_0050_e01:298",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12あられ屋!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do\\nwell to have a look in !co12Arareya!co15."
  },
  {
   "id": "S_0050_e01:300",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12千願階段!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to\\nhave a look on the !co12Sengan Steps!co15."
  },
  {
   "id": "S_0050_e01:302",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12千願神社!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well\\nto have a look at !co12Sengan Shrine!co15."
  },
  {
   "id": "S_0050_e01:304",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12昭和町商店!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to\\nhave a look at the !co12Showa-cho Store!co15."
  },
  {
   "id": "S_0050_e01:306",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12一丁目通り!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to\\nhave a look on !co121-Chome Street!co15."
  },
  {
   "id": "S_0050_e01:308",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12空き地!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well\\nto have a look in the !co12vacant lot!co15."
  },
  {
   "id": "S_0050_e01:310",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12通学路!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to\\nhave a look on the !co12road to school!co15."
  },
  {
   "id": "S_0050_e01:312",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12校庭（右）!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to have a\\nlook on the !co12right side of the schoolyard!co15."
  },
  {
   "id": "S_0050_e01:314",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12校庭（左）!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to have\\na look on the !co12left side of the schoolyard!co15."
  },
  {
   "id": "S_0050_e01:316",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12学校の鉄棒!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to have\\na look at the !co12school's horizontal bars!co15."
  },
  {
   "id": "S_0050_e01:318",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12学校のブランコ!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to\\nhave a look at the !co12school swings!co15."
  },
  {
   "id": "S_0050_e01:320",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12下駄箱!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to\\nhave a look at the !co12shoe lockers!co15."
  },
  {
   "id": "S_0050_e01:322",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12教室!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well\\nto have a look in the !co12classroom!co15."
  },
  {
   "id": "S_0050_e01:324",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12廊下!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well\\nto have a look in the !co12hallway!co15."
  },
  {
   "id": "S_0050_e01:326",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12校舎裏!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well\\nto have a look !co12behind the school!co15."
  },
  {
   "id": "S_0050_e01:328",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12ニュータウン!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well\\nto have a look in !co12New Town!co15."
  },
  {
   "id": "S_0050_e01:330",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12あぜ道!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to\\nhave a look on the !co12paddy path!co15."
  },
  {
   "id": "S_0050_e01:332",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12昭和駅前!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to\\nhave a look !co12outside Showa Station!co15."
  },
  {
   "id": "S_0050_e01:334",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12昭和駅ホーム!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to have\\na look on the !co12Showa Station platform!co15."
  },
  {
   "id": "S_0050_e01:336",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12元町通り!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to\\nhave a look on !co12Motomachi Street!co15."
  },
  {
   "id": "S_0050_e01:338",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12堤防（土手）!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to\\nhave a look on the !co12embankment!co15."
  },
  {
   "id": "S_0050_e01:340",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12堤防（河原）!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well\\nto have a look on the !co12riverbank!co15."
  },
  {
   "id": "S_0050_e01:342",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12河川敷!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well\\nto have a look at the !co12riverside!co15."
  },
  {
   "id": "S_0050_e01:344",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12ひみつ基地!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well\\nto have a look at the !co12secret base!co15."
  },
  {
   "id": "S_0050_e01:346",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12裏山の入り口!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to\\nhave a look at the !co12foot of the back hill!co15."
  },
  {
   "id": "S_0050_e01:348",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12山道（下）!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to\\nhave a look on the !co12lower hill path!co15."
  },
  {
   "id": "S_0050_e01:350",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12山道（上）!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well to\\nhave a look on the !co12upper hill path!co15."
  },
  {
   "id": "S_0050_e01:352",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12山頂!co15に\\n行ってみたらいいかもねえ。",
-  "en": ""
+  "en": "...Tomorrow, you might do well\\nto have a look on the !co12summit!co15."
  },
  {
   "id": "S_0050_e01:354",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "きっと、何かが起こると思うよ。",
-  "en": ""
+  "en": "Something's sure to\\nhappen there, if you ask me."
  },
  {
   "id": "S_0050_e01:356",
@@ -1299,14 +1299,14 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "いいこともあれば、悪いこともあるのが\\n人生ってものだけどねえ…",
-  "en": ""
+  "en": "There's good times and there's bad times.\\nThat's life for you, eh..."
  },
  {
   "id": "S_0050_e01:360",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…ま、そういうときは\\n気長に待てばいいと思うよ。",
-  "en": ""
+  "en": "...Well, at times like that,\\nit's best to be patient and wait."
  },
  {
   "id": "S_0050_e01:362",
@@ -1321,14 +1321,14 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、思いがけないことが\\n起こるかもしれないよ。",
-  "en": ""
+  "en": "...Tomorrow, something you\\nnever expected might happen."
  },
  {
   "id": "S_0050_e01:366",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "たぶん、!co12神社!co15に何か関係があるような…",
-  "en": ""
+  "en": "It might have something to\\ndo with the !co12shrine!co15, I fancy..."
  },
  {
   "id": "S_0050_e01:368",
@@ -1343,63 +1343,63 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、何か新しい発見が\\nあるかもしれないよ。",
-  "en": ""
+  "en": "...Tomorrow, you might\\nmake some new discovery."
  },
  {
   "id": "S_0050_e01:372",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "楽しみだねえ。",
-  "en": ""
+  "en": "Now there's something\\nto look forward to, eh?"
  },
  {
   "id": "S_0050_e01:374",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "新しい発見…　なんだろ？",
-  "en": ""
+  "en": "A new discovery... I wonder what it is."
  },
  {
   "id": "S_0050_e01:376",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "!co11!おさむ!!co15、明日は\\nみんなと海へ行くんだろ？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, you're off to the sea with\\neverybody tomorrow, aren't you?"
  },
  {
   "id": "S_0050_e01:378",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ…！　なんで知ってるの？",
-  "en": ""
+  "en": "Huh...! How do you know that?"
  },
  {
   "id": "S_0050_e01:380",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "ふふふ、さっき!co11!かずゆき!!co15が\\nうれしそうに話してたからねえ。",
-  "en": ""
+  "en": "Hohoho, !co11!かずゆき!!co15 was just in here,\\nchattering about it, pleased as punch."
  },
  {
   "id": "S_0050_e01:382",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そっか…　!co11!かずゆき!!co15\\nおしゃべりだなあ、もう。",
-  "en": ""
+  "en": "O-oh... Geez, !co11!かずゆき!!co15 is such a blabbermouth."
  },
  {
   "id": "S_0050_e01:384",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…それはそうと、あんまり\\n遅くならないうちに帰って来るんだよ。",
-  "en": ""
+  "en": "...Be that as it may, see that you\\ncome home before it gets too late."
  },
  {
   "id": "S_0050_e01:386",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "ムリだと思ったときは\\nあきらめることも大事だからね。",
-  "en": ""
+  "en": "When you think you can't make it,\\nknowing when to give up matters too."
  },
  {
   "id": "S_0050_e01:388",
@@ -1414,20 +1414,20 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "!co11!おさむ!!co15が、どこへ行っても…",
-  "en": ""
+  "en": "Wherever you may go, !co11!おさむ!!co15..."
  },
  {
   "id": "S_0050_e01:392",
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "いいことがありますようにって\\nばあちゃんが祈ってあげるよ。",
-  "en": ""
+  "en": "...Granny will be praying that\\ngood things come your way."
  },
  {
   "id": "S_0050_e01:394",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…　ありがとう、おばあちゃん。",
-  "en": ""
+  "en": "Okay... Thank you, Granny."
  }
 ]

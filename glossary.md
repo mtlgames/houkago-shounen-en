@@ -30,6 +30,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | きよみ先生 | Kiyomi-sensei | | Kiyomi Inoue, homeroom teacher, "24" | Miss Kiyomi |
 | 戸田先生 | Toda-sensei | | kindergarten teacher, Hideki's old crush | Miss Toda |
 | 委員長 | Class Rep | | Chikako's title, used as her name | Class President, Prez |
+| 委員長さん | Class Rep | | Sensei to Chikako; no -san | |
 | カミナリおやじ | Old Man Thunder | | shouting neighbor next to the vacant lot | |
 | カワブチ隊長 | Captain Kawabuchi | | TV explorer | |
 | ロバ助師匠 | Master Robasuke | | rakugo master Robasuke Umazuratei | |
@@ -158,3 +159,16 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 - Class goldfish: サンダー Thunder, キャンディー Candy, 金さん Goldie. Kitten, if Noriko names it: プリン Pudding.
 
 ## Decisions from earlier batches
+Use these forms (the check does not enforce them):
+- School: 校庭 schoolyard; 廊下 hallway; 職員室 teachers' room; 用務員さん janitor; 下駄箱 shoe locker, うわばき indoor shoes; プリント handout; 転校 change schools; 掃除当番 cleaning duty; 給食係 lunch duty; 給食 school lunch; 献立表 lunch menu; 移動教室 overnight class trip; 鉄棒 the bars; 飼育係 animal monitor; 卒業証書 graduation certificate; 落し物ボックス lost-and-found box; 八宝菜 chop suey; 豚汁 pork miso soup; くじらの竜田揚げ deep-fried whale; 前ならえ "Arms out!".
+- Things: ラジカセ cassette player; ポスト mailbox; 絵馬 wooden plaque; 駄菓子 penny candy; 景品 prize; はり紙 notice; ちえの輪 wire puzzle; ニオイ消しゴム scented eraser; 記念切手 commemorative stamp; ベーゴマ beigoma top; 銀玉鉄砲 pellet gun; タッチペン stylus; ランドセル school bag; ジャージ gym clothes; 特撮 live-action.
+- Places in talk: 通学路 school road; 山頂 summit; 山道 hill path; 昭和駅前 outside Showa Station.
+- People: カミナリ alone "Thunder"; マドンナ belle of the class; ガリベン bookworm, ガリベンメガネ four-eyed bookworm; チビメガネ four-eyed shrimp; メガネザル four-eyed monkey; 女番長 boss of the girl gang; 正義の悪ガキ rascals for justice; 馬面亭ロバ助 Robasuke Umazuratei.
+- Setsuko's バッカじゃないの？ "What are ya, some kinda dummy?"
+- 文通 being pen pals, 文通相手 pen pal; 単身赴任 unaccompanied posting; 合宿 sleepover; 水切り skipping stones; 階段のぼり the step game; ウルトラＣ Ultra C; へそくり secret stash; せんべつ parting token.
+- いただきます "Let's eat!" (Dad: "Let's dig in!"); めしあがれ "Eat up, everyone."; ごちそうさまでした "Thank you for dinner."; おそまつさまでした "You're very welcome."
+- おそまつでやんした (Yoshio) "A sorry show that was, good neighbors!"; まんじゅう怖い "Scared of Manju".
+- The typed dream {=Dream} is free text, so no article: "My dream is to be... {=Dream}." Counts read right for 1 too: "Times: {=N}", "I'm at {=N}".
+- The postbox rumor: "Mail a letter in this mailbox on Tanabata, and you can meet whoever you want to see."
+- {X}と前よりなかよくなった気がする "I feel like {X} and I are better friends than before."
+- A centered heading (leading spaces in the Japanese): keep leading spaces so it stays centered; no dashes.

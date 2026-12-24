@@ -1277,7 +1277,7 @@
   "id": "ovl4:02083170",
   "jp": "ズバリ、マシン選びが勝利のカギ！",
   "ptr": "02081204 02081224",
-  "en": ""
+  "en": "Picking the right machine is the key!"
  },
  {
   "id": "ovl4:020831b8",
@@ -1311,7 +1311,7 @@
   "id": "ovl4:02083254",
   "jp": "１０回で決着がつかないと、引き分け。",
   "ptr": "020811f4 02081214",
-  "en": ""
+  "en": "If nobody wins after 10 turns, it's a draw."
  },
  {
   "id": "ovl4:0208327c",
@@ -1324,7 +1324,7 @@
   "id": "ovl4:020832a4",
   "jp": "c02相手のマシンを外に出した方が勝ち！",
   "ptr": "020811f0 02081210",
-  "en": ""
+  "en": "c02Knock your rival's machine out to win!"
  },
  {
   "id": "ovl4:020832cc",

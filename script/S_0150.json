@@ -372,7 +372,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "まったく、!co11!たけし!!co15って昔から\\nああいうやつなのよね。",
-  "en": ""
+  "en": "Honestly, !co11!たけし!!co15 has been like\\nthat for as long as I've known him."
  },
  {
   "id": "S_0150:96",
@@ -387,7 +387,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あ、!co11!だいすけ!!co15、今日は掃除当番？",
-  "en": ""
+  "en": "...Oh, !co11!だいすけ!!co15, are you on cleaning duty today?"
  },
  {
   "id": "S_0150:100",
@@ -402,84 +402,84 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あれ、この前も\\n当番じゃなかったっけ？",
-  "en": ""
+  "en": "...Huh, weren't you on\\nduty the other day, too?"
  },
  {
   "id": "S_0150:104",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "うーん、でも\\n!co11!たけし!!co15が言ってたから…",
-  "en": ""
+  "en": "U-um, yeah, but... !co11!たけし!!co15 said it was me..."
  },
  {
   "id": "S_0150:106",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え、!co11!たけし!!co15が…？　ふーん…",
-  "en": ""
+  "en": "Huh, !co11!たけし!!co15 did...? Hmm..."
  },
  {
   "id": "S_0150.ws:11c2",
   "box": "choice",
   "jp": "手伝ってあげようか？",
   "ptr": "bf5c",
-  "en": ""
+  "en": "Want me to help?"
  },
  {
   "id": "S_0150.ws:11d8",
   "box": "choice",
   "jp": "急いでやらなきゃね",
   "ptr": "bf5e",
-  "en": ""
+  "en": "You'd better hurry, huh?"
  },
  {
   "id": "S_0150:108",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "急いでやらなきゃね。",
-  "en": ""
+  "en": "You'd better hurry, huh?"
  },
  {
   "id": "S_0150:110",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "う、うん。",
-  "en": ""
+  "en": "Y-yeah."
  },
  {
   "id": "S_0150:112",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "じゃあ、がんばってね。",
-  "en": ""
+  "en": "Okay, good luck."
  },
  {
   "id": "S_0150:114",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "うん…　バイバイ。",
-  "en": ""
+  "en": "Yeah... Bye-bye..."
  },
  {
   "id": "S_0150:116",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "手伝ってあげようか？",
-  "en": ""
+  "en": "Want me to help?"
  },
  {
   "id": "S_0150:118",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "えっ！　いいの…？",
-  "en": ""
+  "en": "Huh!? R-really...?"
  },
  {
   "id": "S_0150:120",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、２人でやったほうが\\n早く終わるでしょ。",
-  "en": ""
+  "en": "Sure. It'll go faster with two of us."
  },
  {
   "id": "S_0150:122",
@@ -494,112 +494,112 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "あれ？　なんで、!co11!おさむ!!co15と\\n!co11!だいすけ!!co15が掃除してるの？",
-  "en": ""
+  "en": "Oh? Why are !co11!おさむ!!co15 and\\n!co11!だいすけ!!co15 doing the cleaning?"
  },
  {
   "id": "S_0150:126",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え…？　なんでって…",
-  "en": ""
+  "en": "Huh...? What do you mean, why...?"
  },
  {
   "id": "S_0150:128",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ちょっと、今日は!co11!たけし!!co15が\\n当番のはずなんだけど！",
-  "en": ""
+  "en": "Excuse me, but !co11!たけし!!co15 is\\nsupposed to be on duty today!"
  },
  {
   "id": "S_0150:130",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "え？　だって…　!co11!たけし!!co15\\nぼくが当番だって言ってたよ？",
-  "en": ""
+  "en": "H-huh? But... !co11!たけし!!co15 said it was my turn..."
  },
  {
   "id": "S_0150:132",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "もう～！\\nそんなの、ウソに決まってるでしょ！",
-  "en": ""
+  "en": "Honestly! Obviously, that was a lie!"
  },
  {
   "id": "S_0150:134",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（やっぱりな…）",
-  "en": ""
+  "en": "(I knew it...)"
  },
  {
   "id": "S_0150:136",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ちゃんと掃除してるかどうか\\n見に来たっていうのに…",
-  "en": ""
+  "en": "And here I came to check whether\\nhe was cleaning properly..."
  },
  {
   "id": "S_0150:138",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "まさか、!co11!だいすけ!!co15に\\nなすりつけてるなんて…！",
-  "en": ""
+  "en": "I can't believe he pushed it off on !co11!だいすけ!!co15...!"
  },
  {
   "id": "S_0150:140",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "まったく、!co11!たけし!!co15って昔から\\nああいうやつなのよね…",
-  "en": ""
+  "en": "Honestly, !co11!たけし!!co15 has been like that\\nfor as long as I've known him..."
  },
  {
   "id": "S_0150:142",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "昔から…？",
-  "en": ""
+  "en": "As long as you've known him...?"
  },
  {
   "id": "S_0150:144",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "あ、うん。\\n私たち、同じ幼稚園なの。",
-  "en": ""
+  "en": "Oh, yes. We all went to the same kindergarten."
  },
  {
   "id": "S_0150:146",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "…あいつ、幼稚園のときから\\nズルばっかりして",
-  "en": ""
+  "en": "...Even back in kindergarten,\\nhe did nothing but cheat,"
  },
  {
   "id": "S_0150:148",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "!co11!だいすけ!!co15のこと\\n困らせてたのよね…",
-  "en": ""
+  "en": "and he was always making\\ntrouble for !co11!だいすけ!!co15..."
  },
  {
   "id": "S_0150:150",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…ご、ごめんね。",
-  "en": ""
+  "en": "...S-sorry..."
  },
  {
   "id": "S_0150:152",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "もうっ、なんで!co11!だいすけ!!co15が\\nあやまるのよ！",
-  "en": ""
+  "en": "Honestly! Why are you the\\none apologizing, !co11!だいすけ!!co15!?"
  },
  {
   "id": "S_0150:154",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "…とにかく、あとは私がやっておくから\\nあんたたちは帰っていいわよ。",
-  "en": ""
+  "en": "...Anyway, I'll take care of the rest.\\nYou two may go home."
  },
  {
   "id": "S_0150:156",
@@ -614,35 +614,35 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ぼく、この前も\\n当番だったような…？",
-  "en": ""
+  "en": "I-I think I was on duty the other day, too...?"
  },
  {
   "id": "S_0150:160",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "うるせー！　お前には関係ねえだろ！",
-  "en": ""
+  "en": "Shaddup! It's none of your business!"
  },
  {
   "id": "S_0150:162",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "で、でも…　ホントに大丈夫…？",
-  "en": ""
+  "en": "B-but... are you really okay...?"
  },
  {
   "id": "S_0150:164",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "大丈夫だって言ってるだろ！\\nしつこいやつだな！",
-  "en": ""
+  "en": "I told ya I'm fine, didn't I!? Quit buggin' me!"
  },
  {
   "id": "S_0150:166",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "……？　２人とも、どうしたの？",
-  "en": ""
+  "en": "......? What's going on, you two?"
  },
  {
   "id": "S_0150:168",
@@ -657,196 +657,196 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!たけし!!co15、足ケガしてるから\\n家まで送っていこうと思ったんだけど…",
-  "en": ""
+  "en": "!co11!たけし!!co15 hurt his leg, so...\\nI was going to walk him home, but..."
  },
  {
   "id": "S_0150:172",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…おい、!co11!だいすけ!!co15！\\n勝手に言いふらすんじゃねえよ！",
-  "en": ""
+  "en": "...Hey, !co11!だいすけ!!co15!\\nDon't go blabbin' that to everybody!"
  },
  {
   "id": "S_0150:174",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ご、ごめん…",
-  "en": ""
+  "en": "S-sorry..."
  },
  {
   "id": "S_0150:176",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "お前なんかに送ってもらわなくても\\n１人で、帰れるって言ってんだろ！",
-  "en": ""
+  "en": "I told ya, I can get home on my own!\\nDon't need the likes of you taggin' along!"
  },
  {
   "id": "S_0150:178",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ふん！",
-  "en": ""
+  "en": "Hmph!"
  },
  {
   "id": "S_0150:180",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "行っちゃった…[09]",
-  "en": ""
+  "en": "There he goes..."
  },
  {
   "id": "S_0150:182",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!たけし!!co15って、ホントに\\nイヤなやつだよね～。",
-  "en": ""
+  "en": "!co11!たけし!!co15 really is a jerk, isn't he?"
  },
  {
   "id": "S_0150:184",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…そ、そんなことないよ。\\nすごくいい人だよ。",
-  "en": ""
+  "en": "...Th-that's not true.\\nHe's a really good person..."
  },
  {
   "id": "S_0150:186",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ！　どこが～！？",
-  "en": ""
+  "en": "What!? How!?"
  },
  {
   "id": "S_0150:188",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!だいすけ!!co15が心配してるのに\\nあんな言いかたするんだよ？",
-  "en": ""
+  "en": "You were worried about him,\\n!co11!だいすけ!!co15, and he talks to you like that!"
  },
  {
   "id": "S_0150:190",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ひどいよね～。",
-  "en": ""
+  "en": "That's just mean."
  },
  {
   "id": "S_0150:192",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "う、うん…　でもぼく分かるんだ。",
-  "en": ""
+  "en": "Y-yeah... But I can tell..."
  },
  {
   "id": "S_0150:194",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!たけし!!co15とは、幼稚園のときから\\nずっと一緒だから…",
-  "en": ""
+  "en": "I've been with !co11!たけし!!co15\\never since kindergarten, so..."
  },
  {
   "id": "S_0150:196",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!たけし!!co15、ホントはすごく\\nやさしい人なんだよ。",
-  "en": ""
+  "en": "Deep down, !co11!たけし!!co15's...\\na really kind person..."
  },
  {
   "id": "S_0150:198",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へ、へえ～…　!co11!たけし!!co15がねえ…",
-  "en": ""
+  "en": "O-oh, yeah...? !co11!たけし!!co15, huh..."
  },
  {
   "id": "S_0150:200",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（う～ん、信じられないなあ…）",
-  "en": ""
+  "en": "(Hmm, I just can't believe it...)"
  },
  {
   "id": "S_0150:202",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!たけし!!co15、大丈夫かなあ…",
-  "en": ""
+  "en": "I hope !co11!たけし!!co15's okay..."
  },
  {
   "id": "S_0150:204",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "お前、バッカじゃねえの～？\\n６年にもなってよ～。",
-  "en": ""
+  "en": "Are ya stupid or somethin'?\\nYou're in sixth grade already!"
  },
  {
   "id": "S_0150:206",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "もう～！　あたしの勝手でしょ～！",
-  "en": ""
+  "en": "Meanie! It's my business what I do!"
  },
  {
   "id": "S_0150:208",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…２人とも、どうしたの？",
-  "en": ""
+  "en": "...What's going on, you two?"
  },
  {
   "id": "S_0150:210",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あ、!co11!おさむ!!co15！　聞いてよ～。",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15! Listen to thiiis!"
  },
  {
   "id": "S_0150:212",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!たけし!!co15が、あたしのこと\\nバカにするんだよ～！",
-  "en": ""
+  "en": "!co11!たけし!!co15's making fun of meee!"
  },
  {
   "id": "S_0150:214",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "お前が６年にもなって\\n人形なんて持ってきてるからだろ～？",
-  "en": ""
+  "en": "'Cause you're a sixth-grader and\\nya still bring a doll to school!"
  },
  {
   "id": "S_0150:216",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ガキだよな～。",
-  "en": ""
+  "en": "What a baby."
  },
  {
   "id": "S_0150:218",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "いいじゃない、別に～！",
-  "en": ""
+  "en": "What's wrong with thaaat!?"
  },
  {
   "id": "S_0150:220",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ねえ、!co11!おさむ!!co15？",
-  "en": ""
+  "en": "Right, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0150.ws:1334",
   "box": "choice",
   "jp": "いいと思うよ",
   "ptr": "c0ce",
-  "en": ""
+  "en": "I think it's fine."
  },
  {
   "id": "S_0150.ws:1342",
   "box": "choice",
   "jp": "学校に持ってきちゃダメだよ",
   "ptr": "c0d0",
-  "en": ""
+  "en": "You can't bring it to school."
  },
  {
   "id": "S_0150.ws:135e",
@@ -862,77 +862,77 @@
   "speaker": "!おさむ!",
   "jp": "え？　あ、その…",
   "ptr": "409e",
-  "en": ""
+  "en": "Huh? Oh, um..."
  },
  {
   "id": "S_0150:222",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いいと思うよ。",
-  "en": ""
+  "en": "I think it's fine."
  },
  {
   "id": "S_0150:224",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ほら～！　だから言ったでしょ～。",
-  "en": ""
+  "en": "Seee? What did I tell youuu?"
  },
  {
   "id": "S_0150:226",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ふ、ふん…！",
-  "en": ""
+  "en": "H-hmph...!"
  },
  {
   "id": "S_0150:228",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あたしは悪くないもんね～だ。",
-  "en": ""
+  "en": "I didn't do anything wrong! Nyah!"
  },
  {
   "id": "S_0150:230",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…おい、!co11!おさむ!!co15。\\n女子の味方するのかよ！",
-  "en": ""
+  "en": "...Hey, !co11!おさむ!!co15. You takin' the girls' side!?"
  },
  {
   "id": "S_0150:232",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "べ、別にそういうわけじゃ…",
-  "en": ""
+  "en": "I-it's not like that..."
  },
  {
   "id": "S_0150:234",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "学校に持ってきちゃダメだよ。",
-  "en": ""
+  "en": "You can't bring it to school."
  },
  {
   "id": "S_0150:236",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "そ、それはそうだけど…",
-  "en": ""
+  "en": "W-well, I know that, but..."
  },
  {
   "id": "S_0150:238",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ほら見ろ～！　バ～カ。",
-  "en": ""
+  "en": "Ha! See!? Dummy!"
  },
  {
   "id": "S_0150:240",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "もう、!co11!おさむ!!co15のイジワル～！",
-  "en": ""
+  "en": "Boo! !co11!おさむ!!co15, you big meanie!"
  },
  {
   "id": "S_0150:242",
@@ -947,14 +947,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ねえ、!co11!たけし!!co15。",
-  "en": ""
+  "en": "...Say, !co11!たけし!!co15."
  },
  {
   "id": "S_0150:246",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "この!co13マスコット人形!co15\\n!co11!たけし!!co15が入れたんでしょ？",
-  "en": ""
+  "en": "!co11!たけし!!co15, you put this !co13mascot\\ndoll!co15 in there, didn't you?"
  },
  {
   "id": "S_0150:248",
@@ -968,133 +968,133 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "う…　そ、それは\\nオレじゃなくて、その…",
-  "en": ""
+  "en": "Ugh... Th-that wasn't me, it was, uh..."
  },
  {
   "id": "S_0150:252",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～と、!co11ユキちゃん!co15だっけ。\\n!co11!たけし!!co15の妹。",
-  "en": ""
+  "en": "Um, it's !co11Yuki-chan!co15, right?\\nYour little sister, !co11!たけし!!co15."
  },
  {
   "id": "S_0150:254",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "お、お前…　なんで!co11ユキコ!co15のこと\\n知ってるんだよ…！？",
-  "en": ""
+  "en": "Y-you... How d'ya know about !co11Yukiko!co15...!?"
  },
  {
   "id": "S_0150:256",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え…？　だって!co11委員長!co15に聞いたから。",
-  "en": ""
+  "en": "Huh...? Well, !co11Class Rep!co15 told me."
  },
  {
   "id": "S_0150:258",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "い、!co11委員長!co15…？　!co11!ちかこ!!co15か…\\nあのおしゃべりめ…",
-  "en": ""
+  "en": "Cl-!co11Class Rep!co15...? !co11!ちかこ!!co15,\\nhuh... That blabbermouth..."
  },
  {
   "id": "S_0150:260",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…!co11!たけし!!co15、なんで妹の人形\\n学校に持ってきてたの？",
-  "en": ""
+  "en": "...!co11!たけし!!co15, why were you bringing\\nyour sister's doll to school?"
  },
  {
   "id": "S_0150:262",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "う…",
-  "en": ""
+  "en": "Ugh..."
  },
  {
   "id": "S_0150:264",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "バレちまったらしかたねえな…",
-  "en": ""
+  "en": "Guess the cat's outta the bag..."
  },
  {
   "id": "S_0150:266",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…!co11ユキコ!co15がよ、オレのケガ見て\\nランドセルに入れてたんだよ。",
-  "en": ""
+  "en": "...!co11Yukiko!co15 saw I was hurt, see,\\nand she stuck it in my school bag."
  },
  {
   "id": "S_0150:268",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "お守りだとか言ってな。",
-  "en": ""
+  "en": "Said it was a good luck charm or somethin'."
  },
  {
   "id": "S_0150:270",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へえ、やさしいんだね～。",
-  "en": ""
+  "en": "Wow, that's sweet of her."
  },
  {
   "id": "S_0150:272",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "バ、バカヤロウ…　人形なんか\\n学校に持っていけねえだろ。",
-  "en": ""
+  "en": "Y-ya dope... I can't go takin' a doll to school!"
  },
  {
   "id": "S_0150:274",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あ、そっか。",
-  "en": ""
+  "en": "...Oh, right."
  },
  {
   "id": "S_0150:276",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…でも、そんなもの入れるなって\\n言ったら泣き出すしよ…",
-  "en": ""
+  "en": "...But when I told her not to put stuff\\nlike that in there, she started bawlin'..."
  },
  {
   "id": "S_0150:278",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふーん、なるほどね～。",
-  "en": ""
+  "en": "Ohhh, now I get it."
  },
  {
   "id": "S_0150:280",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…!co11!おさむ!!co15！　このことは\\nぜったい誰にも言うんじゃねえぞ！！",
-  "en": ""
+  "en": "...!co11!おさむ!!co15! Don't you dare tell\\nanybody about this, ya hear!?"
  },
  {
   "id": "S_0150:282",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん…　分かったよ。",
-  "en": ""
+  "en": "O-okay... I won't."
  },
  {
   "id": "S_0150:284",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!たけし!!co15って、ホントは\\n　やさしいところもあるんだなあ）",
-  "en": ""
+  "en": "(I guess !co11!たけし!!co15 really does have a kind side...)"
  },
  {
   "id": "S_0150:286",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "これ、お前にやるから黙ってろよな！",
-  "en": ""
+  "en": "I'll give ya this, so keep your trap shut!"
  },
  {
   "id": "S_0150:288",
@@ -1117,161 +1117,161 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…!co11!おさむ!!co15、このことは\\nぜったい誰にも言うんじゃねえぞ。",
-  "en": ""
+  "en": "...!co11!おさむ!!co15, don't you dare\\ntell anybody about this."
  },
  {
   "id": "S_0150:294",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "うるせえな～。",
-  "en": ""
+  "en": "Quit naggin'!"
  },
  {
   "id": "S_0150:296",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "掃除なんか、別にやんなくても\\nいいじゃねえかよ。",
-  "en": ""
+  "en": "So what if we don't clean? Ain't no big deal."
  },
  {
   "id": "S_0150:298",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "何言ってるのよ！　みんなは\\nちゃんとやってるんだからね！",
-  "en": ""
+  "en": "What are you talking about!?\\nEveryone else does their share!"
  },
  {
   "id": "S_0150:300",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "うっせ～！　いちいち\\nオレに指図すんじゃねえよ。",
-  "en": ""
+  "en": "Shaddup! Quit bossin' me around all the time!"
  },
  {
   "id": "S_0150:302",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ルールなんだから、守るのは\\nあたりまえでしょ！",
-  "en": ""
+  "en": "Those are the rules!\\nOf course you have to follow them!"
  },
  {
   "id": "S_0150:304",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ふん、ルールとかどうでもいいだろ。",
-  "en": ""
+  "en": "Hmph, who cares about rules?"
  },
  {
   "id": "S_0150:306",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "お前、!co11委員長!co15だからって\\nえらそうなこと言ってんじゃねえよ。",
-  "en": ""
+  "en": "Don't go actin' all high and mighty\\njust 'cause you're !co11Class Rep!co15."
  },
  {
   "id": "S_0150:308",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "べ、別に私は…！",
-  "en": ""
+  "en": "I-I am not...!"
  },
  {
   "id": "S_0150:310",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "まあまあ、２人とも落ち着いて。",
-  "en": ""
+  "en": "Now, now, please calm down, both of you."
  },
  {
   "id": "S_0150:312",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!ちかこ!!co15の言いたいことも\\n分かりますけど…",
-  "en": ""
+  "en": "I do understand what\\n!co11!ちかこ!!co15 is trying to say, but..."
  },
  {
   "id": "S_0150:314",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あまり、口うるさく言われると\\nやる気がなくなりますよねえ…",
-  "en": ""
+  "en": "being nagged so much does\\nrather sap one's motivation..."
  },
  {
   "id": "S_0150:316",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "そーだ、そーだ！！",
-  "en": ""
+  "en": "Yeah, that's right!!"
  },
  {
   "id": "S_0150:318",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "そ、そんな…\\nそう…　分かったよ。",
-  "en": ""
+  "en": "Th-that isn't... I see... All right, then."
  },
  {
   "id": "S_0150:320",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ふん、オレたちの勝ちだな！",
-  "en": ""
+  "en": "Hmph, looks like we win!"
  },
  {
   "id": "S_0150:322",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "そうですね～。",
-  "en": ""
+  "en": "So it would appear."
  },
  {
   "id": "S_0150:324",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "んじゃ、掃除なんてほっといて\\n遊びに行こうぜ。",
-  "en": ""
+  "en": "Then forget cleanin'. Let's go play."
  },
  {
   "id": "S_0150:326",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あんたたち、ふざけてないで\\n早く掃除しなさいよ！！",
-  "en": ""
+  "en": "Hey, you two! Quit foolin'\\naround and get to cleaning!!"
  },
  {
   "id": "S_0150:328",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "うぬぬ…",
-  "en": ""
+  "en": "Grrr..."
  },
  {
   "id": "S_0150:330",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "くそ～、もうちょっとで\\n掃除サボれたのによ。",
-  "en": ""
+  "en": "Dang it, we were this close\\nto gettin' outta cleanin'."
  },
  {
   "id": "S_0150:332",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼくは、本当のことを\\n言っただけなんですけどね～。",
-  "en": ""
+  "en": "I was merely stating the truth, you know."
  },
  {
   "id": "S_0150:334",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "困りましたねえ。",
-  "en": ""
+  "en": "This is quite a predicament."
  },
  {
   "id": "S_0150:336",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "おい、もう帰ろうぜ～。",
-  "en": ""
+  "en": "Hey, let's go home already."
  },
  {
   "id": "S_0150:338",
@@ -1286,126 +1286,126 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "掃除しようと思ったのに\\nほうきが１本もないんですよ。",
-  "en": ""
+  "en": "We intended to clean, but there is\\nnot a single broom to be found."
  },
  {
   "id": "S_0150:342",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ふん、そんなもんほっといて\\n早く帰ろうぜ～。",
-  "en": ""
+  "en": "Hmph, forget about it\\nand let's go home already."
  },
  {
   "id": "S_0150:344",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ちょっと、あんたたち！\\nサボってないで、早く掃除しなさいよ！",
-  "en": ""
+  "en": "Hey, you two! Quit slackin' and get to cleaning!"
  },
  {
   "id": "S_0150:346",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "うるせえな、しょうがねえだろ！",
-  "en": ""
+  "en": "Shaddup, we can't help it!"
  },
  {
   "id": "S_0150:348",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "掃除しようにも、ほうきが\\n１本もないんですからね。",
-  "en": ""
+  "en": "We cannot very well clean\\nwithout a single broom, you see."
  },
  {
   "id": "S_0150:350",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "えっ、ホントに？",
-  "en": ""
+  "en": "Huh, for real?"
  },
  {
   "id": "S_0150:352",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、そうみたいだよ。",
-  "en": ""
+  "en": "Yeah, it looks that way."
  },
  {
   "id": "S_0150:354",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "あーあ、残念だな～。\\n掃除しようと思ったのによ～。",
-  "en": ""
+  "en": "Aw, what a shame.\\nAnd here we were all set to clean, too."
  },
  {
   "id": "S_0150:356",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "バッカじゃないの？　そんなの\\n!co11委員長!co15に聞けば分かるんじゃないの？",
-  "en": ""
+  "en": "What are ya, some kinda dummy?\\nWhy not just ask !co11Class Rep!co15?"
  },
  {
   "id": "S_0150:358",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "さっき!co12下駄箱!co15の所にいたから\\n早く聞いてきなさいよ。",
-  "en": ""
+  "en": "She was over by the !co12shoe lockers!co15\\njust now, so hurry up and go ask her!"
  },
  {
   "id": "S_0150:360",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "え～、面倒ですね…",
-  "en": ""
+  "en": "Oh, but that is such a bother..."
  },
  {
   "id": "S_0150:362",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "……ふん、いいぜ。\\n聞いてくりゃいいんだろ？",
-  "en": ""
+  "en": "......Hmph, fine.\\nWe just gotta go ask her, right?"
  },
  {
   "id": "S_0150:364",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "おい、!co11!ともひろ!!co15。行くぞ。",
-  "en": ""
+  "en": "C'mon, !co11!ともひろ!!co15. We're goin'."
  },
  {
   "id": "S_0150:366",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "え？",
-  "en": ""
+  "en": "Pardon?"
  },
  {
   "id": "S_0150:368",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…ちょっと待った！　あんた、そのまま\\n逃げるつもりじゃないでしょうね？",
-  "en": ""
+  "en": "...Hold it right there! You're not\\nplannin' to just run off, are ya?"
  },
  {
   "id": "S_0150:370",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "クソ、バレたか…",
-  "en": ""
+  "en": "Dang, she's onto us..."
  },
  {
   "id": "S_0150:372",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!おさむ!!co15、こいつらは\\nあたしが見張ってるから",
-  "en": ""
+  "en": "!co11!おさむ!!co15, I'll keep an eye on these two,"
  },
  {
   "id": "S_0150:374",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あんたが!co11委員長!co15に聞いてきてくれない？",
-  "en": ""
+  "en": "so could you go ask !co11Class Rep!co15 for me?"
  },
  {
   "id": "S_0150:376",
@@ -1420,21 +1420,21 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "クソ…　もうちょっとだったのにな。",
-  "en": ""
+  "en": "Dang it... We were so close, too."
  },
  {
   "id": "S_0150:380",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ほうき、どこへ行ったんですかね？",
-  "en": ""
+  "en": "I wonder where the brooms could have gone."
  },
  {
   "id": "S_0150:382",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11委員長!co15、!co12下駄箱!co15の所にいたと思うけど。",
-  "en": ""
+  "en": "I think !co11Class Rep!co15 was\\nover by the !co12shoe lockers!co15."
  },
  {
   "id": "S_0150:384",
@@ -1449,70 +1449,70 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "さっき、!co11!井上先生!!co15が来て\\n新しいほうきを持ってきてくれたんだ。",
-  "en": ""
+  "en": "!co11!井上先生!!co15 came by just now\\nand brought us some new brooms!"
  },
  {
   "id": "S_0150:388",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、!co11委員長!co15に聞いたよ。\\n古いほうきは処分したんだって。",
-  "en": ""
+  "en": "Yeah, !co11Class Rep!co15 told me.\\nShe said the old ones got thrown out."
  },
  {
   "id": "S_0150:390",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "おかげで、ちゃんと掃除も終わったよ。",
-  "en": ""
+  "en": "So now the cleaning's all\\ndone, good and proper!"
  },
  {
   "id": "S_0150:392",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!せつこ!!co15は、ずっと\\n見てただけじゃないですか～。",
-  "en": ""
+  "en": "But !co11!せつこ!!co15, all you did\\nwas watch us the entire time..."
  },
  {
   "id": "S_0150:394",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あたりまえでしょ！　今日の当番は\\nあんたたちなんだから。",
-  "en": ""
+  "en": "Well, sure! You two are\\nthe ones on duty today!"
  },
  {
   "id": "S_0150:396",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あたしが見てないと、逃げるくせに！",
-  "en": ""
+  "en": "If I don't watch ya, you'll just run off!"
  },
  {
   "id": "S_0150:398",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "うぅ…",
-  "en": ""
+  "en": "Ohhh..."
  },
  {
   "id": "S_0150:400",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…それにしても、!co11!ちかこ!!co15のやつ\\nほうき交換するなら先に言えよな～。",
-  "en": ""
+  "en": "...Still, !co11!ちかこ!!co15 coulda told us first\\nif they were swappin' the brooms."
  },
  {
   "id": "S_0150:402",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "バッカじゃないの？",
-  "en": ""
+  "en": "What are ya, some kinda dummy?"
  },
  {
   "id": "S_0150:404",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あんたたちが、チャンバラしてるから\\nボロボロになるんでしょうが！",
-  "en": ""
+  "en": "They fall apart 'cause you two are\\nalways sword fighting with 'em!"
  },
  {
   "id": "S_0150:406",
@@ -1527,105 +1527,105 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "は～あ、ホントこのクラスは\\n!co11委員長!co15がいないとダメだよね～。",
-  "en": ""
+  "en": "Haaah, this class would be a\\nreal mess without !co11Class Rep!co15."
  },
  {
   "id": "S_0150:410",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!せつこ!!co15、強いなあ…）",
-  "en": ""
+  "en": "(!co11!せつこ!!co15 sure is tough...)"
  },
  {
   "id": "S_0150:412",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…な～んか、気持ち悪いよな。",
-  "en": ""
+  "en": "...Somethin' about it gives me the creeps."
  },
  {
   "id": "S_0150:414",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "そうですねえ…\\n人間って、分からないものです。",
-  "en": ""
+  "en": "Indeed... Human beings are a mystery."
  },
  {
   "id": "S_0150:416",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あの!co11!せつこ!!co15が…",
-  "en": ""
+  "en": "To think that !co11!せつこ!!co15, of all people..."
  },
  {
   "id": "S_0150:418",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "……？　!co11!せつこ!!co15がどうしたの？",
-  "en": ""
+  "en": "......? What about !co11!せつこ!!co15?"
  },
  {
   "id": "S_0150:420",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "なんだ、!co11!おさむ!!co15かよ。",
-  "en": ""
+  "en": "Oh, it's just you, !co11!おさむ!!co15."
  },
  {
   "id": "S_0150:422",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!せつこ!!co15が、なんだか\\n人が変わったみたいなんですよ。",
-  "en": ""
+  "en": "It is as though !co11!せつこ!!co15\\nhas become a different person."
  },
  {
   "id": "S_0150:424",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　そう？",
-  "en": ""
+  "en": "Huh? You think so?"
  },
  {
   "id": "S_0150:426",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あんたたち、何をコソコソ\\n話してるのよ！",
-  "en": ""
+  "en": "Hey, you guys! What are ya\\nwhispering about over there!?"
  },
  {
   "id": "S_0150:428",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…やっぱり、いつもと同じだよね？",
-  "en": ""
+  "en": "...See? She's the same as always, right?"
  },
  {
   "id": "S_0150:430",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "お、おう…",
-  "en": ""
+  "en": "Y-yeah..."
  },
  {
   "id": "S_0150:432",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "そうみたいですねえ…",
-  "en": ""
+  "en": "So it would seem..."
  },
  {
   "id": "S_0150:434",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…あ！",
-  "en": ""
+  "en": "...Oh!"
  },
  {
   "id": "S_0150:436",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "コ、コソコソとお話するのって\\nよくないと思いますわよ。",
-  "en": ""
+  "en": "I-it is most unbecoming to be\\nwhispering in secret, I do thinks."
  },
  {
   "id": "S_0150:438",
@@ -1639,14 +1639,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "どうしたの？　なんだか変だよ。",
-  "en": ""
+  "en": "What's the matter?\\nYou're acting kind of weird."
  },
  {
   "id": "S_0150:442",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…こ、細かいことを気にするのは\\nおやめなさいですよ。",
-  "en": ""
+  "en": "...P-pray do be stopping with\\nthe minding of little things."
  },
  {
   "id": "S_0150:444",
@@ -1661,7 +1661,7 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ほらな、変だろ？",
-  "en": ""
+  "en": "See? Weird, ain't it?"
  },
  {
   "id": "S_0150:448",
@@ -1676,42 +1676,42 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "いったい、どうしたんでしょうね？",
-  "en": ""
+  "en": "Whatever could have come over her?"
  },
  {
   "id": "S_0150:452",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…ふん、どうせ\\n変なもんでも食ったんじゃねえか？",
-  "en": ""
+  "en": "...Hmph, bet she just ate somethin' funny."
  },
  {
   "id": "S_0150:454",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あはは、そうかもしれませんね。",
-  "en": ""
+  "en": "Ahaha, that is quite possible."
  },
  {
   "id": "S_0150:456",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（ホントに、どうしたんだろ？）",
-  "en": ""
+  "en": "(Seriously, I wonder what's gotten into her.)"
  },
  {
   "id": "S_0150:458",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ホント、気持ち悪いよな～。",
-  "en": ""
+  "en": "Man, it really gives me the creeps."
  },
  {
   "id": "S_0150:460",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "もしくは、頭を強くぶつけたとか…",
-  "en": ""
+  "en": "Or perhaps she received a\\nsevere blow to the head..."
  },
  {
   "id": "S_0150:462",
@@ -1734,21 +1734,21 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…な～んか、やりにくいんだよな。",
-  "en": ""
+  "en": "...I dunno, it just throws me off."
  },
  {
   "id": "S_0150:468",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "そうですねえ…",
-  "en": ""
+  "en": "Indeed it does..."
  },
  {
   "id": "S_0150:470",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…２人とも、なんの話？",
-  "en": ""
+  "en": "...What are you two talking about?"
  },
  {
   "id": "S_0150:472",
@@ -1763,70 +1763,70 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "あのデカブス女のことだよ。",
-  "en": ""
+  "en": "That big ugly ox of a girl, that's what."
  },
  {
   "id": "S_0150:476",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "デ、デカ…？",
-  "en": ""
+  "en": "B-big ugly...?"
  },
  {
   "id": "S_0150:478",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…!co11!せつこ!!co15のことですよ。",
-  "en": ""
+  "en": "...He is referring to !co11!せつこ!!co15."
  },
  {
   "id": "S_0150:480",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…あの人があんなにおとなしいなんて\\nきっと何かの前触れなんですよ！",
-  "en": ""
+  "en": "...For her to be so quiet, it must\\nsurely be an omen of something!"
  },
  {
   "id": "S_0150:482",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そうかな…",
-  "en": ""
+  "en": "Y-you think so...?"
  },
  {
   "id": "S_0150:484",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "怪獣の冬眠ってやつですね。",
-  "en": ""
+  "en": "One might say the monster is in hibernation."
  },
  {
   "id": "S_0150:486",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ガハハ！　それ、おもしれえな～！",
-  "en": ""
+  "en": "Gahaha! Good one!"
  },
  {
   "id": "S_0150:488",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あんたたち！　誰が怪獣ですって！？",
-  "en": ""
+  "en": "Hey, you guys! Who are ya callin' a monster!?"
  },
  {
   "id": "S_0150:490",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "で、出た…",
-  "en": ""
+  "en": "Sh-she has emerged..."
  },
  {
   "id": "S_0150:492",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "このチビメガネ！　何か文句あんの！？",
-  "en": ""
+  "en": "You four-eyed shrimp!\\nYou got a problem with me!?"
  },
  {
   "id": "S_0150:494",
@@ -1841,77 +1841,77 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "お…？",
-  "en": ""
+  "en": "Whoa...?"
  },
  {
   "id": "S_0150:498",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!せつこ!!co15、戻ってる…）",
-  "en": ""
+  "en": "(!co11!せつこ!!co15's back to normal...)"
  },
  {
   "id": "S_0150:500",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "（…そうみたいだな）",
-  "en": ""
+  "en": "(...Sure looks like it.)"
  },
  {
   "id": "S_0150:502",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "コラ！　そこの２人！\\nコソコソ話すなんて、男らしくないぞ！",
-  "en": ""
+  "en": "Hey! You two over there!\\nWhispering like that ain't very manly!"
  },
  {
   "id": "S_0150:504",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "うるせえ！",
-  "en": ""
+  "en": "Shaddup!"
  },
  {
   "id": "S_0150:506",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "女らしくない、お前なんかに\\n言われたくねえんだよ！",
-  "en": ""
+  "en": "I don't wanna hear that from you!\\nYou ain't exactly ladylike!"
  },
  {
   "id": "S_0150:508",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ふん、女のあたしにも勝てないくせに！",
-  "en": ""
+  "en": "Hmph, says the guy who\\ncan't even beat a girl like me!"
  },
  {
   "id": "S_0150:510",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ガハハ！　勝負するか～？",
-  "en": ""
+  "en": "Gahaha! Wanna go a round?"
  },
  {
   "id": "S_0150:512",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!たけし!!co15、なんだか\\n　よろこんでるみたいだなあ…）",
-  "en": ""
+  "en": "(!co11!たけし!!co15 seems kind of happy about it...)"
  },
  {
   "id": "S_0150:514",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ガハハ！　まさに怪獣の\\n冬眠ってやつだな！",
-  "en": ""
+  "en": "Gahaha! That monster\\nreally was just hibernatin'!"
  },
  {
   "id": "S_0150:516",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "チ、チビメガネ…",
-  "en": ""
+  "en": "F-four-eyed shrimp..."
  },
  {
   "id": "S_0150:518",

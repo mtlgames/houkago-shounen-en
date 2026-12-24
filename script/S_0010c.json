@@ -372,42 +372,42 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…ん？　!co11!おさむ!!co15。",
-  "en": ""
+  "en": "...Hm? !co11!おさむ!!co15."
  },
  {
   "id": "S_0010c:96",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "こんな時間にどこへ行くんだ？\\n母さんが心配するぞ。",
-  "en": ""
+  "en": "Where are you off to at this hour,\\nson? You'll worry your mother."
  },
  {
   "id": "S_0010c:98",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "はーい…",
-  "en": ""
+  "en": "Okaaay..."
  },
  {
   "id": "S_0010c:100",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あれ、お父さん？\\nこんなとこで、何やってるの？",
-  "en": ""
+  "en": "...Huh? Dad? What are you doing out here?"
  },
  {
   "id": "S_0010c:102",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ああ、ちょっと散歩のついでに\\nタバコ買ってきてたんだよ。",
-  "en": ""
+  "en": "Oh, I was just out for a stroll,\\nand picked up some cigarettes on the way."
  },
  {
   "id": "S_0010c:104",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、な～んだ。",
-  "en": ""
+  "en": "Oh, is that all."
  },
  {
   "id": "S_0010c:106",
@@ -421,168 +421,168 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ…　!wa015!co11!お母さん!!co15…",
-  "en": ""
+  "en": "Oh... !wa015!co11!お母さん!!co15..."
  },
  {
   "id": "S_0010c:110",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "何時だと思ってるの！",
-  "en": ""
+  "en": "What time do you think it is!?"
  },
  {
   "id": "S_0010c:112",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ごめんなさい…",
-  "en": ""
+  "en": "I'm sorry..."
  },
  {
   "id": "S_0010c:114",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "お母さん\\nとても心配してたんだからぁ！",
-  "en": ""
+  "en": "I've been worried sick about you!"
  },
  {
   "id": "S_0010c:116",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "こんなに遅くまで、どこに行ってたの？",
-  "en": ""
+  "en": "Where have you been until this hour?"
  },
  {
   "id": "S_0010c:118",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん……",
-  "en": ""
+  "en": "Y-yeah......"
  },
  {
   "id": "S_0010c:120",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…これからは、もっと早く\\n帰ってきなさいね？",
-  "en": ""
+  "en": "...From now on, you come\\nhome earlier. All right?"
  },
  {
   "id": "S_0010c:122",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…　ごめんなさい…",
-  "en": ""
+  "en": "Okay... I'm sorry..."
  },
  {
   "id": "S_0010c:124",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…おなか、すいたでしょ？",
-  "en": ""
+  "en": "...You must be hungry, hm?"
  },
  {
   "id": "S_0010c:126",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…うん。",
-  "en": ""
+  "en": "...Yeah."
  },
  {
   "id": "S_0010c:128",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "た、ただいま…",
-  "en": ""
+  "en": "I-I'm home..."
  },
  {
   "id": "S_0010c:130",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…!co11!おさむ!!co15！\\nああ、良かったぁ、心配してたのよ！",
-  "en": ""
+  "en": "...!co11!おさむ!!co15! Oh, thank goodness.\\nI was so worried!"
  },
  {
   "id": "S_0010c:132",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "こんな遅くまで\\nどこに行ってたの！？",
-  "en": ""
+  "en": "Where have you been, so late at night!?"
  },
  {
   "id": "S_0010c:134",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えーと…　その…",
-  "en": ""
+  "en": "Um... Well..."
  },
  {
   "id": "S_0010c:136",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "いま、何時だと思ってるの！",
-  "en": ""
+  "en": "Do you have any idea what time it is!?"
  },
  {
   "id": "S_0010c:138",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ご、ごめんなさい…",
-  "en": ""
+  "en": "I-I'm sorry..."
  },
  {
   "id": "S_0010c:140",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ホントに…　どんなに\\n心配したと思ってるの…",
-  "en": ""
+  "en": "Honestly... Do you know\\nhow worried I was...?"
  },
  {
   "id": "S_0010c:142",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ…　うん…",
-  "en": ""
+  "en": "Oh... Yeah..."
  },
  {
   "id": "S_0010c:144",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "!co11!おさむ!!co15…\\nどこまで行ってたんだ？",
-  "en": ""
+  "en": "!co11!おさむ!!co15... How far did you go?"
  },
  {
   "id": "S_0010c:146",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "みんなと一緒に…\\nその…",
-  "en": ""
+  "en": "I was with everybody, and... um..."
  },
  {
   "id": "S_0010c:148",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "まあ、いい。\\nとにかく、中に入りなさい。",
-  "en": ""
+  "en": "Well, never mind. Come inside, anyway."
  },
  {
   "id": "S_0010c:150",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "は、はい…",
-  "en": ""
+  "en": "Y-yes, sir..."
  },
  {
   "id": "S_0010c:152",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（どうしよう…　!wa030お父さん\\n　すごく怒ってるみたいだな…）",
-  "en": ""
+  "en": "(What do I do...? !wa030Dad looks really mad...)"
  },
  {
   "id": "S_0010c:154",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "!co11!おさむ!!co15、こんな時間に\\nどこへ行くんだ？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, where are you going at this hour?"
  },
  {
   "id": "S_0010c:156",
@@ -597,7 +597,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ノート、取りに行かないと…",
-  "en": ""
+  "en": "I have to go get my notebook..."
  },
  {
   "id": "S_0010c.ws:fca",

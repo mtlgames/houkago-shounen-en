@@ -372,7 +372,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ねえ、お母さん。知ってる？",
-  "en": ""
+  "en": "...Hey, Mom. Guess what?"
  },
  {
   "id": "S_0020_e01:96",
@@ -386,119 +386,119 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!せつこ!!co15ち、男の子が\\n産まれたんだって！",
-  "en": ""
+  "en": "!co11!せつこ!!co15's family just had a baby boy!"
  },
  {
   "id": "S_0020_e01:100",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "まあ！　ホントに？",
-  "en": ""
+  "en": "My! Did they really?"
  },
  {
   "id": "S_0020_e01:102",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ほう～、めでたいな！",
-  "en": ""
+  "en": "Well, now! That's happy news!"
  },
  {
   "id": "S_0020_e01:104",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!せつこ!!co15のお母さん、ずっと\\nおなか大きかったものね～。",
-  "en": ""
+  "en": "!co11!せつこ!!co15's mother was expecting\\nfor such a long time, wasn't she?"
  },
  {
   "id": "S_0020_e01:106",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ねえ～、お母さん。\\nボクも弟が欲しいな～。",
-  "en": ""
+  "en": "...Hey, Mom? I want a little brother, too."
  },
  {
   "id": "S_0020_e01:108",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "えっ…？",
-  "en": ""
+  "en": "What...?"
  },
  {
   "id": "S_0020_e01:110",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…だって、弟がいたら一緒に\\nキャッチボールできるでしょ？",
-  "en": ""
+  "en": "...I mean, if I had a little brother,\\nwe could play catch together, right?"
  },
  {
   "id": "S_0020_e01:112",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え～、何それ～！？",
-  "en": ""
+  "en": "Whaaat!? No fair!"
  },
  {
   "id": "S_0020_e01:114",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "まゆだって、キャッチボールくらい\\nできるもん～！",
-  "en": ""
+  "en": "Mayu can play catch too, y'know!"
  },
  {
   "id": "S_0020_e01:116",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "はっはっは、そうだな。\\n!co11!まゆみ!!co15がいるじゃないか。",
-  "en": ""
+  "en": "Ha ha ha, that's right.\\nYou've got !co11!まゆみ!!co15, son."
  },
  {
   "id": "S_0020_e01:118",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～！　だって、!co11!まゆみ!!co15\\nコントロール悪いんだもん。",
-  "en": ""
+  "en": "Awww! But !co11!まゆみ!!co15's got terrible aim."
  },
  {
   "id": "S_0020_e01:120",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "相手になんないよ～。",
-  "en": ""
+  "en": "She's no good for practice."
  },
  {
   "id": "S_0020_e01:122",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ひっど～い！",
-  "en": ""
+  "en": "You're so meeean!"
  },
  {
   "id": "S_0020_e01:124",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ふ～んだ！　お兄ちゃんとは\\nもう遊んであげないんだから～！",
-  "en": ""
+  "en": "Hmph! Then Mayu's never gonna\\nplay with you again, Onii-chan!"
  },
  {
   "id": "S_0020_e01:126",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "な、なんだよそれ～。",
-  "en": ""
+  "en": "Wh-what's that supposed to mean?"
  },
  {
   "id": "S_0020_e01:128",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃんの、バカ～！",
-  "en": ""
+  "en": "Onii-chan, you dummy!"
  },
  {
   "id": "S_0020_e01:130",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "はっはっは！　!co11!おさむ!!co15\\nどうやら、お前の負けみたいだな。",
-  "en": ""
+  "en": "Ha ha ha! Looks like you lose this one, !co11!おさむ!!co15."
  },
  {
   "id": "S_0020_e01:132",
@@ -513,56 +513,56 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ねえ、お母さん。知ってた？",
-  "en": ""
+  "en": "...Hey, Mom. Did you know?"
  },
  {
   "id": "S_0020_e01:136",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!ひでき!!co15、バイオリン\\n習ってるんだって～。",
-  "en": ""
+  "en": "!co11!ひでき!!co15's taking violin lessons."
  },
  {
   "id": "S_0020_e01:138",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "バイオリン？　まあ、すごいわね。",
-  "en": ""
+  "en": "The violin? My, that's impressive."
  },
  {
   "id": "S_0020_e01:140",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "あそこのお宅は、ご両親も\\n音楽家なんですってね。",
-  "en": ""
+  "en": "I hear both of his parents are musicians, too."
  },
  {
   "id": "S_0020_e01:142",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へえ～、そうなんだ。",
-  "en": ""
+  "en": "Huh, I didn't know that."
  },
  {
   "id": "S_0020_e01:144",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "なんだ…？　!co11!おさむ!!co15。\\nお前、習い事でもしたいのか？",
-  "en": ""
+  "en": "What's this, !co11!おさむ!!co15? You want to\\ntake some kind of lessons, son?"
  },
  {
   "id": "S_0020_e01:146",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　ううん、別にそうじゃないけど…",
-  "en": ""
+  "en": "Huh? No, it's not that..."
  },
  {
   "id": "S_0020_e01:148",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "野球なら、父さんが教えてやるぞ？",
-  "en": ""
+  "en": "If it's baseball, your dad can teach you!"
  },
  {
   "id": "S_0020_e01:150",
@@ -577,21 +577,21 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "音楽の成績だって、こう見えて\\nけっこう良かったんだからな。",
-  "en": ""
+  "en": "You might not think it, but I got\\npretty good grades in music, too."
  },
  {
   "id": "S_0020_e01:154",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ…",
-  "en": ""
+  "en": "Huh..."
  },
  {
   "id": "S_0020_e01:156",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "リコーダーなんて、クラスでいちばん\\nうまかったんだぞ。",
-  "en": ""
+  "en": "Why, I was the best recorder\\nplayer in my whole class!"
  },
  {
   "id": "S_0020_e01:158",
@@ -606,91 +606,91 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "はっはっは、習い事なんて行かなくても\\n父さんがなんでも教えてやるさ。",
-  "en": ""
+  "en": "Ha ha ha, who needs lessons?\\nYour dad'll teach you anything you like!"
  },
  {
   "id": "S_0020_e01:162",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん…　ありがと。",
-  "en": ""
+  "en": "Y-yeah... Thanks."
  },
  {
   "id": "S_0020_e01:164",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…なあ、!co11!まゆみ!!co15。",
-  "en": ""
+  "en": "...Hey, !co11!まゆみ!!co15."
  },
  {
   "id": "S_0020_e01:166",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!ひでき!!co15っていう名前の\\nアイドル、知ってる？",
-  "en": ""
+  "en": "Have you heard of an idol named !co11!ひでき!!co15?"
  },
  {
   "id": "S_0020_e01:168",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うん、知ってるよ～。",
-  "en": ""
+  "en": "Yeah, Mayu knows him!"
  },
  {
   "id": "S_0020_e01:170",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "最近デビューしたばっかりの\\n新人アイドルでしょ？",
-  "en": ""
+  "en": "He's that new idol who\\njust made his debut, right?"
  },
  {
   "id": "S_0020_e01:172",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…その子、コマーシャルにも\\nいっぱい出てたわよね？",
-  "en": ""
+  "en": "...He's been in a lot of\\ncommercials too, hasn't he?"
  },
  {
   "id": "S_0020_e01:174",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うん、そうだよ。\\nカッコイイよね～。",
-  "en": ""
+  "en": "Yeah, that's him! Isn't he dreamy?"
  },
  {
   "id": "S_0020_e01:176",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "そうねえ…　笑った顔なんて\\n若い頃のお父さんに似てるわよね。",
-  "en": ""
+  "en": "Let's see... When he smiles, he looks\\nlike your dad when he was young."
  },
  {
   "id": "S_0020_e01:178",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え～！　お父さんに！？",
-  "en": ""
+  "en": "Whaaat!? Like Dad!?"
  },
  {
   "id": "S_0020_e01:180",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "はっはっは！",
-  "en": ""
+  "en": "Ha ha ha!"
  },
  {
   "id": "S_0020_e01:182",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "母さんは、大げさだなあ。",
-  "en": ""
+  "en": "Oh, Mom, you do exaggerate."
  },
  {
   "id": "S_0020_e01:184",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "あら、そうかしら？　フフフ。",
-  "en": ""
+  "en": "Why, do I? Hehe."
  },
  {
   "id": "S_0020_e01:186",
@@ -704,14 +704,14 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ねえ、お兄ちゃん。",
-  "en": ""
+  "en": "Hey, Onii-chan?"
  },
  {
   "id": "S_0020_e01:190",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃんたちのクラスで\\n金魚、飼ってるんでしょ？",
-  "en": ""
+  "en": "Your class has goldfish, right?"
  },
  {
   "id": "S_0020_e01:192",
@@ -726,259 +726,259 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "名前、なんていうの？",
-  "en": ""
+  "en": "What are they called?"
  },
  {
   "id": "S_0020_e01:196",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、そういえば…　この前\\n新しい金魚の名前が決まったんだよ。",
-  "en": ""
+  "en": "Oh, that reminds me...\\nWe just picked a name for the new one."
  },
  {
   "id": "S_0020_e01:198",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ふーん、なんて名前？",
-  "en": ""
+  "en": "Ooh, what's its name?"
  },
  {
   "id": "S_0020_e01:200",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11サンダー!co15だよ。",
-  "en": ""
+  "en": "It's !co11Thunder!co15."
  },
  {
   "id": "S_0020_e01:202",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11キャンディー!co15だよ。",
-  "en": ""
+  "en": "It's !co11Candy!co15."
  },
  {
   "id": "S_0020_e01:204",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11金さん!co15だよ。",
-  "en": ""
+  "en": "It's !co11Goldie!co15."
  },
  {
   "id": "S_0020_e01:206",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え～、何それ？　変な名前～！",
-  "en": ""
+  "en": "Eww, what's that? What a weird naaame!"
  },
  {
   "id": "S_0020_e01:208",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうかな…？　ボクはいいと思うけど。",
-  "en": ""
+  "en": "You think so...? I like it."
  },
  {
   "id": "S_0020_e01:210",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ねえ、お父さん。変だよね～？",
-  "en": ""
+  "en": "Hey, Dad! It's weird, isn't it?"
  },
  {
   "id": "S_0020_e01:212",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "う、う～ん…　たしかに\\nちょっと変わった名前だな。",
-  "en": ""
+  "en": "W-well, now... It is a bit of an unusual name."
  },
  {
   "id": "S_0020_e01:214",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ほら～。",
-  "en": ""
+  "en": "Seeee?"
  },
  {
   "id": "S_0020_e01:216",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "まあ、でも…　個性的で\\nいいんじゃないか？",
-  "en": ""
+  "en": "But, you know... it's got personality.\\nNothing wrong with that, eh?"
  },
  {
   "id": "S_0020_e01:218",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ほら見ろ～。",
-  "en": ""
+  "en": "See? Told you."
  },
  {
   "id": "S_0020_e01:220",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え～、ぜったい変だと\\n思うんだけどな～…",
-  "en": ""
+  "en": "Hmph, Mayu still thinks it's totally weird..."
  },
  {
   "id": "S_0020_e01:222",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ねえ、お父さん！",
-  "en": ""
+  "en": "Hey, Dad!"
  },
  {
   "id": "S_0020_e01:224",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "今日、!co12学校のブランコ!co15で\\n３ｍもジャンプできたんだよ～。",
-  "en": ""
+  "en": "Today I jumped three whole\\nmeters off the !co12swings at school!co15!"
  },
  {
   "id": "S_0020_e01:226",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ブランコで？　すごいじゃないか。",
-  "en": ""
+  "en": "Off the swings? That's quite something!"
  },
  {
   "id": "S_0020_e01:228",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ、でしょ～？",
-  "en": ""
+  "en": "Heh heh heh, isn't it?"
  },
  {
   "id": "S_0020_e01:230",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…まあ、!co11!おさむ!!co15ったら\\nそんな遊びをしてるの？",
-  "en": ""
+  "en": "...Goodness, !co11!おさむ!!co15.\\nIs that how you've been playing?"
  },
  {
   "id": "S_0020_e01:232",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ころんでケガしても知らないわよ？",
-  "en": ""
+  "en": "Don't come crying to me\\nif you fall and get hurt."
  },
  {
   "id": "S_0020_e01:234",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "だ、大丈夫だってば～…",
-  "en": ""
+  "en": "I-I'll be fine, Mom..."
  },
  {
   "id": "S_0020_e01:236",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "はっはっは、いいじゃないか。",
-  "en": ""
+  "en": "Ha ha ha, let him be."
  },
  {
   "id": "S_0020_e01:238",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "!co11!おさむ!!co15も、男の子なんだし\\n少しくらいケガしたって。",
-  "en": ""
+  "en": "!co11!おさむ!!co15's a boy, after all.\\nA scrape or two won't hurt him."
  },
  {
   "id": "S_0020_e01:240",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "でも…",
-  "en": ""
+  "en": "But..."
  },
  {
   "id": "S_0020_e01:242",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あ～！　お兄ちゃん\\n立ち乗りしてるんでしょ～。",
-  "en": ""
+  "en": "Aaah! Onii-chan, I bet you swing standing up!"
  },
  {
   "id": "S_0020_e01:244",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　そうだよ。",
-  "en": ""
+  "en": "Huh? Sure I do."
  },
  {
   "id": "S_0020_e01:246",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "やっぱり～！\\nお兄ちゃん、悪いんだ～。",
-  "en": ""
+  "en": "I knew it! Onii-chan's being baaad!"
  },
  {
   "id": "S_0020_e01:248",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "な、なんで…",
-  "en": ""
+  "en": "Wh-why...?"
  },
  {
   "id": "S_0020_e01:250",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "だって、ブランコは\\n座って乗らなくちゃダメって",
-  "en": ""
+  "en": "'Cause you're only allowed\\nto swing sitting down!"
  },
  {
   "id": "S_0020_e01:252",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "先生が言ってたもん～。",
-  "en": ""
+  "en": "My teacher said so!"
  },
  {
   "id": "S_0020_e01:254",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ…　そ、それは…",
-  "en": ""
+  "en": "Huh...? W-well, that's..."
  },
  {
   "id": "S_0020_e01:256",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "６年生だからいいの！",
-  "en": ""
+  "en": "It's okay for sixth-graders!"
  },
  {
   "id": "S_0020_e01:258",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え～！？　何それ、ズルい～！",
-  "en": ""
+  "en": "Whaaat!? What kind of rule is that? No faaair!"
  },
  {
   "id": "S_0020_e01:260",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ふふふ…　そうよね、!co11!まゆみ!!co15。",
-  "en": ""
+  "en": "Hehe... That's right, isn't it, !co11!まゆみ!!co15?"
  },
  {
   "id": "S_0020_e01:262",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ブランコは、座って乗る\\n遊び道具ですものね～。",
-  "en": ""
+  "en": "Swings are made for sitting on, aren't they?"
  },
  {
   "id": "S_0020_e01:264",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "危ない乗り方しちゃダメよね～？",
-  "en": ""
+  "en": "And we mustn't ride them in\\ndangerous ways, must we?"
  },
  {
   "id": "S_0020_e01:266",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う…",
-  "en": ""
+  "en": "Urk..."
  },
  {
   "id": "S_0020_e01:268",
@@ -993,7 +993,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ま、やんちゃするのもいいが\\nほどほどにな。",
-  "en": ""
+  "en": "Well, a little roughhousing's fine,\\nbut don't overdo it, son."
  },
  {
   "id": "S_0020_e01:272",
@@ -1008,42 +1008,42 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ねえねえ、お兄ちゃん。",
-  "en": ""
+  "en": "Hey, hey, Onii-chan!"
  },
  {
   "id": "S_0020_e01:276",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…ケンケンパ、得意？",
-  "en": ""
+  "en": "...Are you any good at hopscotch?"
  },
  {
   "id": "S_0020_e01:278",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え、なんだよ急に？",
-  "en": ""
+  "en": "Huh? Where'd that come from?"
  },
  {
   "id": "S_0020_e01:280",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "あら、なつかしいわね。",
-  "en": ""
+  "en": "My, that takes me back."
  },
  {
   "id": "S_0020_e01:282",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ケンケンパなんて\\n誰でもできるんじゃないの？",
-  "en": ""
+  "en": "...Can't just about anybody do hopscotch?"
  },
  {
   "id": "S_0020_e01:284",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え～、そんなことないと思うよ。",
-  "en": ""
+  "en": "Nuh-uh! Mayu doesn't think so."
  },
  {
   "id": "S_0020_e01:286",
@@ -1058,98 +1058,98 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ねえ、まゆが描いたケンケンパ\\nお兄ちゃんも、やってみてよ～。",
-  "en": ""
+  "en": "Hey, you try the hopscotch\\nMayu drew too, Onii-chan!"
  },
  {
   "id": "S_0020_e01:290",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "けっこう、むずかしいんだから！",
-  "en": ""
+  "en": "It's pretty hard, y'know!"
  },
  {
   "id": "S_0020_e01:292",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ははは、楽しそうだな。",
-  "en": ""
+  "en": "Ha ha ha, sounds like fun."
  },
  {
   "id": "S_0020_e01:294",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　別にいいけど。\\nで、どこにあるの？",
-  "en": ""
+  "en": "Hmm... Sure, I guess. So where is it?"
  },
  {
   "id": "S_0020_e01:296",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "えへへ、!co12元町通り!co15だよ！",
-  "en": ""
+  "en": "Hehe, it's on !co12Motomachi Street!co15!"
  },
  {
   "id": "S_0020_e01:298",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co12元町通り!co15…？　あ～、あれか…",
-  "en": ""
+  "en": "!co12Motomachi Street!co15...? Ohhh, that one..."
  },
  {
   "id": "S_0020_e01:300",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ええっ？　お兄ちゃん、知ってるの？",
-  "en": ""
+  "en": "What? You know it, Onii-chan?"
  },
  {
   "id": "S_0020_e01:302",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、だって今日やってきたし。",
-  "en": ""
+  "en": "Yeah, I mean, I did it today."
  },
  {
   "id": "S_0020_e01:304",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ホントに！？　どこまで行けた？",
-  "en": ""
+  "en": "Really!? How far did you get?"
  },
  {
   "id": "S_0020_e01:306",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ～！　もちろん、最後まで。",
-  "en": ""
+  "en": "Heh heh heh!\\nAll the way to the end, of course."
  },
  {
   "id": "S_0020_e01:308",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ええ～！！　そんな～。",
-  "en": ""
+  "en": "Whaaat!? No waaay!"
  },
  {
   "id": "S_0020_e01:310",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "!co11!のりこ!!co15は、むずかしいって\\n言ってたのになあ…",
-  "en": ""
+  "en": "But !co11!のりこ!!co15 said it was hard..."
  },
  {
   "id": "S_0020_e01:312",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!のりこ!!co15が？　ふ～ん…",
-  "en": ""
+  "en": "!co11!のりこ!!co15 did? Hmmm..."
  },
  {
   "id": "S_0020_e01:314",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（それって、!co11!のりこ!!co15が\\n　運動オンチなんじゃ…）",
-  "en": ""
+  "en": "(Doesn't that just mean !co11!のりこ!!co15's a klutz...?)"
  },
  {
   "id": "S_0020_e01:316",
@@ -1164,119 +1164,119 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "お前、フラフープやったことあるだろ？",
-  "en": ""
+  "en": "You've used a hula hoop before, right?"
  },
  {
   "id": "S_0020_e01:320",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え？　あるよ。",
-  "en": ""
+  "en": "Huh? Yeah."
  },
  {
   "id": "S_0020_e01:322",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…何回くらいできる？",
-  "en": ""
+  "en": "...How many times can you do it?"
  },
  {
   "id": "S_0020_e01:324",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "う～ん、あんまり覚えてないけど\\n２０回くらいかな…？",
-  "en": ""
+  "en": "Ummm, Mayu doesn't really remember,\\nbut maybe 20 or so...?"
  },
  {
   "id": "S_0020_e01:326",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "なんなの…？",
-  "en": ""
+  "en": "Why...?"
  },
  {
   "id": "S_0020_e01:328",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ～！",
-  "en": ""
+  "en": "Heh heh heh!"
  },
  {
   "id": "S_0020_e01:330",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "お兄ちゃんは、今日\\nなんと!数!回もできました～！",
-  "en": ""
+  "en": "Today, your big brother did\\nit a whopping !数! times!"
  },
  {
   "id": "S_0020_e01:332",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "えっ、そんなに？",
-  "en": ""
+  "en": "Huh? That many?"
  },
  {
   "id": "S_0020_e01:334",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ふふふ、すごいわね。",
-  "en": ""
+  "en": "Hehe, that's wonderful."
  },
  {
   "id": "S_0020_e01:336",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ～。",
-  "en": ""
+  "en": "Heh heh heh."
  },
  {
   "id": "S_0020_e01:338",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え～、ズル～い！\\nまゆだって、できるもん～！",
-  "en": ""
+  "en": "Awww, no faaair! Mayu can do that too!"
  },
  {
   "id": "S_0020_e01:340",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ホントに？　じゃあ、やってみなよ。",
-  "en": ""
+  "en": "Really? Then let's see you do it."
  },
  {
   "id": "S_0020_e01:342",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うぅ…　い、いまはできないけど…",
-  "en": ""
+  "en": "Urgh... W-well, not right now, but..."
  },
  {
   "id": "S_0020_e01:344",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ふ～んだ！",
-  "en": ""
+  "en": "Hmph!"
  },
  {
   "id": "S_0020_e01:346",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ぜったい、お兄ちゃんより\\nできるようになるんだから～！",
-  "en": ""
+  "en": "Mayu's gonna get way better\\nat it than you, Onii-chan!"
  },
  {
   "id": "S_0020_e01:348",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ははは、なんだか楽しそうだな。\\nがんばれよ、!co11!まゆみ!!co15。",
-  "en": ""
+  "en": "Ha ha ha, you two are having fun.\\nGo get him, !co11!まゆみ!!co15!"
  },
  {
   "id": "S_0020_e01:350",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うん！",
-  "en": ""
+  "en": "Yeah!"
  },
  {
   "id": "S_0020_e01:352",
@@ -1291,7 +1291,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "お前、ホッピングやったことあるだろ？",
-  "en": ""
+  "en": "You've been on a pogo stick before, right?"
  },
  {
   "id": "S_0020_e01:356",
@@ -1314,98 +1314,98 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "う～ん、１０回くらいかな…？",
-  "en": ""
+  "en": "Ummm, maybe 10 or so...?"
  },
  {
   "id": "S_0020_e01:362",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…まゆ、ホッピングは苦手だから\\nあんまりできないんだよね～。",
-  "en": ""
+  "en": "...Mayu's not so good at the pogo\\nstick, so I can't do very many."
  },
  {
   "id": "S_0020_e01:364",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ～ん、そっか。",
-  "en": ""
+  "en": "Huh, I see."
  },
  {
   "id": "S_0020_e01:366",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃんは？",
-  "en": ""
+  "en": "What about you, Onii-chan?"
  },
  {
   "id": "S_0020_e01:368",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ…　それがさ\\n今日、!数!回もできたんだ～。",
-  "en": ""
+  "en": "Heh heh heh... Well, today I did !数! in a row!"
  },
  {
   "id": "S_0020_e01:370",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ホントに～！？　すごいね～！",
-  "en": ""
+  "en": "Really!? Wow, that's great!"
  },
  {
   "id": "S_0020_e01:372",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "へえ～、たいしたもんだな。",
-  "en": ""
+  "en": "Well, now! That's quite a feat."
  },
  {
   "id": "S_0020_e01:374",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、今度はもっとできるように\\nいっぱい練習しなくちゃ。",
-  "en": ""
+  "en": "Yeah, I've got to practice lots so\\nI can do even more next time."
  },
  {
   "id": "S_0020_e01:376",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ふふふ、そうね。",
-  "en": ""
+  "en": "Hehe, that's right."
  },
  {
   "id": "S_0020_e01:378",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…じゃあ、テストでも\\n１００点がいっぱい取れるように",
-  "en": ""
+  "en": "...Then I hope you'll work just as hard"
  },
  {
   "id": "S_0020_e01:380",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "がんばってちょうだいね。",
-  "en": ""
+  "en": "at getting lots of 100s on your tests, too."
  },
  {
   "id": "S_0020_e01:382",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ…！　うぅ…",
-  "en": ""
+  "en": "Huh...!? Urgh..."
  },
  {
   "id": "S_0020_e01:384",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "はっはっは！　１本取られたな。",
-  "en": ""
+  "en": "Ha ha ha! She got you there, son."
  },
  {
   "id": "S_0020_e01:386",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…ま、遊びも勉強も\\nほどほどにがんばれよ。",
-  "en": ""
+  "en": "...Well, work or play, give it a\\ngood try, but don't overdo it."
  },
  {
   "id": "S_0020_e01:388",
@@ -1428,21 +1428,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "水切り遊びって、やったことある？",
-  "en": ""
+  "en": "Did you ever skip stones?"
  },
  {
   "id": "S_0020_e01:394",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "水切り？　もちろんだよ。",
-  "en": ""
+  "en": "Skip stones? Of course I did!"
  },
  {
   "id": "S_0020_e01:396",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "子どもの頃は、みんなで\\n回数を競ってたものさ。",
-  "en": ""
+  "en": "When I was a kid, we'd all compete\\nto see who got the most skips."
  },
  {
   "id": "S_0020_e01:398",
@@ -1457,14 +1457,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ボクね、今日１２回もできたんだよ。",
-  "en": ""
+  "en": "...You know, I got 12 skips today!"
  },
  {
   "id": "S_0020_e01:402",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "１２回？　すごいじゃないか！",
-  "en": ""
+  "en": "Twelve? That's quite something!"
  },
  {
   "id": "S_0020_e01:404",
@@ -1479,84 +1479,84 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…父さんが子どものときは\\n１０回くらいが、やっとだったから",
-  "en": ""
+  "en": "...When your dad was a kid,\\n10 or so was the best I could manage."
  },
  {
   "id": "S_0020_e01:408",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "!co11!おさむ!!co15は、水切りの才能が\\nあるのかもしれないな。",
-  "en": ""
+  "en": "You may just have a talent\\nfor skipping stones, !co11!おさむ!!co15."
  },
  {
   "id": "S_0020_e01:410",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ、才能～？",
-  "en": ""
+  "en": "Huh? A talent?"
  },
  {
   "id": "S_0020_e01:412",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ふふふ、ああ。",
-  "en": ""
+  "en": "Heh heh heh, that's right."
  },
  {
   "id": "S_0020_e01:414",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "人はみんな、何かの才能を\\nもってるって言うからな。",
-  "en": ""
+  "en": "They do say everybody's got a\\ntalent for something, you know."
  },
  {
   "id": "S_0020_e01:416",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "!co11!おさむ!!co15は、水切りの\\n天才かもしれないぞ。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, you might be a stone-skipping genius!"
  },
  {
   "id": "S_0020_e01:418",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "て、天才…？",
-  "en": ""
+  "en": "A g-genius...?"
  },
  {
   "id": "S_0020_e01:420",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え～！　お兄ちゃんが天才～！？",
-  "en": ""
+  "en": "Whaaat!? Onii-chan, a genius!?"
  },
  {
   "id": "S_0020_e01:422",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…もう、お父さんったら\\nちょっと酔ってるんでしょう？",
-  "en": ""
+  "en": "...Oh, Dad, really.\\nYou're a little tipsy, aren't you?"
  },
  {
   "id": "S_0020_e01:424",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "そんなこと言って、!co11!おさむ!!co15が\\n本気にするわけないじゃない。",
-  "en": ""
+  "en": "As if !co11!おさむ!!co15 would take a\\nthing like that seriously."
  },
  {
   "id": "S_0020_e01:426",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "お、そうか。",
-  "en": ""
+  "en": "Oh, is that so?"
  },
  {
   "id": "S_0020_e01:428",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "すまんすまん、はっはっは！",
-  "en": ""
+  "en": "Sorry, sorry! Ha ha ha!"
  },
  {
   "id": "S_0020_e01:430",
@@ -1571,196 +1571,196 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "２人とも、今日は\\nどんな遊びをしてきたんだ？",
-  "en": ""
+  "en": "So, you two, what did you play today?"
  },
  {
   "id": "S_0020_e01:434",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっと、今日は…",
-  "en": ""
+  "en": "Um, today I..."
  },
  {
   "id": "S_0020_e01:436",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "まゆは、ゴム飛び～。",
-  "en": ""
+  "en": "Mayu did elastic jump!"
  },
  {
   "id": "S_0020_e01:438",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "クラスの子たちと遊んだんだけどね\\nまゆが、いちばん高く飛べたんだよ～。",
-  "en": ""
+  "en": "Mayu played with the kids in her class,\\nand Mayu jumped the highest!"
  },
  {
   "id": "S_0020_e01:440",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "へえ～、すごいじゃないか。",
-  "en": ""
+  "en": "Well, now! That's quite something."
  },
  {
   "id": "S_0020_e01:442",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ふふふ、!co11!おさむ!!co15は？",
-  "en": ""
+  "en": "Hehe, and you, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0020_e01:444",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボクは、!co13スー消し!co15！",
-  "en": ""
+  "en": "I played with !co13car erasers!co15!"
  },
  {
   "id": "S_0020_e01:446",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボクは、!co13めんこ!co15！",
-  "en": ""
+  "en": "I played !co13menko!co15!"
  },
  {
   "id": "S_0020_e01:448",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ほう、楽しそうだな。",
-  "en": ""
+  "en": "Oho, sounds like fun."
  },
  {
   "id": "S_0020_e01:450",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "なんだか、子どもの頃を思い出すわね。",
-  "en": ""
+  "en": "It reminds me of when I was a girl."
  },
  {
   "id": "S_0020_e01:452",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ああ、父さんも子どもの頃\\nいろんな遊びをしたからなあ。",
-  "en": ""
+  "en": "Yep, your dad played all\\nsorts of games as a kid, too."
  },
  {
   "id": "S_0020_e01:454",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "どんな遊び？",
-  "en": ""
+  "en": "Like what?"
  },
  {
   "id": "S_0020_e01:456",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "う～ん、そうだな…\\n竹馬とかベーゴマとか、缶けりとか…",
-  "en": ""
+  "en": "Hmm, let's see... Stilts,\\nbeigoma tops, kick the can..."
  },
  {
   "id": "S_0020_e01:458",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "銀玉鉄砲で、西部劇ごっこ\\nなんてのもやってたなあ。",
-  "en": ""
+  "en": "And we'd play cowboys\\nwith our silver-pellet guns."
  },
  {
   "id": "S_0020_e01:460",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "西部劇？",
-  "en": ""
+  "en": "Cowboys?"
  },
  {
   "id": "S_0020_e01:462",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ああ、あの頃はよく映画で\\n上映していたからな。",
-  "en": ""
+  "en": "Yep. They showed a lot of\\nWesterns at the movies back then."
  },
  {
   "id": "S_0020_e01:464",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "みんな、早撃ちガンマンに\\nあこがれてたんだよ。",
-  "en": ""
+  "en": "We all dreamed of being\\nquick-draw gunmen, you know."
  },
  {
   "id": "S_0020_e01:466",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "チームに分かれて対決したり\\nまと当てで競ったりな。",
-  "en": ""
+  "en": "We'd split into teams for shootouts,\\nor compete at target shooting."
  },
  {
   "id": "S_0020_e01:468",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "おもしろそう～！",
-  "en": ""
+  "en": "That sounds like fun!"
  },
  {
   "id": "S_0020_e01:470",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボクも、今度みんなと\\n遊んでみようかな～。",
-  "en": ""
+  "en": "Maybe I'll try that with everybody sometime."
  },
  {
   "id": "S_0020_e01:472",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ははは、そうだな。",
-  "en": ""
+  "en": "Ha ha ha, why not?"
  },
  {
   "id": "S_0020_e01:474",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ちょっと、お父さん。",
-  "en": ""
+  "en": "Now, just a minute, Dad."
  },
  {
   "id": "S_0020_e01:476",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "危ない遊びは、あんまり\\n教えないでくださいね。",
-  "en": ""
+  "en": "Please don't go teaching\\nthem dangerous games."
  },
  {
   "id": "S_0020_e01:478",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "顔に当たったりしたらどうするの？",
-  "en": ""
+  "en": "What if somebody got hit in the face?"
  },
  {
   "id": "S_0020_e01:480",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "そ、そうか…　すまん。",
-  "en": ""
+  "en": "O-oh, right... Sorry."
  },
  {
   "id": "S_0020_e01:482",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "まったく、もう。",
-  "en": ""
+  "en": "Honestly, now."
  },
  {
   "id": "S_0020_e01:484",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "あなたたちも、食べ終わったんなら\\n早くお風呂に入りなさい。",
-  "en": ""
+  "en": "And you two, if you're done eating,\\nhurry up and take your bath."
  },
  {
   "id": "S_0020_e01:486",
   "box": "say",
   "speaker": "!おさむ!・まゆみ",
   "jp": "は、は～い。",
-  "en": ""
+  "en": "O-okaaay."
  },
  {
   "id": "S_0020_e01:488",
@@ -1775,28 +1775,28 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "まゆ、今日は男子たちも一緒に\\nオニごっこして遊んだよ。",
-  "en": ""
+  "en": "Today the boys played too,\\nand we all played tag!"
  },
  {
   "id": "S_0020_e01:492",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "楽しかったな～。",
-  "en": ""
+  "en": "That was so fun!"
  },
  {
   "id": "S_0020_e01:494",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ふふふ、よかったわね。",
-  "en": ""
+  "en": "Hehe, I'm glad to hear it."
  },
  {
   "id": "S_0020_e01:496",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "!co11!おさむ!!co15は？",
-  "en": ""
+  "en": "How about you, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0020_e01:498",
@@ -1819,7 +1819,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "そうか、楽しかったか？",
-  "en": ""
+  "en": "I see. Did you have fun?"
  },
  {
   "id": "S_0020_e01:504",
@@ -1834,84 +1834,84 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…でも、もっと強くなれるように\\nがんばらないと。",
-  "en": ""
+  "en": "...But I've got to work at it,\\nso I can get better."
  },
  {
   "id": "S_0020_e01:508",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "もっと強く？",
-  "en": ""
+  "en": "Better?"
  },
  {
   "id": "S_0020_e01:510",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、クラスでいちばんを\\nめざしてるからね。",
-  "en": ""
+  "en": "Yeah, I'm aiming to be the best in my class."
  },
  {
   "id": "S_0020_e01:512",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ほう～、そうか。\\nそりゃあ、がんばらないとな。",
-  "en": ""
+  "en": "Oho, is that so?\\nThen you'd better give it your all, son!"
  },
  {
   "id": "S_0020_e01:514",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん！",
-  "en": ""
+  "en": "Yeah!"
  },
  {
   "id": "S_0020_e01:516",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…お母さんとしては",
-  "en": ""
+  "en": "...Speaking as your mother,"
  },
  {
   "id": "S_0020_e01:518",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "勉強でも、いちばんになってくれたら\\nうれしいんだけどな～。",
-  "en": ""
+  "en": "I'd be happy if you were the\\nbest in class at studying, too."
  },
  {
   "id": "S_0020_e01:520",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ…！",
-  "en": ""
+  "en": "Huh...!?"
  },
  {
   "id": "S_0020_e01:522",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ははは、母さんの言う通りだな。",
-  "en": ""
+  "en": "Ha ha ha, Mom's got a point there."
  },
  {
   "id": "S_0020_e01:524",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…いいか、２人とも。",
-  "en": ""
+  "en": "...Now listen, you two."
  },
  {
   "id": "S_0020_e01:526",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "遊んでばっかりじゃなく\\n少しは勉強もしないとダメだぞ。",
-  "en": ""
+  "en": "You can't just play all the time.\\nYou've got to study a little, too."
  },
  {
   "id": "S_0020_e01:528",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "分かったな？",
-  "en": ""
+  "en": "Got that?"
  },
  {
   "id": "S_0020_e01:530",
@@ -1926,7 +1926,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…!co11!おさむ!!co15、お前\\n今日はどんな遊びをしてきたんだ？",
-  "en": ""
+  "en": "...!co11!おさむ!!co15, what did you play today, son?"
  },
  {
   "id": "S_0020_e01:534",
@@ -1949,49 +1949,49 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ほう～、楽しそうじゃないか。",
-  "en": ""
+  "en": "Oho, now that sounds like fun!"
  },
  {
   "id": "S_0020_e01:540",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "たまには、父さんも\\n相手になってやるからな。",
-  "en": ""
+  "en": "Your dad'll take you on once in a while, too."
  },
  {
   "id": "S_0020_e01:542",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "いつでも言ってくれよ。",
-  "en": ""
+  "en": "Just say the word, anytime."
  },
  {
   "id": "S_0020_e01:544",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、分かった！",
-  "en": ""
+  "en": "Okay, I will!"
  },
  {
   "id": "S_0020_e01:546",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あ、そうだ。",
-  "en": ""
+  "en": "...Oh, yeah."
  },
  {
   "id": "S_0020_e01:548",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "今日、!co11あられ屋のおばあちゃん!co15と\\n話してたんだけど",
-  "en": ""
+  "en": "I was talking to the !co11Arareya granny!co15 today,"
  },
  {
   "id": "S_0020_e01:550",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "おばあちゃんって、色んなこと\\n知ってて、すごいよね～。",
-  "en": ""
+  "en": "and she knows about all kinds\\nof things. Isn't she amazing?"
  },
  {
   "id": "S_0020_e01:552",
@@ -2006,70 +2006,70 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "この町のことなら、知らないことは\\nないんじゃないかしら？",
-  "en": ""
+  "en": "When it comes to this town, I doubt\\nthere's a thing she doesn't know."
  },
  {
   "id": "S_0020_e01:556",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ああ、そうかもな。",
-  "en": ""
+  "en": "Yep, you may be right."
  },
  {
   "id": "S_0020_e01:558",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "聞いた話じゃ、生まれたときから\\nこの町に住んでるらしいからな。",
-  "en": ""
+  "en": "From what I hear, she's lived in this\\ntown since the day she was born."
  },
  {
   "id": "S_0020_e01:560",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "えっ、生まれたときから！？",
-  "en": ""
+  "en": "What!? Since she was born!?"
  },
  {
   "id": "S_0020_e01:562",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…それって、大昔ってこと？",
-  "en": ""
+  "en": "...So, like, since ancient times?"
  },
  {
   "id": "S_0020_e01:564",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "はっはっは！　大昔ってのは\\nちょっと、おおげさじゃないか？",
-  "en": ""
+  "en": "Ha ha ha! \"Ancient times\" is\\nlaying it on a bit thick, isn't it?"
  },
  {
   "id": "S_0020_e01:566",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そっか。",
-  "en": ""
+  "en": "O-oh, right."
  },
  {
   "id": "S_0020_e01:568",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…でも、おばあちゃん\\n今年でいくつになるのかしら？",
-  "en": ""
+  "en": "...But I wonder, how old\\nwill Granny be this year?"
  },
  {
   "id": "S_0020_e01:570",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "さあ…？",
-  "en": ""
+  "en": "Who knows...?"
  },
  {
   "id": "S_0020_e01:572",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "そういえば、オレが子どものときから\\nおばあちゃんだったような…",
-  "en": ""
+  "en": "Come to think of it, she was\\nalready a granny when I was a kid..."
  },
  {
   "id": "S_0020_e01:574",
@@ -2083,14 +2083,14 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ま、とにかく長生きってことだな！",
-  "en": ""
+  "en": "W-well, let's just say she's had a good long life!"
  },
  {
   "id": "S_0020_e01:578",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "そ、そうね。",
-  "en": ""
+  "en": "Y-yes, let's."
  },
  {
   "id": "S_0020_e01:580",
@@ -2105,126 +2105,126 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…ねえ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "...Say, !co11!おさむ!!co15."
  },
  {
   "id": "S_0020_e01:584",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "今日も、!co11あられ屋のおばあちゃん!co15と\\nお話してきたんですって？",
-  "en": ""
+  "en": "I hear you had another chat\\nwith the !co11Arareya granny!co15 today?"
  },
  {
   "id": "S_0020_e01:586",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、そうだけど…",
-  "en": ""
+  "en": "Yeah, I did, but..."
  },
  {
   "id": "S_0020_e01:588",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "どうして知ってるの？",
-  "en": ""
+  "en": "How do you know that?"
  },
  {
   "id": "S_0020_e01:590",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ふふふ、おばあちゃんに聞いたのよ。",
-  "en": ""
+  "en": "Hehe, Granny told me herself."
  },
  {
   "id": "S_0020_e01:592",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!おさむ!!co15とお話ができたって\\nよろこんでたわよ。",
-  "en": ""
+  "en": "She was so pleased that she\\ngot to talk with you, !co11!おさむ!!co15."
  },
  {
   "id": "S_0020_e01:594",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "おばあちゃん、話し相手が来て\\nうれしかったんだろうな。",
-  "en": ""
+  "en": "I'll bet Granny was happy to\\nhave somebody to talk to."
  },
  {
   "id": "S_0020_e01:596",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ええ、そうね。",
-  "en": ""
+  "en": "Yes, I'm sure she was."
  },
  {
   "id": "S_0020_e01:598",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっか…　じゃあ、ボク\\nまた遊びに行こうっと。",
-  "en": ""
+  "en": "Oh... Then I think I'll go visit her again."
  },
  {
   "id": "S_0020_e01:600",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "２人とも、今日はどこで遊んでたんだ？",
-  "en": ""
+  "en": "So, you two, where did you play today?"
  },
  {
   "id": "S_0020_e01:602",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "まゆは今日、!co11!のりこ!!co15ちで\\n一緒にビーズ作ってました～。",
-  "en": ""
+  "en": "Today, Mayu was at !co11!のりこ!!co15's house,\\nmaking things out of beads!"
  },
  {
   "id": "S_0020_e01:604",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "おばさんが出してくれたおやつ\\nおいしかったな～。",
-  "en": ""
+  "en": "Her mom gave us snacks,\\nand they were sooo yummy!"
  },
  {
   "id": "S_0020_e01:606",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "まあ、おやついただいたの？",
-  "en": ""
+  "en": "Oh, my. She gave you snacks?"
  },
  {
   "id": "S_0020_e01:608",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…じゃあ、!co11!のりこ!!co15のお母さんに\\nお礼を言っておかなくちゃ。",
-  "en": ""
+  "en": "...Then I'll have to say thank\\nyou to !co11!のりこ!!co15's mother."
  },
  {
   "id": "S_0020_e01:610",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!まゆみ!!co15、そういうことはちゃんと\\nお母さんに教えてちょうだいね。",
-  "en": ""
+  "en": "!co11!まゆみ!!co15, you need to tell me\\nabout these things, all right?"
  },
  {
   "id": "S_0020_e01:612",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え～？　だって…",
-  "en": ""
+  "en": "Huh? But..."
  },
  {
   "id": "S_0020_e01:614",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "まゆ、ちゃんとおばさんに\\nありがとうって言ったよ？",
-  "en": ""
+  "en": "Mayu said thank you to her mom,\\njust like you're s'posed to!"
  },
  {
   "id": "S_0020_e01:616",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "そうか、!co11!まゆみ!!co15はえらいな。",
-  "en": ""
+  "en": "Did you, now? Good girl, !co11!まゆみ!!co15."
  },
  {
   "id": "S_0020_e01:618",
@@ -2239,63 +2239,63 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…でも、!co11!まゆみ!!co15がどこで\\nごちそうになってきたとか",
-  "en": ""
+  "en": "...But when somebody treats\\nyou to something, !co11!まゆみ!!co15,"
  },
  {
   "id": "S_0020_e01:622",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "お母さんも知っておきたいのよ。\\n色々事情もあるし…",
-  "en": ""
+  "en": "your mother would like to know where.\\nThere are grown-up reasons..."
  },
  {
   "id": "S_0020_e01:624",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "だから、今度からお願いね。",
-  "en": ""
+  "en": "So please tell me next time."
  },
  {
   "id": "S_0020_e01:626",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "う、うん。",
-  "en": ""
+  "en": "O-okay."
  },
  {
   "id": "S_0020_e01:628",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!おさむ!!co15も、分かったわね？",
-  "en": ""
+  "en": "That goes for you too, !co11!おさむ!!co15. Understood?"
  },
  {
   "id": "S_0020_e01:630",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "は～い。",
-  "en": ""
+  "en": "Okaaay."
  },
  {
   "id": "S_0020_e01:632",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…なんだ、母さん。\\n今日はテレビつけてるのか？",
-  "en": ""
+  "en": "...What's this, Mom?\\nYou've got the TV on tonight?"
  },
  {
   "id": "S_0020_e01:634",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "あ、ごめんなさい。",
-  "en": ""
+  "en": "Oh, I'm sorry."
  },
  {
   "id": "S_0020_e01:636",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "見たいテレビがあるのよ。",
-  "en": ""
+  "en": "There's something I want to watch."
  },
  {
   "id": "S_0020_e01:638",
@@ -2309,35 +2309,35 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "このドラマ、おもしろいのよ。",
-  "en": ""
+  "en": "This drama is really good."
  },
  {
   "id": "S_0020_e01:642",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "記憶をなくした青年と、少女の\\n愛の物語なんですって。",
-  "en": ""
+  "en": "It's a love story about a girl and a\\nyoung man who's lost his memory."
  },
  {
   "id": "S_0020_e01:644",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ふーん、ドラマねえ…",
-  "en": ""
+  "en": "Hmm, a drama, eh...?"
  },
  {
   "id": "S_0020_e01:646",
   "box": "say",
   "speaker": "テレビ",
   "jp": "「トシオさん…　愛してるわ」",
-  "en": ""
+  "en": "\"Toshio... I love you.\""
  },
  {
   "id": "S_0020_e01:648",
   "box": "say",
   "speaker": "テレビ",
   "jp": "「ボクもだよ、花子！」",
-  "en": ""
+  "en": "\"And I love you, Hanako!\""
  },
  {
   "id": "S_0020_e01:650",
@@ -2352,14 +2352,14 @@
   "box": "say",
   "speaker": "テレビ",
   "jp": "「…もっと強く抱きしめて！」",
-  "en": ""
+  "en": "\"...Hold me tighter!\""
  },
  {
   "id": "S_0020_e01:654",
   "box": "say",
   "speaker": "テレビ",
   "jp": "「花子…　もう離さないぞ！」",
-  "en": ""
+  "en": "\"Hanako... I'll never let you go!\""
  },
  {
   "id": "S_0020_e01:656",
@@ -2374,14 +2374,14 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…か、母さん！　今日の晩ごはんは\\nおいしいなあ～！？",
-  "en": ""
+  "en": "...M-Mom! Dinner sure is\\ndelicious tonight, isn't it!?"
  },
  {
   "id": "S_0020_e01:660",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "あ、あらそう？　うれしいわ。",
-  "en": ""
+  "en": "O-oh, is it? I'm so glad."
  },
  {
   "id": "S_0020_e01:662",
@@ -2404,21 +2404,21 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "あら、いけない。\\nつけっぱなしだったわ。",
-  "en": ""
+  "en": "Oh, dear. I left it on."
  },
  {
   "id": "S_0020_e01:668",
   "box": "say",
   "speaker": "テレビ",
   "jp": "「アイドルだらけの水泳大会～！」",
-  "en": ""
+  "en": "\"It's the All-Idol Swim Meet!\""
  },
  {
   "id": "S_0020_e01:670",
   "box": "say",
   "speaker": "テレビ",
   "jp": "「…次の競技は、いよいよお待ちかね\\n　お父さんも注目の騎馬戦です！」",
-  "en": ""
+  "en": "\"...Next, the event you've all been waiting for!\\nDads, it's the cavalry battle!\""
  },
  {
   "id": "S_0020_e01:672",
@@ -2433,14 +2433,14 @@
   "box": "say",
   "speaker": "テレビ",
   "jp": "「さあ、赤組・白組\\n　どちらが勝つでしょうか！」",
-  "en": ""
+  "en": "\"Now, which team will win?\\nWill it be Red, or will it be White?\""
  },
  {
   "id": "S_0020_e01:676",
   "box": "say",
   "speaker": "テレビ",
   "jp": "「…あ～っと！　水着が取れた～！」",
-  "en": ""
+  "en": "\"...Oh, nooo! Her swimsuit came off!\""
  },
  {
   "id": "S_0020_e01:678",
@@ -2455,140 +2455,140 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ゴ、ゴホゴホ…！！",
-  "en": ""
+  "en": "Hack! Cough, cough...!!"
  },
  {
   "id": "S_0020_e01:682",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ほ…　ほら、お前たち…！\\n早く食べなさい！",
-  "en": ""
+  "en": "C-come on, you two...! Hurry up and eat!"
  },
  {
   "id": "S_0020_e01:684",
   "box": "say",
   "speaker": "!おさむ!・まゆみ",
   "jp": "は、はーい…",
-  "en": ""
+  "en": "O-okaaay..."
  },
  {
   "id": "S_0020_e01:686",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "おお、うまそうだな。",
-  "en": ""
+  "en": "Ooh, that looks good."
  },
  {
   "id": "S_0020_e01:688",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "いただきます！",
-  "en": ""
+  "en": "Let's eat!"
  },
  {
   "id": "S_0020_e01:690",
   "box": "say",
   "speaker": "!おさむ!・!まゆみ!",
   "jp": "いっただきまーす！",
-  "en": ""
+  "en": "Let's eeeat!"
  },
  {
   "id": "S_0020_e01:692",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "はいどうぞ、めしあがれ。",
-  "en": ""
+  "en": "Here you are. Eat up, everyone."
  },
  {
   "id": "S_0020_e01:694",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "うーん、いい匂いだなぁ。\\nいただきまぁーす。",
-  "en": ""
+  "en": "Mmm, that smells good. Let's dig in!"
  },
  {
   "id": "S_0020_e01:696",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うふっ。お父さんは、いつも\\n夕ご飯を見るとニコニコするよね？",
-  "en": ""
+  "en": "Hehe. Dad, you always smile\\nwhen you see dinner, don't you?"
  },
  {
   "id": "S_0020_e01:698",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "そりゃぁそうだ。\\n家族４人がそろって",
-  "en": ""
+  "en": "Well, of course I do!\\nWith all four of us here together,"
  },
  {
   "id": "S_0020_e01:700",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…でもって母さんが腕によりを\\nかけて作ってくれた料理を前にすれば",
-  "en": ""
+  "en": "...and a meal in front of me that\\nMom put her whole heart into,"
  },
  {
   "id": "S_0020_e01:702",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "もうこれ以上の幸せはないさ。\\nなぁ、母さん？",
-  "en": ""
+  "en": "a man couldn't be any happier. Right, Mom?"
  },
  {
   "id": "S_0020_e01:704",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "はいはい。どうぞどうぞ、召し上がれ。",
-  "en": ""
+  "en": "Yes, yes. Now go on, eat up."
  },
  {
   "id": "S_0020_e01:706",
   "box": "say",
   "speaker": "みんな",
   "jp": "いただきまーす。",
-  "en": ""
+  "en": "Let's eeeat!"
  },
  {
   "id": "S_0020_e01:708",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ちょっと…、お父さんもたまには\\n準備、手伝ってくださいな…",
-  "en": ""
+  "en": "You know... Dad could help set\\nthe table once in a while, too..."
  },
  {
   "id": "S_0020_e01:710",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "う～ん、ぼく食べる人。",
-  "en": ""
+  "en": "Hmm... \"You're the one who\\ncooks, I'm the one who eats!\""
  },
  {
   "id": "S_0020_e01:712",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お父さん。テレビの見すぎ～。",
-  "en": ""
+  "en": "Dad, you watch too much TV."
  },
  {
   "id": "S_0020_e01:714",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "もう、困ったお父さんねぇ…",
-  "en": ""
+  "en": "Oh, what are we going to do with you, Dad...?"
  },
  {
   "id": "S_0020_e01:716",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "はははっ、いただきまぁーす。",
-  "en": ""
+  "en": "Ha ha ha! Let's dig in!"
  },
  {
   "id": "S_0020_e01:718",
   "box": "say",
   "speaker": "!おさむ!・!まゆみ!",
   "jp": "いただきまーす。",
-  "en": ""
+  "en": "Let's eeeat!"
  },
  {
   "id": "S_0020_e01:720",
@@ -2603,49 +2603,49 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "お、今日はヤキソバかぁ。\\nまさか",
-  "en": ""
+  "en": "Oh, yakisoba tonight, eh?\\nDon't tell me it's the one that goes,"
  },
  {
   "id": "S_0020_e01:724",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "「顔は四角くても味はまろやかぁ～」\\nっていうのとは違うだろうなぁ。",
-  "en": ""
+  "en": "\"Square in the face, but mellow\\nin the taste!\" It isn't, is it?"
  },
  {
   "id": "S_0020_e01:726",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "やだぁ、これってちゃぁーんと中華の\\n料理本見て作った本格派なんですよ。",
-  "en": ""
+  "en": "Oh, stop! This is the real thing,\\nstraight out of a Chinese cookbook."
  },
  {
   "id": "S_0020_e01:728",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ははは、悪い悪い…。",
-  "en": ""
+  "en": "Ha ha ha, sorry, sorry..."
  },
  {
   "id": "S_0020_e01:730",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "もう、お父さん、テレビの見すぎ～！",
-  "en": ""
+  "en": "Geez, Dad, you watch too much TV!"
  },
  {
   "id": "S_0020_e01:732",
   "box": "say",
   "speaker": "みんな",
   "jp": "はははは…。",
-  "en": ""
+  "en": "Ahahaha..."
  },
  {
   "id": "S_0020_e01:734",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "いただきまぁーす。",
-  "en": ""
+  "en": "Let's dig in!"
  },
  {
   "id": "S_0020_e01:736",
@@ -2668,7 +2668,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "いただきます。",
-  "en": ""
+  "en": "Let's eat."
  },
  {
   "id": "S_0020_e01:742",
@@ -2691,7 +2691,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "おお、うまそうなコロッケだなぁ。\\nじゃぁ、いただきまぁーす。",
-  "en": ""
+  "en": "Ooh, those croquettes look good.\\nWell then, let's dig in!"
  },
  {
   "id": "S_0020_e01:748",
@@ -2722,14 +2722,14 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "お、いいねぇ。季節の魚っていうのは\\nなんていっても脂のノリがいい。",
-  "en": ""
+  "en": "Oh, very nice. When a fish is in season,\\nit's got just the right fat on it."
  },
  {
   "id": "S_0020_e01:756",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "うまそう。いただきまぁーす。",
-  "en": ""
+  "en": "Looks delicious. Let's dig in!"
  },
  {
   "id": "S_0020_e01:758",
@@ -2752,28 +2752,28 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ふぅー今日は暑かったなぁ。\\nぼちぼち本格的な夏って感じだよなぁ。",
-  "en": ""
+  "en": "Whew, it was hot today.\\nFeels like summer's really getting started."
  },
  {
   "id": "S_0020_e01:764",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…ということで、ビールでも\\nいただくかね。",
-  "en": ""
+  "en": "...And on that account,\\nI believe I'll have a beer."
  },
  {
   "id": "S_0020_e01:766",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "うふふ、お父さん変な言い訳しなくても\\nビール飲んでいいですよ。",
-  "en": ""
+  "en": "Hehe. You can have your beer\\nwithout the funny excuses, Dad."
  },
  {
   "id": "S_0020_e01:768",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "はっはっは、そうか。\\nいただきまぁーす。",
-  "en": ""
+  "en": "Ha ha ha, can I? Let's dig in!"
  },
  {
   "id": "S_0020_e01:770",
@@ -2796,14 +2796,14 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "おお、今夜もまたうまそうだなぁ。\\nいただきまぁーす。",
-  "en": ""
+  "en": "Ooh, tonight's dinner looks\\ngood again. Let's dig in!"
  },
  {
   "id": "S_0020_e01:776",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "おお、うまそうなおかずだなぁ。\\nいっただきまぁーす。",
-  "en": ""
+  "en": "Ooh, now that looks tasty. Let's dig riiight in!"
  },
  {
   "id": "S_0020_e01:778",
@@ -2818,7 +2818,7 @@
   "box": "say",
   "speaker": "!おさむ!・!まゆみ!",
   "jp": "いっただきまーす。",
-  "en": ""
+  "en": "Let's eeeat!"
  },
  {
   "id": "S_0020_e01:782",
@@ -2857,27 +2857,27 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "さあ、ごはんにしましょう。",
-  "en": ""
+  "en": "All right, dinner's ready."
  },
  {
   "id": "S_0020_e01:792",
   "box": "say",
   "speaker": "!おさむ!・!まゆみ!",
   "jp": "はーい。",
-  "en": ""
+  "en": "Okaaay!"
  },
  {
   "id": "S_0020_e01:794",
   "box": "say",
   "speaker": "!おさむ!・!まゆみ!",
   "jp": "ごちそうさまでした。",
-  "en": ""
+  "en": "Thank you for dinner!"
  },
  {
   "id": "S_0020_e01:796",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "はい、おそまつさまでした。",
-  "en": ""
+  "en": "You're very welcome."
  }
 ]

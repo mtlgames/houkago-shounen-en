@@ -372,21 +372,21 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "まさかそれだけは…　ブツブツ。",
-  "en": ""
+  "en": "But surely not that... Mumble, mumble."
  },
  {
   "id": "S_0010:96",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "結末が楽しみですね～。",
-  "en": ""
+  "en": "I do look forward to the ending."
  },
  {
   "id": "S_0010:98",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…ま、ビギナーズラックと\\nいうやつかもしれませんけどね。",
-  "en": ""
+  "en": "...Well, it may have been\\nwhat they call beginner's luck."
  },
  {
   "id": "S_0010:100",
@@ -400,126 +400,126 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（なんか、納得いかないなあ…）",
-  "en": ""
+  "en": "(I don't know, something\\nabout that bugs me...)"
  },
  {
   "id": "S_0010:104",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "やはり召使いのマークが\\nあやしいですね…",
-  "en": ""
+  "en": "Mark the servant is suspicious,\\njust as I thought..."
  },
  {
   "id": "S_0010:106",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "いや、もしかしたら…　ブツブツ。",
-  "en": ""
+  "en": "No, but perhaps... Mumble, mumble."
  },
  {
   "id": "S_0010:108",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…!co11!ともひろ!!co15、どうしたの？",
-  "en": ""
+  "en": "...!co11!ともひろ!!co15, what's the matter?"
  },
  {
   "id": "S_0010:110",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Ah, !co11!おさむ!!co15."
  },
  {
   "id": "S_0010:112",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "いま、ぼくが読んでる推理小説\\n「私立探偵ケビン」シリーズの",
-  "en": ""
+  "en": "The mystery I am reading is from\\nthe \"Private Eye Kevin\" series,"
  },
  {
   "id": "S_0010:114",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "犯人について考えてたんですよ。",
-  "en": ""
+  "en": "and I was considering\\nwho the culprit might be."
  },
  {
   "id": "S_0010:116",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "「沈黙のひみつ」っていう\\n最新作なんですけどね。",
-  "en": ""
+  "en": "It is the newest book,\\nentitled \"The Secret of Silence.\""
  },
  {
   "id": "S_0010:118",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ナゾの殺人事件を、探偵ケビンが\\n解き明かすストーリーなんですよ。",
-  "en": ""
+  "en": "It is a story in which Detective Kevin\\nsolves a mysterious murder case."
  },
  {
   "id": "S_0010:120",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へ、へえ…　ナゾって…？",
-  "en": ""
+  "en": "O-oh... Mysterious how...?"
  },
  {
   "id": "S_0010:122",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "それはですね、被害者に外傷がなく\\n毒物も検出されないので",
-  "en": ""
+  "en": "Well, the victim has no external\\nwounds, and no poison was found,"
  },
  {
   "id": "S_0010:124",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "死因がナゾなんですよ！",
-  "en": ""
+  "en": "so the cause of death is a mystery!"
  },
  {
   "id": "S_0010:126",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "その上、登場人物が１５人もいるので\\n非常に推理がむずかしい事件なんです。",
-  "en": ""
+  "en": "What is more, there are 15 characters,\\nso the case is very hard to deduce."
  },
  {
   "id": "S_0010:128",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "な、なるほど…",
-  "en": ""
+  "en": "I-I see..."
  },
  {
   "id": "S_0010:130",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼくは、召使いのマークが\\nあやしいと思うんですよね。",
-  "en": ""
+  "en": "I myself believe that Mark\\nthe servant is suspicious."
  },
  {
   "id": "S_0010:132",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…殺人事件が起きているというのに\\n１人だけ、やけに冷静だし",
-  "en": ""
+  "en": "...There has been a murder,\\nand yet he alone is strangely calm."
  },
  {
   "id": "S_0010:134",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "殺された大富豪のクラークに対して\\n何らかのうらみを持ってる可能性が…",
-  "en": ""
+  "en": "He may well bear some grudge against\\nClark, the murdered millionaire..."
  },
  {
   "id": "S_0010:136",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "いや、検死官のジェームスが…？\\nまさかそれだけは…　ブツブツ。",
-  "en": ""
+  "en": "No, could James the coroner...?\\nBut surely not that... Mumble, mumble."
  },
  {
   "id": "S_0010:138",
@@ -534,84 +534,84 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（なんだか、たいへんそうだなあ…）",
-  "en": ""
+  "en": "(Being a detective sounds like a lot of work...)"
  },
  {
   "id": "S_0010:142",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あ、!co11!おさむ!!co15。\\nこの前の話のつづきなんですが…",
-  "en": ""
+  "en": "Ah, !co11!おさむ!!co15. To continue\\nour talk from the other day..."
  },
  {
   "id": "S_0010:144",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "つづきを読んでたら、ついに\\n連続殺人にまで発展しましたよ！",
-  "en": ""
+  "en": "I read on, and it has at last\\ndeveloped into a serial murder case!"
  },
  {
   "id": "S_0010:146",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "れ、連続殺人…？",
-  "en": ""
+  "en": "S-serial murder...?"
  },
  {
   "id": "S_0010:148",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ええ！　大富豪クラークだけではなく\\nその家族たちも被害者となったんです。",
-  "en": ""
+  "en": "Yes! Not only Clark the millionaire,\\nbut his family are now victims too."
  },
  {
   "id": "S_0010:150",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…しかし、召使いのマークは\\nまだ生きているんですよ。",
-  "en": ""
+  "en": "...And yet, Mark the servant is still alive."
  },
  {
   "id": "S_0010:152",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "やはり、彼があやしいですねえ…",
-  "en": ""
+  "en": "He is suspicious indeed..."
  },
  {
   "id": "S_0010:154",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そうなんだ…",
-  "en": ""
+  "en": "O-oh, is that so..."
  },
  {
   "id": "S_0010:156",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ちなみに、!co11!おさむ!!co15は\\n誰が犯人だと思いますか？",
-  "en": ""
+  "en": "Incidentally, !co11!おさむ!!co15,\\nwho do you think the culprit is?"
  },
  {
   "id": "S_0010.ws:10dc",
   "box": "choice",
   "jp": "検死官のジェームズ",
   "ptr": "6774",
-  "en": ""
+  "en": "James the coroner"
  },
  {
   "id": "S_0010.ws:10f0",
   "box": "choice",
   "jp": "召使いのマーク",
   "ptr": "6776",
-  "en": ""
+  "en": "Mark the servant"
  },
  {
   "id": "S_0010.ws:1100",
   "box": "choice",
   "jp": "実は被害者のクラーク",
   "ptr": "6778",
-  "en": ""
+  "en": "Clark, the victim himself"
  },
  {
   "id": "S_0010.ws:11f4",
@@ -627,84 +627,84 @@
   "speaker": "!おさむ!",
   "jp": "えっ…？　ボク？\\nう、う～ん。そうだなあ…",
   "ptr": "363d",
-  "en": ""
+  "en": "Huh...? Me? U-um, let me think..."
  },
  {
   "id": "S_0010:158",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "検死官のジェームスかな？",
-  "en": ""
+  "en": "Maybe James the coroner?"
  },
  {
   "id": "S_0010:160",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "フムフム…　なかなかいい読みですね。",
-  "en": ""
+  "en": "Hmm, I see... That is quite a good theory."
  },
  {
   "id": "S_0010:162",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "検死官のジェームスが、クラークに\\nうらみを持ってるという予想ですね？",
-  "en": ""
+  "en": "You suppose that James the coroner\\nbears a grudge against Clark, yes?"
  },
  {
   "id": "S_0010:164",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん。",
-  "en": ""
+  "en": "Y-yeah."
  },
  {
   "id": "S_0010:166",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "実は、検死の結果を隠ぺいし\\nクラーク一家を毒殺している…",
-  "en": ""
+  "en": "In truth, he poisoned Clark's family\\nand is hiding the autopsy results..."
  },
  {
   "id": "S_0010:168",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "なるほど！　おもしろい推理です！",
-  "en": ""
+  "en": "I see! That is a fascinating deduction!"
  },
  {
   "id": "S_0010:170",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15、やりますね～！",
-  "en": ""
+  "en": "!co11!おさむ!!co15, you are very good at this!"
  },
  {
   "id": "S_0010:172",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、ありがとう…",
-  "en": ""
+  "en": "Th-thanks..."
  },
  {
   "id": "S_0010:174",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "召使いのマークかな？",
-  "en": ""
+  "en": "Maybe Mark the servant?"
  },
  {
   "id": "S_0010:176",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "フムフム…　やはりそう来ましたか。",
-  "en": ""
+  "en": "Hmm, I see... So you suspect him as well."
  },
  {
   "id": "S_0010:178",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "推理には第一印象も大事ですからね。",
-  "en": ""
+  "en": "First impressions do matter\\nin the art of deduction."
  },
  {
   "id": "S_0010:180",
@@ -719,63 +719,63 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…召使いのマークは、実は被害者の\\nクラークと幼なじみなんですけどね",
-  "en": ""
+  "en": "...As it happens, Mark the servant was\\na childhood friend of Clark, the victim."
  },
  {
   "id": "S_0010:184",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "きっと、幼い頃…２人の間に\\n何かがあったにちがいないんですよ！",
-  "en": ""
+  "en": "Something must surely have happened\\nbetween the two when they were small!"
  },
  {
   "id": "S_0010:186",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…しかし、死因が不明な点については\\nマークでは説明がつかないんですよね…",
-  "en": ""
+  "en": "...However, Mark does not explain\\nthe unknown cause of death..."
  },
  {
   "id": "S_0010:188",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "むむむ…　結末が楽しみです！",
-  "en": ""
+  "en": "Hmmmm... I cannot wait for the ending!"
  },
  {
   "id": "S_0010:190",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そうだね…",
-  "en": ""
+  "en": "Y-yeah, me neither..."
  },
  {
   "id": "S_0010:192",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "実は被害者のクラークだったとか…",
-  "en": ""
+  "en": "Maybe it was really Clark, the victim..."
  },
  {
   "id": "S_0010:194",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あっ、その手がありましたね！",
-  "en": ""
+  "en": "Ah, there is that possibility!"
  },
  {
   "id": "S_0010:196",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "実は、いちばん最初の被害者である\\nクラークこそが、連続殺人の犯人…",
-  "en": ""
+  "en": "In truth, Clark, the very first victim,\\nis himself the serial killer..."
  },
  {
   "id": "S_0010:198",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "というわけですね？",
-  "en": ""
+  "en": "Is that what you mean?"
  },
  {
   "id": "S_0010:200",
@@ -790,49 +790,49 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "フムフム…　死んだと見せかけて\\n犯人だった事例もありますからね。",
-  "en": ""
+  "en": "Hmm, I see... There are cases of a\\nculprit who only seemed to be dead."
  },
  {
   "id": "S_0010:204",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "なかなかおもしろい推理ですが…",
-  "en": ""
+  "en": "It is quite an interesting deduction..."
  },
  {
   "id": "S_0010:206",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "残念ながら、その考えには\\n１つだけ欠点があるんですよ。",
-  "en": ""
+  "en": "Unfortunately, there is\\njust one flaw in that idea."
  },
  {
   "id": "S_0010:208",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "け、欠点？",
-  "en": ""
+  "en": "A f-flaw?"
  },
  {
   "id": "S_0010:210",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ええ、それは…　もちろん動機です。",
-  "en": ""
+  "en": "Yes, and that is... the motive, of course."
  },
  {
   "id": "S_0010:212",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "大富豪のクラークは、誰よりも\\n家族を愛していますからね。",
-  "en": ""
+  "en": "Clark the millionaire loves\\nhis family more than anyone."
  },
  {
   "id": "S_0010:214",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "したがって、彼らを殺害する理由は\\n何１つないんです。",
-  "en": ""
+  "en": "Therefore, he has no reason\\nwhatsoever to murder them."
  },
  {
   "id": "S_0010:216",
@@ -847,63 +847,63 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "惜しかったですね、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "You were very close, !co11!おさむ!!co15."
  },
  {
   "id": "S_0010:220",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん…",
-  "en": ""
+  "en": "Y-yeah..."
  },
  {
   "id": "S_0010:222",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あっ、!co11!おさむ!!co15！",
-  "en": ""
+  "en": "Ah, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0010:224",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ついに犯人が分かりましたよ！",
-  "en": ""
+  "en": "I have finally learned who the culprit is!"
  },
  {
   "id": "S_0010:226",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "は、犯人？　え～と…\\n「私立探偵なんとか」だっけ。",
-  "en": ""
+  "en": "C-culprit? Um... You mean in\\n\"Private Eye What's-His-Name\"?"
  },
  {
   "id": "S_0010:228",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "「ケビン」ですよ！",
-  "en": ""
+  "en": "It is \"Kevin\"!"
  },
  {
   "id": "S_0010:230",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "犯人はなんと…　!co11!おさむ!!co15が\\n予想した、ジェームスでした！",
-  "en": ""
+  "en": "The culprit was none other than...\\nJames, just as you predicted, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0010:232",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…やはり、検死の結果を\\n隠ぺいしていたんですね。",
-  "en": ""
+  "en": "...He was indeed hiding\\nthe results of the autopsy."
  },
  {
   "id": "S_0010:234",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "大富豪のクラークに、うらみを\\n持っていたことも分かりましたよ。",
-  "en": ""
+  "en": "It also came out that he bore a\\ngrudge against Clark the millionaire."
  },
  {
   "id": "S_0010:236",
@@ -918,21 +918,21 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "いや～、!co11!おさむ!!co15には\\nまいりましたねえ。",
-  "en": ""
+  "en": "My, my. I must admit defeat, !co11!おさむ!!co15."
  },
  {
   "id": "S_0010:240",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "このぼくでも解けないナゾを\\n解明してしまうなんて",
-  "en": ""
+  "en": "To think you unraveled a mystery\\nthat even I could not solve..."
  },
  {
   "id": "S_0010:242",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15は天才ですね！",
-  "en": ""
+  "en": "!co11!おさむ!!co15, you are a genius!"
  },
  {
   "id": "S_0010:244",
@@ -947,35 +947,35 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あ、お兄ちゃん。",
-  "en": ""
+  "en": "Oh, Onii-chan!"
  },
  {
   "id": "S_0010:248",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "さっき、!co11!あつし!!co15たちが\\n!co12あられ屋!co15で待ってるって言ってたよ。",
-  "en": ""
+  "en": "!co11!あつし!!co15 and those guys said\\nthey're waiting for you at !co12Arareya!co15."
  },
  {
   "id": "S_0010:250",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ、もう？\\n早く行かなくちゃ！",
-  "en": ""
+  "en": "Huh, already? I've got to hurry!"
  },
  {
   "id": "S_0010:252",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "!co12あられ屋!co15はこっちだよ。",
-  "en": ""
+  "en": "!co12Arareya!co15's this way!"
  },
  {
   "id": "S_0010:254",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃん、どこ行くの？",
-  "en": ""
+  "en": "Onii-chan, where are you going?"
  },
  {
   "id": "S_0010:256",
@@ -990,21 +990,21 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "今日は何して遊ぼうかな～。",
-  "en": ""
+  "en": "What should Mayu play today, I wonder?"
  },
  {
   "id": "S_0010:260",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃん、お帰り～。",
-  "en": ""
+  "en": "Onii-chan, welcome hooome!"
  },
  {
   "id": "S_0010:262",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、!co11!まゆみ!!co15。もう帰ってたんだ。",
-  "en": ""
+  "en": "Oh, !co11!まゆみ!!co15. You're back already?"
  },
  {
   "id": "S_0010:264",
@@ -1019,224 +1019,224 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "でも、これから遊びに行くところだよ。",
-  "en": ""
+  "en": "But Mayu's just going out to play again."
  },
  {
   "id": "S_0010:268",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "あっ…!co11!おさむ!!co15、おはよう。",
-  "en": ""
+  "en": "Oh... Good morning, !co11!おさむ!!co15."
  },
  {
   "id": "S_0010:270",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ、!co11!はるみ!!co15。\\nどうしたの？　こんな所で。",
-  "en": ""
+  "en": "Huh? !co11!はるみ!!co15? What are you doing here?"
  },
  {
   "id": "S_0010:272",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "うん…　!co11!のりこ!!co15のことなんだけど…\\n何か分かったかなあって。",
-  "en": ""
+  "en": "Well... It's about !co11!のりこ!!co15...\\nI wondered if you'd found anything out."
  },
  {
   "id": "S_0010:274",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、そっか。",
-  "en": ""
+  "en": "Oh, right."
  },
  {
   "id": "S_0010:276",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "それが…　!co11!まゆみ!!co15のヤツ\\n何か隠してるみたいなんだけど",
-  "en": ""
+  "en": "The thing is... that !co11!まゆみ!!co15\\nseems to be hiding something,"
  },
  {
   "id": "S_0010:278",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なっかなかホントのこと言わなくて…",
-  "en": ""
+  "en": "but she just won't tell me the truth..."
  },
  {
   "id": "S_0010:280",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ごめんね。\\nヘンなこと、頼んじゃって。",
-  "en": ""
+  "en": "I'm sorry. It was such an\\nodd thing to ask of you."
  },
  {
   "id": "S_0010:282",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ううん、いいよ。\\nなんだかボクも気になるし！",
-  "en": ""
+  "en": "No, it's fine. I'm kind of curious now, too!"
  },
  {
   "id": "S_0010:284",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "うふっ、ありがとう。",
-  "en": ""
+  "en": "Hee hee, thank you."
  },
  {
   "id": "S_0010:286",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん。",
-  "en": ""
+  "en": "Sure."
  },
  {
   "id": "S_0010:288",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ごめん…\\nまだ何も聞きだせてないんだ。",
-  "en": ""
+  "en": "Sorry... I haven't gotten\\nanything out of her yet."
  },
  {
   "id": "S_0010:290",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "そっか…ごめんね。\\nヘンなこと、頼んじゃって。",
-  "en": ""
+  "en": "Oh... I'm sorry. It was such\\nan odd thing to ask of you."
  },
  {
   "id": "S_0010:292",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ううん、いいんだよ。\\nボクもちょっと心配だし。",
-  "en": ""
+  "en": "No, it's okay. I'm a little worried myself."
  },
  {
   "id": "S_0010:294",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "うふっ。!co11!おさむ!!co15も\\n妹思いなのね。",
-  "en": ""
+  "en": "Hee hee. You care about your little\\nsister too, don't you, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0010:296",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　あ、いやぁー\\nそれほどでもないけどさぁ…。",
-  "en": ""
+  "en": "Huh? Oh, n-nah... I wouldn't go that far..."
  },
  {
   "id": "S_0010:298",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ありがとう。",
-  "en": ""
+  "en": "Thank you."
  },
  {
   "id": "S_0010:300",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん…。",
-  "en": ""
+  "en": "S-sure..."
  },
  {
   "id": "S_0010:302",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!はるみ!!co15が人気あるの\\n　ちょっと分かるなぁ…）",
-  "en": ""
+  "en": "(I think I kind of get why\\n!co11!はるみ!!co15's so popular...)"
  },
  {
   "id": "S_0010:304",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "!co11!おさむ!!co15、お願いね。",
-  "en": ""
+  "en": "I'm counting on you, !co11!おさむ!!co15."
  },
  {
   "id": "S_0010:306",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "おや？　!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Oh? !co11!おさむ!!co15."
  },
  {
   "id": "S_0010:308",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "どうしたんですか？　そのダンボール。",
-  "en": ""
+  "en": "What is the matter?\\nAnd what is that cardboard box?"
  },
  {
   "id": "S_0010:310",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっと、これは…",
-  "en": ""
+  "en": "Um, this is..."
  },
  {
   "id": "S_0010:312",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "むむむ！　あやしいですね。\\nなんだか事件のニオイがします…",
-  "en": ""
+  "en": "Hmmmm! How suspicious. I smell a case here..."
  },
  {
   "id": "S_0010:314",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "じ、事件！？",
-  "en": ""
+  "en": "A c-case!?"
  },
  {
   "id": "S_0010:316",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "いいんです、!co11!おさむ!!co15！\\n言わなくても分かりますから。",
-  "en": ""
+  "en": "It is all right, !co11!おさむ!!co15!\\nYou need not say it. I understand."
  },
  {
   "id": "S_0010:318",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ？　いや、その…",
-  "en": ""
+  "en": "Huh? No, um..."
  },
  {
   "id": "S_0010:320",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ふふふ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Heh heh heh, !co11!おさむ!!co15."
  },
  {
   "id": "S_0010:322",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "この事件、ぼくが\\n解決してみせますからね！",
-  "en": ""
+  "en": "I shall solve this case for you, just you watch!"
  },
  {
   "id": "S_0010:324",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "か、解決って…",
-  "en": ""
+  "en": "S-solve it...?"
  },
  {
   "id": "S_0010:326",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!ともひろ!!co15…　なんか\\n　かんちがいしてるみたいだなあ…）",
-  "en": ""
+  "en": "(!co11!ともひろ!!co15... I think he's got the\\nwrong idea about something...)"
  },
  {
   "id": "S_0010:328",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15がここまで歩いてきた\\n道のりを考えると…　ブツブツ。",
-  "en": ""
+  "en": "Considering the route !co11!おさむ!!co15 must\\nhave walked to get here... Mumble, mumble."
  },
  {
   "id": "S_0010:330",
@@ -1258,21 +1258,21 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼく、いいこと思いついたんだ！",
-  "en": ""
+  "en": "I just had a really good idea!"
  },
  {
   "id": "S_0010:336",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ど、どうしたの？　!co11!よしお!!co15。\\n朝からいきなり。",
-  "en": ""
+  "en": "Wh-what is it, !co11!よしお!!co15?\\nIt's first thing in the morning."
  },
  {
   "id": "S_0010:338",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うふふ、すっごくいいことなんだぁ。\\n!co12空き地!co15に行ったら、話してあげる！",
-  "en": ""
+  "en": "Hee hee, it's sooo good.\\nI'll tell you when we get to the !co12vacant lot!co15!"
  },
  {
   "id": "S_0010:340",
@@ -1287,35 +1287,35 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ほら、行こう行こう！",
-  "en": ""
+  "en": "Come ooon, let's go, let's go!"
  },
  {
   "id": "S_0010:344",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…先にカバンを置いてこなくちゃ。",
-  "en": ""
+  "en": "...I should drop off my school bag first."
  },
  {
   "id": "S_0010:346",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "はやく、!co12あられ屋!co15に行かなくちゃ。",
-  "en": ""
+  "en": "I've got to hurry to !co12Arareya!co15."
  },
  {
   "id": "S_0010:348",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co12神社!co15に集合だったっけ…",
-  "en": ""
+  "en": "We were meeting at the !co12shrine!co15, I think..."
  },
  {
   "id": "S_0010:350",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　いまは入らないほうが\\nよさそうだなあ…",
-  "en": ""
+  "en": "Hmm... I guess I'd better not go in right now..."
  },
  {
   "id": "S_0010.ws:1368",
@@ -1329,76 +1329,76 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "こんなことしてる場合じゃないか…",
-  "en": ""
+  "en": "I don't have time for this right now..."
  },
  {
   "id": "S_0010:354",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　いまはちょっとムリだなあ。",
-  "en": ""
+  "en": "Hmm... I can't really do that right now."
  },
  {
   "id": "S_0010:356",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "何か入ってるかな～？",
-  "en": ""
+  "en": "I wonder if there's anything in here."
  },
  {
   "id": "S_0010:358",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あっ！！",
-  "en": ""
+  "en": "...Oh!!"
  },
  {
   "id": "S_0010:360",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やった！　!co13おもちゃのカンヅメ!co15だ～",
-  "en": ""
+  "en": "Yes! It's a !co13Toy Can!co15!"
  },
  {
   "id": "S_0010:362",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そういえば、エンゼルマーク\\n送ってたんだっけ～。",
-  "en": ""
+  "en": "That's right, I sent in those Angel Marks!"
  },
  {
   "id": "S_0010:364",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ、やったね。",
-  "en": ""
+  "en": "Heh heh heh, lucky me."
  },
  {
   "id": "S_0010:366",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "手紙とか、来てないかな…？",
-  "en": ""
+  "en": "I wonder if there's a letter or something..."
  },
  {
   "id": "S_0010:368",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なんにもないや…",
-  "en": ""
+  "en": "There's nothing here..."
  },
  {
   "id": "S_0010:370",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "今日も何もないや…",
-  "en": ""
+  "en": "Nothing today, either..."
  },
  {
   "id": "S_0010:372",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "たまにはボクに手紙が来ないかな？",
-  "en": ""
+  "en": "Can't somebody send me\\na letter once in a while?"
  }
 ]

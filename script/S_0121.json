@@ -372,35 +372,35 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "今日はあちぃな～。",
-  "en": ""
+  "en": "Man, it's hot today!"
  },
  {
   "id": "S_0121:96",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、夏っぽくなってきたよね。",
-  "en": ""
+  "en": "Yeah, it's really starting to feel like summer."
  },
  {
   "id": "S_0121:98",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "何やってんだよ、早く行こうぜ～。",
-  "en": ""
+  "en": "What're ya doin'? C'mon, let's get goin'!"
  },
  {
   "id": "S_0121:100",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "早く行こうよ～。",
-  "en": ""
+  "en": "Let's hurry up and gooo."
  },
  {
   "id": "S_0121:102",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "早く行こうぜ。",
-  "en": ""
+  "en": "Let's get a move on!"
  },
  {
   "id": "S_0121.ws:100a",

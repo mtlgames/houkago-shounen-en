@@ -3,13 +3,13 @@
   "id": "ovl2:020826dc",
   "jp": "６年　　組",
   "max": 10,
-  "en": ""
+  "en": "6-"
  },
  {
   "id": "ovl2:020826e7",
   "jp": "６年　１組",
   "max": 10,
-  "en": ""
+  "en": "6-1"
  },
  {
   "id": "ovl2:0208271c",
@@ -182,73 +182,73 @@
   "id": "ovl2:02082a04",
   "jp": "物語の本編を*プレイします。",
   "ptr": "02082550",
-  "en": ""
+  "en": "Play the*main story."
  },
  {
   "id": "ovl2:02082a20",
   "jp": "データファイルを削除します。",
   "ptr": "02082554",
-  "en": ""
+  "en": "Erase your*save file."
  },
  {
   "id": "ovl2:02082a40",
   "jp": "このカードはまだ持っていません",
   "ptr": "0208285c",
-  "en": ""
+  "en": "You do not have this card@yet."
  },
  {
   "id": "ovl2:02082a60",
   "jp": "集めたカードを見ることができます。",
   "ptr": "0208255c",
-  "en": ""
+  "en": "Look at the*cards you*have collected."
  },
  {
   "id": "ovl2:02082a84",
   "jp": "ものがたりをクリアした人に与えられるカード。",
   "ptr": "0208284c",
-  "en": ""
+  "en": "A card for those who@finished the story."
  },
  {
   "id": "ovl2:02082ab4",
   "jp": "物語中の時間の*進み方を選択*することができ*ます。",
   "ptr": "02082558",
-  "en": ""
+  "en": "Choose how fast*time passes*in the story."
  },
  {
   "id": "ovl2:02082ae8",
   "jp": "６枚のカードがそろったときに手に入る金色の@レアカード。",
   "ptr": "02082858",
-  "en": ""
+  "en": "A rare golden card you get@when you have all six cards."
  },
  {
   "id": "ovl2:02082b20",
   "jp": "c02めんこc14をすべてコンプリートした人に与えられるカード。",
   "ptr": "02082840",
-  "en": ""
+  "en": "A card for those who@completed the whole c02menkoc14@set."
  },
  {
   "id": "ovl2:02082b5c",
   "jp": "c02スー消しc14をすべてコンプ@リートした人に与えられ@るカード。",
   "ptr": "02082844",
-  "en": ""
+  "en": "A card for those who@completed the whole c02car@eraserc14 set."
  },
  {
   "id": "ovl2:02082b9c",
   "jp": "めんこ・スー消しの対戦@で、全員に勝利した人に@与えられるカード。",
   "ptr": "02082850",
-  "en": ""
+  "en": "A card for those who beat@everybody at menko and car@eraser matches."
  },
  {
   "id": "ovl2:02082be0",
   "jp": "c02牛乳キャップc14をすべて@コンプリートした人に@与えられるカード。",
   "ptr": "02082848",
-  "en": ""
+  "en": "A card for those who@completed the whole c02milk@capc14 set."
  },
  {
   "id": "ovl2:02082c24",
   "jp": "c02あられ屋コレクションc14をすべてコンプリートした人に与えられるカード。",
   "ptr": "02082854",
-  "en": ""
+  "en": "A card for those who@completed the whole@c02Arareya collectionc14."
  },
  {
   "id": "ovl2:02082c70",
@@ -268,31 +268,31 @@
   "id": "ovl2:02082c8c",
   "jp": "あたらしくはじめる",
   "ptr": "02075d9c",
-  "en": ""
+  "en": "Start a New Game"
  },
  {
   "id": "ovl2:02082ca4",
   "jp": "このカードは",
   "ptr": "02078468",
-  "en": ""
+  "en": "You do not have"
  },
  {
   "id": "ovl2:02082cb4",
   "jp": "まだ持っていません",
   "ptr": "0207846c",
-  "en": ""
+  "en": "this card yet."
  },
  {
   "id": "ovl2:02082cc8",
   "jp": "データを消しても",
   "ptr": "02079984",
-  "en": ""
+  "en": "The data will be erased."
  },
  {
   "id": "ovl2:02082cdc",
   "jp": "よろしいですか？",
   "ptr": "02079988",
-  "en": ""
+  "en": "Is that okay?"
  },
  {
   "id": "ovl2:02082cf0",
@@ -311,25 +311,25 @@
   "id": "ovl2:02082d08",
   "jp": "データを消去しています…",
   "ptr": "0207a224",
-  "en": ""
+  "en": "Erasing data..."
  },
  {
   "id": "ovl2:02082d24",
   "jp": "ＤＳ本体の電源をＯＦＦにしたり",
   "ptr": "0207a218 0207b468 0207cb50",
-  "en": ""
+  "en": "Please do not turn off your DS"
  },
  {
   "id": "ovl2:02082d44",
   "jp": "ＤＳカードをぬいたり",
   "ptr": "0207a21c 0207b46c 0207cb54",
-  "en": ""
+  "en": "or take out the DS Card"
  },
  {
   "id": "ovl2:02082d5c",
   "jp": "しないでください",
   "ptr": "0207a220 0207b470 0207cb58",
-  "en": ""
+  "en": "until this is done."
  },
  {
   "id": "ovl2:02082d70",
@@ -356,43 +356,43 @@
   "id": "ovl2:02082dc8",
   "jp": "データを消しました！",
   "ptr": "0207a234",
-  "en": ""
+  "en": "The data has been erased!"
  },
  {
   "id": "ovl2:02082de0",
   "jp": "データを読み込めませんでした",
   "ptr": "0207b464 0207c320",
-  "en": ""
+  "en": "The data could not be read."
  },
  {
   "id": "ovl2:02082e00",
   "jp": "データを修復しています…",
   "ptr": "0207b474",
-  "en": ""
+  "en": "Repairing the data..."
  },
  {
   "id": "ovl2:02082e4c",
   "jp": "セーブをしています…",
   "ptr": "0207cb60",
-  "en": ""
+  "en": "Saving..."
  },
  {
   "id": "ovl2:02083784",
   "jp": "名前を入力してください",
   "ptr": "02082e84",
-  "en": ""
+  "en": "Please enter your name."
  },
  {
   "id": "ovl2:0208379c",
   "jp": "あだ名を入力してください",
   "ptr": "02082e88",
-  "en": ""
+  "en": "Please enter your nickname."
  },
  {
   "id": "ovl2:020837b8",
   "jp": "クラスを入力してください",
   "ptr": "02082e8c",
-  "en": ""
+  "en": "Please enter your class."
  },
  {
   "id": "ovl2:020837f4",
@@ -425,7 +425,7 @@
   "id": "ovl2:0208380c",
   "jp": "この設定で",
   "ptr": "0207ee28",
-  "en": ""
+  "en": "These are your settings."
  },
  {
   "id": "ovl2:02083818",

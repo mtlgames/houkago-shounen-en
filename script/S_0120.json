@@ -372,28 +372,28 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "早く、行こうぜ！",
-  "en": ""
+  "en": "Come on, let's go!"
  },
  {
   "id": "S_0120:96",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!かずゆき!!co15は分かりやすいな～。",
-  "en": ""
+  "en": "Man, !co11!かずゆき!!co15's easy to read."
  },
  {
   "id": "S_0120:98",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（そういう!co11!あつし!!co15も\\n　けっこうわかりやすいけどね…）",
-  "en": ""
+  "en": "(You're pretty easy to read yourself, !co11!あつし!!co15...)"
  },
  {
   "id": "S_0120:100",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "それにしても、!co11!みよ!!co15は\\nスゲーよな。",
-  "en": ""
+  "en": "Still, !co11!みよ!!co15's really something, huh?"
  },
  {
   "id": "S_0120:102",
@@ -408,168 +408,168 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なんであんなにがんばれるんだろ…。",
-  "en": ""
+  "en": "I wonder how she can work so hard..."
  },
  {
   "id": "S_0120:106",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そりゃぁ、夢があるからだろ。",
-  "en": ""
+  "en": "That's 'cause she's got a dream, I bet."
  },
  {
   "id": "S_0120:108",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ビューティフル・ドリームってやつ？",
-  "en": ""
+  "en": "A \"beautiful dream\", or whatever they call it?"
  },
  {
   "id": "S_0120:110",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、夢かぁ…",
-  "en": ""
+  "en": "Hmm, a dream, huh..."
  },
  {
   "id": "S_0120:112",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "……あ、作文の宿題。",
-  "en": ""
+  "en": "......Oh, the essay we've got for homework."
  },
  {
   "id": "S_0120:114",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "げっ！！\\nイヤなこと思い出させるなよな～。",
-  "en": ""
+  "en": "Urk!! Don't remind me of that stuff!"
  },
  {
   "id": "S_0120:116",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "早く遊びに行って忘れようぜ！",
-  "en": ""
+  "en": "Let's hurry up and play so\\nwe can forget about it!"
  },
  {
   "id": "S_0120:118",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!あつし!!co15のヤツ\\n　すっかり宿題やらない気だな…）",
-  "en": ""
+  "en": "(!co11!あつし!!co15 has no intention of\\ndoing his homework at all...)"
  },
  {
   "id": "S_0120:120",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あっちぃ～。\\n今日はなんだか蒸すなぁ…",
-  "en": ""
+  "en": "It's boiling. Sure is muggy today..."
  },
  {
   "id": "S_0120:122",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、夏っぽくなってきたよね～。",
-  "en": ""
+  "en": "Yeah, it's starting to feel like summer."
  },
  {
   "id": "S_0120:124",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "お、!co11!みよ!!co15も\\n今、帰りか…",
-  "en": ""
+  "en": "Oh, !co11!みよ!!co15's on her way home too..."
  },
  {
   "id": "S_0120:126",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "う～ん…クーラーか～",
-  "en": ""
+  "en": "Hmmm... Air conditioning, huh..."
  },
  {
   "id": "S_0120:128",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "どこか、いい場所ないかな～？",
-  "en": ""
+  "en": "I wonder if there's a good\\nplace somewheeere..."
  },
  {
   "id": "S_0120.ws:f6c",
   "box": "choice",
   "jp": "図書館はどう？",
   "ptr": "6876",
-  "en": ""
+  "en": "How about the library?"
  },
  {
   "id": "S_0120.ws:f7c",
   "box": "choice",
   "jp": "職員室はどう？",
   "ptr": "6878",
-  "en": ""
+  "en": "How about the teachers' room?"
  },
  {
   "id": "S_0120:130",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "図書館はどう？",
-  "en": ""
+  "en": "How about the library?"
  },
  {
   "id": "S_0120:132",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そうか！　その手があったか！",
-  "en": ""
+  "en": "Oh! I never thought of thaaat!"
  },
  {
   "id": "S_0120:134",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!おさむ!!co15って\\n意外と頭がいいなあ。",
-  "en": ""
+  "en": "You're smarter than you look, !co11!おさむ!!co15."
  },
  {
   "id": "S_0120:136",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "図書館ならマンガも置いてあるしね。",
-  "en": ""
+  "en": "And the library's got manga too."
  },
  {
   "id": "S_0120:138",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "マンガ！？\\nよし、今度行ってみようっと。",
-  "en": ""
+  "en": "Manga!? Okay, I'm going there next time!"
  },
  {
   "id": "S_0120:140",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（…ん？　意外と？）",
-  "en": ""
+  "en": "(...Huh? Than I look?)"
  },
  {
   "id": "S_0120:142",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "職員室はどう？",
-  "en": ""
+  "en": "How about the teachers' room?"
  },
  {
   "id": "S_0120:144",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "え～。　そんな所\\n用事もないのに行けないよ～。",
-  "en": ""
+  "en": "Awww. You can't just go in there\\nwhen you don't have a reason tooo."
  },
  {
   "id": "S_0120:146",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!おさむ!!co15に相談したのが\\nまちがいだった…",
-  "en": ""
+  "en": "It was a mistake to ask you, !co11!おさむ!!co15..."
  },
  {
   "id": "S_0120:148",
@@ -584,294 +584,294 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "早く!co12あられ屋!co15に行こうよぉ～",
-  "en": ""
+  "en": "Let's hurry up and go to !co12Arareya!co15..."
  },
  {
   "id": "S_0120:152",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "アイスアイスアイス～～！",
-  "en": ""
+  "en": "Ice cream, ice cream, ice creeeam!"
  },
  {
   "id": "S_0120:154",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "やだ、悪ガキ４人組。",
-  "en": ""
+  "en": "Eww, it's the four little troublemakers."
  },
  {
   "id": "S_0120:156",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ちぇ、いきなり「やだ」はないだろう\\n「やだ」はさぁ。",
-  "en": ""
+  "en": "Tch, you can't just go \"Eww\"\\nat people. I mean, \"Eww\"?"
  },
  {
   "id": "S_0120:158",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "うふっ、ごめんごめん\\nあたしのクセなの♪",
-  "en": ""
+  "en": "Hee hee, sorry, sorry!\\nIt's just a habit of mine♪"
  },
  {
   "id": "S_0120:160",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あ…　今日はピアノの日？",
-  "en": ""
+  "en": "Oh... Is today your piano day?"
  },
  {
   "id": "S_0120:162",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あったりー！　よく知ってるじゃん\\n!co11!かずゆき!!co15。",
-  "en": ""
+  "en": "Bingooo! You sure know your stuff, !co11!かずゆき!!co15."
  },
  {
   "id": "S_0120:164",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "今日はピアノ、明日はバレエ！",
-  "en": ""
+  "en": "Piano today, ballet tomorrow!"
  },
  {
   "id": "S_0120:166",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うわ～…\\n暑いのによくやるねぇ。",
-  "en": ""
+  "en": "Wow... You really keep at it, even in this heat."
  },
  {
   "id": "S_0120:168",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "まぁしょうーがないっしょ。",
-  "en": ""
+  "en": "Well, whatcha gonna do, right?"
  },
  {
   "id": "S_0120:170",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "アイドル目指すからには\\n日々の努力が必要なのよん♪",
-  "en": ""
+  "en": "If you wanna be an idol, you've\\ngotta work at it every single day♪"
  },
  {
   "id": "S_0120:172",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あ、でもお教室は\\nクーラーがきいてるんだよ。",
-  "en": ""
+  "en": "Oh, but the classroom's got\\nair conditioning, y'know."
  },
  {
   "id": "S_0120:174",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ふわぁ～\\nそれはうらやましいかもぉ～。",
-  "en": ""
+  "en": "Ohhh... Now that I'm kind of jealous ooof..."
  },
  {
   "id": "S_0120:176",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "うふっ、!co11!よしお!!co15も習う？\\nバレエ。",
-  "en": ""
+  "en": "Hee hee, wanna take lessons too,\\n!co11!よしお!!co15? Ballet, I mean."
  },
  {
   "id": "S_0120:178",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そ、それはムリだよぉ～。",
-  "en": ""
+  "en": "I-I could never do thaaat..."
  },
  {
   "id": "S_0120:180",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "うっふふふ\\nジョークジョーク。",
-  "en": ""
+  "en": "Hee hee hee! Just kidding, just kidding."
  },
  {
   "id": "S_0120:182",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "じゃ、もう時間ないから行くね！",
-  "en": ""
+  "en": "Well, I'm outta time, so I'm off!"
  },
  {
   "id": "S_0120:184",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "バイバ～イ♪",
-  "en": ""
+  "en": "Bye-byeee♪"
  },
  {
   "id": "S_0120:186",
   "box": "say",
   "speaker": "４人",
   "jp": "バイバ～イ♪",
-  "en": ""
+  "en": "Bye-byeee♪"
  },
  {
   "id": "S_0120:188",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "っとか言っちゃって\\nよくやるよなぁ、あいつ。",
-  "en": ""
+  "en": "She sure talks big, but man,\\nshe really goes for it."
  },
  {
   "id": "S_0120:190",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!みよ!!co15て\\nいつも忙しそうだね。",
-  "en": ""
+  "en": "!co11!みよ!!co15 always seems so busy."
  },
  {
   "id": "S_0120:192",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "歌も習ってるらしいな。",
-  "en": ""
+  "en": "I hear she's takin' singing lessons too."
  },
  {
   "id": "S_0120:194",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "へぇ～…",
-  "en": ""
+  "en": "Huhhh..."
  },
  {
   "id": "S_0120:196",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!みよ!!co15のことになると\\nやけに詳しいよな、お前。",
-  "en": ""
+  "en": "You sure know a lot when it\\ncomes to !co11!みよ!!co15, don't you?"
  },
  {
   "id": "S_0120:198",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そ、そんなことねーよ。\\n早く帰ろうぜ！",
-  "en": ""
+  "en": "N-no way, I do not!\\nC'mon, let's go home already!"
  },
  {
   "id": "S_0120:200",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ねえ、!co11!ひでき!!co15。\\nこんな所で何してんの？",
-  "en": ""
+  "en": "Hey, !co11!ひでき!!co15. What are you doing over here?"
  },
  {
   "id": "S_0120:202",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…あ、!co11!おさむ!!co15か。\\n演奏を聴いてるんだ。",
-  "en": ""
+  "en": "...Ah, !co11!おさむ!!co15. I'm listening to the performance."
  },
  {
   "id": "S_0120:204",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…演奏？　あ、ピアノの？",
-  "en": ""
+  "en": "...Performance? Oh, you mean the piano?"
  },
  {
   "id": "S_0120:206",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ああ、!co11!おさむ!!co15はどう思う？",
-  "en": ""
+  "en": "Indeed. What do you make of it, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0120:208",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　うん、上手だと思うよ。",
-  "en": ""
+  "en": "Huh? Um, I think it's good."
  },
  {
   "id": "S_0120:210",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "そうか…　たしかに悪くはないんだけど",
-  "en": ""
+  "en": "I see... Granted, it isn't bad..."
  },
  {
   "id": "S_0120:212",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "もう少し感情を込めて弾けば\\n良くなると思わないかい？",
-  "en": ""
+  "en": "But wouldn't it improve with a\\ntouch more feeling in the playing?"
  },
  {
   "id": "S_0120:214",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…そ、そうかな。",
-  "en": ""
+  "en": "...Y-you think so?"
  },
  {
   "id": "S_0120:216",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "もっと、強弱を意識して\\n弾くべきだと思うんだよな…",
-  "en": ""
+  "en": "One really ought to pay more\\nheed to the louds and softs..."
  },
  {
   "id": "S_0120:218",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そうなんだ…\\nう～ん、よく分からないや。",
-  "en": ""
+  "en": "O-oh, really... Hmm, I can't really tell."
  },
  {
   "id": "S_0120:220",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（誰が弾いてるんだろう…？\\n　ひょっとして、!co11!井上先生!!co15かな）",
-  "en": ""
+  "en": "(I wonder who's playing...?\\nCould it be !co11!井上先生!!co15?)"
  },
  {
   "id": "S_0120:222",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ねえ、!co11!ひでき!!co15。\\nまたピアノ聴いてるの？",
-  "en": ""
+  "en": "Hey, !co11!ひでき!!co15. Listening to the piano again?"
  },
  {
   "id": "S_0120:224",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ああ。",
-  "en": ""
+  "en": "Naturally."
  },
  {
   "id": "S_0120:226",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…なあ、前より少し\\n良くなったと思わないかい？",
-  "en": ""
+  "en": "...Say, don't you find it a\\nlittle better than before?"
  },
  {
   "id": "S_0120.ws:12c2",
   "box": "choice",
   "jp": "聴いてると眠くなるよ",
   "ptr": "6bca",
-  "en": ""
+  "en": "It makes me sleepy"
  },
  {
   "id": "S_0120.ws:12d8",
   "box": "choice",
   "jp": "音に厚みが出てきたような…",
   "ptr": "6bcc",
-  "en": ""
+  "en": "The sound's gotten richer..."
  },
  {
   "id": "S_0120.ws:12f4",
   "box": "choice",
   "jp": "テンポが良くなったと思う",
   "ptr": "6bce",
-  "en": ""
+  "en": "I think the tempo's better"
  },
  {
   "id": "S_0120.ws:1342",
@@ -887,119 +887,119 @@
   "speaker": "!おさむ!",
   "jp": "え…？　う、うん。\\nよく分からないけど…",
   "ptr": "3f3e",
-  "en": ""
+  "en": "Huh...? Um, yeah. I can't really tell, but..."
  },
  {
   "id": "S_0120:228",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "聴いてると眠くなるよ。",
-  "en": ""
+  "en": "It makes me sleepy, listening to it."
  },
  {
   "id": "S_0120:230",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ははは、そうだな。",
-  "en": ""
+  "en": "Ha ha ha, quite so."
  },
  {
   "id": "S_0120:232",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "この曲は、子守唄をベースに\\n作られたものだからね。",
-  "en": ""
+  "en": "This piece was based on a lullaby, you see."
  },
  {
   "id": "S_0120:234",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へえ～、そうだったんだ。",
-  "en": ""
+  "en": "Wow, I had no idea."
  },
  {
   "id": "S_0120:236",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（よかった…　たまには\\n　正直に答えてみるもんだなあ）",
-  "en": ""
+  "en": "(Phew... I guess it pays to give an\\nhonest answer once in a while.)"
  },
  {
   "id": "S_0120:238",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…それにしても、このピアノ\\n誰が弾いてるんだろうね？",
-  "en": ""
+  "en": "...But I wonder who's\\nplaying that piano, anyway?"
  },
  {
   "id": "S_0120:240",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "え？　!co11委員長!co15だろ。\\n!co11!おさむ!!co15、知らなかったのかい？",
-  "en": ""
+  "en": "Hm? Why, the !co11Class Rep!co15.\\nYou didn't know, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0120:242",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え、ホントに…！？",
-  "en": ""
+  "en": "Huh, really...!?"
  },
  {
   "id": "S_0120:244",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11委員長!co15、ピアノが弾けるんだね～！\\nてっきり先生だと思ってたのに。",
-  "en": ""
+  "en": "The !co11Class Rep!co15 can play the piano!\\nAnd I was so sure it was a teacher."
  },
  {
   "id": "S_0120:246",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ああ。彼女、たまに音楽室で\\n練習してるみたいなんだ。",
-  "en": ""
+  "en": "Yes. It seems she practices in\\nthe music room now and then."
  },
  {
   "id": "S_0120:248",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "けっこう、がんばってるみたいだね。",
-  "en": ""
+  "en": "She's putting in quite an effort, I must say."
  },
  {
   "id": "S_0120:250",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうなんだ～。\\nぜんぜん知らなかったなあ…",
-  "en": ""
+  "en": "Is that right? I had no idea at all..."
  },
  {
   "id": "S_0120:252",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "音に厚みが出てきたような…",
-  "en": ""
+  "en": "I guess the sound's gotten richer..."
  },
  {
   "id": "S_0120:254",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "厚み、か…　やれやれ。",
-  "en": ""
+  "en": "Richer, you say... Dear, oh dear."
  },
  {
   "id": "S_0120:256",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "!co11!おさむ!!co15、なんにも\\n分かってないみたいだね。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, you don't seem to\\nunderstand the first thing about it."
  },
  {
   "id": "S_0120:258",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "この曲は、音の厚みなんて\\n必要ないと思うんだけどな…",
-  "en": ""
+  "en": "I hardly think this piece calls for a rich sound..."
  },
  {
   "id": "S_0120:260",
@@ -1014,42 +1014,42 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（だから、分からないって\\n　言ったじゃないか…）",
-  "en": ""
+  "en": "(But I TOLD you I couldn't tell...)"
  },
  {
   "id": "S_0120:264",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "テンポが良くなったと思うよ。",
-  "en": ""
+  "en": "I think the tempo's gotten better."
  },
  {
   "id": "S_0120:266",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "テンポか…　まあ、たしかに\\n良くなったと思うけど",
-  "en": ""
+  "en": "The tempo... Well, it has\\nimproved, I'll grant you that."
  },
  {
   "id": "S_0120:268",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "この曲は、うまく弾こうとする必要が\\nないと思うんだよな…",
-  "en": ""
+  "en": "But this isn't a piece one\\nshould try to play skillfully..."
  },
  {
   "id": "S_0120:270",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "やさしく、愛情を込めて\\n弾くほうが大事なんだよ。",
-  "en": ""
+  "en": "What matters is to play it gently, with love."
  },
  {
   "id": "S_0120:272",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "分かるかい？",
-  "en": ""
+  "en": "Do you follow me?"
  },
  {
   "id": "S_0120:274",
@@ -1064,161 +1064,161 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（ますます分からないよ…）",
-  "en": ""
+  "en": "(Now I get it even less...)"
  },
  {
   "id": "S_0120:278",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!よしお!!co15、何してるの？",
-  "en": ""
+  "en": "!co11!よしお!!co15, what are you doing?"
  },
  {
   "id": "S_0120:280",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ここで、ときどきピアノの音が\\n聞こえるんだけど…",
-  "en": ""
+  "en": "Sometimes you can hear\\na piano from here, but..."
  },
  {
   "id": "S_0120:282",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "今日は聞こえないな…",
-  "en": ""
+  "en": "I don't hear it todaaay..."
  },
  {
   "id": "S_0120:284",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ピアノの音？\\n…何も聞こえないね。",
-  "en": ""
+  "en": "A piano? ...I can't hear anything."
  },
  {
   "id": "S_0120:286",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミたち、こんな所で\\nいったい何してるんだい？",
-  "en": ""
+  "en": "What on earth are you fellows\\ndoing in a place like this?"
  },
  {
   "id": "S_0120:288",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あ、!co11!ひでき!!co15。",
-  "en": ""
+  "en": "Oh, it's !co11!ひでき!!co15."
  },
  {
   "id": "S_0120:290",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ここでピアノの音が\\n聞こえるらしいんだ。",
-  "en": ""
+  "en": "I guess you can hear a piano from here."
  },
  {
   "id": "S_0120:292",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "誰が弾いてるか知らないけど\\nすごくキレイな曲なんだよ。",
-  "en": ""
+  "en": "I dunno who's playing it,\\nbut the song's sooo pretty."
  },
  {
   "id": "S_0120:294",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふーん…\\nそれなら上の音楽室からだな。",
-  "en": ""
+  "en": "Hmm... Then it must come\\nfrom the music room upstairs."
  },
  {
   "id": "S_0120:296",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "もう少し遅い時間になれば\\n聞こえるかもしれないよ。",
-  "en": ""
+  "en": "You might hear it if you wait\\nuntil a little later in the day."
  },
  {
   "id": "S_0120:298",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ？\\n!co11!ひでき!!co15、何か知ってるの？",
-  "en": ""
+  "en": "Huh? !co11!ひでき!!co15, do you know something?"
  },
  {
   "id": "S_0120:300",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "いや、それにしても…　キミたちも\\n音楽に興味があったなんてね。",
-  "en": ""
+  "en": "Oh, no. Still... Fancy you fellows\\ntaking an interest in music."
  },
  {
   "id": "S_0120:302",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "意外なこともあるもんだな。",
-  "en": ""
+  "en": "Wonders never cease."
  },
  {
   "id": "S_0120:304",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…行っちゃった。",
-  "en": ""
+  "en": "...And there he goes."
  },
  {
   "id": "S_0120:306",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "もう少し遅い時間ならって…\\nどういうことだろう？",
-  "en": ""
+  "en": "A little later in the day...\\nWhat'd he mean by thaaat?"
  },
  {
   "id": "S_0120:308",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…まさか、暗くなってとか？\\n暗くなった校舎に…ポロロン…って？",
-  "en": ""
+  "en": "...Like, after dark?\\nIn the pitch-black school... plink, plonk...?"
  },
  {
   "id": "S_0120:310",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "……も、もしかして…",
-  "en": ""
+  "en": "......Y-you don't mean..."
  },
  {
   "id": "S_0120:312",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "幽霊？",
-  "en": ""
+  "en": "A ghost?"
  },
  {
   "id": "S_0120:314",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ちょっと、!co11!おさむ!!co15！！",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15!!"
  },
  {
   "id": "S_0120:316",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "やめてよ～！\\nぼく、そういうの大の苦手なんだから…",
-  "en": ""
+  "en": "Cut it ooout! You know I can't\\nstand that kind of stuff..."
  },
  {
   "id": "S_0120:318",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あはははは。\\nごめんごめん。",
-  "en": ""
+  "en": "Ahahaha. Sorry, sorry."
  },
  {
   "id": "S_0120:320",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "この学校…幽霊とか出るのかなあ…",
-  "en": ""
+  "en": "Our school... doesn't really\\nhave ghosts, does iiit...?"
  },
  {
   "id": "S_0120:322",
@@ -1233,161 +1233,161 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "待ってたんだぜ、!co11!おさむ!!co15。\\n早く子猫の所に行こうぜ。",
-  "en": ""
+  "en": "We were waitin' for ya, !co11!おさむ!!co15.\\nC'mon, let's go see the kitten."
  },
  {
   "id": "S_0120:326",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん。\\nおなか、すかせてるだろうね。",
-  "en": ""
+  "en": "Yeah. I bet it's hungry."
  },
  {
   "id": "S_0120:328",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…あれ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "...Oh, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0120:330",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "さっき、!co11!はるみ!!co15と\\n話してなかった？",
-  "en": ""
+  "en": "Weren't you talking to\\n!co11!はるみ!!co15 just nooow?"
  },
  {
   "id": "S_0120:332",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ああ、話してたよ。",
-  "en": ""
+  "en": "Oh, yeah, I was."
  },
  {
   "id": "S_0120:334",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "でも、なんとなく!co11!はるみ!!co15\\n変なんだよなぁ。",
-  "en": ""
+  "en": "But !co11!はるみ!!co15 was acting kind of strange."
  },
  {
   "id": "S_0120:336",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…変って、どんなふうによ？",
-  "en": ""
+  "en": "...Strange? Strange how?"
  },
  {
   "id": "S_0120:338",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "お、!co11!あつし!!co15",
-  "en": ""
+  "en": "Ooh, breaking news! !co11!あつし!!co15..."
  },
  {
   "id": "S_0120:340",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!はるみ!!co15のことが\\n気になっております！",
-  "en": ""
+  "en": "...is deeply concerned about !co11!はるみ!!co15, folks!"
  },
  {
   "id": "S_0120:342",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "バーカ、そんなんじゃないよ。",
-  "en": ""
+  "en": "Stupid, it's not like that!"
  },
  {
   "id": "S_0120:344",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ほ、ほら、ここんとこ隣町からガラの\\n悪い小学生が来るとか聞くだろう。",
-  "en": ""
+  "en": "I-it's just, I hear some rough kids from\\nthe next town have been around."
  },
  {
   "id": "S_0120:346",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "だから…",
-  "en": ""
+  "en": "So, you know..."
  },
  {
   "id": "S_0120:348",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、そういうんじゃないと思うよ。\\nただなんていうのかなぁ",
-  "en": ""
+  "en": "Oh, I don't think it's that.\\nIt's just, how do I put it..."
  },
  {
   "id": "S_0120:350",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、それが\\n怒ってるような、怒ってないような…",
-  "en": ""
+  "en": "Um, she seemed kind of mad,\\nbut also kind of not mad..."
  },
  {
   "id": "S_0120:352",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんだ、それ？\\nよく分かんねえな～。",
-  "en": ""
+  "en": "What's that s'posed to mean? I don't get it."
  },
  {
   "id": "S_0120:354",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ボクも、よく分かんないんだよ。",
-  "en": ""
+  "en": "...I don't really get it either."
  },
  {
   "id": "S_0120:356",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!おさむ!!co15が変なこと言って\\n怒らせたんじゃねーの？",
-  "en": ""
+  "en": "Sure ya didn't say somethin'\\nweird and make her mad, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0120:358",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そんなことないよ。\\nべつに変なこと、言ってないさ。",
-  "en": ""
+  "en": "N-no, I didn't. I never said anything weird."
  },
  {
   "id": "S_0120:360",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ただ、なんか急に…そういう顔に\\nなっちゃったんだから…。",
-  "en": ""
+  "en": "It's just, all of a sudden...\\nher face went like that..."
  },
  {
   "id": "S_0120:362",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "う～ん…。女の子は複雑だからなぁ。",
-  "en": ""
+  "en": "Hmm... Girls are complicated, man."
  },
  {
   "id": "S_0120:364",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ま、そういうことにいたしましょ。\\nそんなことよりさぁ、早く行こうぜ。",
-  "en": ""
+  "en": "Well, let us leave it at that, shall we?\\nNow c'mon, let's get goin'."
  },
  {
   "id": "S_0120:366",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "子猫ちゃんが\\n干物になっちゃうよー。",
-  "en": ""
+  "en": "The kitty's gonna dry up like a fiiish!"
  },
  {
   "id": "S_0120:368",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よし、行こう！",
-  "en": ""
+  "en": "All right, let's go!"
  },
  {
   "id": "S_0120:370",
@@ -1402,35 +1402,35 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "残念です…",
-  "en": ""
+  "en": "It is a great pity..."
  },
  {
   "id": "S_0120:374",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15とは、もっと色々\\n話したいことがあったのに…",
-  "en": ""
+  "en": "There was so much more I wished\\nto discuss with you, !co11!おさむ!!co15..."
  },
  {
   "id": "S_0120:376",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…ボクもだよ。\\nありがと。",
-  "en": ""
+  "en": "Yeah... Me too. Thanks."
  },
  {
   "id": "S_0120:378",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15…\\n一緒に卒業できないなんて…",
-  "en": ""
+  "en": "!co11!おさむ!!co15... To think that we\\ncannot graduate together..."
  },
  {
   "id": "S_0120:380",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "とても残念ですね…",
-  "en": ""
+  "en": "It is most regrettable..."
  },
  {
   "id": "S_0120:382",
@@ -1445,49 +1445,49 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15とは\\nまだまだ話したい事が",
-  "en": ""
+  "en": "!co11!おさむ!!co15, there were still so many things..."
  },
  {
   "id": "S_0120:386",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "たくさんあったんですけどねぇ…",
-  "en": ""
+  "en": "...that I wanted to talk about with you..."
  },
  {
   "id": "S_0120:388",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "なぜでしょうか…\\n論理的にうまく話せませんよ…",
-  "en": ""
+  "en": "I wonder why...\\nI cannot seem to put this logically..."
  },
  {
   "id": "S_0120:390",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、ボクもだよ…",
-  "en": ""
+  "en": "Yeah, me neither..."
  },
  {
   "id": "S_0120:392",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "明日で、キミとお別れ…\\nつまりこのことが",
-  "en": ""
+  "en": "Tomorrow we must part...\\nIn other words, it may be..."
  },
  {
   "id": "S_0120:394",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼくの脳の中で\\nうまく処理できていないからなのかも",
-  "en": ""
+  "en": "...that my brain is not able to\\nprocess this fact properly..."
  },
  {
   "id": "S_0120:396",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…知れませんね？",
-  "en": ""
+  "en": "...Would you not agree?"
  },
  {
   "id": "S_0120:398",
@@ -1502,28 +1502,28 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（ずいぶん、難しいんだなぁ…）",
-  "en": ""
+  "en": "(Boy, he makes it sound so complicated...)"
  },
  {
   "id": "S_0120:402",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "しかしですよ。\\n別れ…には違いないのですから。",
-  "en": ""
+  "en": "However! There is no doubt\\nthat this is... a farewell."
  },
  {
   "id": "S_0120:404",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "やはり、悲しい。\\nこの感情にのっとってですねぇ…",
-  "en": ""
+  "en": "And so, I am sad after all.\\nActing upon this emotion..."
  },
  {
   "id": "S_0120:406",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼく、明日は\\nキミを見送りに行こうと思っています！",
-  "en": ""
+  "en": "I intend to come and see you off tomorrow!"
  },
  {
   "id": "S_0120:408",
@@ -1538,7 +1538,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ホントに残念です…",
-  "en": ""
+  "en": "It truly is a pity..."
  },
  {
   "id": "S_0120:412",
@@ -1553,7 +1553,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "明日は盛大に見送らせてもらいますよ。",
-  "en": ""
+  "en": "Tomorrow I shall give you\\na most splendid send-off."
  },
  {
   "id": "S_0120:416",
@@ -1568,21 +1568,21 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "一緒に卒業したかったですね…",
-  "en": ""
+  "en": "I would have liked to\\ngraduate together with you..."
  },
  {
   "id": "S_0120:420",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ…いない…",
-  "en": ""
+  "en": "Huh...? She's gone..."
  },
  {
   "id": "S_0120:422",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!はるみ!!co15\\nなんで、逃げたんだろう…",
-  "en": ""
+  "en": "I wonder why !co11!はるみ!!co15 ran away..."
  },
  {
   "id": "S_0120:424",

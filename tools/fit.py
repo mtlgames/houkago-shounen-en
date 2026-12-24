@@ -107,7 +107,8 @@ def drawn(text, names, code):
     """What a player sees of a stored text: [line]. names = {key of a !name! code: its value}."""
     if code:
         text = re.sub(r"c\*(\d\d)c", lambda m: names.get(int(m[1]), "ＮＮＮＮ"), text)
-        text = re.sub(r"c\d\d|(?<![A-Za-z])c(?=[^\x00-\x7f])|(?<=[^\x00-\x7f])c|[{}]", "", text).replace("%s", "１２")
+        text = re.sub(r"c\d\d|(?<![A-Za-z])c(?=[^\x00-\x7f])|(?<=[^\x00-\x7f])c|[{}]", "", text)
+        text = text.replace("%s%s", "１２").replace("%s", "１２")  # a day is drawn as two strings of one digit
         return re.split(r"[@*]|\\n", text)
     text = re.sub(r"!(?:co|sp|se|na|nc|ng)\d\d|!wa\d{3}", "", text)
     return re.sub(r"!([^\x00-\x7f][^!]*)!", lambda m: names.get(m[1], "ＮＮＮＮ"), text).split(r"\n")

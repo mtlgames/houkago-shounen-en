@@ -372,21 +372,21 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃん…\\nまゆ、引っ越しなんてイヤだよ…",
-  "en": ""
+  "en": "Onii-chan... Mayu doesn't wanna move..."
  },
  {
   "id": "S_0030c:96",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボクだって、イヤだよ…",
-  "en": ""
+  "en": "I don't want to, either..."
  },
  {
   "id": "S_0030c:98",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お友だちと…\\nもう会えなくなっちゃうの…？",
-  "en": ""
+  "en": "Won't Mayu get to see her friends anymore...?"
  },
  {
   "id": "S_0030c:100",
@@ -401,7 +401,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "猫ちゃん、どうしよう…？",
-  "en": ""
+  "en": "What are we gonna do about the kitty...?"
  },
  {
   "id": "S_0030c:104",
@@ -416,21 +416,21 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!おさむ!!co15、!co11!まゆみ!!co15…\\n晩ごはん、どうするの…？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, !co11!まゆみ!!co15...\\nWhat about your dinner...?"
  },
  {
   "id": "S_0030c:108",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "………\\nいらない…",
-  "en": ""
+  "en": "......\\nI don't want any..."
  },
  {
   "id": "S_0030c:110",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "まゆも、いらない…",
-  "en": ""
+  "en": "Mayu doesn't want any, either..."
  },
  {
   "id": "S_0030c:112",
@@ -445,7 +445,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お父さんもお母さんも、大嫌い…",
-  "en": ""
+  "en": "Mayu hates Daddy and Mommy..."
  },
  {
   "id": "S_0030c:116",
@@ -460,21 +460,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!まゆみ!!co15…、まだスネてるのか？\\nなんか、お父さんがかわいそうだぞ…。",
-  "en": ""
+  "en": "!co11!まゆみ!!co15... Are you still sulking?\\nI kind of feel sorry for Dad, you know..."
  },
  {
   "id": "S_0030c:120",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うん…。だって、…だってまゆ\\n…やなんだもん…。",
-  "en": ""
+  "en": "Mm-hm... 'Cause... 'cause Mayu...\\njust doesn't wanna..."
  },
  {
   "id": "S_0030c:122",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "転校、したくないんだもん…。",
-  "en": ""
+  "en": "Mayu doesn't wanna change schools..."
  },
  {
   "id": "S_0030c:124",
@@ -489,56 +489,56 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃん、まゆがんばるんだ！",
-  "en": ""
+  "en": "Onii-chan, Mayu's gonna work hard!"
  },
  {
   "id": "S_0030c:128",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ、何を？",
-  "en": ""
+  "en": "Huh? At what?"
  },
  {
   "id": "S_0030c:130",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "だって、海がすぐ近くなんでしょ？",
-  "en": ""
+  "en": "'Cause the sea's gonna\\nbe right nearby, isn't it?"
  },
  {
   "id": "S_0030c:132",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "だから、ばっちり泳げるように\\nなるんだ。",
-  "en": ""
+  "en": "So Mayu's gonna get super good at swimming!"
  },
  {
   "id": "S_0030c:134",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ははは…よし\\n泳げるようになったら競争しような。",
-  "en": ""
+  "en": "Ha ha ha... Okay!\\nOnce you can swim, I'll race you."
  },
  {
   "id": "S_0030c:136",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "負けないもんね！",
-  "en": ""
+  "en": "Mayu's not gonna lose!"
  },
  {
   "id": "S_0030c:138",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "よーし、今から練習しようっと！",
-  "en": ""
+  "en": "All righty, time to start practicing right now!"
  },
  {
   "id": "S_0030c:140",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "はあ…　なんだか疲れたなあ。",
-  "en": ""
+  "en": "Sigh... I'm kind of tired."
  },
  {
   "id": "S_0030c:142",
@@ -552,70 +552,70 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "………\\n…こんなときに、何もできないなんて…",
-  "en": ""
+  "en": "...... ...And at a time like this,\\nthere's nothing I can do..."
  },
  {
   "id": "S_0030c:146",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…神様……\\nどうか…　どうか",
-  "en": ""
+  "en": "...Dear God...... Please... Please..."
  },
  {
   "id": "S_0030c:148",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!たつや!!co15を守ってください…",
-  "en": ""
+  "en": "Please keep !co11!たつや!!co15 safe..."
  },
  {
   "id": "S_0030c:150",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…母さん、!co11!おさむ!!co15は\\nどうしたんだ？",
-  "en": ""
+  "en": "...Mom, what's the matter with !co11!おさむ!!co15?"
  },
  {
   "id": "S_0030c:152",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "それが…　!wa015さっきから\\nずっとあの調子なのよ…",
-  "en": ""
+  "en": "Well... !wa015He's been like that\\nfor quite a while now..."
  },
  {
   "id": "S_0030c:154",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "何があったのかしら…",
-  "en": ""
+  "en": "I wonder what happened..."
  },
  {
   "id": "S_0030c:156",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…はい、もしもし。",
-  "en": ""
+  "en": "...Yes, hello?"
  },
  {
   "id": "S_0030c:158",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "あら、こんばんは。",
-  "en": ""
+  "en": "Oh, good evening."
  },
  {
   "id": "S_0030c:160",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…ええ、いるわよ。\\nちょっと待っててね。",
-  "en": ""
+  "en": "...Yes, he's here. Just a moment, dear."
  },
  {
   "id": "S_0030c:162",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…!co11!おさむ!!co15\\n!co11!ちかこ!!co15から電話よ。",
-  "en": ""
+  "en": "...!co11!おさむ!!co15, !co11!ちかこ!!co15\\nis on the phone for you."
  },
  {
   "id": "S_0030c:164",
@@ -630,7 +630,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!たつや!!co15…　!wa030がんばって…",
-  "en": ""
+  "en": "!co11!たつや!!co15... !wa030Hang in there..."
  },
  {
   "id": "S_0030c:168",
@@ -645,7 +645,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（どうか、!co11!たつや!!co15が\\n　元気になりますように…）",
-  "en": ""
+  "en": "(Please let !co11!たつや!!co15 get well...)"
  },
  {
   "id": "S_0030c:172",
@@ -684,21 +684,21 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "はい、こんばんは…",
-  "en": ""
+  "en": "Yes, good evening..."
  },
  {
   "id": "S_0030c:182",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…え、ええ。\\nちょっと待ってくださいね。",
-  "en": ""
+  "en": "...Y-yes, he is. Just a moment, please."
  },
  {
   "id": "S_0030c:184",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…!co11!おさむ!!co15\\n!co11!たつや!!co15って子から電話よ。",
-  "en": ""
+  "en": "...!co11!おさむ!!co15, there's a boy called\\n!co11!たつや!!co15 on the phone for you."
  },
  {
   "id": "S_0030c:186",
@@ -1296,14 +1296,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いまはお父さんたちの顔を\\n見たくないや…",
-  "en": ""
+  "en": "I don't want to look at\\nMom and Dad right now..."
  },
  {
   "id": "S_0030c:336",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "今日はもう遅いから、早く寝なくちゃ。",
-  "en": ""
+  "en": "It's late already. I'd better get to bed."
  },
  {
   "id": "S_0030c.ws:1044",
@@ -1318,14 +1318,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "これでよし、っと。",
-  "en": ""
+  "en": "There, that'll do."
  },
  {
   "id": "S_0030c:340",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…みんなは、なんて書いたのかなあ？",
-  "en": ""
+  "en": "...I wonder what everybody else wrote?"
  },
  {
   "id": "S_0030c:342",
@@ -1572,14 +1572,14 @@
   "box": "choice",
   "jp": "まだ起きてる",
   "ptr": "674a",
-  "en": ""
+  "en": "Stay up"
  },
  {
   "id": "S_0030c.ws:108e",
   "box": "choice",
   "jp": "もう寝る",
   "ptr": "674c",
-  "en": ""
+  "en": "Go to bed"
  },
  {
   "id": "S_0030c.ws:10d6",
@@ -1595,14 +1595,14 @@
   "speaker": "!おさむ!",
   "jp": "今日はもう寝ようかな…",
   "ptr": "43c2",
-  "en": ""
+  "en": "Maybe I'll turn in for the night..."
  },
  {
   "id": "S_0030c:402",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "……おやすみなさい",
-  "en": ""
+  "en": "......Good night."
  },
  {
   "id": "S_0030c:404",
@@ -2865,14 +2865,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "宿題やらなきゃ…",
-  "en": ""
+  "en": "I have to do my homework..."
  },
  {
   "id": "S_0030c:654",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "「将来の夢」なんて書こうかなあ？",
-  "en": ""
+  "en": "\"My Dream for the Future\"...\\nWhat should I write?"
  },
  {
   "id": "S_0030c:656",
@@ -2895,21 +2895,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あ、しまった！\\n学校にノート忘れてきちゃった！",
-  "en": ""
+  "en": "...Oh, no! I left my notebook at school!"
  },
  {
   "id": "S_0030c.ws:10b4",
   "box": "choice",
   "jp": "よし、取りに行こう！",
   "ptr": "677e",
-  "en": ""
+  "en": "Okay, I'll go get it!"
  },
  {
   "id": "S_0030c.ws:10ca",
   "box": "choice",
   "jp": "別にいいや",
   "ptr": "6780",
-  "en": ""
+  "en": "Oh, who cares"
  },
  {
   "id": "S_0030c.ws:13b8",
@@ -2925,28 +2925,28 @@
   "speaker": "!おさむ!",
   "jp": "どうしよう…",
   "ptr": "51ad",
-  "en": ""
+  "en": "What should I do...?"
  },
  {
   "id": "S_0030c:662",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "よし、取りに行こう！",
-  "en": ""
+  "en": "Okay, I'll go get it!"
  },
  {
   "id": "S_0030c:664",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "別にいいや…",
-  "en": ""
+  "en": "Oh, who cares..."
  },
  {
   "id": "S_0030c:666",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "もう夜だし、宿題はあきらめよう。",
-  "en": ""
+  "en": "It's night already.\\nI'll just give up on the homework."
  },
  {
   "id": "S_0030c:668",
@@ -2969,21 +2969,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…と思ったけど、もうこんな時間か…",
-  "en": ""
+  "en": "...Or so I thought, but look at the time..."
  },
  {
   "id": "S_0030c:674",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "せっかくノート取りに行ったけど\\n遅いから、もういいや…　!wa030はぁ…",
-  "en": ""
+  "en": "I went all that way for my notebook,\\nbut it's late, so forget it... !wa030Sigh..."
  },
  {
   "id": "S_0030c:676",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "もう遅いからやめとこ…",
-  "en": ""
+  "en": "It's too late now. I'll skip it..."
  },
  {
   "id": "S_0030c.ws:109e",
@@ -3006,6 +3006,6 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "まだ、宿題やってないや…",
-  "en": ""
+  "en": "I still haven't done my homework..."
  }
 ]

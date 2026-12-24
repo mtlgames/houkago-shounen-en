@@ -3,31 +3,31 @@
   "id": "ovl3:02085300",
   "jp": "中断すると、あなたの負けと",
   "ptr": "020769a0",
-  "en": ""
+  "en": "If you quit now,"
  },
  {
   "id": "ovl3:0208531c",
   "jp": "なってしまいます",
   "ptr": "02076990",
-  "en": ""
+  "en": "you will lose the match."
  },
  {
   "id": "ovl3:02085330",
   "jp": "ミニゲームを中断しますか？",
   "ptr": "02076994",
-  "en": ""
+  "en": "Quit the minigame?"
  },
  {
   "id": "ovl3:0208539c",
   "jp": "おっ！",
   "ptr": "02085a4c",
-  "en": ""
+  "en": "Oh!"
  },
  {
   "id": "ovl3:020853a4",
   "jp": "よっ！",
   "ptr": "02085a1c",
-  "en": ""
+  "en": "Hup!"
  },
  {
   "id": "ovl3:020853ac",
@@ -40,19 +40,19 @@
   "id": "ovl3:020853b4",
   "jp": "ほっ！",
   "ptr": "02085a24",
-  "en": ""
+  "en": "Hah!"
  },
  {
   "id": "ovl3:020853bc",
   "jp": "やっぱり",
   "ptr": "0208586c",
-  "en": ""
+  "en": "I knew it..."
  },
  {
   "id": "ovl3:020853c8",
   "jp": "もう～！",
   "ptr": "020859dc",
-  "en": ""
+  "en": "Oh, come ooon!"
  },
  {
   "id": "ovl3:020853d4",
@@ -65,31 +65,31 @@
   "id": "ovl3:020853e0",
   "jp": "ほいっ！",
   "ptr": "02085a2c",
-  "en": ""
+  "en": "Hoy!"
  },
  {
   "id": "ovl3:020853ec",
   "jp": "えいっ！",
   "ptr": "0208577c 020858fc 0208596c 020859bc",
-  "en": ""
+  "en": "Hyah!"
  },
  {
   "id": "ovl3:020853f8",
   "jp": "それっ！",
   "ptr": "02085964",
-  "en": ""
+  "en": "There!"
  },
  {
   "id": "ovl3:02085404",
   "jp": "やあっ！",
   "ptr": "02085844",
-  "en": ""
+  "en": "Yaaah!"
  },
  {
   "id": "ovl3:02085410",
   "jp": "いけっ！",
   "ptr": "0208595c",
-  "en": ""
+  "en": "Go!"
  },
  {
   "id": "ovl3:0208541c",
@@ -102,91 +102,91 @@
   "id": "ovl3:02085428",
   "jp": "オラッ！",
   "ptr": "0208589c",
-  "en": ""
+  "en": "Take this!"
  },
  {
   "id": "ovl3:02085434",
   "jp": "ふーん…",
   "ptr": "02085984",
-  "en": ""
+  "en": "Hmmm..."
  },
  {
   "id": "ovl3:02085440",
   "jp": "まだまだ！",
   "ptr": "020856c4",
-  "en": ""
+  "en": "I'm not done yet!"
  },
  {
   "id": "ovl3:0208544c",
   "jp": "く、くそ…",
   "ptr": "020856dc",
-  "en": ""
+  "en": "D-dang it..."
  },
  {
   "id": "ovl3:02085458",
   "jp": "やったね！",
   "ptr": "020859d4",
-  "en": ""
+  "en": "I did it!"
  },
  {
   "id": "ovl3:02085464",
   "jp": "よいしょ！",
   "ptr": "020859c4",
-  "en": ""
+  "en": "Heave-ho!"
  },
  {
   "id": "ovl3:02085470",
   "jp": "やろうよ。",
   "ptr": "02085950",
-  "en": ""
+  "en": "and enjoy it."
  },
  {
   "id": "ovl3:0208547c",
   "jp": "うりゃっ！",
   "ptr": "0208571c",
-  "en": ""
+  "en": "Take that!"
  },
  {
   "id": "ovl3:02085488",
   "jp": "ブツブツ。",
   "ptr": "02085908",
-  "en": ""
+  "en": "Mutter, mutter."
  },
  {
   "id": "ovl3:02085494",
   "jp": "う、うう…",
   "ptr": "0208579c",
-  "en": ""
+  "en": "U-uuugh..."
  },
  {
   "id": "ovl3:020854a0",
   "jp": "ガハハハ！",
   "ptr": "020858b4",
-  "en": ""
+  "en": "Gahahaha!"
  },
  {
   "id": "ovl3:020854ac",
   "jp": "まったく…",
   "ptr": "020857b4",
-  "en": ""
+  "en": "Honestly..."
  },
  {
   "id": "ovl3:020854b8",
   "jp": "ほりゃっ！",
   "ptr": "02085724",
-  "en": ""
+  "en": "Hi-yah!"
  },
  {
   "id": "ovl3:020854c4",
   "jp": "それ～！！",
   "ptr": "0208578c",
-  "en": ""
+  "en": "Heeere goes!!"
  },
  {
   "id": "ovl3:020854d0",
   "jp": "は、はやく",
   "ptr": "0208582c",
-  "en": ""
+  "en": "I-I wish this"
  },
  {
   "id": "ovl3:020854dc",
@@ -199,67 +199,67 @@
   "id": "ovl3:02085a54",
   "jp": "やるんだぞ。",
   "ptr": "02085a10",
-  "en": ""
+  "en": "before you move."
  },
  {
   "id": "ovl3:02085a64",
   "jp": "顔が怖いよ。",
   "ptr": "020859b8",
-  "en": ""
+  "en": "That face is scary."
  },
  {
   "id": "ovl3:02085a74",
   "jp": "そ、そんな…",
   "ptr": "020857fc",
-  "en": ""
+  "en": "I-it can't be..."
  },
  {
   "id": "ovl3:02085a84",
   "jp": "あ、あんまり",
   "ptr": "02085814",
-  "en": ""
+  "en": "P-please don't go"
  },
  {
   "id": "ovl3:02085a94",
   "jp": "勝ったの！？",
   "ptr": "02085858",
-  "en": ""
+  "en": "win!?"
  },
  {
   "id": "ovl3:02085aa4",
   "jp": "もらった～！",
   "ptr": "020859cc",
-  "en": ""
+  "en": "It's miiine!"
  },
  {
   "id": "ovl3:02085ab4",
   "jp": "引き分けか…",
   "ptr": "020857a4 02085804 020858c4 02085a44",
-  "en": ""
+  "en": "A draw, huh..."
  },
  {
   "id": "ovl3:02085ac4",
   "jp": "俺の負けか～",
   "ptr": "020856e0",
-  "en": ""
+  "en": "So I lose, huh?"
  },
  {
   "id": "ovl3:02085ad4",
   "jp": "よっしゃ～！",
   "ptr": "020856d4",
-  "en": ""
+  "en": "All riiight!"
  },
  {
   "id": "ovl3:02085ae4",
   "jp": "いっけ～！！",
   "ptr": "020856bc",
-  "en": ""
+  "en": "Gooo!!"
  },
  {
   "id": "ovl3:02085af4",
   "jp": "ク、クソ～…",
   "ptr": "02085714 0208574c",
-  "en": ""
+  "en": "D-dang iiit..."
  },
  {
   "id": "ovl3:02085b04",
@@ -272,25 +272,25 @@
   "id": "ovl3:02085b14",
   "jp": "知らねえぞ！",
   "ptr": "02085878",
-  "en": ""
+  "en": "if ya end up cryin'!"
  },
  {
   "id": "ovl3:02085b24",
   "jp": "え、これって",
   "ptr": "0208599c",
-  "en": ""
+  "en": "Hey, isn't this"
  },
  {
   "id": "ovl3:02085b34",
   "jp": "なめんなよ！",
   "ptr": "020858a4",
-  "en": ""
+  "en": "Don't mess with me!"
  },
  {
   "id": "ovl3:02085b44",
   "jp": "…ま、相手が",
   "ptr": "02085914",
-  "en": ""
+  "en": "...Well, you chose"
  },
  {
   "id": "ovl3:02085b54",
@@ -303,67 +303,67 @@
   "id": "ovl3:02085b64",
   "jp": "や、やった！",
   "ptr": "02085864",
-  "en": ""
+  "en": "Y-yay!"
  },
  {
   "id": "ovl3:02085b74",
   "jp": "勝てないよ。",
   "ptr": "02085838",
-  "en": ""
+  "en": "ever win."
  },
  {
   "id": "ovl3:02085b84",
   "jp": "え、えいっ！",
   "ptr": "0208583c",
-  "en": ""
+  "en": "H-hyah!"
  },
  {
   "id": "ovl3:02085b94",
   "jp": "い、いまので",
   "ptr": "0208576c",
-  "en": ""
+  "en": "W-was that okay,"
  },
  {
   "id": "ovl3:02085ba4",
   "jp": "次はないぞ！",
   "ptr": "020857e4",
-  "en": ""
+  "en": "No second chances!"
  },
  {
   "id": "ovl3:02085bb4",
   "jp": "よ～く考えて",
   "ptr": "02085a0c",
-  "en": ""
+  "en": "Think haaard"
  },
  {
   "id": "ovl3:02085bc4",
   "jp": "あれ？　ぼく",
   "ptr": "02085794",
-  "en": ""
+  "en": "Huh? Looks like"
  },
  {
   "id": "ovl3:02085bd4",
   "jp": "あぶないな…",
   "ptr": "020856f0",
-  "en": ""
+  "en": "be trouble..."
  },
  {
   "id": "ovl3:02085be4",
   "jp": "ボクの番か。",
   "ptr": "020857bc",
-  "en": ""
+  "en": "My turn, is it?"
  },
  {
   "id": "ovl3:02085bf4",
   "jp": "引き分けか～",
   "ptr": "02085744",
-  "en": ""
+  "en": "A draaaw?"
  },
  {
   "id": "ovl3:02085c04",
   "jp": "やめてぇ～！",
   "ptr": "02085774",
-  "en": ""
+  "en": "Stooop iiit!"
  },
  {
   "id": "ovl3:02085c14",
@@ -376,25 +376,25 @@
   "id": "ovl3:02085c24",
   "jp": "お、おい…！",
   "ptr": "02085894 020858cc",
-  "en": ""
+  "en": "H-hey...!"
  },
  {
   "id": "ovl3:02085c34",
   "jp": "負けないぞ！",
   "ptr": "02085788",
-  "en": ""
+  "en": "gonna lose, either!"
  },
  {
   "id": "ovl3:02085c44",
   "jp": "良かった～。",
   "ptr": "020857a8",
-  "en": ""
+  "en": "Phewww."
  },
  {
   "id": "ovl3:02085c54",
   "jp": "ウ、ウソだろ…",
   "ptr": "020857d4",
-  "en": ""
+  "en": "Y-you must be joking..."
  },
  {
   "id": "ovl3:02085c64",
@@ -407,109 +407,109 @@
   "id": "ovl3:02085c74",
   "jp": "えっ？　ぼく…",
   "ptr": "02085824",
-  "en": ""
+  "en": "Huh? Is it okay"
  },
  {
   "id": "ovl3:02085c84",
   "jp": "おい、いつまで",
   "ptr": "0208588c",
-  "en": ""
+  "en": "Hey, how long ya"
  },
  {
   "id": "ovl3:02085c94",
   "jp": "まあまあかな。",
   "ptr": "02085988",
-  "en": ""
+  "en": "Not too bad."
  },
  {
   "id": "ovl3:02085ca4",
   "jp": "ど、どうだ～！",
   "ptr": "0208584c",
-  "en": ""
+  "en": "H-how's thaaat!?"
  },
  {
   "id": "ovl3:02085cb4",
   "jp": "ガハハ！　お前",
   "ptr": "02085884",
-  "en": ""
+  "en": "Gahaha! You're"
  },
  {
   "id": "ovl3:02085cc4",
   "jp": "オレの実力を！",
   "ptr": "02085738",
-  "en": ""
+  "en": "what I can do!?"
  },
  {
   "id": "ovl3:02085cd4",
   "jp": "あ、負けそう…",
   "ptr": "02085954",
-  "en": ""
+  "en": "Oh, I'm losing..."
  },
  {
   "id": "ovl3:02085ce4",
   "jp": "バッカだな～。",
   "ptr": "02085888",
-  "en": ""
+  "en": "such a dooope!"
  },
  {
   "id": "ovl3:02085cf4",
   "jp": "このままじゃ…",
   "ptr": "0208580c",
-  "en": ""
+  "en": "At this rate..."
  },
  {
   "id": "ovl3:02085d04",
   "jp": "げっ、負けた…",
   "ptr": "0208573c",
-  "en": ""
+  "en": "Ack, I lost..."
  },
  {
   "id": "ovl3:02085d14",
   "jp": "ふん、泣いても",
   "ptr": "02085874",
-  "en": ""
+  "en": "Hmph! Not my fault"
  },
  {
   "id": "ovl3:02085d24",
   "jp": "俺の勝ちだな。",
   "ptr": "020856d8",
-  "en": ""
+  "en": "I win."
  },
  {
   "id": "ovl3:02085d34",
   "jp": "ふふふ、相手が",
   "ptr": "020857c4",
-  "en": ""
+  "en": "Heh heh, you chose"
  },
  {
   "id": "ovl3:02085d44",
   "jp": "１００％です！",
   "ptr": "02085910",
-  "en": ""
+  "en": "100 percent!"
  },
  {
   "id": "ovl3:02085d54",
   "jp": "うーん、決着が",
   "ptr": "02085924",
-  "en": ""
+  "en": "Hmm, to think there"
  },
  {
   "id": "ovl3:02085d64",
   "jp": "まちなさいよ！",
   "ptr": "020859f0",
-  "en": ""
+  "en": "You wait right there!"
  },
  {
   "id": "ovl3:02085d74",
   "jp": "つかないとは…",
   "ptr": "02085928",
-  "en": ""
+  "en": "is no winner..."
  },
  {
   "id": "ovl3:02085d84",
   "jp": "まあ、ゆっくり",
   "ptr": "0208594c",
-  "en": ""
+  "en": "Let's take it slow"
  },
  {
   "id": "ovl3:02085d94",
@@ -522,61 +522,61 @@
   "id": "ovl3:02085da4",
   "jp": "勝てなかった…",
   "ptr": "02085870",
-  "en": ""
+  "en": "I couldn't win..."
  },
  {
   "id": "ovl3:02085db4",
   "jp": "こういうのって",
   "ptr": "02085974",
-  "en": ""
+  "en": "This kind of thing"
  },
  {
   "id": "ovl3:02085dc4",
   "jp": "お前とこうして",
   "ptr": "020859f4",
-  "en": ""
+  "en": "Who'd have thought"
  },
  {
   "id": "ovl3:02085dd4",
   "jp": "この計算では…",
   "ptr": "02085904",
-  "en": ""
+  "en": "By my calculations..."
  },
  {
   "id": "ovl3:02085de4",
   "jp": "見えてきたな！",
   "ptr": "020856a8",
-  "en": ""
+  "en": "I've got this one!"
  },
  {
   "id": "ovl3:02085df4",
   "jp": "ちょ、ちょっと",
   "ptr": "020859b4 020859ec",
-  "en": ""
+  "en": "H-hey, now!"
  },
  {
   "id": "ovl3:02085e04",
   "jp": "信じられない！",
   "ptr": "020859e0",
-  "en": ""
+  "en": "I can't believe it!"
  },
  {
   "id": "ovl3:02085e14",
   "jp": "力むなってば。",
   "ptr": "02085710",
-  "en": ""
+  "en": "don't try so hard."
  },
  {
   "id": "ovl3:02085e24",
   "jp": "さあ、どうぞ。",
   "ptr": "020858ec",
-  "en": ""
+  "en": "Please, go ahead."
  },
  {
   "id": "ovl3:02085e34",
   "jp": "いくといいな…",
   "ptr": "02085a18",
-  "en": ""
+  "en": "this goes well..."
  },
  {
   "id": "ovl3:02085e44",
@@ -596,115 +596,115 @@
   "id": "ovl3:02085e64",
   "jp": "引き分けだ～。",
   "ptr": "02085868",
-  "en": ""
+  "en": "It's a draaaw."
  },
  {
   "id": "ovl3:02085e74",
   "jp": "引き分けか～。",
   "ptr": "020859e4",
-  "en": ""
+  "en": "A draaaw, huh?"
  },
  {
   "id": "ovl3:02085e84",
   "jp": "ぼ、ぼくだって",
   "ptr": "02085784",
-  "en": ""
+  "en": "I-I'm not"
  },
  {
   "id": "ovl3:02085e94",
   "jp": "う～ん、これは",
   "ptr": "020856ec",
-  "en": ""
+  "en": "Hmm, this could"
  },
  {
   "id": "ovl3:02085ea4",
   "jp": "これでどうだ！",
   "ptr": "020856cc",
-  "en": ""
+  "en": "How about this!?"
  },
  {
   "id": "ovl3:02085eb4",
   "jp": "う～ん、勝負が",
   "ptr": "020856e4",
-  "en": ""
+  "en": "Hmm, nobody"
  },
  {
   "id": "ovl3:02085ec4",
   "jp": "ふふふ、うまく",
   "ptr": "02085a14",
-  "en": ""
+  "en": "Heh heh, I hope"
  },
  {
   "id": "ovl3:02085ed4",
   "jp": "よし、勝負だ！",
   "ptr": "02085694",
-  "en": ""
+  "en": "All right, let's go!"
  },
  {
   "id": "ovl3:02085ee4",
   "jp": "してやるぜ～！",
   "ptr": "02085730",
-  "en": ""
+  "en": "finish ya off!!"
  },
  {
   "id": "ovl3:02085ef4",
   "jp": "オレの番だな。",
   "ptr": "0208587c",
-  "en": ""
+  "en": "My turn."
  },
  {
   "id": "ovl3:02085f04",
   "jp": "つまんねえな。",
   "ptr": "02085748",
-  "en": ""
+  "en": "What a bore."
  },
  {
   "id": "ovl3:02085f14",
   "jp": "い、いくよ…！",
   "ptr": "02085754",
-  "en": ""
+  "en": "H-here I go...!"
  },
  {
   "id": "ovl3:02085f24",
   "jp": "勝てそうかも！",
   "ptr": "02085768",
-  "en": ""
+  "en": "I just might win!"
  },
  {
   "id": "ovl3:02085f34",
   "jp": "よし、見てろよ",
   "ptr": "0208569c",
-  "en": ""
+  "en": "All right, watch this!"
  },
  {
   "id": "ovl3:02085f44",
   "jp": "勝負あったな！",
   "ptr": "02085a34",
-  "en": ""
+  "en": "That's the match!"
  },
  {
   "id": "ovl3:02085f54",
   "jp": "まってよぉ～！",
   "ptr": "020857ac",
-  "en": ""
+  "en": "Waaait!"
  },
  {
   "id": "ovl3:02085f64",
   "jp": "９９％ですね。",
   "ptr": "020858d8",
-  "en": ""
+  "en": "99 percent."
  },
  {
   "id": "ovl3:02085f74",
   "jp": "勝っちゃったよ。",
   "ptr": "02085798",
-  "en": ""
+  "en": "I won."
  },
  {
   "id": "ovl3:02085f88",
   "jp": "待たせる気だよ？",
   "ptr": "02085890",
-  "en": ""
+  "en": "gonna keep me waitin'?"
  },
  {
   "id": "ovl3:02085f9c",
@@ -717,19 +717,19 @@
   "id": "ovl3:02085fb0",
   "jp": "ボクが勝ったね。",
   "ptr": "020857f8",
-  "en": ""
+  "en": "naturally."
  },
  {
   "id": "ovl3:02085fc4",
   "jp": "勝ってもいいの？",
   "ptr": "02085828",
-  "en": ""
+  "en": "for me to win?"
  },
  {
   "id": "ovl3:02085fd8",
   "jp": "はぁ…　ぼくじゃ",
   "ptr": "02085834",
-  "en": ""
+  "en": "Sigh... I can't"
  },
  {
   "id": "ovl3:02085fec",
@@ -742,7 +742,7 @@
   "id": "ovl3:02086000",
   "jp": "やっぱり負けた…",
   "ptr": "0208585c",
-  "en": ""
+  "en": "I knew I'd lose..."
  },
  {
   "id": "ovl3:02086014",
@@ -755,7 +755,7 @@
   "id": "ovl3:02086028",
   "jp": "ふふん、やっぱり",
   "ptr": "020857f4",
-  "en": ""
+  "en": "Hmph. I won,"
  },
  {
   "id": "ovl3:0208603c",
@@ -775,37 +775,37 @@
   "id": "ovl3:02086064",
   "jp": "うりゃ！　これで",
   "ptr": "020858ac",
-  "en": ""
+  "en": "Raaah! And with that,"
  },
  {
   "id": "ovl3:02086078",
   "jp": "これで終わりだ！",
   "ptr": "020857dc",
-  "en": ""
+  "en": "This ends it!"
  },
  {
   "id": "ovl3:0208608c",
   "jp": "当然の結果だな！",
   "ptr": "020858b8",
-  "en": ""
+  "en": "What'd ya expect?"
  },
  {
   "id": "ovl3:020860a0",
   "jp": "やるじゃねえか。",
   "ptr": "020858c8",
-  "en": ""
+  "en": "Ya ain't half bad."
  },
  {
   "id": "ovl3:020860b4",
   "jp": "悪かったんだよ。",
   "ptr": "020857c8",
-  "en": ""
+  "en": "the wrong opponent."
  },
  {
   "id": "ovl3:020860c8",
   "jp": "ぼくの番ですね。",
   "ptr": "020858dc",
-  "en": ""
+  "en": "It is my turn."
  },
  {
   "id": "ovl3:020860dc",
@@ -818,43 +818,43 @@
   "id": "ovl3:020860f0",
   "jp": "ぼ、ぼくの番か…",
   "ptr": "0208575c",
-  "en": ""
+  "en": "M-my turn, huh..."
  },
  {
   "id": "ovl3:02086104",
   "jp": "…ミ、ミスしても",
   "ptr": "020858f4",
-  "en": ""
+  "en": "...D-do not blame me"
  },
  {
   "id": "ovl3:02086118",
   "jp": "悪かったですね。",
   "ptr": "02085918",
-  "en": ""
+  "en": "a poor opponent."
  },
  {
   "id": "ovl3:0208612c",
   "jp": "よ～し、父さんの",
   "ptr": "02085a04",
-  "en": ""
+  "en": "All right, watch"
  },
  {
   "id": "ovl3:02086140",
   "jp": "楽しくやろうね。",
   "ptr": "02085934",
-  "en": ""
+  "en": "Let's have fun, okay?"
  },
  {
   "id": "ovl3:02086154",
   "jp": "しょうがないな。",
   "ptr": "020857c0",
-  "en": ""
+  "en": "If I must."
  },
  {
   "id": "ovl3:02086168",
   "jp": "ぼくのチャンス？",
   "ptr": "02085948",
-  "en": ""
+  "en": "my chance?"
  },
  {
   "id": "ovl3:0208617c",
@@ -867,7 +867,7 @@
   "id": "ovl3:02086190",
   "jp": "しょうがないか。",
   "ptr": "02085958 0208598c",
-  "en": ""
+  "en": "Oh, well."
  },
  {
   "id": "ovl3:020861a4",
@@ -880,7 +880,7 @@
   "id": "ovl3:020861b8",
   "jp": "運も必要だよね。",
   "ptr": "02085978",
-  "en": ""
+  "en": "takes luck, too."
  },
  {
   "id": "ovl3:020861cc",
@@ -893,337 +893,337 @@
   "id": "ovl3:020861e0",
   "jp": "ま、がんばれよ。",
   "ptr": "020856ac",
-  "en": ""
+  "en": "Well, good luck."
  },
  {
   "id": "ovl3:020861f4",
   "jp": "おっ！　なかなか",
   "ptr": "020859fc",
-  "en": ""
+  "en": "Whoa! Well, well..."
  },
  {
   "id": "ovl3:02086208",
   "jp": "やるじゃないか！",
   "ptr": "02085a00 02085a3c 02085a50",
-  "en": ""
+  "en": "You're pretty good!"
  },
  {
   "id": "ovl3:0208621c",
   "jp": "腕前を見てろよ。",
   "ptr": "02085a08",
-  "en": ""
+  "en": "what your dad can do."
  },
  {
   "id": "ovl3:02086230",
   "jp": "つかなかったな。",
   "ptr": "020856e8",
-  "en": ""
+  "en": "won that one."
  },
  {
   "id": "ovl3:02086244",
   "jp": "んじゃ、勝負だ！",
   "ptr": "020856f4",
-  "en": ""
+  "en": "'Kay, game on!"
  },
  {
   "id": "ovl3:02086258",
   "jp": "おっ、やるねえ！",
   "ptr": "020856fc",
-  "en": ""
+  "en": "Ooh, not bad!"
  },
  {
   "id": "ovl3:0208626c",
   "jp": "へへへ、そんなに",
   "ptr": "0208570c",
-  "en": ""
+  "en": "Heh heh heh, c'mon,"
  },
  {
   "id": "ovl3:02086280",
   "jp": "へへへ、終わりに",
   "ptr": "0208572c",
-  "en": ""
+  "en": "Heh heh heh, gonna"
  },
  {
   "id": "ovl3:02086294",
   "jp": "キミもヒマだよな。",
   "ptr": "020857b8",
-  "en": ""
+  "en": "Idle, aren't you?"
  },
  {
   "id": "ovl3:020862a8",
   "jp": "…う～ん、そろそろ",
   "ptr": "020856b4",
-  "en": ""
+  "en": "...Hmm, about time"
  },
  {
   "id": "ovl3:020862bc",
   "jp": "これで決まりだな！",
   "ptr": "020857ec",
-  "en": ""
+  "en": "That settles it!"
  },
  {
   "id": "ovl3:020862d0",
   "jp": "ま、こんなもんか。",
   "ptr": "02085808",
-  "en": ""
+  "en": "Well, it'll do."
  },
  {
   "id": "ovl3:020862e4",
   "jp": "本気出さないでね。",
   "ptr": "02085818",
-  "en": ""
+  "en": "all out on me, okay?"
  },
  {
   "id": "ovl3:020862f8",
   "jp": "ぼ、ぼくがやるの？",
   "ptr": "0208581c",
-  "en": ""
+  "en": "M-me? I have to go?"
  },
  {
   "id": "ovl3:0208630c",
   "jp": "終わらないかなあ…",
   "ptr": "02085830",
-  "en": ""
+  "en": "would end soon..."
  },
  {
   "id": "ovl3:02086320",
   "jp": "え…？　ぼ、ぼく…",
   "ptr": "02085854",
-  "en": ""
+  "en": "Huh...? D-did I..."
  },
  {
   "id": "ovl3:02086334",
   "jp": "早くしてくれよな。",
   "ptr": "020857cc",
-  "en": ""
+  "en": "Do hurry up."
  },
  {
   "id": "ovl3:02086348",
   "jp": "ちょっと待てって！",
   "ptr": "02085898 020858d0",
-  "en": ""
+  "en": "Hold on, I said!"
  },
  {
   "id": "ovl3:0208635c",
   "jp": "オレの勝ちだ～！！",
   "ptr": "020858b0",
-  "en": ""
+  "en": "I wiiin!!"
  },
  {
   "id": "ovl3:02086370",
   "jp": "ウ、ウソだろ…！？",
   "ptr": "020858bc",
-  "en": ""
+  "en": "Y-ya gotta be kiddin'!?"
  },
  {
   "id": "ovl3:02086384",
   "jp": "ぼくが勝利する確率",
   "ptr": "020858d4 0208590c",
-  "en": ""
+  "en": "My odds of winning:"
  },
  {
   "id": "ovl3:02086398",
   "jp": "…不運でしたね～？",
   "ptr": "020858e4",
-  "en": ""
+  "en": "...How unlucky, hmm?"
  },
  {
   "id": "ovl3:020863ac",
   "jp": "知りませんからね！",
   "ptr": "020858f8",
-  "en": ""
+  "en": "if you slip up!"
  },
  {
   "id": "ovl3:020863c0",
   "jp": "け、計算ミスかな…",
   "ptr": "0208591c 0208592c",
-  "en": ""
+  "en": "A m-miscalculation...?"
  },
  {
   "id": "ovl3:020863d4",
   "jp": "うまくできるかな…",
   "ptr": "0208593c",
-  "en": ""
+  "en": "I wonder if I can..."
  },
  {
   "id": "ovl3:020863e8",
   "jp": "あれ？　これって…",
   "ptr": "02085944",
-  "en": ""
+  "en": "Huh? Is this..."
  },
  {
   "id": "ovl3:020863fc",
   "jp": "あれ、おかしいな…",
   "ptr": "0208597c",
-  "en": ""
+  "en": "Huh, that's odd..."
  },
  {
   "id": "ovl3:02086410",
   "jp": "かかってきなさい！",
   "ptr": "02085994",
-  "en": ""
+  "en": "Bring it on!"
  },
  {
   "id": "ovl3:02086424",
   "jp": "あたしの番だよね？",
   "ptr": "020859a0",
-  "en": ""
+  "en": "my turn?"
  },
  {
   "id": "ovl3:02086438",
   "jp": "へへへ、ラッキ～！",
   "ptr": "020859a4",
-  "en": ""
+  "en": "Heh heh heh, luckyyy!"
  },
  {
   "id": "ovl3:0208644c",
   "jp": "あんたの番でしょ？",
   "ptr": "020859ac",
-  "en": ""
+  "en": "It's your turn, right?"
  },
  {
   "id": "ovl3:02086460",
   "jp": "いい勝負だったね！",
   "ptr": "020859e8",
-  "en": ""
+  "en": "That was a good one!"
  },
  {
   "id": "ovl3:02086474",
   "jp": "対戦できるとはな…",
   "ptr": "020859f8",
-  "en": ""
+  "en": "I'd get to play you..."
  },
  {
   "id": "ovl3:02086488",
   "jp": "おっ？　俺の勝ちが",
   "ptr": "020856a4",
-  "en": ""
+  "en": "Oh? Looks like"
  },
  {
   "id": "ovl3:0208649c",
   "jp": "本気出さないとな。",
   "ptr": "020856b8",
-  "en": ""
+  "en": "I got serious."
  },
  {
   "id": "ovl3:020864b0",
   "jp": "おっ、チャ～ンス！",
   "ptr": "02085704",
-  "en": ""
+  "en": "Ooh, my chaaance!"
  },
  {
   "id": "ovl3:020864c4",
   "jp": "こりゃピンチだな。",
   "ptr": "02085718 02085750",
-  "en": ""
+  "en": "I'm in a pinch here."
  },
  {
   "id": "ovl3:020864d8",
   "jp": "父さんの負けだな！",
   "ptr": "02085a40",
-  "en": ""
+  "en": "Your dad loses!"
  },
  {
   "id": "ovl3:020864ec",
   "jp": "へへへ、見たか～！",
   "ptr": "02085734",
-  "en": ""
+  "en": "Heh heh heh, see"
  },
  {
   "id": "ovl3:02086500",
   "jp": "あれ…？　なんだか",
   "ptr": "02085764",
-  "en": ""
+  "en": "Huh...? I think"
  },
  {
   "id": "ovl3:02086514",
   "jp": "大丈夫だったかな…",
   "ptr": "02085770",
-  "en": ""
+  "en": "what I just did...?"
  },
  {
   "id": "ovl3:020865b0",
   "jp": "ノック部分が飛び出します。",
   "ptr": "02084b54",
-  "en": ""
+  "en": "the button on the pen pops out."
  },
  {
   "id": "ovl3:020866ac",
   "jp": "c02先にゴールした方が勝ち！",
   "ptr": "02084a78 02084a98",
-  "en": ""
+  "en": "c02The first to reach the goal wins!"
  },
  {
   "id": "ovl3:020866c8",
   "jp": "より強く弾くことができます。",
   "ptr": "02084a88 02084aa8",
-  "en": ""
+  "en": "flick it harder."
  },
  {
   "id": "ovl3:02086ae8",
   "jp": "キャンセルすることができます。",
   "ptr": "02084b64",
-  "en": ""
+  "en": "to cancel."
  },
  {
   "id": "ovl3:02086b2c",
   "jp": "向かってボールペンが出現します。",
   "ptr": "02084b44",
-  "en": ""
+  "en": "A pen appears, pointing at its center."
  },
  {
   "id": "ovl3:02086b50",
   "jp": "相手をジャマしながら進むのもあり？",
   "ptr": "02084a8c 02084aac",
-  "en": ""
+  "en": "Why not block your rival as you go?"
  },
  {
   "id": "ovl3:02086b74",
   "jp": "ボールペンでマシンを弾いて遊びます。",
   "ptr": "02084a74 02084a94",
-  "en": ""
+  "en": "Flick your machine with a ballpoint pen."
  },
  {
   "id": "ovl3:02086b9c",
   "jp": "マシンを弾くときはタイミングに注意！",
   "ptr": "02084b58",
-  "en": ""
+  "en": "Time it carefully when you flick your machine!"
  },
  {
   "id": "ovl3:02086bc4",
   "jp": "同じターンでゴールすると、引き分け。",
   "ptr": "02084a7c 02084a9c",
-  "en": ""
+  "en": "Reaching the goal on the same turn is a draw."
  },
  {
   "id": "ovl3:02086bec",
   "jp": "c02◇・○以外の場所をタッチc14すると",
   "ptr": "02084b60",
-  "en": ""
+  "en": "c02Touch anywhere but the diamond or circlec14"
  },
  {
   "id": "ovl3:02086c14",
   "jp": "下画面をタッチすると、マシンの中心に",
   "ptr": "02084b40",
-  "en": ""
+  "en": "Touch the lower screen to aim at your machine."
  },
  {
   "id": "ovl3:02086c3c",
   "jp": "c02まっすぐ当たるようにマシンを弾くc14と",
   "ptr": "02084a84 02084aa4",
-  "en": ""
+  "en": "c02Hit the machine dead straightc14 to"
  },
  {
   "id": "ovl3:02086c68",
   "jp": "調節することができ、c02○にタッチc14すると",
   "ptr": "02084b50",
-  "en": ""
+  "en": "its position. c02Touch the circlec14 and"
  },
  {
   "id": "ovl3:02086c94",
   "jp": "ボールペンの先のc02◇にタッチc14して位置を",
   "ptr": "02084b4c",
-  "en": ""
+  "en": "c02Touch the diamondc14 at the pen's tip to adjust"
  },
  {
   "id": "ovl3:02086cc0",
@@ -1271,7 +1271,7 @@
   "id": "ovl3:02086e20",
   "jp": "強のあたりと@ヘビー級ボディで@どんなライバルも@けちらせるぞ！",
   "ptr": "02085588",
-  "en": ""
+  "en": "With a hard hit and@a heavyweight@body, it'll send any@rival flying!"
  },
  {
   "id": "ovl3:02086e60",
