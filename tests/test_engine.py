@@ -100,6 +100,16 @@ def test_blit(cpu):
     assert x_of("?", 123) == 111 + w['"']
 
 
+def test_capitals(cpu):
+    """The nickname page opens on capitals also after a name typed in small letters."""
+    cpu.mu.mem_write(0x0208758C, BUF.to_bytes(4, "little"))
+    cpu.mu.mem_write(BUF + 0xD6, b"\1")
+    for reg, v in ((UC_ARM_REG_R0, 2), (UC_ARM_REG_LR, STOP)):
+        cpu.mu.reg_write(reg, v)
+    cpu.mu.emu_start(cpu.labels["capitals"], 0x020812F0, count=100)  # the game's own change of tab
+    assert cpu.mu.mem_read(BUF + 0xD6, 1) == b"\0" and cpu.mu.reg_read(UC_ARM_REG_R0) == 2 and cpu.mu.reg_read(UC_ARM_REG_LR) == STOP
+
+
 def test_shop_question():
     """The widths that centre the shop's questions are those of the English around the name."""
     en = {e["id"]: e["en"] for e in gametext.load()["ovl1"]}

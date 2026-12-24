@@ -15,7 +15,7 @@ ARM9, OVERLAY = 0x02000000, 0x020755C0
 TABLE, TABLE_END = 0x020513AC, 0x020513AC + 4 * latin.GLYPHS
 WIDTHS = TABLE + 2 * latin.GLYPHS + 2
 HOOKS = WIDTHS + latin.CODES
-NICKS = 0x02054240   # 23 names of 16 bytes: how friends call each character (gametext.nicknames)
+NICKS = 0x02054260   # 23 names of 16 bytes: how friends call each character (gametext.nicknames)
 MEMO = NICKS + 23 * 16  # 256 bytes: a friend memo with its names put in
 STRINGS = MEMO + 256  # .. TABLE_END: room for ARM9 strings that grow (gametext.code_insert)
 LINE = 216  # px; a character that starts here or later is followed by a line break, like the 19th of the original
@@ -49,6 +49,12 @@ index:
   ldr r0, ={latin.CELLS.index("0")}
   add r0, r0, r3
   b glyph
+capitals:               @ a page of the name entry opens on its A-Z tab: forget small letters, as a change of tab does. r0 = tab
+  ldr r1, =0x02087580
+  ldr r1, [r1, #0xc]
+  mov r2, #0
+  strb r2, [r1, #0xd6]
+  b 0x020812F0
 raw:                    @ the name entry steps 12 px a letter: replaces its lookup, keeps full-width letters
   push {{r4, lr}}
   ldr r4, =cur
@@ -522,6 +528,7 @@ SITES = {
         # name and nickname: full-width letters in the grid, start on the tab with A-Z (2), not hiragana (0)
         0x02077504: ("bl #0x20247f8", "bl raw"),
         0x0207D98C: ("mov r0, #0", "mov r0, #2"),
+        0x0207D990: ("bl #0x20812f0", "bl capitals"),
         0x0207D994: ("mov r0, #6", "mov r0, #8"),  # its button, and that button's picture
         0x0207D9A0: ("ldrb r1, [r1, #0x4d]", "ldrb r1, [r1, #0x65]"),
     },
