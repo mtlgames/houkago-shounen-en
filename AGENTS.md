@@ -10,7 +10,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/houkago_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Setup:    `python -X utf8 tools/phase0_check.py` (doctor.py + smoke, no shell substitution)
 - Warp:     any scene of `tools/debug/scenes.tsv` from a cold boot, its state in `work/states/<scene>.dst`; string viewer, save editor: `docs/re/debug.md`. Never ask the user to play to a scene
-- Release:  `python -X utf8 tools/release.py` (not built yet, phase 9); never publish without the user
+- Release:  `python -X utf8 tools/release.py --version X.Y` -> `release/` (zip = patch + `docs/release/README.md`; every gate; `--force` rebuilds a version); never publish without the user
 
 ## Paths
 - Original ROM: `rom/Houkago Shounen (Japan).nds` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own DeSmuME QA fork in `tools/desmume/` (qa-5, `fetch_emu.py desmume`; gitignored; URL in its `SOURCE.txt`). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.

@@ -13,11 +13,13 @@ helps most.
 
 | Part | Status |
 |---|---|
-| Dialogue and story | Not started |
-| Menus, items, system messages | Not started |
-| Title screen, logos, graphics with text | Not started |
-| Name entry | Not started |
-| Credits | Not started |
+| Dialogue and story | English |
+| Menus, items, minigames, radio, system messages | English |
+| Title screen, signs, maps, cards and other graphics with text | English; the game's logo (no official English one exists) and three signs nobody can read stay as they are |
+| Name entry | English; the kana pages are still there |
+| Credits | English; the readings of the names are our best guess |
+
+Tested in DeSmuME, not on hardware.
 
 Known issues: see [Issues](../../issues).
 

@@ -10,6 +10,7 @@ from types import SimpleNamespace
 import ndspy.codeCompression
 import ndspy.rom
 import pytest
+from ndspy import _common
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT), str(ROOT / "tools")]
@@ -100,12 +101,18 @@ def slots(e, side):
 
 
 def test_container(game):
-    """Same files under the same ids, same header, banner and ARM7; only scripts, the font, drawn archives and overlays 1-6 changed."""
+    """Same files under the same ids, same header and ARM7; only the banner's titles, scripts, the font, drawn archives and overlays
+    1-6 changed."""
     old, new = game
     a, b = old.rom, new.rom
     assert new.size <= 64 << 20
+    icon, was = bytes(b.iconBanner), bytes(a.iconBanner)
+    assert int.from_bytes(was[2:4], "little") == _common.crc16(was[0x20:0x840])  # the dump's checksum is counted the same way
+    assert int.from_bytes(icon[2:4], "little") == _common.crc16(icon[0x20:0x840])
+    assert (len(icon), icon[:2], icon[4:0x240], icon[0x840:]) == (len(was), was[:2], was[4:0x240], was[0x840:])
+    assert {icon[i:i + 0x100].decode("utf-16-le").rstrip("\0") for i in range(0x240, 0x840, 0x100)} == {build.TITLE}
     for field in ("name", "idCode", "developerCode", "arm9RamAddress", "arm9EntryAddress", "arm7", "arm7RamAddress", "arm7EntryAddress",
-                  "iconBanner", "deviceCapacity"):
+                  "deviceCapacity"):
         assert getattr(a, field) == getattr(b, field), field
     assert len(a.files) == len(b.files) and str(a.filenames) == str(b.filenames)
     before, after = a.loadArm9Overlays(), b.loadArm9Overlays()

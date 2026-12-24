@@ -5,6 +5,7 @@ from pathlib import Path
 
 import ndspy.code
 import ndspy.rom
+from ndspy import _common
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
@@ -17,11 +18,19 @@ import ndsrom  # noqa: E402
 
 ROM = ROOT / "rom" / "Houkago Shounen (Japan).nds"
 OUT = ROOT / "build" / "houkago_en.nds"
+TITLE = "Houkago Shounen\nKonami Digital Entertainment"  # in the DS menu; the dump has the kana title in all 6 languages
 
 
-def build_bytes(orig, files={}, code={}):
-    """The edits are unpacked contents: files = {name in data/: bytes}, code = {"arm9" or overlay number: bytes}."""
+def banner(old):
+    """The DS-menu icon with the English title in each language, and its checksum."""
+    out = old[:0x240] + TITLE.encode("utf-16-le").ljust(0x100, b"\0") * 6 + old[0x840:]
+    return out[:2] + _common.crc16(out[0x20:0x840]).to_bytes(2, "little") + out[4:]
+
+
+def build_bytes(orig, files={}, code={}, icon=None):
+    """The edits are unpacked contents: files = {name in data/: bytes}, code = {"arm9" or overlay number: bytes}, icon = the banner."""
     rom = ndspy.rom.NintendoDSRom(orig)
+    rom.iconBanner = icon or rom.iconBanner
     ids = [rom.filenames.idOf("data/" + name) for name in files]
     with ProcessPoolExecutor(6) as ex:
         arm9 = ex.submit(layers.pack_arm9, code["arm9"], rom.arm9PostData) if "arm9" in code else None
@@ -52,7 +61,7 @@ def build(orig, script):
         new_code.setdefault(mod, code[mod])
     engine.patch(new_files, new_code, code["arm9"], gametext.nicknames(script))
     new_files.update(draw.files(draw.reader(orig)))
-    return build_bytes(orig, new_files, new_code)
+    return build_bytes(orig, new_files, new_code, banner(bytes(rom.iconBanner)))
 
 
 if __name__ == "__main__":
