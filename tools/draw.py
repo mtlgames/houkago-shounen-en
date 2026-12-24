@@ -22,6 +22,7 @@ import importlib.util
 import re
 import struct
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import numpy as np
@@ -38,7 +39,7 @@ SHAPES = sorted(((w, h, shape, size) for (shape, size), (w, h) in gfx.OBJ.items(
 
 
 class Picture:
-    alpha = None
+    alpha = _usable = None
 
     def __init__(self, name, ix, pal):
         self.name, self.ix, self.pal, self.old = name, ix, pal, ix.copy()
@@ -68,7 +69,9 @@ class Picture:
         return among[int(d.argmin())]
 
     def usable(self):
-        return sorted(set(np.unique(self.old).tolist()))
+        if self._usable is None:  # `old` never changes
+            self._usable = np.unique(self.old).tolist()
+        return self._usable
 
     def fill(self, rect, index, alpha=None):
         x, y, w, h = rect
@@ -516,9 +519,33 @@ def module(group):
     return m
 
 
+def worker(read):
+    global READ
+    READ = read
+
+
+def run_one(group):
+    return run([group], READ)
+
+
+def pool(read):
+    return ProcessPoolExecutor(6, initializer=worker, initargs=(read,))
+
+
 def run(names, read):
     """Draw these groups: {archive name: Archive}. read(file name) gives the unpacked file."""
     arcs = {}
+    if len(names) > 1:  # side by side; every group starts from the original archive
+        with pool(read) as ex:
+            for g, part in zip(names, ex.map(run_one, names)):
+                for name, a in part.items():
+                    pics = arcs.setdefault(name, a).pics
+                    for k, p in a.pics.items():
+                        if k not in pics or p is not pics[k] and p.changed():
+                            if k in pics and pics[k].changed():
+                                raise ValueError(f"{p.name}: drawn by {g} and by a group before it")
+                            pics[k] = p
+        return arcs
 
     def arc(name):
         if name not in arcs:
@@ -566,11 +593,19 @@ def from_dump():
     return reader(gametext.ROM.read_bytes())
 
 
-def reader(orig):
-    import layers
-    import ndspy.rom
-    rom = ndspy.rom.NintendoDSRom(orig)
-    return lambda name: layers.plain(rom.getFileByName("data/" + name))
+class reader:
+    """reader(ROM image)(file name) = the unpacked file. Goes to worker processes as the image."""
+
+    def __init__(self, orig):
+        import ndspy.rom
+        self.orig, self.rom = orig, ndspy.rom.NintendoDSRom(orig)
+
+    def __reduce__(self):
+        return reader, (self.orig,)
+
+    def __call__(self, name):
+        import layers
+        return layers.plain(self.rom.getFileByName("data/" + name))
 
 
 def survey():
@@ -578,21 +613,29 @@ def survey():
     return {r[0]: r for r in (line.split("\t") for line in lines if line)}
 
 
+def check_one(g):
+    """(problems, names of what was drawn) of one group"""
+    arcs, bad = run_one(g), []
+    for a in arcs.values():
+        back = Archive(a.name, a.save())  # what the game will read shows exactly what was drawn
+        for k, p in a.pics.items():
+            q = getattr(back, k[0])(*k[1:])
+            if p.changed() and not same(p, q):
+                bad.append(f"{p.name}: comes back different from the archive")
+    return bad, {f"{a.name}:{k[0]}{k[1]}" if k[0] != "tex" else f"{a.name}:{k[1]}" for a in arcs.values()
+                 for k, p in a.pics.items() if p.changed()}
+
+
 def check(read, only=None):
     rows, bad, done = survey(), [], {}
     keep = GROUPS / "keep.tsv"
     kept = dict(line.split("\t") for line in keep.read_text(encoding="utf-8").splitlines() if line) if keep.exists() else {}
-    for g in [only] if only else groups():
+    names = [only] if only else groups()
+    with pool(read) as ex:
+        results = list(ex.map(check_one, names))
+    for g, (wrong, drawn) in zip(names, results):
         m = module(g)
-        arcs = run([g], read)
-        for a in arcs.values():
-            back = Archive(a.name, a.save())  # what the game will read shows exactly what was drawn
-            for k, p in a.pics.items():
-                q = getattr(back, k[0])(*k[1:])
-                if p.changed() and not same(p, q):
-                    bad.append(f"{p.name}: comes back different from the archive")
-        drawn = {f"{a.name}:{k[0]}{k[1]}" if k[0] != "tex" else f"{a.name}:{k[1]}" for a in arcs.values()
-                 for k, p in a.pics.items() if p.changed()}
+        bad += wrong
         for r in m.ROWS:
             if r not in rows:
                 bad.append(f"{g}: no row {r} in the survey")

@@ -56,20 +56,20 @@ menko_backs	ui	menko card backs, flat and in the minigame	menu_mg002_01:mg02_ura
 menko_backs_square	ui	square menko backs with janken hands	menu_mg002_06:mg02_ura_corner01 menu_mg002_11:mg02_ura_corner02 menu_mg002_16:mg02_ura_corner03 menu_mg002_17:mg02_ura_corner08 menu_mg002_19:mg02_ura_corner05 mg002_m:mg02_ura_corner01	パー / グー
 milk_caps	ui	20 milk caps, flat close-ups	bustup_milkcap_01:map0 bustup_milkcap_02:map0 bustup_milkcap_03:map0 bustup_milkcap_04:map0 bustup_milkcap_05:map0 bustup_milkcap_06:map0 bustup_milkcap_07:map0 bustup_milkcap_08:map0 bustup_milkcap_09:map0 bustup_milkcap_10:map0 bustup_milkcap_11:map0 bustup_milkcap_12:map0 bustup_milkcap_13:map0 bustup_milkcap_14:map0 bustup_milkcap_15:map0 bustup_milkcap_16:map0 bustup_milkcap_17:map0 bustup_milkcap_18:map0 bustup_milkcap_19:map0 bustup_milkcap_20:map0	brand name (e.g. のびのび牛乳, ハロー乳業, 流星牛乳), kind (牛乳, 乳飲料, 加工乳), ring of unreadable small print
 milk_caps_3d	ui	the same caps as textures	milkcap:asb_Item_gf01 milkcap:asb_Item_gf02 milkcap:asb_Item_gf03 milkcap:asb_Item_gf04 milkcap:asb_Item_gf05 milkcap:asb_Item_gf06 milkcap:asb_Item_gf07 milkcap:asb_Item_gf08 milkcap:asb_Item_gf09 milkcap:asb_Item_gf10 milkcap:asb_Item_gf11 milkcap:asb_Item_gf12 milkcap:asb_Item_gf13 milkcap:asb_Item_gf14 milkcap:asb_Item_gf15 milkcap:asb_Item_gf16 milkcap:asb_Item_gf17 milkcap:asb_Item_gf18 milkcap:asb_Item_gf19 milkcap:asb_Item_gf20	same as milk_caps
-item_closeups	ui	item close-ups with readable print	bustup_item_03:map0 bustup_item_10:map0 bustup_item_21:map0 bustup_item_22:map0	10%割引 / book title / 銀 エンゼル / 金 エンゼル
+item_closeups	ui	item close-ups with readable print	bustup_item_03:map0 bustup_item_10:map0 bustup_item_15:map0 bustup_item_21:map0 bustup_item_22:map0	10%割引 / book title / 銀 エンゼル / 金 エンゼル
 snack_closeups	ui	snack packs, flat (bustup_okasi) and as textures (okasi)	bustup_okasi_01:map0 bustup_okasi_08:map0 bustup_okasi_10:map0 bustup_okasi_12:map0 bustup_okasi_14:map0 bustup_okasi_19:map0 bustup_okasi_20:map0 okasi_01:asb_okasi01 okasi_08:asb_okasi08 okasi_10:asb_okasi10 okasi_12:asb_okasi12 okasi_14:asb_okasi14 okasi_19:asb_okasi19 okasi_20:asb_okasi20	酢イカ / フルーツガム / オレンジ / ラーメンスナック / ソースあられ / コーヒー / おもちゃのカンヅメ
 arareya_front	scene	shop front, day and evening, plus its two still copies	scene_0050a:asb_mp0050a_bk scene_0050b:asb_mp0050b_bk title_direct:map3 eremeka_02:map0	あられ屋 / アイスクリーム / unreadable posters
 arareya_street	scene	street with the shop far away	scene_0040a:asb_mp004a_bk scene_0040b:asb_mp004b_bk	pole and shop signs, a few pixels high
 machine_broken	scene	out-of-order note on the machine	scene_0050a:kosyo	故障中
 shop_street	scene	Motomachi street, day and evening	scene_0080a:asb_mp0080a_bk scene_0080b:asb_mp0080b_bk	太陽貸本 (cut off) / たばこ / 昭和町商店 / 雑貨・日用品 / 竹竹商店 style pole signs
-station_front	scene	station front, day and evening, and its roof overlay	scene_0210a:asb_mp0210a_bk scene_0210b:asb_mp0210b_bk	昭和駅
+station_front	scene	station front, day and evening, and its roof overlay	scene_0210a:asb_mp0210a_bk scene_0210a:asb_mp0210a_ft scene_0210b:asb_mp0210b_bk scene_0210b:asb_mp0210b_ft	昭和駅
 farewell_board	scene	classroom blackboard at the farewell party	scene_0140d:mp0140d	元気でね！！
 own_room	scene	protagonist's room wall calligraphy	scene_0030a:asb_mp0030a_bk scene_0030b:asb_mp0030b_bk	火の用心 style and 友達 sheets, 6-8 px high
 secret_base_sign	scene	carved board at the secret base	scene_0260:kanban	ひみつきち style carving around a face
 road_barrier	scene	construction barrier and wooden barricade	scene_0090:asb_mp0090_gm02 scene_0270b:asb_mp027b_gm02 scene_0280a:asb_mp028a_gm02 scene_0280a:asb_mp028_ob02	工事中 style, 3-5 px high
 moving_boxes	scene	moving boxes	scene_0021a:asb_mp0021_ob01	みかん and print too small to read
 cabbage_box	scene	cardboard box item	item03:asb_mp0071_ob02	キャベツ
-milk_crate	scene	milk box at the houses	scene_0010:bin	牛乳
+milk_crate	scene	milk box at the houses	scene_0010:bin item06:bin	牛乳牛乳
 posters	scene	two concert posters at the station	scene_gm02a:asb_mp0210_tg01 scene_gm02b:asb_mp0210_tg03	シュガーレス / スペシャルコンサート / 田小次郎 (cut off)
 capsule_machine	scene	capsule toy machine	scene_gm03a:asb_mp0050_tg04 scene_gm03a:asb_mp0050_tg08	20円 / スーパーカー
 debug_placeholder	dead	placeholder background of an unused scene	scene_0340a:scene_0340	ホーム見送り

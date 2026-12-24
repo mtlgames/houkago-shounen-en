@@ -5,7 +5,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 ## Commands (run from repo root)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 - Build:    `python -X utf8 build.py`        -> build/houkago_en.nds (checks the dump against `rom.sha1` first)
-- Check:    `python -X utf8 tools/check.py`  (tests + `batches.py lint`; the pre-commit hook runs this)
+- Check:    `python -X utf8 tools/check.py`  (tests, an audit of a fresh build against the dump, lint, fit, graphics rows; ~1 min; the pre-commit hook runs this)
 - Fit:      `python -X utf8 tools/fit.py`    (English against `docs/boxes.tsv`; shots: `tools/debug/boxshots.py`)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/houkago_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Setup:    `python -X utf8 tools/phase0_check.py` (doctor.py + smoke, no shell substitution)

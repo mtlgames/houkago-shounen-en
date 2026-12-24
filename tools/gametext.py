@@ -434,8 +434,25 @@ def nicknames(script):
     return out
 
 
+CODES = re.compile(r"![^\x00-\x7f][^!]*!")
+KANA = re.compile(r"[\u3040-\u30fa\u30fd-\u30ff\u3400-\u9fff]")
+MARKS = str.maketrans({"。": ".", "！": "!", "？": "?", "（": "(", "）": ")", "～": "~", "、": ", ", "・": ".", "\u3000": "    ",
+                       **{c + 0xFEE0: c for c in range(0x30, 0x7B) if chr(c).isalnum()}})
+
+
+def marks(jp):
+    """A line of names and punctuation only, as English writes it. A full-width space is 12 px, four Latin ones."""
+    return re.sub("…+[。・]?", lambda m: "..." if len(m[0]) < 5 else "......", jp).translate(MARKS)
+
+
 def load():
-    return {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in sorted(SCRIPT.glob("*.json"))}
+    """script/ with English for the story lines that need no translator: names and punctuation."""
+    script = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in sorted(SCRIPT.glob("*.json"))}
+    for e in (e for es in script.values() for e in es):
+        # not the speakers: some are keys the code compares (NSD_..)
+        if e.get("box", "speaker") != "speaker" and not e["en"] and "same" not in e and not KANA.search(CODES.sub("", e["jp"])):
+            e["en"] = marks(e["jp"])
+    return script
 
 
 def dump():

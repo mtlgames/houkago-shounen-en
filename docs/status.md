@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check, not started. Last build: whole script and all graphics text in English (2026-12-24).
+- **Phase:** 8. QA in the emulator, not started. Last build: sha1 `ea4b4196b1152853391834792813e5b6dc31d2c7`, smoke ok (2026-12-24).
 - **Done:**
   - Phase 0: hooks, guard, dump check, build and check commands, DeSmuME QA fork qa-5, xdelta3, boot route, rulings D1-D9.
   - Phase 1: formats, text locations, control codes, font, archives and the graphics-text survey are in `docs/re/`
@@ -20,11 +20,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (`gfx/keep.tsv`: 3 logos, 3 unreadable signs, D13). Textures the game stores again in other archives follow by themselves
     (`gfx/copies.txt`; `tools/draw.py copies` after a new one). Four nameplates that are wrong in the original are corrected
     (`PLATES` in `tools/gametext.py`). Check: `tools/phase6_check.py`. The phase-6 review's findings are fixed.
-- **Next:** phase 7: a one-command check (lint, control codes, `romdiff.py` for writes outside the allowed ranges) in `docs/status.json`.
+  - Phase 7: `tools/check.py` is the one-command check. New in it: `tests/test_build.py` builds a ROM, unpacks it and holds it to the
+    dump: every string slot shows the script's English, no write outside text, pointers, hooks and drawn pictures, no stale
+    pointer, no Japanese the game can reach. 156 lines of names and punctuation (`Osamu。`) had no English: `gametext.load` now
+    gives them Latin punctuation. Four drawn pictures were missing from `docs/re/graphics.tsv`; added.
+- **Next:** phase 8: tour, sheets, visual-QA verdicts, text coverage (the skill's `references/emulator-qa.md`).
   - After any script edit run `tools/phase6_check.py`: it re-makes the story chapters, and a changed one needs a new verdict.
   - Look at scenes with `tools/debug/shoot.py SCENE ..` (6 emulators side by side), at pictures with `tools/draw.py sheet GROUP`.
 - **Open bugs:** none.
 - **Not proven yet:**
+  - Still Japanese on purpose, so phase 8 may see it: the kana tabs of the name entry (D12), full-width `？？？？` for unknown names in
+    menus. Ten single kana (ovl1 `0x020BEF28`) sit in a table no code points to.
   - Most redrawn graphics were judged on offline sheets; only the menus and a few scenes were seen in the emulator. Phase 8 must
     show each one, most of all the staff roll, the minigame grade stamps (`gfx/stamps.py`, missed by the phase-1 survey) and the menko backs.
   - 12 scripts are left out as unreachable (D10). `scenes.tsv` still lists 10 of them; their Japanese is expected, so drop them

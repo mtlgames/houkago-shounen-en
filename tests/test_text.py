@@ -68,6 +68,14 @@ def test_plates(game):
         assert old[k] != old[right] and new[k] == new[right], (name, i)
 
 
+def test_marks():
+    """Lines of names and punctuation get Latin punctuation; codes stay, and so do speaker keys."""
+    assert gt.marks("（…!co11!おさむ!!co15…）\\n………………！？　Ｚ。") == "(...!co11!おさむ!!co15...)\\n......!?    Z."
+    script = gt.load()
+    assert "ＮＳＤ＿ＢＵＰ＿ＬＥＦＴ" in {e["jp"] for e in script["speakers"] if not e["en"]}
+    assert next(e["en"] for e in script["S_0000"] if e["id"] == "S_0000:138") == "!co11!おさむ!!co15..."
+
+
 def test_dead_scripts(game):
     """gametext.DEAD: the scripts no name leads to, from the only one arm9 names."""
     files, code = game

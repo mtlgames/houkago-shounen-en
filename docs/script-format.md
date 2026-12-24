@@ -16,7 +16,7 @@ One JSON list per file:
 | `id` | `S_0010:102` = line 102 of `S_0010.mes`; `S_0010.ws:1368` = data offset; `ovl1:020be690` = RAM address |
 | `box` | `say` dialogue, `ask` the question above a menu, `choice` one row of it, `narration`, `place` the place name of a scene, `help` one line of a four-line help box, `speaker`. Code strings have none yet |
 | `speaker` | who says it, in Japanese |
-| `jp`, `en` | the text; `en` empty = stays Japanese |
+| `jp`, `en` | the text; `en` empty = stays Japanese. A story line of only names and punctuation needs none: `gametext.load` gives it Latin punctuation (`marks`) |
 | `same` | id of an earlier entry with the same box kind, speaker and Japanese. Its `en` is used here too, unless this entry gets its own |
 | `ptr` | where the pointers to the string are; the inserter rewrites them |
 | `max` | most bytes the string can have: a fixed array that can't grow |
