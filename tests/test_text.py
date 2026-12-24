@@ -58,6 +58,16 @@ def test_roundtrip(game, script):
     assert gt.insert(*game, filled(script, lambda e: e["jp"])) == ({}, {})
 
 
+def test_plates(game):
+    """The lines of gametext.PLATES go out under Osamu's name."""
+    files, _ = gt.insert(*game, gt.load())
+    for name, i in gt.PLATES:
+        old, new = (dict(gt.MES_LINE.findall(f[name + ".mes"])) for f in (game[0], files))
+        osamu = next(k for k, s in old.items() if int(k) % 2 and s == gt.encode(gt.OSAMU))
+        k = next(k for k in old if int(k) == i)
+        assert old[k] != old[osamu] and new[k] == new[osamu], (name, i)
+
+
 def test_dead_scripts(game):
     """gametext.DEAD: the scripts no name leads to, from the only one arm9 names."""
     files, code = game

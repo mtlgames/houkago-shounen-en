@@ -46,6 +46,9 @@ KEYS = (1, 0x020B1E58, 16, 29)
 # Scripts no chain of script names leads to from S_op, the only one the code starts (tests/test_text.py)
 DEAD = {"S_001a", "S_001a_e01", "S_001c", "S_002a", "S_002b", "S_0140b", "S_HEvent", "S_item", "S_nsd",
         "dbg_mes", "dbg_sel", "dbg_snd"}
+# Osamu's lines the original prints under another child's name: (script, speaker line)
+OSAMU = "!おさむ!"
+PLATES = [("S_0100", 439), ("S_HEvent14", 405)]
 
 
 # --- codec ---------------------------------------------------------------------------------------------------------
@@ -387,6 +390,9 @@ def insert(files, code, script):
     for name, b in files.items():
         if name.endswith(".mes") and name[:-4] not in DEAD and speakers:
             mes[name] += [(int(i), speakers[s]) for i, s in MES_LINE.findall(b) if int(i) % 2 and s in speakers]
+    if any(new != old for old, new in speakers.items()):  # not when the Japanese goes back unchanged
+        for name, i in PLATES:
+            mes[name + ".mes"].append((i, speakers[encode(OSAMU)]))
     for e in entries:
         text = e["en"] or en[e.get("same", e["id"])]
         where, at = e["id"].split(":")

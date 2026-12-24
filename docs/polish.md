@@ -1,0 +1,80 @@
+- [x] S_op:156 - はい！ (Chikako raises her hand and answers for the flustered Osamu) - "Me!" sounds like an eager little kid, not the brisk Class Rep in her first line of the game - EN: `Yes, Sensei! It's an essay on "My Dream for the Future."`
+- [x] S_0020:156 - そんなのいないってば～…！ (Osamu denies there is a girl he likes) - "I told you" points back to a denial he never made; his only earlier line is "Wh-what are you talking about!?" - EN: `There's nobody like that, honest...!`
+- [x] S_0020:234 - 早く食べたいね (Mayumi on the croquette) - she says "Mayu" in the line just before (S_0020:232), then switches to "I" - EN: `Hee hee, what a yummy-looking croquette! Mayu can't wait to eat it.`
+- [x] S_0030c:114 - お父さんもお母さんも、大嫌い… - she says "Mom and Dad" in the rest of this chapter (S_0000:164, S_0000:180) and "Mayu hates Dad, and Mom, too..." in the parallel line S_HEvent11:234; "Daddy and Mommy" appears only here in the chapter and sounds younger - EN: `Mayu hates Dad and Mom...`
+- [x] S_TV:262 - "What are you doing, carrying that?" - Setsuko speaks neutral English in the TV scenes but says "ya / thinkin' / gotta" in the walk-home scene (S_geko:368-430), so she sounds like two people - EN: `{Osamu}...? What're ya doin', haulin' that thing around?`
+- [x] S_TV:270 - "How far are you taking it? I'll help a bit!" - same drift - EN: `How far ya haulin' it? I'll give ya a hand!`
+- [x] S_TV:278 - "Really okay? You look kind of weak..." - same drift, and the tease is a little tame - EN: `Ya really okay? I mean, ya look kinda weak, {Osamu}...`
+- [x] S_geko:430 - "See you tomorrow! Gubbai!" - her jokey English "good-bye" comes out as a stiff "Goodbye!" after "see ya" - EN: `Okay, see ya tomorrow! Bye-bye, baby!`
+- [x] S_0020_e01:330 - "Today your big brother did an amazing N times!" - breaks the glossary rule that counts must read right for 1 ("a whopping 1 times"); I did not check whether a count of 1 can reach this line - EN: `Today, your big brother's hula hoop count hit a whopping {=N}!`
+- [x] S_HEvent11:394 - JP "but... sniff... I just don't want to..." - same confession: "Mayu" in 390, "I" here - EN: `But... !wa030Sniff... Mayu just... !wa030doesn't wanna...`
+- [x] S_HEvent11:398 - JP "sniff... I just don't want to move" - same switch to "I" - EN: `Sniff... Mayu just... !wa030doesn't wanna move...`
+- [x] S_HEvent11:400 - JP "I want to play with Noriko more" - same switch to "I" - EN: `Sniff... Mayu wants to play with {Noriko} mooore...`
+- [x] S_HEvent11:408 - JP "I don't want to be apart from Noriko" - "I" here, but "Mayu's gonna send you" in 404 of the same goodbye; Noriko's "Me neither" still follows - EN: `Uuu... {Noriko}, Mayu doesn't wanna be apart from you...`
+- [x] S_HEvent11:236 - JP "what do I do...?" - "I" between two "Mayu" lines (234, 238) - EN: `What should Mayu do...?`
+- [x] S_HEvent11:278 - JP purin or zerii, which is yummier - in American English "jelly" reads as jam, so the girls' debate sounds odd - EN: `Um... We were wondering which is yummier, pudding or gelatin...`
+- [x] S_HEvent11:288 - JP "but zerii is yummy too" - must match 278 - EN: `Awww, but gelatin's yummy, tooo!`
+- [x] S_HEvent11:274 - JP "mou! go away, Onii-chan" - "Geez" here, "Jeez" everywhere else in the chapter - EN: `Jeez! Go away, Onii-chan! We're having a very important talk!`
+- [x] S_0020c:2220 - JP "...M......Mom! Be quiet!" - same outburst as the Dad version (2208), but it loses the held-breath pause and turns oddly polite - EN: `...M......Mom! Be quiet, will you!`
+- [x] S_0050:500 - ぼくもだ…。 - Quiet worry about Tatsuya just before the ambulance is heard. The JP has no stretch, and "neitherrr" reads as a comic whine. - EN: `Me neither...`
+- [x] S_0050:490 - やさしかったね… - Hushed line right after Granny's goodbye. The JP has no stretch, and "niiice" undercuts the mood. - EN: `!co11Granny!co15 was really nice to us...`
+- [x] S_0050:510 - 気のせいじゃないの？ - Same foreshadowing scene. The stretched "iiit" makes the ambulance hint sound like a gag. - EN: `Aren't you just imagining it?`
+- [x] S_0050:96 - アイス、もう１本 - Sets up Kazu's later complaint in S_0260:406, "takin' forever to pick an ice cream". Here it is "ice pop"; every other chapter says "ice cream", and so does the freezer line S_0050:992. - EN: `Well, it's almost summer... Maybe I'll have one more ice cream?`
+- [x] S_0040:322 - アイス買いにきたのよ - Same term mismatch. - EN: `We came to buy ice cream! Right, {Harumi}?`
+- [x] S_0040:614 - アイスもう１本 - Same term mismatch, in Yoshio's running gag. - EN: `Hee hee, I got praised, so maybe I'll have one more ice cream...`
+- [x] S_0050:764 - 見かけなくなったけど - "any more" is not the American spelling, and Granny says "anymore" in S_0050:158. - EN: `You hardly see them anywhere else anymore, but...`
+- [x] S_0070:618 - う、うそでしょう？ - "fibbing" is too cute for Yoshio's shock at the news of the move, between Kazu's and Atsushi's strong reactions - EN: `N-no way... That's not true, is it?`
+- [x] S_0070:862 - ちょっと食いしん坊で怖がり屋さん - Noriko is quoting Harumi, who is gentle and courteous. "Kind of a piggy" sounds like an insult about his weight, not a remark on his appetite - EN: `But she said he's kind of a big eater, and he gets scared easy.`
+- [x] S_HEvent12:356 - のどをなでてあげるとすっごく気持ち良さそうにする - continues "You know, {=Cat}..." from 354. "When I pet the kitty's throat" sounds like a second cat - EN: `...looks so, so happy getting petted on the throat.`
+- [x] S_0120:174 - それはうらやましいかもぉ～ - the stretched "ooof" reads as the grunt "oof", not as Yoshio's drawl - EN: `Ohhh... Now that makes me kind of jealouuus...`
+- [x] S_0120:144 - 用事もないのに行けないよ～ - the stretched "tooo" reads as "too", so the sentence trips - EN: `Awww. You can't just go in there without a reason, you knooow.`
+- [x] S_0080:804 - 新しいマンガ、早く入らないかな～？ - "manga" here, but the kids say "comics" or "comic book" for the same books in this chapter (S_0080:398, S_0100:560, S_0120:136) and in most others - EN: `I hope they get some new comics in soon.`
+- [x] S_0140:752 - "then maybe I'll try sending a letter" - Yoshio is the first to say he'll send one, so "too" refers to nobody; it also takes the edge off Kazu's "you gonna send one too?" at 764 - EN: `Hee hee, then maybe I'll try sending a letter.`
+- [x] S_0140:1038 - "Oh no, scary, you say..." (yada, uneasy) - "Oh, come on" sounds like scoffing, but this is the first hint that Kaoru can't take scary stories (pay-off at 1136-1144) - EN: `Oh, no... What do you mean, scary...?`
+- [x] S_0140:1464 - "...What's that?" - the mood is hushed, with one week left before the move; the stretched "whaaat" is not in the Japanese and turns it comic - EN: `...Like what?`
+- [x] S_0140:1550 - "It'll be a memory just for us" - Yoshio's one sincere line in the sea plan; the stretched "ouuurs" is not in the Japanese and makes it a joke before Atsushi's punchline at 1552 - EN: `It'll be a memory that's just ours.`
+- [x] S_0140:1612 - "I wonder if I can play it properly..." - real nerves at the farewell party; the Japanese has a pause and no stretch, and "riiight" reads as whining - EN: `I-I hope... !wa015I can play it right...`
+- [x] S_0140_e02:134 - "...Um, how is this read again?" - the joke is kanji he can't read; in English he has just said "Annin tofu." and then asks how to pronounce it - EN: `...Um, am I even saying that right...?`
+- [x] S_0150:674 - てなことで…。お後がよろしいようで - Yoshio's fixed rakugo exit is clipped, and "with that... On that note" says it twice; the catchphrase should be word for word, since it returns in the ending - EN: `Well, that's about it... And on that note, folks!`
+- [x] S_0150:802 - 大丈夫だから、気にしないで。 - spoken line differs from the choice just picked (S_0150.ws:f8c "I'm okay, so don't worry"); the Japanese is identical - EN: `I'm okay, so don't worry.`
+- [x] S_0150:820 - 大丈夫だから、気にしないで。 - same mismatch with the choice, Takeshi's branch - EN: `I'm okay, so don't worry.`
+- [x] S_0150:806 - ほっといてよ… - spoken line differs from the choice just picked (S_0150.ws:fa8 "Leave me alone...") - EN: `Leave me alone...`
+- [x] S_0150:824 - ほっといてよ… - same mismatch with the choice, Takeshi's branch - EN: `Leave me alone...`
+- [x] S_0150:540 - オレ、いいもの持ってくから あとで見せてやるよ。 - Kazu's teasing boast reads neutral next to his slang in the same scene ("She's got her eye on ya") - EN: `I'm bringin' somethin' good, so I'll show ya later!`
+- [x] S_0140_e01:490 - {Kazu}たちもほどほどにね。 - "don't overdo it, either" has nothing to refer back to, so Sensei's gentle warning about the milk jokes is muddled - EN: `And {Kazu}, you and your friends go easy on the jokes.`
+- [x] S_0130:926 - Kaoru does 文通 with her old friends - the glossary's "pen pals" is missing, so Osamu's later "does this make us... pen pals?" (S_0160:398) has no setup - EN: `We're pen pals, and we have sleepovers sometimes on days off.`
+- [x] S_0130:1036 - same 文通 setup in the other version of the talk - same loss - EN: `We're pen pals, and we have sleepovers sometimes.`
+- [x] S_0130:328 - Makoto will lend another book - casual "I'll" beside her "I shall lend you my favorite book" (S_0130:252) - EN: `I shall lend you another book one of these days. ...Until we meet again.`
+- [x] S_0220:186 - う、うん… (Harumi, out of breath on the platform) - "Y-yeah..." is too casual for the soft, courteous Harumi, who says "Yes...!" from the platform (S_0220.ws:1834). - EN: `Y-yes...`
+- [x] S_0260_e01:316 - おさむ、さ～… (she starts to ask or say something about him, then is cut off) - "I..." reads as the start of a confession; the Japanese only makes Osamu the topic, and the crush should stay a hint - EN: `{Osamu}, do you...`
+- [x] S_0260:1334 - そういえばそうだね。 (quiet agreement in the last scene at the base) - the Japanese has no stretch, and the added whine undercuts the tender moment - EN: `Now that you mention it, we really have.`
+- [x] S_0260:1170 - おばあちゃん やさしかったね… (wistful, after Granny's goodbye) - the Japanese has no stretch, and "niiice" sounds playful where the line is subdued - EN: `!co11Granny!co15 was so nice to us...`
+- [x] S_0260:528 - いや、蚊帳も持ってくるか (he adds a net to the coils) - "Nah" cancels the coils while "too" keeps them, and he brings coils later (S_0260:824) - EN: `That's it, that's it. Mosquito coils... Hey, let's bring a mosquito net, too.`
+- [x] S_0290:460 - またね, his answer to "we're not saying goodbye" - "See you later" is the everyday line, so it doesn't set up the またねーっ / "See you agaaain!!" shouted from the train in S_end - EN: `...So, {Osamu}. !wa060...See you again.`
+- [x] S_day26:404 - 何それ～！？ at Kazu yelling that homework should vanish - "What do you mean" doesn't fit, because his meaning is clear and Yoshio is laughing at the silly wish - EN: `What kind of dream is thaaat!?`
+- [x] S_day26:418 - same reaction in the other branch, right after Atsushi's "You can yell stuff like that?" - same misfit - EN: `What kind of dream is thaaat!?`
+- [x] S_day26:382 - じゃ！ボクも！ (Tatsuya takes his turn to shout) - "Then I will, too!" has no verb to lean on after Yoshio's "I'm gonna be a rakugo storyteller", so it reads as if he'll be one too - EN: `Hee hee hee... Then it's my turn, too!`
+- [x] S_day26:390 - 絵も、すげえうまいし - "crazy good" is modern slang in a 1970s setting - EN: `Yeah, and {Tatsuya}'s really great at drawing, too.`
+- [x] S_day26:516 - そうなんだよ, すっごく残念 (Tatsuya has just heard about the move) - the JP has no stretched sound, and the whiny "truuue" undercuts the quiet beat - EN: `It's true. It's such an awful shame, but...`
+- [x] S_0290.ws:1156 - adult narration, no full stop in JP - has a period here, while the tunnel and ending narration (S_0312, S_end) has none; same for the next four - EN: `...Until then, I had never once thought about the future`
+- [x] S_0290.ws:1190 - same narration punctuation - EN: `But from the time I saw that sunset, I think I slowly began to, in earnest`
+- [x] S_0290.ws:11d2 - same narration punctuation - EN: `I thought the four of us would always be together, even as grown-ups`
+- [x] S_0290.ws:14a8 - same narration punctuation - EN: `I believed that with them, I could stay friends forever`
+- [x] S_0290.ws:14d4 - JP has a full stop here, but S_end.ws:1a6e drops the same one in English - EN: `The proof of our friendship, sealed with tears, would surely never fade`
+- [x] S_HEvent06:204 - だよね！ - "I know, right!?" is modern slang, which the 1970s ruling excludes, and it is too breezy for timid Daisuke. It answers Osamu's "I might kind of like to have one." - EN: `Y-yeah! Wouldn't you!?`
+- [x] S_HEvent06:258 - {Daisuke}には{Daisuke}のいいところがあるよ - The name prints twice in one sentence, so Osamu's comforting line sounds stilted. - EN: `You've got good points all your own, {Daisuke}.` (waived: the check wants both name codes of the Japanese; the line now opens with the name)
+- [x] S_HEvent03:644 - あのときの姉ちゃんの顔ったら - The story just told (634-638) is about both sisters nodding off mid-lecture, but the payoff names only one. - EN: `Pfft heh heh... !wa030Ya shoulda seen the looks on my sisters' faces...`
+- [x] S_HEvent07:514 - "No, I haven't!" (cried getting a shot) - The choice reads "No, I haven't!", but the spoken line "No, I've never done that!" doesn't match it and answers "I bet you've cried" awkwardly - EN: `No, I haven't! No way!`
+- [x] S_HEvent08:344 - To think you are changing schools... - Tomohiro is facing Osamu and calls him "you" everywhere else, so the third person sounds as if Osamu isn't there - EN: `To think that you are going to change schools, {Osamu}...`
+- [x] S_HEvent08:348 - You changing schools, as a plot development... - Same third-person slip in the paired line - EN: `You, changing schools, {Osamu}... That was a twist in the plot...`
+- [x] S_mg_start:98 - "O-okay..." (Atsushi: let's do it another time) - Osamu is giving in to a refusal, and "Y-yeah..." doesn't sound like that. The same exchange with Daisuke (S_mg_start:122) already has "O-okay..." - EN: `O-okay...`
+- [x] S_mg_start:104 - "O-okay..." (Kazu: let's call it quits) - Same problem - EN: `O-okay...`
+- [x] S_mg_start:110 - "O-okay..." (Yoshio: can't we do it another time?) - Same problem, and worse here: "Y-yeah..." after "Can't we...?" is ambiguous - EN: `O-okay...`
+- [x] S_mg_start:134 - "O-okay..." (Tomohiro: another time, please) - Same problem - EN: `O-okay...`
+- [x] S_mg_end:650 - I'm bad at menko, but Hideki seems good at it - "{Hideki} seems to be, though" follows "not much good" and can be read backwards, which blurs the hint about who is strong - EN: `I'm... not much good at !co13menko!co15. {Hideki} seems good at it, though.`
+- [x] S_HEvent13:436 - Kaoru, shocked: "it's come to your place?" - She means a ghost and said "it comes to your pillow" (428). "They've" takes up Osamu's mosquitoes and blurs the misunderstanding. - EN: `What!? It's come to your place, {Osamu}?`
+- [x] S_HEvent14:406 - "Rockets, I guess." - This is Osamu's answer to the choice, but the original data has Harumi's nameplate on it. She seems to answer her own question, then repeats it at 408. The text is fine; the fix is the speaker tag (Osamu, as at 394 and 420), if the project corrects original bugs. - EN: `Rockets, I guess.`
+- [x] S_HEvent17:382 - "Squeezes my finger tight... and that's so cute" - "It" for her new sibling sounds cold in Setsuko's tenderest scene, and after "Babies' hands" in :380 it has no clear referent. - EN: `That baby squeezes my finger real tight... And that's just... so cute...`
+- [x] ovl1:020bf404 - ちえの輪 - Osamu calls this prize "a wire puzzle" when he gets it (S_0050:644), and the glossary says the same. "Puzzle Ring" sounds like jewelry, next to the real "Bead Ring" and a note about "two tangled rods". - EN: `Wire Puzzle`
+- [x] ovl1:020c405c - ちえの輪 ３０枚 - Same item in the prize list, so it must match the item name. Keep the script's column spacing; both names are 11 letters. - EN: `Wire Puzzle         30 medals`
+- [x] ovl1:020c01a0 - cまゆみcが学校で拾った指輪 - The highlight covers the verb ("Mayumi found") where the Japanese colors only the name, so it looks like a mistake on screen. I avoided a bare `{Mayumi}` because it may be read as a name code. - EN: `{Mayumi's} find from@school. I won it at@rock, paper,@scissors.`

@@ -15,6 +15,7 @@ archive (data/popup_data_LZ.bin). Its pictures (names as in graphics.tsv):
   draw.py list ARC                     the pictures of an archive with size and palette rows
   draw.py show ARC:cell9.0 [ZOOM]      one picture as PNG in work/gfx_out/, with the palette indices it uses
   draw.py sheet GROUP [ZOOM]           original and English side by side: work/gfx_out/GROUP.png
+  draw.py copies                       write gfx/copies.txt (archives that store a drawn texture again; the build redraws them); after a new texture
   draw.py check [GROUP]                every row of docs/re/graphics.tsv is drawn by a group or listed in gfx/keep.tsv; GROUP: only its rows
 """
 import importlib.util
@@ -32,6 +33,7 @@ import latin  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 GROUPS, FONTS, OUT = ROOT / "gfx", ROOT / "fonts", ROOT / "work/gfx_out"
+COPIES = GROUPS / "copies.txt"
 SHAPES = sorted(((w, h, shape, size) for (shape, size), (w, h) in gfx.OBJ.items()), key=lambda s: -s[0] * s[1])
 
 
@@ -291,12 +293,18 @@ class Archive:
             elif fmt in (1, 6):
                 bits = 5 if fmt == 1 else 3
                 ix, alpha = (data & (1 << bits) - 1).reshape(h, w), (data >> bits).reshape(h, w)
+            elif fmt == 7 and len(codes := np.unique(data[:w * h * 2].view("<u2"))) <= 256:  # direct color: its colors become a palette
+                ix = np.searchsorted(codes, data[:w * h * 2].view("<u2")).reshape(h, w).astype(np.uint8)
+                pal = np.zeros((256, 3), np.uint8)
+                pal[:len(codes)] = gfx.rgb15(codes.tobytes())
             else:
                 raise ValueError(f"texture format {fmt}: use its own code")
             p = Picture(f"{self.name}:{name}", ix[::-1].copy(), pal)
             if fmt in (1, 6):
                 p.alpha = alpha[::-1].copy()
                 p.old_alpha = p.alpha.copy()
+            if fmt == 7:
+                p.codes = codes
             self.pics["tex", name] = p
         return self.pics["tex", name]
 
@@ -477,6 +485,8 @@ class Archive:
             data = flat[0::2] & 15 | flat[1::2] << 4
         elif fmt == 4:
             data = ix
+        elif fmt == 7:
+            data = np.frombuffer(p.codes[ix].astype("<u2").tobytes(), np.uint8)
         else:
             data = ix | p.alpha[::-1] << (5 if fmt == 1 else 3)
         payload[at:at + data.size] = data.astype(np.uint8).tobytes()
@@ -521,14 +531,34 @@ def run(names, read):
 
 def files(read):
     """{file name: unpacked contents} of every archive with English lettering, for the build."""
-    out = {}
+    out, twins = {}, {}
     for name, a in run(groups(), read).items():
         new = a.save()
         for t, (old, now) in a.grown.items():
             print(f"{name}: tiles {t} grew from {old} to {now}")
         if new != a.payload:
             out[f"{name}_data_LZ.bin"] = new
+        for (kind, *key), p in a.pics.items():
+            if kind == "tex" and p.changed():
+                at, *_, data = a.texture(*key)
+                twins[data.tobytes()] = new[at:at + data.size]
+    for f in [*out, *(f"{n}_data_LZ.bin" for n in COPIES.read_text().split())]:
+        new = old = out.get(f) or read(f)
+        for jp, en in twins.items():  # the game stores many textures again, in other archives or twice in one
+            new = new.replace(jp, en)
+        if new != old:
+            out[f] = new
     return out
+
+
+def copies(read, names):
+    """Write gfx/copies.txt: the archives that hold a copy of a texture some group draws."""
+    arcs = run(groups(), read)
+    old = [a.texture(*k[1:])[-1].tobytes() for a in arcs.values() for k, p in a.pics.items() if k[0] == "tex" and p.changed()]
+    drawn = {a.name for a in arcs.values() if any(p.changed() for p in a.pics.values())}  # `files` goes through these anyway
+    found = [n for n in names if n not in drawn and any(t in b for b in [read(f"{n}_data_LZ.bin")] for t in old)]
+    COPIES.write_text("\n".join(found) + "\n", encoding="utf-8", newline="\n")
+    print(len(names), "archives,", len(found), "with copies:", *found)
 
 
 def from_dump():
@@ -617,6 +647,11 @@ def main(argv):
     zoom = int(argv[2]) if len(argv) > 2 else 2
     if argv[:1] == ["check"]:
         return check(read, *argv[1:2])
+    if argv[:1] == ["copies"]:
+        import gametext
+        import ndspy.rom
+        files = ndspy.rom.NintendoDSRom(gametext.ROM.read_bytes()).filenames["data"].files
+        return copies(read, [f[:-len("_data_LZ.bin")] for f in files if f.endswith("_data_LZ.bin")])
     if argv[:1] == ["sheet"]:
         return sheet(argv[1], zoom, read)
     if argv[:1] == ["list"]:

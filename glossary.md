@@ -177,5 +177,5 @@ Use these forms (the check does not enforce them):
 Not checked by a tool; text that names a button or page uses the same words (`gfx/*.py`).
 - Menu: 持ちもの Items; コレクション Collection; アルバム Album; 友だちメモ Friend Notes; 対戦メモ Match Notes; 時間設定 Time Speed; ものがたり Story; データ消去 Erase Data; カード Cards.
 - Pages: あられ屋コレクション Arareya Collection; 牛乳キャップコレクション Milk Cap Collection; スーパーカー消しゴム Supercar Erasers (icon: Car Erasers); レース Race; すもう Sumo.
-- Keys: 選択 Select; 決定 OK; 戻る Back; 入力・決定 Enter; 閉じる Close; 説明 / ヘルプ Help; 拡大 / 縮小 Zoom in / out; 買う Buy; やめる Quit; 交換する Trade.
+- Keys: 選択 Select; 決定 OK; 戻る Back; 入力・決定 Enter; 閉じる Close; ヘルプ Help; 説明 Info; 拡大 / 縮小 Zoom in / out; 買う Buy; やめる Quit; 交換する Trade.
 - Stats and matches: おもさ Weight; すべり Slide; あたり Hit; 勝ち / 負け / 分け Win / Loss / Draw; 操作説明 Controls; あそびの説明 How to Play.

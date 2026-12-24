@@ -73,3 +73,4 @@ milk_crate	scene	milk box at the houses	scene_0010:bin	牛乳
 posters	scene	two concert posters at the station	scene_gm02a:asb_mp0210_tg01 scene_gm02b:asb_mp0210_tg03	シュガーレス / スペシャルコンサート / 田小次郎 (cut off)
 capsule_machine	scene	capsule toy machine	scene_gm03a:asb_mp0050_tg04 scene_gm03a:asb_mp0050_tg08	20円 / スーパーカー
 debug_placeholder	dead	placeholder background of an unused scene	scene_0340a:scene_0340	ホーム見送り
+grade_stamps	ui	result stamps of the minigames (direct-color textures)	mg001:mg00_good mg001:mg00_bad mg001:mg00_normal	たいへんよくできました / もっとしっかりやりましょう / もうすこしです
