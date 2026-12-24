@@ -28,9 +28,9 @@ def draw(arc):
         p.ix[:] = p.old[0, 0]
         line(p, 128, 67 if i in (30, 33) else 77, POEM[min(i, 30)], white, "m")
         if i == 33:
-            # a map tile has one palette row: white ends before column 128, orange runs 132..234, dots from 240
-            line(p, 126, 90, "Once more, our", white, "r", width=124)
-            line(p, 132, 90, "\u201cAfter School\u201d", orange)
+            # a map tile has one palette row: white ends before column 136, orange runs 136..239, dots from 240
+            line(p, 131, 90, "Once more, our", white, "r", width=129)
+            line(p, 239, 90, "\u201cAfter School\u201d", orange, "r")
             line(p, 240, 90, "...", white)
     for i in (21, 24, 27, 30, 33):
         one_row_tiles(a.map(i))

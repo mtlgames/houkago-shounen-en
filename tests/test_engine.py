@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 from unicorn import UC_ARCH_ARM, UC_MODE_ARM, Uc
-from unicorn.arm_const import UC_ARM_REG_LR, UC_ARM_REG_R0, UC_ARM_REG_R1, UC_ARM_REG_SP
+from unicorn.arm_const import UC_ARM_REG_LR, UC_ARM_REG_R0, UC_ARM_REG_R1, UC_ARM_REG_R9, UC_ARM_REG_R10, UC_ARM_REG_SP
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -68,6 +68,18 @@ def test_room_name(cpu):
         assert int.from_bytes(cpu.mu.mem_read(literal, 4), "little") == cpu.labels["placebuf"]
     room = next(e["en"] for e in gametext.load()["arm9"] if e["id"] == "arm9:02050d60")
     assert 7 * 2 + len(latin.encode(room)) + 1 <= cpu.labels["end"] - cpu.labels["placebuf"]
+
+
+def test_plate_size(cpu):
+    """A name sits in the middle of its plate (13 px a cell, the pen starts at 12), whatever its width."""
+    for w in (0, 13, 20, 27, 41, 77, 200):
+        for reg, v in ((UC_ARM_REG_R0, 5), (UC_ARM_REG_R10, w), (UC_ARM_REG_R9, 12), (UC_ARM_REG_LR, STOP)):
+            cpu.mu.reg_write(reg, v)
+        cpu.mu.emu_start(cpu.labels["plate_size"], STOP, count=100)
+        cells, pen = cpu.mu.reg_read(UC_ARM_REG_R1), cpu.mu.reg_read(UC_ARM_REG_R9)
+        assert cpu.mu.reg_read(UC_ARM_REG_R0) == 5
+        assert cells == min(11, -(-w // 13))
+        assert pen == 12 + max(0, cells * 13 - w) // 2
 
 
 def test_blit(cpu):

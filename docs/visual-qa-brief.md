@@ -42,6 +42,14 @@ Standing non-bugs, `ok`:
   (the test save was made that way);
 - the Piccadilly Circus machine's lower half in stripes on its first pictures: the original does the same while it loads;
 - the white picture behind the turned pages of minigame help, the plate "Nickname" and the tag "10 yen" being tight but whole;
+- the title logo 放課後少年 (intro, title, menu backgrounds) stays: there is no official English version (`docs/decisions.md` D5);
+- `go_*` and `mg*` sheets: the game draws some lines, hints and scene variants at random, so the English and the original may show
+  different ones there (the day's topic in class, Arareya Granny's hints, who comes in S_HEvent21); the lone `仙` in S_mg_start is in both;
+- text sheets set no game counters: a number that is 0 or empty there ("the 0 of us") is the tour's, not the game's;
+- a term or name broken over two lines of a dialogue box, and a name that follows a color code with its "...";
+- the green edit cursor of the class field to the right of its digit; word gaps of 3 px, the font's normal space, also after f and T;
+- the tiny print on the black band of the Choco Ball box: unreadable in the original too;
+- the item list's "Commem. Stamp" (98 px of room; "commemorative stamp" in dialogue);
 - honorifics (-san, -kun, -chan) and Sensei stay; given name first.
 
 ## Verdicts

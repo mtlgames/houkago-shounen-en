@@ -238,26 +238,27 @@ plate_pen:              @ speaker name
   add sb, sb, r0
   pop {{r0, pc}}
 plate_r7:               @ r0 = sl + width of the character before r7 (inserted name) or r4 (text)
-  push {{lr}}
   sub r0, r7, #2
-  bl width
-  add r0, r0, sl
-  pop {{pc}}
+  b plate_add
 plate_r4:
-  push {{lr}}
   sub r0, r4, #2
+plate_add:
+  push {{lr}}
   bl width
   add r0, r0, sl
   pop {{pc}}
-plate_size:             @ r1 = size of the name plate, 1 to 11 cells of 13 px, for sl px
-  push {{r0, r2, lr}}
-  add r0, sl, #12
+plate_size:             @ r1 = size of the name plate, 1 to 11 cells of 13 px, for sl px; sb (the pen) += half of what is left
+  add r3, sl, #12
   ldr r1, =5042
-  mul r2, r0, r1
+  mul r2, r3, r1
   lsr r1, r2, #16
   cmp r1, #11
   movhi r1, #11
-  pop {{r0, r2, pc}}
+  mov r2, #13
+  mul r3, r1, r2
+  subs r3, r3, sl
+  addpl sb, sb, r3, asr #1
+  bx lr
 choice:                 @ r0 = r8 + width of the character before r4
   push {{lr}}
   sub r0, r4, #2
@@ -404,7 +405,7 @@ linebuf:
 ROWS, ROW = 0x128, 42  # the six names a menu list shows: offset in its struct (they were at 0x18, 18 bytes each), bytes each
 SHOWN = ROWS + 6 * ROW  # in the same struct: 256 bytes, a copy of the description or memo shown (was at 0x84, 164 bytes)
 STRLEN = "bl #0x20414b4"
-ASK = 61, 37  # px of ", is it, dearie?" and of 'Oh? "' + '"?', the shop's questions around a name (tests/test_engine.py)
+ASK = 61, 39 # px of ", is it, dearie?" and of 'Oh? "' + '"?', the shop's questions around a name (tests/test_engine.py)
 # {module: {address: (instruction there, the one that replaces it)}}. "b"/"bl" with a name goes to that hook.
 SITES = {
     "arm9": {
@@ -431,9 +432,14 @@ SITES = {
         0x020860FC: ("add r0, sl, #1", "bl plate_r4"),
         0x0208611C: ("add r0, sl, #1", "bl plate_r4"),
         0x02086138: ("mov r1, sl", "bl plate_size"),
-        0x02086168: ("mov r0, #0xd", "mov r0, #1"),
+        0x02086168: ("mov r0, #0xd", "add r0, sl, sb"),  # a plate at the right: the mirror image
+        0x0208616C: ("smulbb r0, sl, r0", "nop"),
+        0x02086170: ("rsb sb, r0, #0xf4", "rsb sb, r0, #0x100"),
         **{a: ("add sb, sb, #0xd", "bl plate_pen") for a in (0x020862C0, 0x020863C4, 0x020863F4)},
         0x02086418: ("push {r4, r5, r6, r7, r8, sb, sl, lr}", "b narration"),
+        # a friend's name on the plate under the picture
+        0x02097030: ("bl #0x2043904", "bl pixels"),
+        0x02097034: ("mov r1, #6", "mov r1, #1"),
         # rows of a choice, 0x02087F90: sb = width in px, sl = pen from 40, centred in the row at x = 131
         0x020880F4: ("add r0, sb, sb, lsr #31", "ldr r0, [sp, #0x3c]"),
         0x020880F8: ("asr r0, r0, #1", "bl measure"),
@@ -452,8 +458,13 @@ SITES = {
         0x0209AA8C: ("ldr r1, [pc, #8]", "mov r1, r4"),
         0x0209AA90: ("bl #0x2041598", "bl nick"),
         # menus that centre a text or put the next one behind it
-        **{a: (STRLEN, "bl bytes6") for a in (
-            0x020A4DA4, 0x020A4E1C, 0x020A4EC4, 0x020A4F80, 0x020A503C, 0x020A50F4, 0x020A5164, 0x020AAD70)},
+        0x020AAD70: (STRLEN, "bl bytes6"),
+        # what the shopkeeper says, centred to the px. {strlen: its "times 6"}
+        **{k: v for a, six in {0x020A4DA4: 0x020A4DC0, 0x020A4E1C: 0x020A4E34, 0x020A4EC4: 0x020A4EE8, 0x020A4F80: 0x020A4FA4,
+                               0x020A503C: 0x020A5060, 0x020A50F4: 0x020A5114}.items()
+           for k, v in ((a, (STRLEN, "bl pixels")), (a + 4, ("rsb r0, r0, #0x20", "rsb r0, r0, #0xc0")),
+                        (six, ("mov r0, #6", "mov r0, #1")))},
+        0x020A5168: ("rsb r0, r0, #0x20", "mov r0, #0"),  # its second line is placed from the first one's x: starts there
         # the shop's two questions with a name in them: centred and put together to the px. ASK = px of the rest of each.
         **{a: (STRLEN, "bl pixels") for a in (0x020A4B64, 0x020A4BEC, 0x020A4C6C, 0x020A4CD4, 0x020A4D4C)},
         0x020A4B68: ("add r0, r0, #0xe", f"add r0, r0, #{ASK[0]}"),

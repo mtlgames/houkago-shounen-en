@@ -161,7 +161,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Decisions from earlier batches
 Use these forms (the check does not enforce them):
 - School: 校庭 schoolyard; 廊下 hallway; 職員室 teachers' room; 用務員さん janitor; 下駄箱 shoe locker, うわばき indoor shoes; プリント handout; 転校 change schools; 掃除当番 cleaning duty; 給食係 lunch duty; 給食 school lunch; 献立表 lunch menu; 移動教室 overnight class trip; 鉄棒 the bars; 飼育係 animal monitor; 卒業証書 graduation certificate; 落し物ボックス lost-and-found box; 八宝菜 chop suey; 豚汁 pork miso soup; くじらの竜田揚げ deep-fried whale; 前ならえ "Arms out!".
-- Things: ラジカセ cassette player; ポスト mailbox; 絵馬 wooden plaque; 駄菓子 penny candy; 景品 prize; はり紙 notice; ちえの輪 wire puzzle; ニオイ消しゴム scented eraser; 記念切手 commemorative stamp; ベーゴマ beigoma top; 銀玉鉄砲 pellet gun; タッチペン stylus; ランドセル school bag; ジャージ gym clothes; 特撮 live-action.
+- Things: ラジカセ cassette player; ポスト mailbox; 絵馬 wooden plaque; 駄菓子 penny candy; 景品 prize; はり紙 notice; ちえの輪 wire puzzle; ニオイ消しゴム scented eraser; 記念切手 commemorative stamp (item list, 98 px: "Commem. Stamp"); ベーゴマ beigoma top; 銀玉鉄砲 pellet gun; タッチペン stylus; ランドセル school bag; ジャージ gym clothes; 特撮 live-action.
 - Places in talk: 通学路 school road; 山頂 summit; 山道 hill path; 昭和駅前 outside Showa Station.
 - People: カミナリ alone "Thunder"; マドンナ belle of the class; ガリベン bookworm, ガリベンメガネ four-eyed bookworm; チビメガネ four-eyed shrimp; メガネザル four-eyed monkey; 女番長 boss of the girl gang; 正義の悪ガキ rascals for justice; 馬面亭ロバ助 Robasuke Umazuratei.
 - Setsuko's バッカじゃないの？ "What are ya, some kinda dummy?"

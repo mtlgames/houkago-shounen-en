@@ -316,7 +316,7 @@
   "id": "ovl1:020bf41c",
   "jp": "記念切手",
   "ptr": "020bf2a0",
-  "en": "Souvenir Stamp"
+  "en": "Commem. Stamp"
  },
  {
   "id": "ovl1:020bf428",
@@ -1067,7 +1067,7 @@
   "id": "ovl1:020bfd0c",
   "jp": "乱暴者でクラスの@ガキ大将きどりの@イヤなやつ。",
   "ptr": "020bee08",
-  "en": "A bully who acts like@the boss of the class. A@real jerk."
+  "en": "A bully who acts like@he runs the class. A@real jerk."
  },
  {
   "id": "ovl1:020bfd3c",
@@ -1079,7 +1079,7 @@
   "id": "ovl1:020bfd6c",
   "jp": "勉強もスポーツも@できる、ちょっと@キザなやつ。",
   "ptr": "020bee38",
-  "en": "Good at both@schoolwork and sports.@Kind of a show-off."
+  "en": "Good at schoolwork@and sports alike.@Kind of a show-off."
  },
  {
   "id": "ovl1:020bfd9c",
@@ -1253,7 +1253,7 @@
   "id": "ovl1:020c03b0",
   "jp": "いつも本ばっかり@読んでいて@何を考えているか@分からない。",
   "ptr": "020bee5c",
-  "en": "Always reading books. I@can't tell what she's@thinking."
+  "en": "Always reading books.@I can't tell what she's@thinking."
  },
  {
   "id": "ovl1:020c03ec",
@@ -1277,7 +1277,7 @@
   "id": "ovl1:020c04a0",
   "jp": "引っ越しの前日cまゆみcと一緒に撮ってもらった思い出の写真。",
   "ptr": "020bf234",
-  "en": "A keepsake photo@of {Mayumi and me}@from the day before@we moved."
+  "en": "A keepsake photo@of {Mayumi} and me@from the day before@we moved."
  },
  {
   "id": "ovl1:020c04dc",
@@ -1367,7 +1367,7 @@
   "id": "ovl1:020c083c",
   "jp": "一緒にひみつ基地@を作った仲間。@いつもみんなを@笑わせてくれる。",
   "ptr": "020bedc0",
-  "en": "We built the secret@base together. Always@makes everybody laugh."
+  "en": "We built the secret@base together. Always@makes everyone laugh."
  },
  {
   "id": "ovl1:020c087c",
@@ -1415,7 +1415,7 @@
   "id": "ovl1:020c0a50",
   "jp": "クラスの委員長。@マジメで、いつも@ボクたちのことを@注意してくる。",
   "ptr": "020bee84",
-  "en": "The Class Rep. Serious,@and always getting@after us."
+  "en": "The Class Rep. Serious@and always getting@after us."
  },
  {
   "id": "ovl1:020c0a94",
@@ -1511,7 +1511,7 @@
   "id": "ovl1:020c0eb4",
   "jp": "ＴＶアニメ。@赤い１号と青い@２号が合体して@ビッグガンダーに@変形する。",
   "ptr": "020bf070",
-  "en": "TV anime. Red No.@1 and blue No. 2@combine to form@Big Gunder."
+  "en": "TV anime.@Red No. 1 and blue@No. 2 combine to@form Big Gunder."
  },
  {
   "id": "ovl1:020c0efc",
@@ -1547,7 +1547,7 @@
   "id": "ovl1:020c1064",
   "jp": "赤いボディーに@リアウイングが@カッコイイ！@バランスの良い@万能タイプ。",
   "ptr": "020bf130",
-  "en": "A red body and a@cool rear wing! A@balanced@all-rounder."
+  "en": "A red body and a@cool rear wing!@A balanced@all-rounder."
  },
  {
   "id": "ovl1:020c10ac",
@@ -1649,7 +1649,7 @@
   "id": "ovl1:020c1588",
   "jp": "乱暴者でクラスの@ガキ大将きどりの@イヤなやつ。@c委員長cたちとは@幼なじみらしい。",
   "ptr": "020bee0c",
-  "en": "A bully who acts like@the boss of the class. A@real jerk. Grew up with@the {Class Rep} and her@friends, it seems."
+  "en": "A bully who acts like@he runs the class. A@real jerk. Grew up with@the {Class Rep} and her@friends, it seems."
  },
  {
   "id": "ovl1:020c15dc",
@@ -1727,13 +1727,13 @@
   "id": "ovl1:020c1a1c",
   "jp": "クラスの委員長。@マジメで、いつも@ボクたちのことを@注意してくる。@ピアノが弾ける。@少しビックリ。",
   "ptr": "020bee88",
-  "en": "The Class Rep. Serious,@and always getting@after us. She can play@the piano. Kind of a@surprise."
+  "en": "The Class Rep. Serious@and always getting@after us. She can play@the piano. Kind of a@surprise."
  },
  {
   "id": "ovl1:020c1a80",
   "jp": "勉強もスポーツも@できる、ちょっと@キザなやつ。@バイオリンを習っ@てるなんて、やっ@ぱりキザなやつ。",
   "ptr": "020bee3c",
-  "en": "Good at both@schoolwork and sports.@Kind of a show-off. He@even takes violin@lessons. Yep, a@show-off."
+  "en": "Good at schoolwork@and sports alike.@Kind of a show-off. He@even takes violin@lessons. Yep, a@show-off."
  },
  {
   "id": "ovl1:020c1ae4",
@@ -1751,7 +1751,7 @@
   "id": "ovl1:020c1bb4",
   "jp": "いつも、空を見て@ばかりいるけど@大人になったら@パイロットに@なりたいみたい。@おじいちゃんが@心配だけど…",
   "ptr": "020bee78",
-  "en": "Always looking at the@sky. Seems he wants to@be a pilot when he@grows up. I'm worried@about his grandpa,@though..."
+  "en": "Always looking at the@sky. It seems he wants@to be a pilot when he@grows up. I'm worried@about his grandpa,@though..."
  },
  {
   "id": "ovl1:020c1c20",
@@ -1769,7 +1769,7 @@
   "id": "ovl1:020c1cfc",
   "jp": "クラスの委員長。@マジメで、いつも@ボクたちのことを@注意してくる。@ピアノが弾ける。@少しビックリ。@体育は苦手。",
   "ptr": "020bee8c",
-  "en": "The Class Rep. Serious,@and always getting@after us. She can play@the piano. Kind of a@surprise. Bad at P.E."
+  "en": "The Class Rep. Serious@and always getting@after us. She can play@the piano. Kind of a@surprise. Bad at P.E."
  },
  {
   "id": "ovl1:020c1d6c",
@@ -1781,13 +1781,13 @@
   "id": "ovl1:020c1ddc",
   "jp": "乱暴者でクラスの@ガキ大将きどりの@イヤなやつ。@c委員長cたちとは@幼なじみらしい。@実はかわいい妹が@いるんだって。",
   "ptr": "020bee10",
-  "en": "A bully who acts like@the boss of the class. A@real jerk. Grew up with@the {Class Rep} and her@friends, it seems. Has@a cute little sister,@actually."
+  "en": "A bully who acts like@he runs the class. A@real jerk. Grew up with@the {Class Rep} and her@friends, it seems. Has@a cute little sister,@actually."
  },
  {
   "id": "ovl1:020c1e50",
   "jp": "一緒にひみつ基地@を作った仲間。@いつもみんなを@笑わせてくれるけ@ど、ふざけすぎて@先生やc委員長cに@よく注意される。",
   "ptr": "020bedc4",
-  "en": "We built the secret@base together. Always@makes everybody laugh,@but he clowns around@too much, so our@teacher and the {Class@Rep} often scold him."
+  "en": "We built the secret@base together. Always@makes everyone laugh,@but he clowns around@too much, so our@teacher and the {Class@Rep} often scold him."
  },
  {
   "id": "ovl1:020c1ec4",
@@ -1799,7 +1799,7 @@
   "id": "ovl1:020c1f3c",
   "jp": "いつも本ばっかり@読んでいて@何を考えているか@分からない。@町の七不思議を@集めてるけど…@あれってどこまで@ホントなのかな？",
   "ptr": "020bee60",
-  "en": "Always reading books. I@can't tell what she's@thinking. She collects@the town's Seven@Mysteries, but... how@much of that is true?"
+  "en": "Always reading books.@I can't tell what she's@thinking. She collects@the town's Seven@Mysteries, but... how@much of that is true?"
  },
  {
   "id": "ovl1:020c1fb8",
@@ -1823,7 +1823,7 @@
   "id": "ovl1:020c2130",
   "jp": "いつも、空を見て@ばかりいるけど@大人になったら@パイロットに@なりたいみたい。@おじいちゃんとの@約束を守るために@がんばってる。",
   "ptr": "020bee80",
-  "en": "Always looking at the@sky. Seems he wants to@be a pilot when he@grows up. He's@working hard to keep@his promise to his@grandpa."
+  "en": "Always looking at the@sky. It seems he wants@to be a pilot when he@grows up. He's@working hard to keep@his promise to his@grandpa."
  },
  {
   "id": "ovl1:020c21b0",
@@ -1847,7 +1847,7 @@
   "id": "ovl1:020c2338",
   "jp": "クラスの委員長。@マジメなだけだと@思ってたけど…@ホントは意外と@おっちょこちょい@だったりもする。@なんだかとっても@仲良くなれそう。",
   "ptr": "020bee90",
-  "en": "The Class Rep. I@thought she was@nothing but serious,@but... she's actually@kind of a scatterbrain,@too. I think we could be@really good friends."
+  "en": "The Class Rep. I@thought she was@nothing but serious,@but... she's actually@kind of a scatterbrain,@too. I think we could@be really good friends."
  },
  {
   "id": "ovl1:020c23bc",
@@ -1877,7 +1877,7 @@
   "id": "ovl1:020c25d4",
   "jp": "いつも、空を見て@ばかりいるけど@大人になったら@パイロットに@なりたいみたい。@おじいちゃんが@いなくなってから@落ち込んでる@みたいだけど…",
   "ptr": "020bee7c",
-  "en": "Always looking at the@sky. Seems he wants to@be a pilot when he@grows up. He's been@down ever since his@grandpa's been gone..."
+  "en": "Always looking at the@sky. It seems he wants@to be a pilot when he@grows up. He's been@down ever since his@grandpa's been gone..."
  },
  {
   "id": "ovl1:020c2660",
@@ -1895,7 +1895,7 @@
   "id": "ovl1:020c2778",
   "jp": "乱暴者でクラスの@ガキ大将きどりの@イヤなやつ。@c委員長cたちとは@幼なじみらしい。@実はかわいい妹が@いるんだって。@c*16cとは@永遠のライバル。",
   "ptr": "020bee14",
-  "en": "A bully who acts like@the boss of the class. A@real jerk. Grew up with@the {Class Rep} and her@friends, it seems. Has@a cute little sister,@actually. c*16c's@eternal rival."
+  "en": "A bully who acts like@he runs the class. A@real jerk. Grew up with@the {Class Rep} and her@friends, it seems. Has@a cute little sister,@actually. c*16c's@eternal rival."
  },
  {
   "id": "ovl1:020c2804",
@@ -1937,13 +1937,13 @@
   "id": "ovl1:020c2b68",
   "jp": "勉強もスポーツも@できる、ちょっと@キザなやつ。@バイオリンを習っ@てるなんて、やっ@ぱりキザなやつ。@幼稚園のときの@c戸田先生cが好き@だったらしい。",
   "ptr": "020bee40",
-  "en": "Good at both@schoolwork and sports.@Kind of a show-off. He@even takes violin@lessons. Yep, a@show-off. Had a crush@on {Toda-sensei} back@in kindergarten, it@seems."
+  "en": "Good at schoolwork@and sports alike.@Kind of a show-off. He@even takes violin@lessons. Yep, a@show-off. Had a crush@on {Toda-sensei} back@in kindergarten, it@seems."
  },
  {
   "id": "ovl1:020c2bfc",
   "jp": "一緒にひみつ基地@を作った仲間。@いつもみんなを@笑わせてくれるけ@ど、ふざけすぎて@先生やc委員長cに@よく注意される。@うわばきに変な@ラクガキしてる。",
   "ptr": "020bedc8",
-  "en": "We built the secret@base together. Always@makes everybody laugh,@but he clowns around@too much, so our@teacher and the {Class@Rep} often scold him.@Has weird doodles on@his indoor shoes."
+  "en": "We built the secret@base together. Always@makes everyone laugh,@but he clowns around@too much, so our@teacher and the {Class@Rep} often scold him.@Has weird doodles on@his indoor shoes."
  },
  {
   "id": "ovl1:020c2c90",
@@ -1961,7 +1961,7 @@
   "id": "ovl1:020c2dd0",
   "jp": "勉強もスポーツも@できる、ちょっと@キザなやつ。@バイオリンを習っ@てるなんて、やっ@ぱりキザなやつ。@次はcきよみ先生cが@好きなんだとか。@年上なら誰でも@いいってこと…？",
   "ptr": "020bee44",
-  "en": "Good at both@schoolwork and sports.@Kind of a show-off. He@even takes violin@lessons. Yep, a@show-off. Now he likes@{Kiyomi-sensei}, I@hear. So anyone older@will do...?"
+  "en": "Good at schoolwork@and sports alike.@Kind of a show-off. He@even takes violin@lessons. Yep, a@show-off. Now he likes@{Kiyomi-sensei}, I@hear. So anyone older@will do...?"
  },
  {
   "id": "ovl1:020c2e7c",

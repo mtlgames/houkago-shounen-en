@@ -32,14 +32,20 @@ def draw(arc):
 
 
 def photo(p):
-    """One line in the 17 px white strip under the photo, sheared (not rotated: stays crisp) to its slope."""
+    """One line in the 17 px white strip under the photo; whole letters step down its slope (not rotated: stays crisp)."""
     def mid(x):
         return round(229 - (x - 70) * 0.115)
 
+    def paper(x):
+        return p.pal[p.ix[mid(x) - 3:mid(x) + 4, x]].astype(float).mean(0)
+
+    left, right = (np.mean([paper(x) for x in xs], 0) for xs in (range(62, 68), range(210, 216)))
     for x in range(68, 210):
-        p.inpaint((x, mid(x) - 6, 1, 13), axis="y")
+        t = (x - 65) / 148
+        p.put(x, mid(x) - 6, np.broadcast_to(left * (1 - t) + right * t, (13, 1, 3)), np.ones((13, 1), bool))
     ink = p.near((96, 80, 80))
     m = gfxdraw.mask("Come home for our sunset sometimes", "helv8", None, 0, False)
     x = 140 - m.shape[1] // 2
-    for c in range(m.shape[1]):
-        p.ink(x + c, mid(x + c) - 5, m[:, c:c + 1], ink)
+    edges = np.flatnonzero(np.diff(np.pad(m.any(0), 1).astype(int)))
+    for a, b in edges.reshape(-1, 2):  # a letter's first and end column
+        p.ink(x + a, mid(x + (a + b) // 2) - 5, m[:, a:b], ink)

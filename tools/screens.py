@@ -59,7 +59,7 @@ screen("caps", "menu_caps", 760, each("down16", 20))
 screen("sweets", "menu_sweets", 760, each("down16", 20))
 screen("menko", "menu_menko", 760, {"name": grid("*", "down16"), "text": grid("y60 *", "down16"), "help": "start90 *"})
 screen("cars", "menu_cars", 760, {"name": grid("*", "down16"), "text": grid("y60 *", "down16"), "help": "start90 *"})
-screen("album", "menu_album", 560, {"list": each("down16", 23)})
+screen("album", "menu_album", 560, {"list": each("down40", 23)})
 screen("photos", "menu_album", 560, {f"p{k:02d}": "down16 " * k + "a110 *" for k in range(23)}, "both")
 screen("friends", "menu_friends", 560, each("down16", 22))
 MEMO = [0x020BEDBC + 4 * k for k in range(66)]  # ovl1: which memo a friend has depends on the story, so every entry is shown in turn
@@ -273,6 +273,8 @@ def sheets(names):
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] in (["run"], ["run-en"]):
+        import tour
+        tour.strings()  # the build may have moved the code strings: a list of the old addresses credits the wrong ones
         sys.exit(play(a[1:] or list(SCREENS), ("en", "jp") if a[0] == "run" else ("en",)))
     elif a[:1] == ["sheets"]:
         sheets(a[1:] or list(SCREENS))

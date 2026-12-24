@@ -32,6 +32,7 @@ def load(path=BDF):
 
 
 FONT = {**load(), "`": (1, [])}  # no text uses a backtick: it is a 1-px space that lines up the shop's prices
+FONT['"'] = (5, FONT['"'][1])  # BDF: 4, which glues it to the next letter
 
 
 def width(cell):

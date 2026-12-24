@@ -191,7 +191,7 @@ def problems(entry, en, terms):
     plain = TOKEN.sub("", en)
     if JAPANESE.search(plain):
         out.append("Japanese left in the English")
-    if bad := sorted({c for c in plain if not encodable(c) and c != "\n" and not JAPANESE.match(c)}):
+    if bad := sorted({c for c in plain if not encodable(c) and c not in "\n\u3000" and not JAPANESE.match(c)}):  # U+3000: a 12 px pad
         out.append(f"unencodable characters {bad}")
     out += highlight_problems(entry, en)
     if re.search(r"\\u[0-9a-fA-F]{4}", en) or "\t" in en:

@@ -453,6 +453,14 @@ def load():
         # not the speakers: some are keys the code compares (NSD_..)
         if e.get("box", "speaker") != "speaker" and not e["en"] and "same" not in e and not KANA.search(CODES.sub("", e["jp"])):
             e["en"] = marks(e["jp"])
+        # glossary.md: a line of dots only is "......", any other run of dots "..."
+        if "...." in e.get("en", ""):
+            e["en"] = r"\n".join("......" if not CODES.sub("", line).strip(". ") else re.sub(r"\.{4,}", "...", line)
+                                 for line in e["en"].split(r"\n"))
+        if ", ..." in e.get("en", ""):  # うん、…そう: "Yeah... right", not "Yeah, ...right"
+            e["en"] = re.sub(r", \.\.\.(?=\S)", "... ", e["en"])
+        if "★" in e.get("en", ""):  # our letters are narrow: without a space the star touches the last one
+            e["en"] = re.sub(r"(?<=\S)★", " ★", e["en"])
     return script
 
 

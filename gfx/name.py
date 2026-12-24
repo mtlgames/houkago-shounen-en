@@ -32,12 +32,12 @@ def draw(arc):
         p.fill((x0, 7, x1 - x0, 14), bg)
         for y, up in ((7, -1), (20, 1)):  # rounded corners, as the original chips: take the paper above or below
             p.ix[y, [x0, x1 - 1]] = p.ix[y + up, [x0, x1 - 1]]
-        p.text(((x0 + x1) // 2, 6), word, "helv", p.near((0, 0, 0)), anchor="m")
+        p.text(((x0 + x1) // 2, 7), word, "helv", p.near((0, 0, 0)), anchor="m")
 
     # (cell, lit cell, word, font, fill rect, text top)
     keys = [(3, 4, "Hira", "helv", (3, 4, 26, 11), 2), (5, 6, "Kata", "helv", (3, 4, 26, 11), 2),
             (11, 12, "Small", "helv", (3, 3, 26, 12), 2), (20, 21, "Large", "helv", (3, 3, 26, 12), 2),
-            (13, 14, "Default", "helv8", (2, 6, 28, 13), 5), (17, 18, "OK", "helvb", (3, 6, 26, 13), 5)]
+            (13, 14, "Default", "helv8", (2, 6, 28, 13), 6), (17, 18, "OK", "helvb", (3, 6, 26, 13), 5)]
     for plain, lit, word, font, (x, y, w, h), top in keys:
         for c in (plain, lit):
             p = a.cell(17, c)
