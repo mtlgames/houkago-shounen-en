@@ -17,6 +17,9 @@ Everything starts from a cold boot; no user save is needed. `S="$(python tools/s
   its box (`docs/boxes.tsv`). `--set ID=TEXT` changes single strings of the Japanese game instead.
 - **Box shots:** `tools/debug/boxshots.py [SHOT ..]` builds it and shoots every box to `work/qa/boxes/` in a minute.
 - **Draw log:** `--script tools/lua/boxlog.lua` logs each run of characters drawn; `tools/debug/boxlog.py` reads it.
+- **Human QA:** `python -X utf8 "$S/scripts/humanqa.py" serve --orca --rom build/houkago_en.nds --play-arg=--strings=build/strings.tsv
+  --play-arg=--hook=tools/lua/playlog.lua --play-arg=--hook=tools/lua/codecover.lua --play-arg=--text-convert=tools/tour.py:convert`
+  (one line): the user plays, Page Down files a report that names the script line. Refresh the list first: `tools/tour.py strings`.
 - **Stubs:** `tools/debug/stubs.py` prints the ARM words in `warp.lua` (needs keystone-engine).
 
 The developers' own menu (state table `0x0204B7CC`, labels at `0x02050C00`) starts the same states as `warp.lua`, so it was not

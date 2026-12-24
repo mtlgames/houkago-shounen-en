@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9 done: release 1.0 is built and verified, not published. Build: sha1 `050fbdba6fe211ab68251ceedc225ad403e9c815` (2026-12-25).
+- **Phase:** 9 done: release 1.0 is published on GitHub (`v1.0`, D15). Build: sha1 `050fbdba6fe211ab68251ceedc225ad403e9c815` (2026-12-25).
 - **Done:**
   - Phase 0: hooks, guard, dump check, build and check commands, DeSmuME QA fork qa-5, xdelta3, boot route, rulings D1-D9.
   - Phase 1: formats, text locations, control codes, font, archives and the graphics-text survey are in `docs/re/`
@@ -32,8 +32,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `docs/visual-qa-brief.md`.
   - Phase 9: `release/HoukagoShounen_EN_v1.0.zip` (xdelta patch + README) from `tools/release.py`, every gate passed. Playtests of the
     32 days, minigames, shop and menus: every finding fixed or ruled in `docs/bugs.md`. English DS-menu title (D14).
-- **Next:** the user publishes `release/HoukagoShounen_EN_v1.0.zip`. Never publish without the user. After a fix: the steps below, then
-  `tools/release.py` with a new `--version`.
+  - Human QA (2026-12-25): the user played a short session (about 100 story lines, up to `S_0150`), no reports. How: `docs/re/debug.md`.
+- **Next:** player reports (`gh issue list --label bug`). After a fix: the steps below, then `tools/release.py` with a new `--version`.
+  Never publish without the user.
   - After any change to the build: `tools/screens.py run-en`, `tools/tour.py texts`, both `sheets`, then `qa_gate.py init --build build/houkago_en.nds`, `todo`,
     `vqa.py` (~25 min; unchanged text blocks are skipped, unchanged sheets keep their verdict). Wait for both runs to end first.
   - After any script edit run `tools/phase6_check.py`: it re-makes the story chapters, and a changed one needs a new verdict.
@@ -46,7 +47,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - 12 scripts are left out as unreachable (D10).
   - Names a player types with 7 wide letters can push a line past the box, as they do in the original (more often there).
   - The string viewer shows `.ws`/`.mes` text only, not overlay text; `boxshots.py` has routes to the menus.
-- **Waiting on the user:** nothing blocking. Keyboard input in the DeSmuME window (`tools/desmume/`) was not tried by
-  hand (unattended run); scripted input is proven by the selfcheck.
+- **Waiting on the user:** nothing blocking.
   - Staff roll names (`gfx/credits.py`) are the agent's most likely readings; no official romaji was found (e.g. director
     鴻上謙史 as "Kenji Kokami"). Send corrections if you know better.

@@ -39,6 +39,15 @@ def number(key):
     return f"{zlib.crc32(key.encode()):08x}"
 
 
+def convert(src, dst):
+    """humanqa.py --text-convert: the "MES <id>" lines of tools/lua/playlog.lua as "TEXT <number>"."""
+    for f in Path(src).rglob("log.txt"):
+        out = Path(dst) / f.parent.relative_to(src) / "log.txt"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        ids = re.findall(r"^MES (\S+)", f.read_text(encoding="utf-8", errors="replace"), re.M)
+        out.write_text("".join(f"TEXT {number(i)}\n" for i in ids), encoding="utf-8")
+
+
 def scripts():
     return [p.stem for p in sorted((ROOT / "script").glob("S_*.json"))]
 

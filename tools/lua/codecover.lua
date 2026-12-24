@@ -20,6 +20,8 @@ local function shown(a)
     if id and not seen[id] then
       seen[id] = true
       L.log("TEXT " .. id)
+    elseif id and L.text then
+      L.text(tonumber(id, 16)) -- humanqa.py names a string on every read
     end
   end
 end
