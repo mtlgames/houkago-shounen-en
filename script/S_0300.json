@@ -492,7 +492,7 @@
   "box": "place",
   "jp": "廃トンネル１",
   "ptr": "34f4",
-  "en": ""
+  "en": "Abandoned Tunnel 1"
  },
  {
   "id": "S_0300.ws:1016",
@@ -555,7 +555,7 @@
   "box": "place",
   "jp": "廃トンネル２",
   "ptr": "36c5",
-  "en": ""
+  "en": "Abandoned Tunnel 2"
  },
  {
   "id": "S_0300:130",
@@ -660,7 +660,7 @@
   "box": "place",
   "jp": "廃トンネル３",
   "ptr": "3af4",
-  "en": ""
+  "en": "Abandoned Tunnel 3"
  },
  {
   "id": "S_0300:158",
@@ -709,7 +709,7 @@
   "box": "place",
   "jp": "廃トンネル４",
   "ptr": "3c14",
-  "en": ""
+  "en": "Abandoned Tunnel 4"
  },
  {
   "id": "S_0300.ws:10ea",
@@ -869,7 +869,7 @@
   "box": "place",
   "jp": "廃トンネル前",
   "ptr": "4104",
-  "en": ""
+  "en": "Abandoned Tunnel"
  },
  {
   "id": "S_0300:204",

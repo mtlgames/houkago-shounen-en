@@ -3,31 +3,31 @@
   "id": "ovl1:020b1da7",
   "jp": "あられ屋のおばあちゃん",
   "max": 22,
-  "en": ""
+  "en": "Arareya Granny"
  },
  {
   "id": "ovl1:020be398",
   "jp": "君",
   "ptr": "02085b18",
-  "en": ""
+  "en": "-kun"
  },
  {
   "id": "ovl1:020be39c",
   "jp": "ちゃん",
   "ptr": "02085b1c",
-  "en": ""
+  "en": "-chan"
  },
  {
   "id": "ovl1:020be3a4",
   "jp": "さん",
   "ptr": "02085b20",
-  "en": ""
+  "en": "-san"
  },
  {
   "id": "ovl1:020be3ac",
   "jp": "っちゃん",
   "ptr": "02085b24",
-  "en": ""
+  "en": "cchan"
  },
  {
   "id": "ovl1:020be690",
@@ -226,115 +226,115 @@
   "id": "ovl1:020bf38c",
   "jp": "初恋Ｆ",
   "ptr": "020bf1d4",
-  "en": ""
+  "en": "First Love F"
  },
  {
   "id": "ovl1:020bf394",
   "jp": "初恋Ｄ",
   "ptr": "020bf1cc",
-  "en": ""
+  "en": "First Love D"
  },
  {
   "id": "ovl1:020bf39c",
   "jp": "ふ菓子",
   "ptr": "020befa8 020bf2dc",
-  "en": ""
+  "en": "Fugashi"
  },
  {
   "id": "ovl1:020bf3a4",
   "jp": "カーロ",
   "ptr": "020bf0bc",
-  "en": ""
+  "en": "Carlo"
  },
  {
   "id": "ovl1:020bf3ac",
   "jp": "初恋Ｃ",
   "ptr": "020bf1c8",
-  "en": ""
+  "en": "First Love C"
  },
  {
   "id": "ovl1:020bf3b4",
   "jp": "酢イカ",
   "ptr": "020befa0 020bf2d4",
-  "en": ""
+  "en": "Pickled Squid"
  },
  {
   "id": "ovl1:020bf3bc",
   "jp": "初恋Ａ",
   "ptr": "020bf1c0",
-  "en": ""
+  "en": "First Love A"
  },
  {
   "id": "ovl1:020bf3c4",
   "jp": "初恋Ｂ",
   "ptr": "020bf1c4",
-  "en": ""
+  "en": "First Love B"
  },
  {
   "id": "ovl1:020bf3cc",
   "jp": "初恋Ｅ",
   "ptr": "020bf1d0",
-  "en": ""
+  "en": "First Love E"
  },
  {
   "id": "ovl1:020bf3d4",
   "jp": "アレグロ",
   "ptr": "020bf09c",
-  "en": ""
+  "en": "Allegro"
  },
  {
   "id": "ovl1:020bf3e0",
   "jp": "宇宙牛乳",
   "ptr": "020bf11c",
-  "en": ""
+  "en": "Space Milk"
  },
  {
   "id": "ovl1:020bf3ec",
   "jp": "凸凹牛乳",
   "ptr": "020bf114",
-  "en": ""
+  "en": "Bumpy Milk"
  },
  {
   "id": "ovl1:020bf3f8",
   "jp": "流星牛乳",
   "ptr": "020bf110",
-  "en": ""
+  "en": "Meteor Milk"
  },
  {
   "id": "ovl1:020bf404",
   "jp": "ちえの輪",
   "ptr": "020befe0",
-  "en": ""
+  "en": "Puzzle Ring"
  },
  {
   "id": "ovl1:020bf410",
   "jp": "コロッケ",
   "ptr": "020bf2c8",
-  "en": ""
+  "en": "Croquette"
  },
  {
   "id": "ovl1:020bf41c",
   "jp": "記念切手",
   "ptr": "020bf2a0",
-  "en": ""
+  "en": "Expo Stamp"
  },
  {
   "id": "ovl1:020bf428",
   "jp": "ＡＬＶ５",
   "ptr": "020bf0a4",
-  "en": ""
+  "en": "ALV5"
  },
  {
   "id": "ovl1:020bf434",
   "jp": "小さな花",
   "ptr": "020bf2b8",
-  "en": ""
+  "en": "Little Flower"
  },
  {
   "id": "ovl1:020bf440",
   "jp": "さよなら",
   "ptr": "020bf194",
-  "en": ""
+  "en": "Goodbye"
  },
  {
   "id": "ovl1:020bf44c",
@@ -347,667 +347,667 @@
   "id": "ovl1:020bf458",
   "jp": "チョーク",
   "ptr": "020bf2e0",
-  "en": ""
+  "en": "Chalk"
  },
  {
   "id": "ovl1:020bf47c",
   "jp": "空きビン５",
   "ptr": "020bf310",
-  "en": ""
+  "en": "Empty Bottle 5"
  },
  {
   "id": "ovl1:020bf488",
   "jp": "いちご牛乳",
   "ptr": "020bf100",
-  "en": ""
+  "en": "Strawberry Milk"
  },
  {
   "id": "ovl1:020bf494",
   "jp": "まきラムネ",
   "ptr": "020befc0",
-  "en": ""
+  "en": "Ramune Roll"
  },
  {
   "id": "ovl1:020bf4a0",
   "jp": "スーパーＪ",
   "ptr": "020bef54",
-  "en": ""
+  "en": "Super J"
  },
  {
   "id": "ovl1:020bf4ac",
   "jp": "ブロマイド",
   "ptr": "020bf2bc",
-  "en": ""
+  "en": "Star Photo"
  },
  {
   "id": "ovl1:020bf4b8",
   "jp": "応募ハガキ",
   "ptr": "020bf2e4",
-  "en": ""
+  "en": "Prize Postcard"
  },
  {
   "id": "ovl1:020bf4c4",
   "jp": "シノビ仮面",
   "ptr": "020bef84",
-  "en": ""
+  "en": "Shinobi Mask"
  },
  {
   "id": "ovl1:020bf4d0",
   "jp": "さくらもち",
   "ptr": "020befb8",
-  "en": ""
+  "en": "Sakuramochi"
  },
  {
   "id": "ovl1:020bf4dc",
   "jp": "空きビン１",
   "ptr": "020bf300",
-  "en": ""
+  "en": "Empty Bottle 1"
  },
  {
   "id": "ovl1:020bf4e8",
   "jp": "ギャリバー",
   "ptr": "020bef68",
-  "en": ""
+  "en": "Galliver"
  },
  {
   "id": "ovl1:020bf4f4",
   "jp": "あらじん君",
   "ptr": "020bef6c",
-  "en": ""
+  "en": "Aladdin-kun"
  },
  {
   "id": "ovl1:020bf500",
   "jp": "野球ボール",
   "ptr": "020bf29c",
-  "en": ""
+  "en": "Baseball"
  },
  {
   "id": "ovl1:020bf50c",
   "jp": "なまら牛乳",
   "ptr": "020bf12c",
-  "en": ""
+  "en": "Mighty Milk"
  },
  {
   "id": "ovl1:020bf518",
   "jp": "空きビン４",
   "ptr": "020bf30c",
-  "en": ""
+  "en": "Empty Bottle 4"
  },
  {
   "id": "ovl1:020bf524",
   "jp": "ハロー乳業",
   "ptr": "020bf0ec",
-  "en": ""
+  "en": "Hello Dairy"
  },
  {
   "id": "ovl1:020bf530",
   "jp": "空きビン２",
   "ptr": "020bf304",
-  "en": ""
+  "en": "Empty Bottle 2"
  },
  {
   "id": "ovl1:020bf53c",
   "jp": "げんき牛乳",
   "ptr": "020bf124",
-  "en": ""
+  "en": "Genki Milk"
  },
  {
   "id": "ovl1:020bf548",
   "jp": "フランシス",
   "ptr": "020bf0a0",
-  "en": ""
+  "en": "Francis"
  },
  {
   "id": "ovl1:020bf554",
   "jp": "しぼりたて",
   "ptr": "020bf10c",
-  "en": ""
+  "en": "Fresh-Squeezed"
  },
  {
   "id": "ovl1:020bf560",
   "jp": "きなこアメ",
   "ptr": "020befb4",
-  "en": ""
+  "en": "Kinako Candy"
  },
  {
   "id": "ovl1:020bf56c",
   "jp": "串カステラ",
   "ptr": "020befc8",
-  "en": ""
+  "en": "Castella Stick"
  },
  {
   "id": "ovl1:020bf578",
   "jp": "探偵大作戦",
   "ptr": "020bef98",
-  "en": ""
+  "en": "Detective Mission"
  },
  {
   "id": "ovl1:020bf584",
   "jp": "ドンぐり太",
   "ptr": "020bef9c",
-  "en": ""
+  "en": "Don Gurita"
  },
  {
   "id": "ovl1:020bf590",
   "jp": "空きビン３",
   "ptr": "020bf308",
-  "en": ""
+  "en": "Empty Bottle 3"
  },
  {
   "id": "ovl1:020bf59c",
   "jp": "あんずアメ",
   "ptr": "020befa4 020bf2d8",
-  "en": ""
+  "en": "Apricot Candy"
  },
  {
   "id": "ovl1:020bf5a8",
   "jp": "昭和町の夕日",
   "ptr": "020bf180",
-  "en": ""
+  "en": "Town Sunset"
  },
  {
   "id": "ovl1:020bf5b8",
   "jp": "冒険の思い出",
   "ptr": "020bf198",
-  "en": ""
+  "en": "Our Adventure"
  },
  {
   "id": "ovl1:020bf5c8",
   "jp": "ムシャキング",
   "ptr": "020bef88",
-  "en": ""
+  "en": "Musha King"
  },
  {
   "id": "ovl1:020bf5d8",
   "jp": "十川せんきち",
   "ptr": "020bef7c",
-  "en": ""
+  "en": "Senkichi Sogawa"
  },
  {
   "id": "ovl1:020bf5e8",
   "jp": "思い出の写真",
   "ptr": "020bf1d8",
-  "en": ""
+  "en": "Memory Photo"
  },
  {
   "id": "ovl1:020bf5f8",
   "jp": "ビーズの指輪",
   "ptr": "020bf2c4",
-  "en": ""
+  "en": "Bead Ring"
  },
  {
   "id": "ovl1:020bf608",
   "jp": "オレンジ牛乳",
   "ptr": "020bf0f4",
-  "en": ""
+  "en": "Orange Milk"
  },
  {
   "id": "ovl1:020bf618",
   "jp": "フルーツガム",
   "ptr": "020befbc",
-  "en": ""
+  "en": "Fruit Gum"
  },
  {
   "id": "ovl1:020bf628",
   "jp": "トンネル探検",
   "ptr": "020bf190",
-  "en": ""
+  "en": "Tunnel Trip"
  },
  {
   "id": "ovl1:020bf638",
   "jp": "ヒモつきアメ",
   "ptr": "020befb0",
-  "en": ""
+  "en": "String Candy"
  },
  {
   "id": "ovl1:020bf648",
   "jp": "のびのび牛乳",
   "ptr": "020bf0e0",
-  "en": ""
+  "en": "Carefree Milk"
  },
  {
   "id": "ovl1:020bf658",
   "jp": "ソースあられ",
   "ptr": "020befd4",
-  "en": ""
+  "en": "Sauce Arare"
  },
  {
   "id": "ovl1:020bf668",
   "jp": "コーヒー牛乳",
   "ptr": "020befe8",
-  "en": ""
+  "en": "Coffee Milk"
  },
  {
   "id": "ovl1:020bf678",
   "jp": "チョコボール",
   "ptr": "020befac",
-  "en": ""
+  "en": "Choco Ball"
  },
  {
   "id": "ovl1:020bf688",
   "jp": "おてんと参り",
   "ptr": "020bf188",
-  "en": ""
+  "en": "Sun Pilgrimage"
  },
  {
   "id": "ovl1:020bf698",
   "jp": "フルーツ牛乳",
   "ptr": "020bf128",
-  "en": ""
+  "en": "Fruit Milk"
  },
  {
   "id": "ovl1:020bf6a8",
   "jp": "Ｒ・トレーロ",
   "ptr": "020bf0c8",
-  "en": ""
+  "en": "R. Torero"
  },
  {
   "id": "ovl1:020bf6b8",
   "jp": "レーズンパン",
   "ptr": "020bf2cc",
-  "en": ""
+  "en": "Raisin Bread"
  },
  {
   "id": "ovl1:020bf6c8",
   "jp": "マシンダンＶ",
   "ptr": "020bef5c",
-  "en": ""
+  "en": "Machindan V"
  },
  {
   "id": "ovl1:020bf6d8",
   "jp": "金のエンゼル",
   "ptr": "020bf2e8",
-  "en": ""
+  "en": "Gold Angel"
  },
  {
   "id": "ovl1:020bf6e8",
   "jp": "いざ海へ！Ｂ",
   "ptr": "020bf1ac",
-  "en": ""
+  "en": "To the Sea! B"
  },
  {
   "id": "ovl1:020bf6f8",
   "jp": "いざ海へ！Ａ",
   "ptr": "020bf1a8",
-  "en": ""
+  "en": "To the Sea! A"
  },
  {
   "id": "ovl1:020bf708",
   "jp": "粉末ジュース",
   "ptr": "020befc4",
-  "en": ""
+  "en": "Juice Powder"
  },
  {
   "id": "ovl1:020bf718",
   "jp": "大自然ミルク",
   "ptr": "020bf0f8",
-  "en": ""
+  "en": "Big Nature Milk"
  },
  {
   "id": "ovl1:020bf728",
   "jp": "放課後ミルク",
   "ptr": "020bf0e4",
-  "en": ""
+  "en": "After-School Milk"
  },
  {
   "id": "ovl1:020bf738",
   "jp": "借りた愛読書",
   "ptr": "020bf2c0",
-  "en": ""
+  "en": "Borrowed Book"
  },
  {
   "id": "ovl1:020bf748",
   "jp": "マスキエッタ",
   "ptr": "020bf0c4",
-  "en": ""
+  "en": "Maschietta"
  },
  {
   "id": "ovl1:020bf758",
   "jp": "モーモー牛乳",
   "ptr": "020bf108",
-  "en": ""
+  "en": "Moo-Moo Milk"
  },
  {
   "id": "ovl1:020bf768",
   "jp": "パワフル牛乳",
   "ptr": "020bf118",
-  "en": ""
+  "en": "Powerful Milk"
  },
  {
   "id": "ovl1:020bf778",
   "jp": "超人ライダー",
   "ptr": "020bef50",
-  "en": ""
+  "en": "Super Rider"
  },
  {
   "id": "ovl1:020bf788",
   "jp": "コインチョコ",
   "ptr": "020befd8",
-  "en": ""
+  "en": "Choco Coin"
  },
  {
   "id": "ovl1:020bf798",
   "jp": "商店の割引券",
   "ptr": "020bf2a4",
-  "en": ""
+  "en": "Discount Coupon"
  },
  {
   "id": "ovl1:020bf7a8",
   "jp": "炭酸ジュース",
   "ptr": "020bf2d0",
-  "en": ""
+  "en": "Soda"
  },
  {
   "id": "ovl1:020bf7b8",
   "jp": "三日月マスク",
   "ptr": "020bef64",
-  "en": ""
+  "en": "Crescent Mask"
  },
  {
   "id": "ovl1:020bf7c8",
   "jp": "フルミナーレ",
   "ptr": "020bf0cc",
-  "en": ""
+  "en": "Fulminare"
  },
  {
   "id": "ovl1:020bf7d8",
   "jp": "ほのぼの牛乳",
   "ptr": "020bf0e8",
-  "en": ""
+  "en": "Cozy Milk"
  },
  {
   "id": "ovl1:020bf7e8",
   "jp": "銀のエンゼル３",
   "ptr": "020bf2f4",
-  "en": ""
+  "en": "Silver Angel 3"
  },
  {
   "id": "ovl1:020bf7f8",
   "jp": "ブリキロボット",
   "ptr": "020bf18c",
-  "en": ""
+  "en": "Tin Robot"
  },
  {
   "id": "ovl1:020bf808",
   "jp": "昭和町の風景画",
   "ptr": "020bf1a0",
-  "en": ""
+  "en": "Town Painting"
  },
  {
   "id": "ovl1:020bf818",
   "jp": "Ｒ・イプシロン",
   "ptr": "020bf094",
-  "en": ""
+  "en": "R. Ypsilon"
  },
  {
   "id": "ovl1:020bf828",
   "jp": "海をめざしてＡ",
   "ptr": "020bf1b0",
-  "en": ""
+  "en": "Seaward Bound A"
  },
  {
   "id": "ovl1:020bf838",
   "jp": "ドジオとワン吉",
   "ptr": "020bef70",
-  "en": ""
+  "en": "Dojio & Wankichi"
  },
  {
   "id": "ovl1:020bf848",
   "jp": "ミラクルマンＡ",
   "ptr": "020bef74",
-  "en": ""
+  "en": "Miracleman A"
  },
  {
   "id": "ovl1:020bf858",
   "jp": "パンチャーロボ",
   "ptr": "020bef78",
-  "en": ""
+  "en": "Puncher Robo"
  },
  {
   "id": "ovl1:020bf868",
   "jp": "銀のエンゼル２",
   "ptr": "020bf2f0",
-  "en": ""
+  "en": "Silver Angel 2"
  },
  {
   "id": "ovl1:020bf878",
   "jp": "ガンダーマシン",
   "ptr": "020bef80",
-  "en": ""
+  "en": "Gunder Machine"
  },
  {
   "id": "ovl1:020bf888",
   "jp": "みんな元気でね",
   "ptr": "020bf1a4",
-  "en": ""
+  "en": "Take Care, All"
  },
  {
   "id": "ovl1:020bf898",
   "jp": "紙のグライダー",
   "ptr": "020bf2b4",
-  "en": ""
+  "en": "Paper Glider"
  },
  {
   "id": "ovl1:020bf8a8",
   "jp": "ナゾの消しゴム",
   "ptr": "020bf2b0",
-  "en": ""
+  "en": "Mystery Eraser"
  },
  {
   "id": "ovl1:020bf8b8",
   "jp": "ロート・エウロ",
   "ptr": "020bf0d4",
-  "en": ""
+  "en": "Loto Euro"
  },
  {
   "id": "ovl1:020bf8c8",
   "jp": "カミナリおやじ",
   "ptr": "020bf184",
-  "en": ""
+  "en": "Old Man Thunder"
  },
  {
   "id": "ovl1:020bf8d8",
   "jp": "冒険の果てにＡ",
   "ptr": "020bf1b8",
-  "en": ""
+  "en": "Journey's End A"
  },
  {
   "id": "ovl1:020bf8e8",
   "jp": "ビッグガンダー",
   "ptr": "020bef8c",
-  "en": ""
+  "en": "Big Gunder"
  },
  {
   "id": "ovl1:020bf8f8",
   "jp": "ニオイ消しゴム",
   "ptr": "020befdc",
-  "en": ""
+  "en": "Scented Eraser"
  },
  {
   "id": "ovl1:020bf908",
   "jp": "昭和町の絵葉書",
   "ptr": "020bf19c",
-  "en": ""
+  "en": "Town Postcard"
  },
  {
   "id": "ovl1:020bf918",
   "jp": "マスコット人形",
   "ptr": "020bf2a8",
-  "en": ""
+  "en": "Mascot Doll"
  },
  {
   "id": "ovl1:020bf928",
   "jp": "海をめざしてＢ",
   "ptr": "020bf1b4",
-  "en": ""
+  "en": "Seaward Bound B"
  },
  {
   "id": "ovl1:020bf938",
   "jp": "ロカタンスキー",
   "ptr": "020bf098",
-  "en": ""
+  "en": "Rockatansky"
  },
  {
   "id": "ovl1:020bf958",
   "jp": "ルクサス９２９",
   "ptr": "020bf0b0",
-  "en": ""
+  "en": "Luxas 929"
  },
  {
   "id": "ovl1:020bf968",
   "jp": "銀のエンゼル５",
   "ptr": "020bf2fc",
-  "en": ""
+  "en": "Silver Angel 5"
  },
  {
   "id": "ovl1:020bf978",
   "jp": "銀のエンゼル４",
   "ptr": "020bf2f8",
-  "en": ""
+  "en": "Silver Angel 4"
  },
  {
   "id": "ovl1:020bf988",
   "jp": "メロンミックス",
   "ptr": "020bf104",
-  "en": ""
+  "en": "Melon Mix"
  },
  {
   "id": "ovl1:020bf998",
   "jp": "りんご果汁牛乳",
   "ptr": "020bf0f0",
-  "en": ""
+  "en": "Apple Juice Milk"
  },
  {
   "id": "ovl1:020bf9a8",
   "jp": "パッション牛乳",
   "ptr": "020bf0fc",
-  "en": ""
+  "en": "Passion Milk"
  },
  {
   "id": "ovl1:020bf9b8",
   "jp": "カセットテープ",
   "ptr": "020bf2ac",
-  "en": ""
+  "en": "Cassette Tape"
  },
  {
   "id": "ovl1:020bf9c8",
   "jp": "冒険の果てにＢ",
   "ptr": "020bf1bc",
-  "en": ""
+  "en": "Journey's End B"
  },
  {
   "id": "ovl1:020bf9d8",
   "jp": "銀のエンゼル１",
   "ptr": "020bf2ec",
-  "en": ""
+  "en": "Silver Angel 1"
  },
  {
   "id": "ovl1:020bf9e8",
   "jp": "器動戦士ギンガム",
   "ptr": "020bef58",
-  "en": ""
+  "en": "Warrior Gingam"
  },
  {
   "id": "ovl1:020bf9fc",
   "jp": "トドロキ・ムサシ",
   "ptr": "020bef60",
-  "en": ""
+  "en": "Musashi Todoroki"
  },
  {
   "id": "ovl1:020bfa10",
   "jp": "マスキエッタＧ３",
   "ptr": "020bf0d0",
-  "en": ""
+  "en": "Maschietta G3"
  },
  {
   "id": "ovl1:020bfa24",
   "jp": "ブラック・ジョー",
   "ptr": "020bef94",
-  "en": ""
+  "en": "Black Joe"
  },
  {
   "id": "ovl1:020bfa38",
   "jp": "ラーメンスナック",
   "ptr": "020befcc",
-  "en": ""
+  "en": "Ramen Snack"
  },
  {
   "id": "ovl1:020bfa4c",
   "jp": "スティックゼリー",
   "ptr": "020befd0",
-  "en": ""
+  "en": "Jelly Stick"
  },
  {
   "id": "ovl1:020bfa60",
   "jp": "超マシンダン合金",
   "ptr": "020befe4",
-  "en": ""
+  "en": "Machindan Alloy"
  },
  {
   "id": "ovl1:020bfa74",
   "jp": "クラマーレ４００",
   "ptr": "020bf0c0",
-  "en": ""
+  "en": "Clamare 400"
  },
  {
   "id": "ovl1:020bfa88",
   "jp": "サハラ・ロクシー",
   "ptr": "020bf0d8",
-  "en": ""
+  "en": "Sahara Roxy"
  },
  {
   "id": "ovl1:020bfa9c",
   "jp": "クラマーレ５００",
   "ptr": "020bf090",
-  "en": ""
+  "en": "Clamare 500"
  },
  {
   "id": "ovl1:020bfab0",
   "jp": "クーガー・Ｊ５０",
   "ptr": "020bf0a8",
-  "en": ""
+  "en": "Cougar J50"
  },
  {
   "id": "ovl1:020bfac4",
   "jp": "Ｆ・ヴェリエーロ",
   "ptr": "020bf0ac",
-  "en": ""
+  "en": "F. Veliero"
  },
  {
   "id": "ovl1:020bfad8",
   "jp": "ワグン・クライム",
   "ptr": "020bf0b4",
-  "en": ""
+  "en": "Wagn Crime"
  },
  {
   "id": "ovl1:020bfaec",
   "jp": "ヘンリー・Ｆ１５",
   "ptr": "020bf0b8",
-  "en": ""
+  "en": "Henry F15"
  },
  {
   "id": "ovl1:020bfb00",
   "jp": "デビルモンスター",
   "ptr": "020bef90",
-  "en": ""
+  "en": "Devil Monster"
  },
  {
   "id": "ovl1:020bfb14",
   "jp": "ウルトラコーヒー",
   "ptr": "020bf120",
-  "en": ""
+  "en": "Ultra Coffee"
  },
  {
   "id": "ovl1:020bfb28",
   "jp": "Ｍ１６ウィリアム",
   "ptr": "020bf0dc",
-  "en": ""
+  "en": "M16 William"
  },
  {
   "id": "ovl1:020bfb3c",
   "jp": "おもちゃのカンヅメ",
   "ptr": "020befec",
-  "en": ""
+  "en": "Toy Can"
  },
  {
   "id": "ovl1:020bfb8c",
@@ -2073,7 +2073,7 @@
   "id": "ovl1:020c3cf0",
   "jp": "めんこ",
   "ptr": "020c3c98",
-  "en": ""
+  "en": "Menko"
  },
  {
   "id": "ovl1:020c3cf8",
@@ -2191,7 +2191,7 @@
   "id": "ovl1:020c3dcc",
   "jp": "スクラッチくじ",
   "ptr": "020c3ca0",
-  "en": ""
+  "en": "Scratch Card"
  },
  {
   "id": "ovl1:020c3ddc",
@@ -2211,151 +2211,151 @@
   "id": "ovl1:020c3e1c",
   "jp": "あんずアメ　　　　　　２０円",
   "ptr": "020c3bf8 020c3c50",
-  "en": ""
+  "en": "Apricot Candy    20 yen"
  },
  {
   "id": "ovl1:020c3e3c",
   "jp": "酢イカ　　　　　　　　３０円",
   "ptr": "020c3bfc 020c3c54",
-  "en": ""
+  "en": "Pickled Squid      30 yen"
  },
  {
   "id": "ovl1:020c3e5c",
   "jp": "コーヒー牛乳　　　　１００円",
   "ptr": "020c3c00 020c3c58",
-  "en": ""
+  "en": "Coffee Milk           100 yen"
  },
  {
   "id": "ovl1:020c3e7c",
   "jp": "ヒモつきアメ　　　　　１０円",
   "ptr": "020c3c08 020c3c60",
-  "en": ""
+  "en": "String Candy      10 yen"
  },
  {
   "id": "ovl1:020c3e9c",
   "jp": "きなこアメ　　　　　　１０円",
   "ptr": "020c3c0c 020c3c64",
-  "en": ""
+  "en": "Kinako Candy     10 yen"
  },
  {
   "id": "ovl1:020c3ebc",
   "jp": "さくらもち　　　　　　２０円",
   "ptr": "020c3c10 020c3c68",
-  "en": ""
+  "en": "Sakuramochi       20 yen"
  },
  {
   "id": "ovl1:020c3edc",
   "jp": "まきラムネ　　　　　　１０円",
   "ptr": "020c3c18 020c3c70",
-  "en": ""
+  "en": "Ramune Roll        10 yen"
  },
  {
   "id": "ovl1:020c3efc",
   "jp": "粉末ジュース　　　　　１０円",
   "ptr": "020c3c1c 020c3c74",
-  "en": ""
+  "en": "Juice Powder      10 yen"
  },
  {
   "id": "ovl1:020c3f1c",
   "jp": "串カステラ　　　　　　２０円",
   "ptr": "020c3c20 020c3c78",
-  "en": ""
+  "en": "Castella Stick      20 yen"
  },
  {
   "id": "ovl1:020c3f3c",
   "jp": "ラーメンスナック　　　１０円",
   "ptr": "020c3c24 020c3c7c",
-  "en": ""
+  "en": "Ramen Snack      10 yen"
  },
  {
   "id": "ovl1:020c3f5c",
   "jp": "スティックゼリー　　　２０円",
   "ptr": "020c3c28 020c3c80",
-  "en": ""
+  "en": "Jelly Stick            20 yen"
  },
  {
   "id": "ovl1:020c3f7c",
   "jp": "ソースあられ　　　　　２０円",
   "ptr": "020c3c2c 020c3c84",
-  "en": ""
+  "en": "Sauce Arare        20 yen"
  },
  {
   "id": "ovl1:020c3f9c",
   "jp": "コインチョコ　　　　　１０円",
   "ptr": "020c3c30 020c3c88",
-  "en": ""
+  "en": "Choco Coin        10 yen"
  },
  {
   "id": "ovl1:020c3fbc",
   "jp": "？？？？　　　　　　　１０枚",
   "ptr": "020c3c34",
-  "en": ""
+  "en": "????                   10 medals"
  },
  {
   "id": "ovl1:020c3fdc",
   "jp": "？？？？　　　　　　　３０枚",
   "ptr": "020c3c38",
-  "en": ""
+  "en": "????                   30 medals"
  },
  {
   "id": "ovl1:020c3ffc",
   "jp": "フルーツガム　　　　　１０円",
   "ptr": "020c3c14 020c3c6c",
-  "en": ""
+  "en": "Fruit Gum            10 yen"
  },
  {
   "id": "ovl1:020c401c",
   "jp": "？？？？　　　　　　１００枚",
   "ptr": "020c3c3c",
-  "en": ""
+  "en": "????                     100 medals"
  },
  {
   "id": "ovl1:020c403c",
   "jp": "ニオイ消しゴム　　　　１０枚",
   "ptr": "020c3c8c",
-  "en": ""
+  "en": "Scented Eraser   10 medals"
  },
  {
   "id": "ovl1:020c405c",
   "jp": "ちえの輪　　　　　　　３０枚",
   "ptr": "020c3c90",
-  "en": ""
+  "en": "Puzzle Ring         30 medals"
  },
  {
   "id": "ovl1:020c407c",
   "jp": "チョコボール　　　　　５０円",
   "ptr": "020c3c04 020c3c5c",
-  "en": ""
+  "en": "Choco Ball          50 yen"
  },
  {
   "id": "ovl1:020c409c",
   "jp": "超マシンダン合金　　１００枚",
   "ptr": "020c3c94",
-  "en": ""
+  "en": "Machindan Alloy    100 medals"
  },
  {
   "id": "ovl1:020c40bc",
   "jp": "めんこ　　　　　　　　３０円",
   "ptr": "020c3be8 020c3c40",
-  "en": ""
+  "en": "Menko                30 yen"
  },
  {
   "id": "ovl1:020c40dc",
   "jp": "ブロマイド　　　　　　３０円",
   "ptr": "020c3bec 020c3c44",
-  "en": ""
+  "en": "Star Photo         30 yen"
  },
  {
   "id": "ovl1:020c40fc",
   "jp": "ふ菓子　　　　　　　　１０円",
   "ptr": "020c3bf4 020c3c4c",
-  "en": ""
+  "en": "Fugashi               10 yen"
  },
  {
   "id": "ovl1:020c411c",
   "jp": "スクラッチくじ　　　　１０円",
   "ptr": "020c3bf0 020c3c48",
-  "en": ""
+  "en": "Scratch Card      10 yen"
  },
  {
   "id": "ovl1:020c413c",
@@ -2428,31 +2428,31 @@
   "id": "ovl1:020c42a8",
   "jp": "ロマンス／岩崎宏美",
   "ptr": "020c42bc",
-  "en": ""
+  "en": "Romance / Hiromi Iwasaki"
  },
  {
   "id": "ovl1:020c42d4",
   "jp": "年下の男の子／キャンディーズ",
   "ptr": "020c42c4",
-  "en": ""
+  "en": "Toshishita no Otokonoko / Candies"
  },
  {
   "id": "ovl1:020c42f4",
   "jp": "木綿のハンカチーフ／太田裕美",
   "ptr": "020c42cc",
-  "en": ""
+  "en": "Momen no Handkerchief / Hiromi Ota"
  },
  {
   "id": "ovl1:020c4314",
   "jp": "およげ！たいやきくん／子門真人",
   "ptr": "020c42c0",
-  "en": ""
+  "en": "Oyoge! Taiyaki-kun / Masato Shimon"
  },
  {
   "id": "ovl1:020c4334",
   "jp": "ビューティフルサンデー／田中星児",
   "ptr": "020c42c8",
-  "en": ""
+  "en": "Beautiful Sunday / Seiji Tanaka"
  },
  {
   "id": "ovl1:020c43d0",

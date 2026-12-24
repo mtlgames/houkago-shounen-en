@@ -1919,28 +1919,28 @@
   "box": "place",
   "jp": "元町通り",
   "ptr": "4e75",
-  "en": ""
+  "en": "Motomachi Street"
  },
  {
   "id": "S_0050.ws:12aa",
   "box": "place",
   "jp": "駅前",
   "ptr": "503c",
-  "en": ""
+  "en": "Station Front"
  },
  {
   "id": "S_0050.ws:12b0",
   "box": "place",
   "jp": "昭和町商店",
   "ptr": "528a",
-  "en": ""
+  "en": "Showa-cho Store"
  },
  {
   "id": "S_0050.ws:12bc",
   "box": "place",
   "jp": "１丁目通り",
   "ptr": "540e",
-  "en": ""
+  "en": "1-Chome Street"
  },
  {
   "id": "S_0050:506",
@@ -3891,6 +3891,6 @@
   "box": "place",
   "jp": "あられ屋",
   "ptr": "785a",
-  "en": ""
+  "en": "Arareya"
  }
 ]

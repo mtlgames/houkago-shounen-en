@@ -98,8 +98,9 @@ local function install()
     for i = 1, #s do pokes[SCRIPT_NAME + i - 1] = s:byte(i) end
     pokes[SCRIPT_NAME + #s] = 0
     -- what name entry would have set: the hero is Osamu (name, nickname), class 1, a dream
-    for a, t in pairs({ [0x0206CC65] = "\130\168\130\179\130\222", [0x0206CDBE] = "\130\168\130\179\130\222",
-      [0x0206CDCD] = "\130\80", [0x0206CDD0] = "\144\230\144\182" }) do
+    local osamu = "\130\110\130\147\130\129\130\141\130\149" -- full-width letters, as the name entry types them
+    for a, t in pairs({ [0x0206CC65] = osamu, [0x0206CDBE] = osamu,
+      [0x0206CDCD] = "\130\80", [0x0206CDD0] = "\130\115\130\133\130\129\130\131\130\136\130\133\130\146" }) do
       for i = 1, #t do pokes[a + i - 1] = t:byte(i) end
     end
   end

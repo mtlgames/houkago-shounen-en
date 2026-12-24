@@ -122,6 +122,43 @@ def names_of(script):
     return out
 
 
+# ovl1 0x020B2028: what speaker (row) puts behind the name (column) of each of the 23 characters. 0 and - nothing, 1 -kun,
+# 2 -chan, 3 -san, 4 and 5 the short nickname. The game puts nothing behind a name on the name plate.
+SUFFIX = """-0040000010522224200000 0-004000005500000000000 00-04000000000000200000 000-1511112222024200000 0000-000002200000000000
+11141-51112222524200000 000000-0000000000000000 1111111-112233333300000 11111111-12222222200000 111411111-2222222200000
+0114111111-552554200000 11141111115-52254200000 000400000155-5554200000 1111111111505-554200000 11141501112222-24200000
+111111111122222-2200000 0004000000220000-000000 11141111112252554-00000 011111111102222222-0000 0114111111552222220-000
+11111111112222222200-00 111111111122222222000-0 00000000000000000000000""".split()
+
+
+def names_for(script):
+    """{speaker, None for anyone: {key or number of a character: the name as that speaker says it}}"""
+    longest = names_of(script)
+    keys = [e["jp"] for e in script["arm9"][:23]]
+    keys[2], keys[20], keys[22] = "かずゆき", "井上先生", "猫"
+    end = ["", *(longest_en(script, a) for a in ("020be398", "020be39c", "020be3a4"))]
+    nick = [n.decode("cp932") if e["en"] == "" else plain(n) for n, e in zip(gametext.nicknames(script), script["arm9"])]
+    longest.update({k: longest[n] + end[2] for n, k in enumerate(keys)}, 夢="Astronauts", 時="12", 分="59", おまいり="100", 数="100", 数２="100")
+    out = {None: longest}
+    for s, key in enumerate(keys):
+        out[f"!{key}!"] = said = dict(longest)
+        for n, other in enumerate(keys):
+            kind = 0 if SUFFIX[s][n] == "-" else int(SUFFIX[s][n])
+            said[other] = nick[n] if kind > 3 else longest[n] + end[kind]
+    out["plate"] = {**longest, **{k: longest[n] for n, k in enumerate(keys)}}
+    return out
+
+
+def longest_en(script, address):
+    e = next(e for e in script["ovl1"] if e["id"] == "ovl1:" + address)
+    return e["en"] or e["jp"]
+
+
+def plain(raw):
+    """Codes of latin.py back to letters."""
+    return "".join(latin.DECODE.get(raw[i:i + 2], "") for i in range(0, len(raw), 2))
+
+
 def px(line):
     return sum(latin.FONT[c][0] if c in latin.FONT else 12 for c in line.translate(latin.PLAIN))
 
@@ -136,13 +173,20 @@ def boxes():
     return {r[0]: {"px": int(r[2]), "lines": int(r[4]), "cells": None if r[5] == "-" else int(r[5])} for r in rows}
 
 
+def voice(names, e, g):
+    """The names as they come out in this text. names = names_for()."""
+    if g in ("speaker", "place"):
+        return names["plate"]
+    return names.get(e.get("speaker"), names[None])
+
+
 def problems(rows, table, names, field="en"):
     for i, g, e in rows:
         text = e[field]
         if not text or g not in table:
             continue
         box, code = table[g], "box" not in e
-        lines = drawn(text, names, code)
+        lines = drawn(text, voice(names, e, g), code)
         if len(lines) > box["lines"]:
             yield f"{i} {g}: {len(lines)} lines, room for {box['lines']}"
         for line in lines:
@@ -150,6 +194,8 @@ def problems(rows, table, names, field="en"):
                 yield f"{i} {g}: {px(line)} px, room for {box['px']}: {line}"
         if box["cells"] and max(cells(part) for part in re.split("[@*]", text)) > box["cells"]:
             yield f"{i} {g}: over {box['cells']} characters in the game's buffer: {text}"
+        if g == "memo" and len(gametext.english(re.sub(r"c\*\d\dc", "N" * 7, text), gametext.RAW_CODE)) > 254:
+            yield f"{i} {g}: over 254 bytes in all, the game's buffer: {text}"
 
 
 def main():
@@ -157,10 +203,10 @@ def main():
     ap.add_argument("--groups", action="store_true")
     a = ap.parse_args()
     script = gametext.load()
-    rows, names = texts(script), names_of(script)
+    rows, names = texts(script), names_for(script)
     if a.groups:
         for g in sorted({g for _, g, _ in rows}):
-            mine = [(max(map(px, drawn(e["jp"], names, "box" not in e))), len(drawn(e["jp"], names, "box" not in e)), i, e["jp"])
+            mine = [(max(map(px, drawn(e["jp"], names[None], "box" not in e))), len(drawn(e["jp"], names[None], "box" not in e)), i, e["jp"])
                     for i, k, e in rows if k == g]
             print(g, len(mine), "widest", *max(mine)[:1], max(mine)[2:], "lines", max(m[1] for m in mine), sep="\t")
         return
@@ -170,7 +216,7 @@ def main():
     TEXT.parent.mkdir(parents=True, exist_ok=True)
     with TEXT.open("w", encoding="utf-8", newline="\n") as f:
         for i, g, e in rows:
-            f.write("\t".join([i, g, *(r"\n".join(drawn(e[k], names, "box" not in e)) for k in ("jp", "en"))]) + "\n")
+            f.write("\t".join([i, g, *(r"\n".join(drawn(e[k], voice(names, e, g), "box" not in e)) for k in ("jp", "en"))]) + "\n")
     bad = list(problems(rows, boxes(), names))
     for key in ROOM_KEYS:
         if len({e["en"] for _, _, e in rows if e["jp"] == key}) > 1:
