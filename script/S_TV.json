@@ -379,7 +379,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ、ちょっとね。",
-  "en": "Heh heh heh, just a little something."
+  "en": "Heh heh heh, oh, you know..."
  },
  {
   "id": "S_TV:98",
@@ -534,7 +534,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "おや？　!co11!おさむ!!co15。\\nどうしたんですか？　そのテレビ。",
-  "en": "Oh? !co11!おさむ!!co15.\\nWhat is the matter with that TV?"
+  "en": "Oh? !co11!おさむ!!co15. May I ask what\\nyou are doing with that TV?"
  },
  {
   "id": "S_TV:140",
@@ -556,7 +556,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "また新たなナゾですね？",
-  "en": "So this is yet another new mystery?"
+  "en": "So this is yet another mystery?"
  },
  {
   "id": "S_TV:146",
@@ -644,7 +644,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うるさいなあ…\\n!co11!まゆみ!!co15には関係ないだろ。",
-  "en": "Y-you're so noisy...\\nIt's none of your business, !co11!まゆみ!!co15."
+  "en": "Oh, p-pipe down...\\nIt's none of your business, !co11!まゆみ!!co15."
  },
  {
   "id": "S_TV:170",
@@ -927,7 +927,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　うん、ちょっとね。",
-  "en": "Huh? Oh, just a little something."
+  "en": "Huh? Oh, you know..."
  },
  {
   "id": "S_TV:248",
@@ -986,7 +986,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!おさむ!!co15…？　あんた\\nそんなもの運んで何してるの？",
-  "en": "!co11!おさむ!!co15...? What're you doing,\\nhauling that thing around?"
+  "en": "!co11!おさむ!!co15...? What're ya doin',\\nhaulin' that thing around?"
  },
  {
   "id": "S_TV:264",
@@ -1015,7 +1015,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "それ、どこまで運ぶの？\\nあたしも少し手伝ってあげるよ！",
-  "en": "How far are you hauling it? I'll give you a hand!"
+  "en": "How far ya haulin' it? I'll give ya a hand!"
  },
  {
   "id": "S_TV:272",
@@ -1043,7 +1043,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ホントに大丈夫？\\n!co11!おさむ!!co15って、力弱そうだし…",
-  "en": "You really okay? I mean,\\nyou look kinda weak, !co11!おさむ!!co15..."
+  "en": "Ya really okay? I mean,\\nya look kinda weak, !co11!おさむ!!co15..."
  },
  {
   "id": "S_TV:280",

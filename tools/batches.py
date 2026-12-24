@@ -129,7 +129,7 @@ def story(synopsis):
                 for path in sorted(SCRIPT.glob(g)):
                     doc = json.loads(path.read_text(encoding="utf-8"))
                     out[-1][1].extend(doc[ENTRIES] if isinstance(doc, dict) else doc)
-    return out
+    return [c for c in out if c[1]]  # headings of the synopsis that are no chapter
 
 
 def encodable(char):

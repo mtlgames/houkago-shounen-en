@@ -504,7 +504,7 @@
   "speaker": "!よしお!",
   "jp": "もう、おなかペコペコだよ～。",
   "ptr": "39a9",
-  "en": "I'm sooo hungry,\\nmy tummy's flat as a pancake..."
+  "en": "Awww, I'm sooo hungry,\\nmy tummy's all empty..."
  },
  {
   "id": "S_0070.ws:1338",
@@ -1245,7 +1245,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0070:326",
@@ -1273,7 +1273,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "残してきたんだよね～。",
-  "en": "I left mine and saved it."
+  "en": "...'cause I didn't eat mine at luuunch!"
  },
  {
   "id": "S_0070:334",
@@ -1410,7 +1410,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0070:372",
@@ -1594,7 +1594,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "なんだか元気がないし\\nごはんも、ぜんぜん食べてくれないし…",
-  "en": "It's got no pep, and it\\nwon't eat its food at all..."
+  "en": "It's all droopy, and it won't eat its food at all..."
  },
  {
   "id": "S_0070:424",
@@ -1671,7 +1671,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "もう…　!co11!かずゆき!!co15は\\nいつも一言多いんだよぉ～。",
-  "en": "Geeez... You always say\\none thing too many, !co11!かずゆき!!co15."
+  "en": "Geeez... You never know\\nwhen to stop talking, !co11!かずゆき!!co15."
  },
  {
   "id": "S_0070:446",
@@ -1967,7 +1967,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0070:530",
@@ -1982,7 +1982,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0070:534",
@@ -2117,7 +2117,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "どこにもいないな…",
-  "en": "Not a whisker of it anywhere..."
+  "en": "There's no sign of it anywhere..."
  },
  {
   "id": "S_0070:572",
@@ -2285,7 +2285,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "う、うそでしょう？",
-  "en": "Y-you're fibbing, right?"
+  "en": "N-no way... That's not true, is it?"
  },
  {
   "id": "S_0070:620",
@@ -2817,7 +2817,7 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "うん…　だってお姉ちゃん\\nうるさいんだもん。",
-  "en": "Mm-hm... 'Cause my sister nags so much."
+  "en": "We do, too... 'Cause my sister nags so much."
  },
  {
   "id": "S_0070:760",
@@ -3102,14 +3102,14 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "…あと、たまに寝グセが\\nついてるんだって。",
-  "en": "...And sometimes he's got bed hair, she said."
+  "en": "...And sometimes he's got bedhead, she said."
  },
  {
   "id": "S_0070:830",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ね、寝グセ…？",
-  "en": "B-bed hair...?"
+  "en": "B-bedhead...?"
  },
  {
   "id": "S_0070:832",
@@ -3224,7 +3224,7 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "でも、ちょっと食いしん坊で\\n怖がり屋さんだって言ってたよ。",
-  "en": "But she said he's kind of a piggy,\\nand he gets scared easy."
+  "en": "But she said he's kind of a big\\neater, and he gets scared easy."
  },
  {
   "id": "S_0070:864",
@@ -3297,7 +3297,7 @@
   "speaker": "!のりこ!",
   "jp": "う、うん…",
   "same": "S_0060:302",
-  "en": ""
+  "en": "N-no..."
  },
  {
   "id": "S_0070:884",
@@ -3333,7 +3333,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "な、なんだ…　!co11!おさむ!!co15か。\\nビックリさせないでよね、もう～！",
-  "en": "Oh... It's just you, !co11!おさむ!!co15.\\nJeez, don't scare me like that!"
+  "en": "O-oh... It's just you, !co11!おさむ!!co15.\\nJeez, don't scare me like that!"
  },
  {
   "id": "S_0070:894",
@@ -3644,14 +3644,14 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "えっ、何よそれ？\\nムリに決まってるじゃない。",
-  "en": "What? What is that? Obviously impossible."
+  "en": "What? A hundred?\\nBut that is obviously impossible."
  },
  {
   "id": "S_0070:982",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ホントかどうか、試してみようと\\n思ったけど、や～めた。",
-  "en": "I had thought to test whether\\nit was true, but... I quit."
+  "en": "I had thought to test whether\\nit was true, but... never mind."
  },
  {
   "id": "S_0070:984",
@@ -3688,7 +3688,7 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "うっ…うっ…\\nまゆちゃ～ん…",
-  "en": "Hic... hic... Mayu-chaaan..."
+  "en": "Sniff... sob... Mayu-chaaan..."
  },
  {
   "id": "S_0070:994",
@@ -3773,7 +3773,7 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "!co11!まゆみ!!co15…\\nうっ…うっ…",
-  "en": "!co11!まゆみ!!co15... Hic... hic..."
+  "en": "!co11!まゆみ!!co15... Sniff... sob..."
  },
  {
   "id": "S_0070:1018",
@@ -4014,7 +4014,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうか。　そうだね！",
-  "en": "Yeah. Yeah, you're right!"
+  "en": "Oh, I get it. Yeah, you're right!"
  },
  {
   "id": "S_0070:1086",

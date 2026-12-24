@@ -583,7 +583,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "そういや昔…\\nどっかへ持って行ったような…",
-  "en": "Come to think of it, way back when...\\nI believe I took it off somewhere..."
+  "en": "Come to think of it, way back when...\\nI feel like I took it somewhere..."
  },
  {
   "id": "S_HEvent19:154",
@@ -677,7 +677,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "男の友情ってやつに、距離は関係ない\\nどこにいたって変らない…",
-  "en": "Distance means nothing to men's friendship.\\nIt stays the same wherever you are..."
+  "en": "Distance can't touch a friendship\\nbetween men, wherever they are..."
  },
  {
   "id": "S_HEvent19:180",

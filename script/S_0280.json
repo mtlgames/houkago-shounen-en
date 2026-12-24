@@ -881,7 +881,7 @@
   "box": "place",
   "jp": "山道（下）",
   "ptr": "4f35",
-  "en": "Lower Mountain Path"
+  "en": "Lower Hill Path"
  },
  {
   "id": "S_0280:230",
@@ -902,7 +902,7 @@
   "box": "say",
   "speaker": "",
   "jp": "　　　　　　　バーカ",
-  "en": "DUMMY!"
+  "en": "                            DUMMY!"
  },
  {
   "id": "S_0280:236",
@@ -937,7 +937,7 @@
   "box": "say",
   "speaker": "",
   "jp": "　　　おてんと参り１００回目！",
-  "en": "Sun Pilgrimage, 100th time!"
+  "en": "              Sun Pilgrimage, 100th time!"
  },
  {
   "id": "S_0280:246",

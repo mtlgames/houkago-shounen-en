@@ -558,7 +558,7 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "アイドルって、華やかでステキよね～。",
-  "en": "Idols are so glamorous. Isn't it lovely?"
+  "en": "Idols are so glamorous and lovely, aren't they?"
  },
  {
   "id": "S_0020:142",
@@ -614,7 +614,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そんなのいないってば～…！",
-  "en": "I told you, there's nobody like that...!"
+  "en": "There's nobody like that, honest...!"
  },
  {
   "id": "S_0020:158",
@@ -749,7 +749,7 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…フフフ、調子いいんだから。",
-  "en": "...Hehe. You little opportunist."
+  "en": "...Hehe. Well, you sure changed your tune."
  },
  {
   "id": "S_0020:196",
@@ -891,7 +891,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うふっ、おいしそうなコロッケ！\\n早く食べたいね。",
-  "en": "Hee hee, what a yummy-looking\\ncroquette! I can't wait to eat it."
+  "en": "Hee hee, what a yummy-looking croquette!\\nMayu can't wait to eat it."
  },
  {
   "id": "S_0020:236",
@@ -1010,7 +1010,7 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "お姉ちゃん、猫だっこしてる。",
-  "en": "My sister's... hugging a kitty."
+  "en": "My sister's... holding a kitty."
  },
  {
   "id": "S_0020:270",

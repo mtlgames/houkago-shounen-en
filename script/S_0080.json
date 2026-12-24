@@ -499,7 +499,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "まあな～。",
-  "en": "Yeah, pretty great!"
+  "en": "Yeah, you bet!"
  },
  {
   "id": "S_0080:128",
@@ -750,7 +750,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうだったんだ～。",
-  "en": "So that's how it was."
+  "en": "So that's how you got started."
  },
  {
   "id": "S_0080:198",
@@ -908,7 +908,7 @@
   "speaker": "!おさむ!",
   "jp": "さ、さあ…",
   "same": "S_0020c:156",
-  "en": ""
+  "en": "I-I'm not sure..."
  },
  {
   "id": "S_0080:234",
@@ -1120,7 +1120,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "この前もね、カーテンに登っちゃって\\nたいへんだったのよ。",
-  "en": "Just the other day, the little thing\\nclimbed up the curtains. It was awful!"
+  "en": "Just the other day, the little thing climbed\\nup the curtains. What a fuss that was!"
  },
  {
   "id": "S_0080:294",
@@ -1163,7 +1163,7 @@
   "speaker": "!おさむ!",
   "jp": "そっか…",
   "same": "S_0020c:976",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "S_0080:306",
@@ -2063,7 +2063,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ミルクよ。\\nまだ小さいし。",
-  "en": "Milk. Still so little, you see."
+  "en": "Milk. It's still so little, you see."
  },
  {
   "id": "S_0080:546",
@@ -2123,7 +2123,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ、ふ～ん…　そうなんだ。",
-  "en": "O-oh... Is that so."
+  "en": "O-oh... You don't say..."
  },
  {
   "id": "S_0080:562",
@@ -2298,7 +2298,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "七不思議になってるなんて\\n知らなかったな～。",
-  "en": "I had no idea it turned into\\none of the Seven Mysteries."
+  "en": "I had no idea it had turned into\\none of the Seven Mysteries."
  },
  {
   "id": "S_0080:612",
@@ -2404,7 +2404,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "そしたら、お母さん\\n文通相手ができたと思って",
-  "en": "So Mom thought she'd\\ngot herself a real pen pal..."
+  "en": "So Mom thought she'd\\ngotten herself a real pen pal..."
  },
  {
   "id": "S_0080:642",
@@ -2509,7 +2509,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ま、会いたい人に会えるっていうのは\\nあとから誰かがつけたんだろうけどね。",
-  "en": "The bit about meeting whoever you want\\nto meet, I bet somebody added later."
+  "en": "The bit about meeting whoever you want\\nto see, I bet somebody added later."
  },
  {
   "id": "S_0080:672",
@@ -2517,7 +2517,7 @@
   "speaker": "!おさむ!",
   "jp": "そうだったんだ…",
   "same": "S_0060:190",
-  "en": ""
+  "en": "So that's what happened..."
  },
  {
   "id": "S_0080:674",
@@ -2595,7 +2595,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "手紙って、返事を待ってる間が\\nドキドキして楽しいのよね。",
-  "en": "With letters, the fun part's waiting for\\nthe answer with your heart going thump."
+  "en": "The fun part of letters is how your heart\\npounds while you wait for an answer."
  },
  {
   "id": "S_0080:696",
@@ -2744,7 +2744,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0080:738",
@@ -2988,14 +2988,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あの棚、いつも貸し出し中だけど…\\nそんなにおもしろい本なのかな？",
-  "en": "That shelf's always lent out...\\nAre those books really that good?"
+  "en": "The books on that shelf are always out...\\nAre they really that good?"
  },
  {
   "id": "S_0080:804",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "新しいマンガ、早く入らないかな～？",
-  "en": "I hope they get some new manga in soon."
+  "en": "I hope they get some new comics in soon."
  },
  {
   "id": "S_0080:806",
@@ -3072,7 +3072,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "みんな、七不思議のこと\\nけっこう信じてたみたいだけど…",
-  "en": "Everybody seemed to believe in the\\nSeven Mysteries pretty much, but..."
+  "en": "Everybody really seemed to believe\\nin the Seven Mysteries, but..."
  },
  {
   "id": "S_0080:828",
@@ -3107,7 +3107,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "郵便屋さんって、いつも\\n何時に来てるんだろう？",
-  "en": "I wonder what time the mailman always comes."
+  "en": "I wonder what time the mailman usually comes."
  },
  {
   "id": "S_0080:838",

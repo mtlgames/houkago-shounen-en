@@ -1221,7 +1221,7 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "う、うん…",
-  "en": "M-mm-hm..."
+  "en": "U-um... Mm-hm..."
  },
  {
   "id": "S_0060:304",
@@ -1256,7 +1256,7 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "う、うん！",
-  "en": "M-mm-hm!"
+  "en": "O-okay!"
  },
  {
   "id": "S_0060:314",
@@ -1292,7 +1292,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あははは、何やってんの～？\\nダンボールなんか持って。",
-  "en": "Ahahaha, what are you dooing?\\nWhy've you got a cardboard box?"
+  "en": "Ahahaha, what are you doiiing?\\nWhy've you got a cardboard box?"
  },
  {
   "id": "S_0060:324",
@@ -1373,7 +1373,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0060:346",
@@ -1482,7 +1482,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やった～！　大成功～～！！",
-  "en": "Hooray! A huge successss!!"
+  "en": "Hooray! I did iiit!!"
  },
  {
   "id": "S_0060:374",

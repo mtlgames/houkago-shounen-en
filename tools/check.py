@@ -4,9 +4,11 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+SLOW = "test_longer_text"  # a third of test_text.py: its own process
 files = sorted((ROOT / "tests").glob("test_*.py"))
-runs = [subprocess.Popen([sys.executable, "-X", "utf8", "-m", "pytest", "-q", "-p", "no:cacheprovider", str(f)], cwd=ROOT,
-                         stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8") for f in files]
-for f, run in zip(files, runs):
-    print(f.name, run.communicate()[0], sep="\n")
+jobs = [(f.name, [str(f), "--deselect", f"tests/test_text.py::{SLOW}"]) for f in files] + [(SLOW, [f"tests/test_text.py::{SLOW}"])]
+runs = [subprocess.Popen([sys.executable, "-X", "utf8", "-m", "pytest", "-q", "-p", "no:cacheprovider", *args], cwd=ROOT,
+                         stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True, encoding="utf-8") for _, args in jobs]
+for (name, _), run in zip(jobs, runs):
+    print(name, run.communicate()[0], sep="\n")
 sys.exit(not files or any(run.returncode for run in runs))

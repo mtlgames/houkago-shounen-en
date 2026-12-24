@@ -540,7 +540,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、いいよ。",
   "same": "S_0100:214",
-  "en": ""
+  "en": "Okay, you can have it."
  },
  {
   "id": "S_0230:134",
@@ -655,7 +655,7 @@
   "speaker": "!おさむ!",
   "jp": "…どうしたの？",
   "same": "S_0090:222",
-  "en": ""
+  "en": "...What is it?"
  },
  {
   "id": "S_0230:166",
@@ -1127,7 +1127,7 @@
   "speaker": "!おさむ!",
   "jp": "そうだったんだ…",
   "same": "S_0060:190",
-  "en": ""
+  "en": "Oh, I didn't know that..."
  },
  {
   "id": "S_0230:286",
@@ -1491,7 +1491,7 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "うっ…うっ…\\n!co11まゆちゃん!co15…",
-  "en": "Hic... hic... !co11Mayu-chan!co15..."
+  "en": "Sniff... sob... !co11Mayu-chan!co15..."
  },
  {
   "id": "S_0230:384",
@@ -1505,7 +1505,7 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "う、うぅ…　!co11まゆちゃん!co15…\\nうっ…うっ…　元気でね…",
-  "en": "U-uuu... !co11Mayu-chan!co15... Hic... hic... Take care..."
+  "en": "U-uuu... !co11Mayu-chan!co15... Sniff... sob... Take care..."
  },
  {
   "id": "S_0230:388",
@@ -1540,7 +1540,7 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "!co11まゆちゃん!co15…\\nうっ…うっ…",
-  "en": "!co11Mayu-chan!co15... Hic... hic..."
+  "en": "!co11Mayu-chan!co15... Sniff... sob..."
  },
  {
   "id": "S_0230:398",
@@ -1561,7 +1561,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "見送り…　来てやったよ。",
-  "en": "I came... to see you off. Be grateful."
+  "en": "Figured I'd come... and see you off."
  },
  {
   "id": "S_0230:404",

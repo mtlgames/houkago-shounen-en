@@ -540,7 +540,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "!co11!たつや!!co15が…！!wa060\\n……!co11!たつや!!co15が…",
-  "en": "!co11!たつや!!co15...!!!wa060\\n......!co11!たつや!!co15 is..."
+  "en": "!co11!たつや!!co15...!!wa060 ......!co11!たつや!!co15 is..."
  },
  {
   "id": "S_0170:142",
@@ -916,7 +916,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "えっ、!co12神社!co15に行ってどうするの…！？\\n「おてんと参り」って…？",
-  "en": "What? What good is the !co12shrine!co15...!?\\nWhat's this \"Sun Pilgrimage\"...?"
+  "en": "What? What are you going to do at the\\n!co12shrine!co15...!? What's this \"Sun Pilgrimage\"...?"
  },
  {
   "id": "S_0170:248",

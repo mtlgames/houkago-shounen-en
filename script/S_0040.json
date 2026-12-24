@@ -471,7 +471,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "チャンネルを横取りされた仕返し。",
-  "en": "Payback for swipin' the TV channel on me."
+  "en": "Payback for hijackin' the TV on me."
  },
  {
   "id": "S_0040:124",
@@ -580,7 +580,7 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "「ラッキーな自動販売機」が\\nこの町のどこかにあるんですって。",
-  "en": "They say that somewhere in this town,\\nthere is a \"Lucky Vending Machine\"."
+  "en": "They say that somewhere in this town,\\nthere is a \"Lucky Vending Machine.\""
  },
  {
   "id": "S_0040:154",
@@ -766,7 +766,7 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "じゃ、また会う日まで。",
-  "en": "Until we meet again, then."
+  "en": "Until we meet again."
  },
  {
   "id": "S_0040:206",
@@ -1020,7 +1020,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あっやぁ～、オソマツでやんしたねぇ\\n甚五郎さんやぁ。",
-  "en": "Weeell now, a sorry showing on\\nmy part, good neighbor Jingoro!"
+  "en": "Weeell now, a sorry show that\\nwas, good neighbor Jingoro!"
  },
  {
   "id": "S_0040:278",
@@ -1181,7 +1181,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "アイス買いにきたのよ\\nねぇ～、!co11!はるみ!!co15。",
-  "en": "We came to buy ice pops! Right, !co11!はるみ!!co15?"
+  "en": "We came to buy ice cream! Right, !co11!はるみ!!co15?"
  },
  {
   "id": "S_0040:324",
@@ -1622,7 +1622,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "え～？　そういうのって\\n自分勝手って言うのよ。",
-  "en": "Whaaat? That's what you call being pigheaded!"
+  "en": "Whaaat? That's what you call being selfish!"
  },
  {
   "id": "S_0040:446",
@@ -1888,7 +1888,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なりたいのは？",
-  "en": "What you want to be is?"
+  "en": "You want to be...?"
  },
  {
   "id": "S_0040:522",
@@ -2218,7 +2218,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うふふ、ほめられたから\\nアイスもう１本食べちゃおうかな。",
-  "en": "Hee hee, I got praised,\\nso maybe I'll have one more ice pop..."
+  "en": "Hee hee, I got praised, so maybe\\nI'll have one more ice cream..."
  },
  {
   "id": "S_0040:616",
@@ -2489,7 +2489,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "じゃあ、ぼくらも行こう～。",
-  "en": "Then let's go, tooo."
+  "en": "Then let's get goooing, too."
  },
  {
   "id": "S_0040:688",

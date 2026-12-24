@@ -1117,7 +1117,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、これからも\\n!co11まゆみ!co15をよろしくね。",
-  "en": "Yeah. Be good to !co11Mayumi!co15\\nfrom now on, too, okay?"
+  "en": "Yeah. Keep on being a good\\nfriend to !co11Mayumi!co15, okay?"
  },
  {
   "id": "S_HEvent12:302",
@@ -1195,7 +1195,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いいお姉ちゃんになれるよ！",
-  "en": "...and be a wonderful big girl yourself!"
+  "en": "...and be a wonderful young lady yourself!"
  },
  {
   "id": "S_HEvent12:324",
@@ -1314,7 +1314,7 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "のどをなでてあげると\\nすっごく、気持ち良さそうにするの。",
-  "en": "...looks so, so happy when\\nI pet the kitty's throat."
+  "en": "...looks so, so happy getting\\npetted on the throat."
  },
  {
   "id": "S_HEvent12:358",

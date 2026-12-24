@@ -15,7 +15,7 @@ archive (data/popup_data_LZ.bin). Its pictures (names as in graphics.tsv):
   draw.py list ARC                     the pictures of an archive with size and palette rows
   draw.py show ARC:cell9.0 [ZOOM]      one picture as PNG in work/gfx_out/, with the palette indices it uses
   draw.py sheet GROUP [ZOOM]           original and English side by side: work/gfx_out/GROUP.png
-  draw.py check                        every row of docs/re/graphics.tsv is drawn by a group or listed in gfx/keep.tsv
+  draw.py check [GROUP]                every row of docs/re/graphics.tsv is drawn by a group or listed in gfx/keep.tsv; GROUP: only its rows
 """
 import importlib.util
 import re
@@ -29,7 +29,6 @@ from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import gfx  # noqa: E402
 import latin  # noqa: E402
-import wdff  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 GROUPS, FONTS, OUT = ROOT / "gfx", ROOT / "fonts", ROOT / "work/gfx_out"
@@ -105,7 +104,7 @@ class Picture:
     def text(self, xy, s, font="helv", ink=None, *, size=None, outline=None, thick=1, anchor="l", width=None, aa=False, track=0,
              among=None, angle=0, shadow=None):
         """Draw one line; returns its width in px. xy = left/middle/right (anchor l m r) and top of the capitals' line box.
-        font: "helv" (pixel, 10 px, not scalable), "helvb" (its bold) or a file name in fonts/ with size (px). ink, outline, shadow: index,
+        font: "helv" (pixel, 10 px, not scalable), "helvb" (its bold), "helv8" / "helvb8" (8 px) or a file name in fonts/ with size (px). ink, outline, shadow: index,
         or rgb (closest color). thick = outline px. width = most px: a TrueType line is condensed to it, a pixel line raises.
         track = px between letters. aa = smooth edges, blended to the colors in the picture. angle in degrees, counterclockwise."""
         m = mask(s, font, size, track, aa)
@@ -169,7 +168,7 @@ class Tiled(Picture):
         return int(np.bincount(used >> 4).argmax())
 
 
-PIXEL = {"helv": "helvR10.bdf", "helvb": "helvB10.bdf"}
+PIXEL = {"helv": "helvR10.bdf", "helvb": "helvB10.bdf", "helv8": "helvR08.bdf", "helvb8": "helvB08.bdf"}
 _faces = {}
 
 
@@ -220,6 +219,20 @@ class Cell(Tiled):
         self.origin = self.origin[0] - left, self.origin[1] - top
         self.whole = True
 
+    def bar(self, parts, ink, y=2):
+        """A key-help bar set again: parts = [(first and last column of the key's icon, "Label"), ..], from the first icon on."""
+        icons = [self.old[:, a:b + 1] for a, b, _ in parts]
+        words = [mask(s, "helv", None, 0, False) for _, _, s in parts]
+        room = parts[0][0] + sum(i.shape[1] + 4 + m.shape[1] + 12 for i, m in zip(icons, words)) - 12
+        self.ix = np.zeros((self.h, -(-room // 8) * 8), np.uint8)
+        self.whole = True
+        x = parts[0][0]
+        for icon, m in zip(icons, words):
+            self.ix[:, x:x + icon.shape[1]] = icon
+            x += icon.shape[1] + 4
+            self.ink(x, y, m, ink)
+            x += m.shape[1] + 12
+
     def crop(self, x, y, w, h):
         self.ix = self.ix[y:y + h, x:x + w].copy()
         self.origin = self.origin[0] + x, self.origin[1] + y
@@ -228,9 +241,8 @@ class Cell(Tiled):
 
 class Archive:
     def __init__(self, name, raw):
-        """raw = the unpacked file (WDFF)."""
-        self.name, self.raw = name, raw
-        self.payload = wdff.unwrap(raw)
+        """raw = the unpacked file (layers.plain)."""
+        self.name, self.payload = name, bytes(raw)
         self.ms = [bytes(m) for m in gfx.members(self.payload)]
         self.ks = [gfx.kind(m) for m in self.ms]
         self.ti = [i for i, k in enumerate(self.ks) if k == "tiles"]
@@ -337,7 +349,7 @@ class Archive:
         for k, p in self.pics.items():
             if k[0] == "tex" and p.changed():
                 self.save_texture(payload, k[1], p)
-        return wdff.wrap(bytes(payload)) if self.raw != wdff_plain(self.raw) else wdff_plain(self.raw, bytes(payload))
+        return bytes(payload)
 
     def save_tiles(self, ms, t, maps, sets):
         tiles = [x.tobytes() for x in self.tiles[t]]
@@ -483,13 +495,6 @@ def one_row(a, default, name, x, y):
     return rows.pop() if rows else default
 
 
-def wdff_plain(raw, payload=None):
-    """The 16 archives stored without encryption: their header and payload as they are."""
-    if payload is not None:
-        return raw[:16] + payload
-    return raw if raw[16:] == wdff.unwrap(raw) else None
-
-
 def groups():
     return sorted(p.stem for p in GROUPS.glob("*.py"))
 
@@ -521,17 +526,21 @@ def files(read):
         new = a.save()
         for t, (old, now) in a.grown.items():
             print(f"{name}: tiles {t} grew from {old} to {now}")
-        if new != a.raw:
+        if new != a.payload:
             out[f"{name}_data_LZ.bin"] = new
     return out
 
 
 def from_dump():
-    import bioslz
     import gametext
+    return reader(gametext.ROM.read_bytes())
+
+
+def reader(orig):
+    import layers
     import ndspy.rom
-    rom = ndspy.rom.NintendoDSRom(gametext.ROM.read_bytes())
-    return lambda name: bioslz.decompress(rom.getFileByName("data/" + name))[0]
+    rom = ndspy.rom.NintendoDSRom(orig)
+    return lambda name: layers.plain(rom.getFileByName("data/" + name))
 
 
 def survey():
@@ -539,11 +548,11 @@ def survey():
     return {r[0]: r for r in (line.split("\t") for line in lines if line)}
 
 
-def check(read):
+def check(read, only=None):
     rows, bad, done = survey(), [], {}
     keep = GROUPS / "keep.tsv"
     kept = dict(line.split("\t") for line in keep.read_text(encoding="utf-8").splitlines() if line) if keep.exists() else {}
-    for g in groups():
+    for g in [only] if only else groups():
         m = module(g)
         arcs = run([g], read)
         for a in arcs.values():
@@ -560,7 +569,8 @@ def check(read):
                 continue
             done[r] = g
             bad += [f"{r}: {s} not drawn" for s in rows[r][3].split(" ") if s not in drawn and s not in getattr(m, "UNCHANGED", ())]
-    bad += [f"{r}: not drawn by any group" for r, row in rows.items() if r not in done and r not in kept and row[1] != "dead"]
+    if not only:
+        bad += [f"{r}: not drawn by any group" for r, row in rows.items() if r not in done and r not in kept and row[1] != "dead"]
     print(*bad, f"{len(rows)} rows, {len(done)} drawn, {len(kept)} kept, {len(bad)} problems", sep="\n")
     return 1 if bad else 0
 
@@ -606,7 +616,7 @@ def main(argv):
     read = from_dump()
     zoom = int(argv[2]) if len(argv) > 2 else 2
     if argv[:1] == ["check"]:
-        return check(read)
+        return check(read, *argv[1:2])
     if argv[:1] == ["sheet"]:
         return sheet(argv[1], zoom, read)
     if argv[:1] == ["list"]:

@@ -677,7 +677,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "あいつ！　あたしのかみの毛に\\nねり消しくっつけてったのよ！",
-  "en": "That creep! He stuck eraser\\nputty in my hair and ran off!"
+  "en": "That creep! He stuck a putty\\neraser in my hair and ran off!"
  },
  {
   "id": "S_HEvent13:182",
@@ -1216,7 +1216,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "そうそう、それで昨日ビックリして\\nお風呂場で転んじゃったのよ。",
-  "en": "Right, right! It made me jump last night,\\nand I fell down in the bathroom."
+  "en": "Yeah, exactly! It made me jump last night,\\nand I fell down in the bathroom."
  },
  {
   "id": "S_HEvent13:334",
@@ -1344,7 +1344,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "そうそう！　この前ラジカセで\\nテープに録音してたんだけど",
-  "en": "Right, right! I was taping one on\\nthe cassette player the other day..."
+  "en": "Yeah, that's it! I was taping one on\\nthe cassette player the other day..."
  },
  {
   "id": "S_HEvent13:370",
@@ -1429,7 +1429,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "あたしは、けっこう\\nおいしいと思うんだけどなあ…",
-  "en": "I think they're pretty yummy..."
+  "en": "I think they're pretty darn good..."
  },
  {
   "id": "S_HEvent13:394",
@@ -1585,7 +1585,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "え！？　!co11!おさむ!!co15のところ\\n来たことあるの？",
-  "en": "What!? They've come to your place, !co11!おさむ!!co15?"
+  "en": "What!? It's come to your place, !co11!おさむ!!co15?"
  },
  {
   "id": "S_HEvent13:438",
@@ -1648,7 +1648,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "おんなじ国にいるんだし…\\nその気になれば、いつでも会えるよね？",
-  "en": "We'll still be in the same country...\\nIf we feel like it, we can meet anytime, right?"
+  "en": "We'll still be in the same country... If we\\nreally want to, we can meet anytime, right?"
  },
  {
   "id": "S_HEvent13:456",
@@ -1847,7 +1847,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "手紙、ぜったい忘れないでよ？\\nホントに約束だよ？",
-  "en": "Don't you dare forget to write,\\nokay? It's a real promise, okay?"
+  "en": "Don't you dare forget to write, okay?\\nYou've got to promise me, for real!"
  },
  {
   "id": "S_HEvent13:512",
@@ -2229,7 +2229,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "よくガマンできるね？",
-  "en": "How can you stand it?"
+  "en": "And you can actually stand that?"
  },
  {
   "id": "S_HEvent13:608",

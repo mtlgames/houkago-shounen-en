@@ -470,7 +470,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "だって、遠足のときも\\n焼きイモだったでしょう？",
-  "en": "But didn't you have sweet potatoes\\non the field trip, tooo?"
+  "en": "But didn't you have sweet\\npotatoes on the field trip, too?"
  },
  {
   "id": "S_0190:124",
@@ -639,7 +639,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "おあとがよろしいようで…",
-  "en": "And on that note, folks..."
+  "en": "And on that note, folks!"
  },
  {
   "id": "S_0190:172",
@@ -752,7 +752,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "スコーンもおいしいけど\\n駄菓子も、けっこういけると思うよ。",
-  "en": "Scones are yummy and all, but I think\\npenny candy's pretty hard to beeeat."
+  "en": "Scones are yummy and all, but I think\\npenny candy's pretty gooood, too."
  },
  {
   "id": "S_0190:204",
@@ -808,7 +808,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "また遊びに来るからさ\\nぜったい、一緒に!co12あられ屋!co15行こうね！",
-  "en": "We'll come and see you again, and then\\nwe're going to !co12Arareya!co15 for suuure!"
+  "en": "We'll come see you again, and you've\\ngotta come to !co12Arareya!co15 with us, okay?"
  },
  {
   "id": "S_0190:220",
@@ -816,14 +816,14 @@
   "speaker": "!たつや!",
   "jp": "うんっ！",
   "same": "S_0190:194",
-  "en": ""
+  "en": "Yes, let's!"
  },
  {
   "id": "S_0190:222",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "おじゃましまーす…",
-  "en": "Pardon the intrusion..."
+  "en": "Hello? I'm coming in..."
  },
  {
   "id": "S_0190:224",
@@ -1341,7 +1341,7 @@
   "box": "say",
   "speaker": "!たつや!",
   "jp": "そ、そんなことないよ…!wa030\\nハァ…　!wa030おもし…　!wa020ろいよ。",
-  "en": "N-no, not at all... !wa030Haah...!wa030It was... !wa020funny."
+  "en": "N-no, not at all... !wa030Haah... !wa030It was... !wa020funny."
  },
  {
   "id": "S_0190:368",
@@ -1667,7 +1667,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼく、!co11!たつや!!co15ちの\\n子どもになりたいなあ～。",
-  "en": "I wanna be a kid at !co11!たつや!!co15's house..."
+  "en": "I wanna be a kid in !co11!たつや!!co15's family tooo..."
  },
  {
   "id": "S_0190:460",
@@ -1947,7 +1947,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "気にすんなって！\\nお前１人ぐらい、楽勝だぜ。",
-  "en": "Don't even think about it!\\nOne little guy like you is no sweat."
+  "en": "Don't worry about it!\\nOne little guy like you is no sweat."
  },
  {
   "id": "S_0190:540",
@@ -2039,7 +2039,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そうか…",
-  "en": "I see..."
+  "en": "Oh... Right..."
  },
  {
   "id": "S_0190:566",

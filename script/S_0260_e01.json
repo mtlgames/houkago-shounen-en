@@ -887,7 +887,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへっ、まぁいいや。\\nそんじゃ、記念写真撮るかな。",
-  "en": "Heheh, no biggie. Okay,\\ntime for a souvenir photo!"
+  "en": "Heheh, aw, who cares.\\nOkay, time for a souvenir photo!"
  },
  {
   "id": "S_0260_e01:238",
@@ -985,7 +985,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "うふっ。\\n…じゃあ、おじゃましま～す。",
-  "en": "Hee hee. ...All right, then. Pardon me!"
+  "en": "Hee hee. ...All right, then. I'd love to!"
  },
  {
   "id": "S_0260_e01:266",
@@ -999,7 +999,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ここが、!co11!おさむ!!co15たちの\\n!co12ひみつ基地!co15なのね？",
-  "en": "So this is your !co12secret base!co15, !co11!おさむ!!co15?"
+  "en": "So this is the !co12secret base!co15\\nyou boys have, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0260_e01:270",
@@ -1168,7 +1168,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "!co11!おさむ!!co15、さ～…",
-  "en": "!co11!おさむ!!co15, I..."
+  "en": "!co11!おさむ!!co15, do you..."
  },
  {
   "id": "S_0260_e01:318",
@@ -1225,14 +1225,14 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "おじゃましてまぁす。\\nいいところね。",
-  "en": "Hello, I let myself in. What a nice place this is."
+  "en": "Hello, everyone. Thank you for having me.\\nWhat a nice place this is."
  },
  {
   "id": "S_0260_e01:334",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "今日はトクベツに!co11!はるみ!!co15だけ\\nお招きしたんだぜ。",
-  "en": "Today's a special invitation,\\njust for you, !co11!はるみ!!co15!"
+  "en": "Today, by special invitation,\\nour one and only guest is you, !co11!はるみ!!co15!"
  },
  {
   "id": "S_0260_e01:336",
@@ -1529,7 +1529,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ランドセル開けたら\\n半紙が真っ白なんだもん。",
-  "en": "I opened my school bag,\\nand the paper was pure white!"
+  "en": "I opened my school bag,\\nand the paper was completely blank!"
  },
  {
   "id": "S_0260_e01:420",
@@ -2025,7 +2025,7 @@
   "box": "say",
   "speaker": "２人",
   "jp": "ひ・み・つ！",
-  "en": "A se-cret!"
+  "en": "A! Se! Cret!"
  },
  {
   "id": "S_0260_e01:560",
@@ -2081,7 +2081,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よし、そんじゃ。\\n記念写真でも撮るか。",
-  "en": "All right, then. Let's take a\\nsouvenir photo or something."
+  "en": "All right, then! Let's snap us a souvenir photo!"
  },
  {
   "id": "S_0260_e01:576",
@@ -2498,7 +2498,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あたし、おやつ持ってきてって\\n!co11!かずゆき!!co15に",
-  "en": "So, like, !co11!かずゆき!!co15 asked me"
+  "en": "Y'see, !co11!かずゆき!!co15 asked me"
  },
  {
   "id": "S_0260_e01:694",

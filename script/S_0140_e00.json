@@ -482,7 +482,7 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "しーずーかーに！",
-  "en": "Quiii! Ettt! Pleeease!"
+  "en": "Quiiii-et, pleeease!"
  },
  {
   "id": "S_0140_e00:126",
@@ -673,14 +673,14 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "う～ん、そんじゃぁ\\n!co11!あつし!!co15１人チームと",
-  "en": "Hmmm, then how about\\n!co11!あつし!!co15's a one-man team,"
+  "en": "Hmmm, then how about you\\nbe a one-man team, !co11!あつし!!co15,"
  },
  {
   "id": "S_0140_e00:180",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼくたち３人チームっていうのはどう？",
-  "en": "and the three of us are the other teeeam?"
+  "en": "against the three of uuus?"
  },
  {
   "id": "S_0140_e00:182",
@@ -778,7 +778,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ああ、すっげー怒られたじゃん。\\n怖いからなぁ、あのオヤジィ…。",
-  "en": "Yeah, and boy, did we catch it.\\nThat old geezer gives me the creeps..."
+  "en": "Yeah, and boy, did we catch it.\\nThat old geezer scares the pants off me..."
  },
  {
   "id": "S_0140_e00:210",
@@ -813,7 +813,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "まさか！",
-  "en": "It can't be!"
+  "en": "Oh, come on!"
  },
  {
   "id": "S_0140_e00:220",
@@ -1722,7 +1722,7 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "最近、「なんとか探検隊」という番組が\\nテレビで放送されていますが",
-  "en": "Lately, there's a show on TV called\\n\"Something-or-Other Expedition.\""
+  "en": "Lately, there's been a show on TV called\\n\"Something-or-Other Expedition.\""
  },
  {
   "id": "S_0140_e00:476",

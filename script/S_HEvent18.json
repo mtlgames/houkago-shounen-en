@@ -986,7 +986,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "んー、でも、カゲのある\\n!co11!おさむ!!co15もすてきよ♪",
-  "en": "Mmm, but !co11!おさむ!!co15 with a\\ndark side is pretty dreamy, too♪"
+  "en": "Mmm, but a brooding !co11!おさむ!!co15\\nis pretty dreamy, too♪"
  },
  {
   "id": "S_HEvent18:270",
@@ -1276,7 +1276,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "え？　ん～と…\\nいつからかなぁ…？",
-  "en": "Huh? Ummm... Since when, I wonder...?"
+  "en": "Huh? Ummm... When did it start, I wonder...?"
  },
  {
   "id": "S_HEvent18:352",
@@ -1575,7 +1575,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ピンポーン！　正解～！",
-  "en": "Ding-dong! That's right!"
+  "en": "Ding ding ding! That's right!"
  },
  {
   "id": "S_HEvent18:430",
@@ -1796,7 +1796,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "早く大人になりたいって\\n思ったこと、ない？",
-  "en": "Do you ever wish you'd hurry and grow up?"
+  "en": "Do you ever wish you could\\njust hurry up and grow up?"
  },
  {
   "id": "S_HEvent18:490",

@@ -631,7 +631,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "No, I didn't."
  },
  {
   "id": "S_0210:160",
@@ -969,7 +969,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…まえすとろ？",
-  "en": "...My strow?"
+  "en": "...My-stro?"
  },
  {
   "id": "S_0210:228",
@@ -1441,7 +1441,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0210:352",
@@ -1937,7 +1937,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミとも今日で最後か…",
-  "en": "So today is the last I'll see of you..."
+  "en": "So today is our last day together..."
  },
  {
   "id": "S_0210:468",
@@ -2278,7 +2278,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "泣きっこなしって言っただろ。",
-  "en": "We said no crying, didn't we?"
+  "en": "I told ya, no cryin', didn't I?"
  },
  {
   "id": "S_0210:564",
@@ -2341,7 +2341,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!せつこ!!co15は、いつも元気か…）",
-  "en": "(I guess !co11!せつこ!!co15's always doing fine...)"
+  "en": "(Not that !co11!せつこ!!co15 needs telling.\\nShe's always full of pep...)"
  },
  {
   "id": "S_0210:582",
@@ -2528,7 +2528,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "バスの下って、猫が\\nいたりするんだよね～。",
-  "en": "Sometimes there's a cat\\nor something under a bus."
+  "en": "You sometimes find a cat\\nhiding under a bus, don't you?"
  },
  {
   "id": "S_0210:632",

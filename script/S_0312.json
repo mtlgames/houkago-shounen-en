@@ -492,14 +492,14 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "賛成賛成！",
-  "en": "I'm for it, I'm for it!"
+  "en": "I'm in, I'm in!"
  },
  {
   "id": "S_0312:130",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "賛成するから、早く帰ろう？",
-  "en": "I'm for it too, so can we go home soooon?"
+  "en": "I'm in too, so can we go home soooon?"
  },
  {
   "id": "S_0312:132",
@@ -591,7 +591,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0312:158",
@@ -614,7 +614,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0312:164",
@@ -757,7 +757,7 @@
   "box": "narration",
   "jp": "…そう、いつだって僕たちは\\nどこへ行くにも一緒だった",
   "ptr": "3a05",
-  "en": "...Yes, wherever we went,\\nwe always went there together"
+  "en": "...Yes, wherever we went,\\nwe were always together"
  },
  {
   "id": "S_0312.ws:10a2",
@@ -771,7 +771,7 @@
   "box": "narration",
   "jp": "彼らに出会えたことは、僕にとって\\n何よりの宝物だと思っている",
   "ptr": "3a23",
-  "en": "That I got to meet them is,\\nto me, the greatest treasure of all"
+  "en": "Having met them is the\\ngreatest treasure I have"
  },
  {
   "id": "S_0312.ws:1122",

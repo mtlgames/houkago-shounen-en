@@ -518,14 +518,14 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…じゃあ、その車の消しゴムを\\n持ってきても良いかどうか",
-  "en": "...Then let's decide whether you may\\nbring those car erasers to school"
+  "en": "...Then, as for whether you may\\nbring those car erasers to school,"
  },
  {
   "id": "S_0140_e01:136",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "多数決にしたいと思います。",
-  "en": "by a majority vote."
+  "en": "let's decide by a majority vote."
  },
  {
   "id": "S_0140_e01:138",
@@ -590,7 +590,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（…やっぱり、消しゴムだから\\n　文房具に決まってるよ！）",
-  "en": "(...They're erasers, so I guess\\nthey're school supplies, of course!)"
+  "en": "(...They're erasers, after all,\\nso they're school supplies, of course!)"
  },
  {
   "id": "S_0140_e01:148",
@@ -1308,7 +1308,7 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "はいはい、しーずーかーに！",
-  "en": "Now, now. Quiii! Ettt! Pleeease!"
+  "en": "Now, now. Quiii-et, pleeease!"
  },
  {
   "id": "S_0140_e01:346",
@@ -1740,7 +1740,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…でも、笑うほうも\\n悪いんじゃないか？",
-  "en": "...Hey, isn't it their own fault for laughing?"
+  "en": "...Hey, isn't it partly their\\nown fault for laughing?"
  },
  {
   "id": "S_0140_e01:466",
@@ -1831,7 +1831,7 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!かずゆき!!co15たちもほどほどにね。",
-  "en": "!co11!かずゆき!!co15, you and your\\nfriends don't overdo it, either."
+  "en": "And !co11!かずゆき!!co15, you and your\\nfriends go easy on the jokes."
  },
  {
   "id": "S_0140_e01:492",

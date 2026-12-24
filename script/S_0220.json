@@ -634,7 +634,7 @@
   "speaker": "!みよ!",
   "jp": "元気でね～～～！\\n次は、テレビで会おうねぇ～～！",
   "ptr": "38e5",
-  "en": "Take caaare! Next time, let's meet on TVVV!"
+  "en": "Take caaare! Next time you\\nsee me, I'll be on TV, okaaay!?"
  },
  {
   "id": "S_0220.ws:13ce",
@@ -1114,7 +1114,7 @@
   "speaker": "!おさむ!",
   "jp": "ぜったい、ぜったい…\\nまた会おうね！",
   "ptr": "4186",
-  "en": "No matter what, no matter what...\\nlet's meet again!"
+  "en": "For sure, for sure... we'll meet again!"
  },
  {
   "id": "S_0220.ws:186c",
@@ -1348,7 +1348,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "!co11!おさむ!!co15、これ…",
-  "en": "!co11!おさむ!!co15, this is..."
+  "en": "!co11!おさむ!!co15, here..."
  },
  {
   "id": "S_0220:154",
@@ -1470,21 +1470,21 @@
   "speaker": "!はるみ!",
   "jp": "う、うん…",
   "same": "S_0150:770",
-  "en": ""
+  "en": "Y-yes..."
  },
  {
   "id": "S_0220:188",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "わ、私…　!co11!おさむ!!co15と",
-  "en": "I... I thought, !co11!おさむ!!co15,"
+  "en": "I... I couldn't bear the thought, !co11!おさむ!!co15,"
  },
  {
   "id": "S_0220:190",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "会えなくなるのはつらいから…",
-  "en": "not seeing you anymore would hurt so much..."
+  "en": "of not being able to see you anymore..."
  },
  {
   "id": "S_0220:192",
@@ -1498,7 +1498,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ホントは今日\\n来ないつもりだったけど…",
-  "en": "Really, I wasn't going to come today, but..."
+  "en": "So really, I wasn't going to come today..."
  },
  {
   "id": "S_0220:196",
@@ -1681,7 +1681,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!おさむ!!co15…先生も言ってたけど\\n!co11!おさむ!!co15は、ずっと",
-  "en": "!co11!おさむ!!co15... Sensei said it too,\\nbut you're always gonna be, !co11!おさむ!!co15,"
+  "en": "!co11!おさむ!!co15... Sensei said it too,\\nbut !co11!おさむ!!co15, you're always gonna be"
  },
  {
   "id": "S_0220:248",

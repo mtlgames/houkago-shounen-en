@@ -524,7 +524,7 @@
   "speaker": "!あつし!",
   "jp": "気持ち悪いな…",
   "ptr": "3672",
-  "en": "It's creepy..."
+  "en": "You're creeping me out..."
  },
  {
   "id": "S_0300.ws:106e",
@@ -949,6 +949,6 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "な、なんだ…　ただのガラスかあ…。",
-  "en": "Aw, wh-what...? It's just glass..."
+  "en": "O-oh... It's just a piece of glass..."
  }
 ]

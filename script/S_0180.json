@@ -479,7 +479,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0180:126",
@@ -619,7 +619,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…!co11!たつや!!co15、どこか悪いの？",
-  "en": "...!co11!たつや!!co15, are you siiick?"
+  "en": "...!co11!たつや!!co15, are you sick or something?"
  },
  {
   "id": "S_0180:166",
@@ -676,7 +676,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "しかし、七不思議でも\\nなんでもなかったな。",
-  "en": "Man, so much for the Seven Mysteries.\\nTurned out to be nothing at all."
+  "en": "Man, so it wasn't one of the\\nSeven Mysteries or anything, huh?"
  },
  {
   "id": "S_0180:182",
@@ -726,7 +726,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "だ、だって…\\nみんなも知らなかったし。",
-  "en": "B-but... nobody else\\nknew about him, eeeither."
+  "en": "B-but... nobody else knew about him either..."
  },
  {
   "id": "S_0180:196",
@@ -873,7 +873,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!たつや!!co15、今日は\\n具合どうかな？",
-  "en": "I wonder how !co11!たつや!!co15's\\nfeeling todaaay."
+  "en": "I wonder how !co11!たつや!!co15's feeling today."
  },
  {
   "id": "S_0180:238",
@@ -944,7 +944,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!たつや!!co15、体調はどう？",
-  "en": "!co11!たつや!!co15, how are you feeeling?"
+  "en": "!co11!たつや!!co15, how are you feeling?"
  },
  {
   "id": "S_0180:258",
@@ -986,7 +986,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そんじゃあ、おじゃましまーす！",
-  "en": "All right, then! Pardon the intrusion!"
+  "en": "All right, then! Here we come!"
  },
  {
   "id": "S_0180:270",
@@ -1065,7 +1065,7 @@
   "speaker": "!おさむ!",
   "jp": "うん！",
   "same": "S_0020_e01:514",
-  "en": ""
+  "en": "Okay!"
  },
  {
   "id": "S_0180:292",

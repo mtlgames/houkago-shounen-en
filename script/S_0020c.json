@@ -421,7 +421,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ああ、!co11!のりこ!!co15の帰りが遅いって…\\n心配してるんだよ。",
-  "en": "Yeah. !co11!のりこ!!co15's been getting home late...\\nShe's worried about her."
+  "en": "Yeah. She says !co11!のりこ!!co15's been\\ngetting home late... She's worried."
  },
  {
   "id": "S_0020c:110",
@@ -456,7 +456,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "色んな所って、どこだよ？",
-  "en": "What do you mean, all sorts of places?"
+  "en": "All sorts of places? Like where?"
  },
  {
   "id": "S_0020c:120",
@@ -825,7 +825,7 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "そうそう、警察官にも\\nなりたいって言ってたわよ。",
-  "en": "Yes, yes. And you said you\\nwanted to be a policeman, too."
+  "en": "That's right! And you said you\\nwanted to be a policeman, too."
  },
  {
   "id": "S_0020c:224",
@@ -1368,7 +1368,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "なーんだ、つまんないの。",
-  "en": "Aww, you're no fun."
+  "en": "Aww, that's no fun."
  },
  {
   "id": "S_0020c:378",
@@ -1552,14 +1552,14 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "なにか、…そうだな",
-  "en": "So there's nothing... how do I put it..."
+  "en": "Is there, uh... how do I put it..."
  },
  {
   "id": "S_0020c:430",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "なにかイヤなこととかないか？",
-  "en": "There's nothing bothering you there?"
+  "en": "...anything bothering you there?"
  },
  {
   "id": "S_0020c:432",
@@ -1594,7 +1594,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "そうかそうか。\\nそれは、よかったな。",
-  "en": "Well, well. That's good to hear."
+  "en": "Good, good. I'm glad to hear it."
  },
  {
   "id": "S_0020c:442",
@@ -2602,7 +2602,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "やだぁ～～～！",
-  "en": "I don't wannaaaa!"
+  "en": "Mayu doesn't wannaaaa!"
  },
  {
   "id": "S_0020c:730",
@@ -3183,7 +3183,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "でも…やだもん。",
-  "en": "But... I don't wanna."
+  "en": "But... Mayu doesn't wanna."
  },
  {
   "id": "S_0020c:894",
@@ -3240,7 +3240,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "父さんな、しばらく単身赴任するよ。",
-  "en": "Your dad will take an\\nunaccompanied posting for a while."
+  "en": "Your dad's going to take an\\nunaccompanied posting for a while."
  },
  {
   "id": "S_0020c:910",
@@ -3695,7 +3695,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボクだけ、この町に１人で\\n残るっていうのは、どう？",
-  "en": "What if just I stayed here in town, on my own?"
+  "en": "What if I stayed here in town,\\njust me, on my own?"
  },
  {
   "id": "S_0020c:1038",
@@ -3915,7 +3915,7 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!まゆみ!!co15…\\nお父さんがお話してるでしょ？",
-  "en": "!co11!まゆみ!!co15... Your father\\nis talking to you, isn't he?"
+  "en": "!co11!まゆみ!!co15... Your father\\nis talking to you, you know."
  },
  {
   "id": "S_0020c:1098",
@@ -4417,7 +4417,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ほら、この町も今のように整備されて\\nなかったし。",
-  "en": "You know, this town wasn't all neat\\nand tidy back then like it is now."
+  "en": "You know, this town wasn't all\\nbuilt up back then like it is now."
  },
  {
   "id": "S_0020c:1236",
@@ -4785,7 +4785,7 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "だめよ？",
-  "en": "No, you don't."
+  "en": "Well, you can't."
  },
  {
   "id": "S_0020c:1330",
@@ -4983,7 +4983,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0020c:1386",
@@ -5046,7 +5046,7 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "あ、それでドロが付いてたのねぇ。",
-  "en": "Oh, so that's how you got so muddy."
+  "en": "Oh, so that's how your shoes got so muddy."
  },
  {
   "id": "S_0020c:1404",
@@ -5307,7 +5307,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "じゃ、まゆが入る！",
-  "en": "Then Mayu will go!"
+  "en": "Then Mayu will take a bath with you!"
  },
  {
   "id": "S_0020c:1478",
@@ -5723,7 +5723,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あれって、前にまゆが\\nもってたやつだと思うんだよね～。",
-  "en": "...and Mayu thinks it's the\\nsame one she had before."
+  "en": "...and Mayu thinks it's the\\none Mayu used to have."
  },
  {
   "id": "S_0020c:1574",
@@ -5892,7 +5892,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…あ、お兄ちゃん！\\nこんな遅くまで、どこに行ってたの～？",
-  "en": "...Oh, Onii-chan! Where were you till so late?"
+  "en": "...Oh, Onii-chan!\\nWhere have you been so late at night?"
  },
  {
   "id": "S_0020c:1622",
@@ -6288,7 +6288,7 @@
   "speaker": "!おさむ!",
   "jp": "うん…",
   "same": "S_0000:172",
-  "en": ""
+  "en": "Okay..."
  },
  {
   "id": "S_0020c:1734",
@@ -6520,7 +6520,7 @@
   "speaker": "!かおる!",
   "jp": "ずっと友だちでいようね…",
   "ptr": "8d91",
-  "en": "Let's stay friends forever, okay...?"
+  "en": "...let's stay friends forever, okay...?"
  },
  {
   "id": "S_0020c:1788",
@@ -6976,7 +6976,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "お、さすがお兄ちゃんだな。\\n自分のことは自分でやらないとな。",
-  "en": "Oh, that's a big brother for you!\\nYou've got to do your own things yourself."
+  "en": "That's a big brother for you!\\nA fellow should see to his own things."
  },
  {
   "id": "S_0020c:1898",
@@ -6991,7 +6991,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "まゆも自分でやるー！",
-  "en": "Mayu will do hers herself, too!"
+  "en": "Mayu's gonna do it all by herself, too!"
  },
  {
   "id": "S_0020c:1902",
@@ -7337,7 +7337,7 @@
   "speaker": "!おさむ!",
   "jp": "そっか…",
   "same": "S_0020c:976",
-  "en": ""
+  "en": "That's good..."
  },
  {
   "id": "S_0020c:2000",
@@ -8014,7 +8014,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…!co13ラジカセ!co15で録音しておけば\\nいつでも聞けるようになるかな？",
-  "en": "...If I record it on the !co13cassette player!co15,\\ncan I hear it anytime I want?"
+  "en": "...If I record it on the !co13cassette player!co15,\\nI could hear it anytime, right?"
  },
  {
   "id": "S_0020c:2190",
@@ -8126,7 +8126,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…お……お母さん！　静かにしてよ～！",
-  "en": "...M-Mom! Would you please be quiet!?"
+  "en": "...M......Mom! Be quiet, will you!"
  },
  {
   "id": "S_0020c:2222",
@@ -8248,7 +8248,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0020c:2256",
@@ -8476,7 +8476,7 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "コラ！",
-  "en": "Hey, you!"
+  "en": "Hold it right there!"
  },
  {
   "id": "S_0020c:2320",

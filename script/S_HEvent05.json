@@ -897,7 +897,7 @@
   "speaker": "!おさむ!",
   "jp": "そ、そう…",
   "same": "S_0220:268",
-  "en": ""
+  "en": "O-oh, okay..."
  },
  {
   "id": "S_HEvent05:242",
@@ -1113,7 +1113,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "バカの考え休むに似たり、だ。\\nなんでもいいからボクに相談しろよ。",
-  "en": "A fool thinking is just a fool resting.\\nCome to me, whatever it is."
+  "en": "A fool who broods only wastes time.\\nWhatever it is, bring it to me."
  },
  {
   "id": "S_HEvent05:302",
@@ -1427,7 +1427,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミの、ヒマそうな顔が\\n見れなくなるとさみしくなるな…",
-  "en": "I'll miss that face of yours,\\nwith nothing better to do..."
+  "en": "I'll miss that nothing-better-to-do\\nlook on your face..."
  },
  {
   "id": "S_HEvent05:390",
@@ -1441,7 +1441,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミのお別れ会\\nみんなで合唱することになってね",
-  "en": "We're all going to sing in\\nchorus at your farewell party."
+  "en": "The whole class is going to sing\\nas a choir at your farewell party."
  },
  {
   "id": "S_HEvent05:394",
@@ -1542,7 +1542,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "!co11!おさむ!!co15って、あいかわらず\\nヒマそうだよな～。",
-  "en": "!co11!おさむ!!co15, you really do have\\nnothing better to do, as usual."
+  "en": "!co11!おさむ!!co15, you look like you've\\nnothing better to do, as usual."
  },
  {
   "id": "S_HEvent05:422",
@@ -1579,7 +1579,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "よくやるよなあ。",
-  "en": "I don't know how he does it."
+  "en": "Honestly, the things he'll do."
  },
  {
   "id": "S_HEvent05:432",
@@ -1709,7 +1709,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "朝…？　お母さんに\\n起こしてもらってるけど…",
-  "en": "In the morning...? My mom wakes me up, but..."
+  "en": "In the morning...? My mom wakes me up..."
  },
  {
   "id": "S_HEvent05:468",
@@ -1922,7 +1922,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "今日は、ピアノひいてないのかな…",
-  "en": "No piano playing today, I wonder...?"
+  "en": "I wonder if there's no piano today..."
  },
  {
   "id": "S_HEvent05:526",

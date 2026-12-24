@@ -484,7 +484,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "その上、登場人物が１５人もいるので\\n非常に推理がむずかしい事件なんです。",
-  "en": "What is more, there are 15 characters,\\nso the case is very hard to deduce."
+  "en": "What is more, there are 15 characters,\\nso the case is very hard to solve."
  },
  {
   "id": "S_0010:128",
@@ -534,7 +534,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（なんだか、たいへんそうだなあ…）",
-  "en": "(Being a detective sounds like a lot of work...)"
+  "en": "(Sounds like he's got a lot on his mind...)"
  },
  {
   "id": "S_0010:142",
@@ -733,7 +733,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…しかし、死因が不明な点については\\nマークでは説明がつかないんですよね…",
-  "en": "...However, Mark does not explain\\nthe unknown cause of death..."
+  "en": "...However, Mark's guilt would not\\nexplain the unknown cause of death..."
  },
  {
   "id": "S_0010:188",

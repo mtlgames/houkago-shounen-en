@@ -601,7 +601,7 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "う、うん…　トマトが食べられなくて…",
-  "en": "Y-yeah... I can't eat my tomatoes..."
+  "en": "Y-yeah... I can't eat my tomato..."
  },
  {
   "id": "S_0140:160",
@@ -609,7 +609,7 @@
   "speaker": "!おさむ!",
   "jp": "ふーん、おいしいのになあ。",
   "same": "S_0140:146",
-  "en": ""
+  "en": "Huh. But they're so good."
  },
  {
   "id": "S_0140:162",
@@ -646,7 +646,7 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "う、うん…　トマトが苦手なんだ…",
-  "en": "Y-yeah... I'm no good with tomatoes..."
+  "en": "Y-yeah... I don't like tomatoes..."
  },
  {
   "id": "S_0140:172",
@@ -894,7 +894,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "女子もうるさいじゃないか。",
-  "en": "Girls are noisy too, you know."
+  "en": "Girls are noisy too!"
  },
  {
   "id": "S_0140:234",
@@ -2100,7 +2100,7 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!おさむ!!co15って…　意外と\\n食いしん坊なんだね。",
-  "en": "!co11!おさむ!!co15, you're...\\nkind of a big eater, aren't you?"
+  "en": "!co11!おさむ!!co15, you're...\\na bigger eater than I thought, huh?"
  },
  {
   "id": "S_0140:556",
@@ -2115,7 +2115,7 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "あら、!co11!おさむ!!co15。",
-  "en": "Oh, my. !co11!おさむ!!co15."
+  "en": "Why, hello, !co11!おさむ!!co15."
  },
  {
   "id": "S_0140:560",
@@ -2145,7 +2145,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0140:568",
@@ -2350,7 +2350,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "おかげでボク…　やっぱり\\n家族と離れたくないって思ったよ。",
-  "en": "Because of you, I... I know now that I\\ndon't want to be apart from my family."
+  "en": "Thanks to you, I... I know now that I\\ndon't want to be apart from my family."
  },
  {
   "id": "S_0140:614",
@@ -2862,7 +2862,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うふふ、そんじゃぼく、手紙出して\\nみようかな。",
-  "en": "Hee hee, then maybe I'll\\ntry sending a letter, too."
+  "en": "Hee hee, then maybe I'll try sending a letter."
  },
  {
   "id": "S_0140:754",
@@ -3016,7 +3016,7 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふ…七夕ってところが\\nなんかロマンチックよね。",
-  "en": "Kufufu... That it must be Tanabata...\\nHow very romantic."
+  "en": "Kufufu... On Tanabata, of all days...\\nHow very romantic."
  },
  {
   "id": "S_0140:798",
@@ -3893,7 +3893,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "やだ、怖かったって…",
-  "en": "Oh, come on. Scary how...?"
+  "en": "Oh, no... What do you mean, scary...?"
  },
  {
   "id": "S_0140:1040",
@@ -4238,7 +4238,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "あ、あの…！　あたし！\\nちょっと用を思い出したから…",
-  "en": "U-um...! I! I just remembered\\nsomething I have to do..."
+  "en": "U-um...! I, uh...!\\nI just remembered something I have to do..."
  },
  {
   "id": "S_0140:1138",
@@ -4929,7 +4929,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ。やった…",
-  "en": "Heh heh heh. All right..."
+  "en": "Heh heh heh. I did it..."
  },
  {
   "id": "S_0140:1332",
@@ -5042,7 +5042,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ねえ、!co11!おさむ!!co15たち。",
-  "en": "Excuse me, !co11!おさむ!!co15, and you boys."
+  "en": "Excuse me, !co11!おさむ!!co15. You boys, too."
  },
  {
   "id": "S_0140:1364",
@@ -5422,7 +5422,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…何それ？",
-  "en": "...Like whaaat?"
+  "en": "...Like what?"
  },
  {
   "id": "S_0140:1466",
@@ -5528,7 +5528,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うん、いいね！　賛成！\\n!wa060…って言いたいけど",
-  "en": "Yeah, great! I'm for it!\\n!wa060...is what I want to say, but..."
+  "en": "Yeah, great! I'm for it! !wa060...Or I would be, but..."
  },
  {
   "id": "S_0140:1496",
@@ -5746,7 +5746,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼくたちだけの\\n思い出になるもんね。",
-  "en": "It'll be a memory that's just ouuurs."
+  "en": "It'll be a memory that's just ours."
  },
  {
   "id": "S_0140:1552",
@@ -5966,7 +5966,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼ、ぼく…　!wa015ちゃんと演奏できるかな…",
-  "en": "I-I hope... !wa015I can play it riiight..."
+  "en": "I-I hope... !wa015I can play it right..."
  },
  {
   "id": "S_0140:1614",
@@ -6099,7 +6099,7 @@
   "box": "narration",
   "jp": "…大切に、大切に……",
   "ptr": "9f73",
-  "en": "...Safe and treasured, always......"
+  "en": "...Safe and treasured, always..."
  },
  {
   "id": "S_0140:1628",

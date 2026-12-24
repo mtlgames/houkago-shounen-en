@@ -372,7 +372,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…あたし、!co11!かおる!!co15に\\n悪いことしちゃったかなあ。",
-  "en": "...Y'know, I think I did\\n!co11!かおる!!co15 wrong back there."
+  "en": "...Y'know, maybe I was kinda mean to !co11!かおる!!co15."
  },
  {
   "id": "S_0110:96",
@@ -514,7 +514,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "へへへー、がんばったでしょう？\\n子猫のためだもん。",
-  "en": "Hehehe, I tried really hard,\\ndidn't I? It was for the kitten."
+  "en": "Heh heh heh, I tried really hard,\\ndidn't I? It was for the kitten."
  },
  {
   "id": "S_0110:136",
@@ -1101,7 +1101,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "でもさぁ、なんかそんなの\\n!co11!おさむ!!co15らしくないよ～。",
-  "en": "But y'know, that's just so\\nnot like you, !co11!おさむ!!co15!"
+  "en": "But y'know, that's just not\\nlike you at all, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0110:284",
@@ -1207,7 +1207,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あれ？いいの？\\nこんなところでブラブラしてて。",
-  "en": "Huh? Is this okay?\\nYou just hangin' around out here?"
+  "en": "Huh? You sure you oughta\\nbe hangin' around out here?"
  },
  {
   "id": "S_0110:314",

@@ -500,14 +500,14 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "おや。\\n!co11!おさむ!!co15じゃないですか。",
-  "en": "Oh? If it is not !co11!おさむ!!co15."
+  "en": "Oh? Why, it is !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent08:132",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼくに何か用ですか…？",
-  "en": "Do you have some business with me...?"
+  "en": "Is there something I can do for you...?"
  },
  {
   "id": "S_HEvent08:134",
@@ -622,7 +622,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "これからは科学の時代ですよね！",
-  "en": "From now on, it is the age of science!"
+  "en": "The age of science is upon us!"
  },
  {
   "id": "S_HEvent08:166",
@@ -1063,7 +1063,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "イタズラにも、ほどがありますよ！",
-  "en": "There are limits, even for a prank!"
+  "en": "That is taking a prank much too far!"
  },
  {
   "id": "S_HEvent08:290",
@@ -1147,7 +1147,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ラクガキするな！　って\\n怒られちゃいました…",
-  "en": "\"No scribbling!\"\\nI was told, and got a scolding..."
+  "en": "I got a scolding: \"No scribbling on the walls!\""
  },
  {
   "id": "S_HEvent08:314",
@@ -1182,7 +1182,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、おかげさまで。",
-  "en": "Yeah, thanks to you."
+  "en": "Yeah, I'm fine now, thanks."
  },
  {
   "id": "S_HEvent08:324",
@@ -1260,7 +1260,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15が\\n転校してしまうなんて…",
-  "en": "To think that !co11!おさむ!!co15 is\\ngoing to change schools..."
+  "en": "To think that you are going to\\nchange schools, !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent08:346",
@@ -1274,7 +1274,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15が転校という展開は…",
-  "en": "!co11!おさむ!!co15 changing schools...\\nThat was a twist in the plot..."
+  "en": "You, changing schools, !co11!おさむ!!co15...\\nThat was a twist in the plot..."
  },
  {
   "id": "S_HEvent08:350",
@@ -1402,7 +1402,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "昔、恋人同士だったんです！",
-  "en": "Were sweethearts, long ago!"
+  "en": "...were sweethearts, long ago!"
  },
  {
   "id": "S_HEvent08:386",
@@ -1532,7 +1532,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ライターとか、ミニラジオが\\n入ってるらしいですよ！",
-  "en": "They say there are lighters\\nand mini radios inside!"
+  "en": "I hear they have things like\\nlighters and mini radios in them!"
  },
  {
   "id": "S_HEvent08:422",
@@ -1595,7 +1595,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!ひでき!!co15ちの学習机って\\nすごくカッコイイんですよ～。",
-  "en": "The study desk at !co11!ひでき!!co15's\\nhouse is extremely cool."
+  "en": "The study desk at !co11!ひでき!!co15's\\nhouse is truly magnificent."
  },
  {
   "id": "S_HEvent08:440",
@@ -1624,7 +1624,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼく、理科の教材セットで\\nモーターつきの船を作ってたんですけど",
-  "en": "I have been building a motorboat\\nfrom a science kit, and..."
+  "en": "I have been building a model\\nmotorboat from a science kit, and..."
  },
  {
   "id": "S_HEvent08:448",

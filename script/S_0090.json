@@ -657,7 +657,7 @@
   "speaker": "!おさむ!",
   "jp": "う、うん。",
   "same": "S_0010:164",
-  "en": ""
+  "en": "O-okay."
  },
  {
   "id": "S_0090:176",
@@ -1102,7 +1102,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（うふふ、よかったなぁ、喜んで\\n　もらって…）",
-  "en": "(Hehe, I'm so glad she likes it...)"
+  "en": "(Hee hee, I'm so glad she likes it...)"
  },
  {
   "id": "S_0090:290",
@@ -1145,7 +1145,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "それからずっとね、その子のことが\\n忘れられなくて…",
-  "en": "And ever since then,\\nI just couldn't forget that cat..."
+  "en": "And ever since then, I've never\\nbeen able to forget that cat..."
  },
  {
   "id": "S_0090:302",
@@ -1180,7 +1180,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ふふ、でもね、私…\\nあの子の夢を見たんだぁ。",
-  "en": "Hee hee, but you know...\\nI had a dream about my cat."
+  "en": "But you know, I... I had a dream about my cat."
  },
  {
   "id": "S_0090:312",
@@ -1223,7 +1223,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ずっと元気なかったし\\nあのまま、ほっとくなんて",
-  "en": "It was poorly for so long,\\nand just leaving it there like that..."
+  "en": "It was so weak for so long,\\nand just leaving it there like that..."
  },
  {
   "id": "S_0090:324",
@@ -1430,7 +1430,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "きっと、みんなすっごく練習して\\nくれたんだよね。",
-  "en": "I bet you all practiced super hard for it."
+  "en": "I bet you all practiced really hard for it."
  },
  {
   "id": "S_0090:378",

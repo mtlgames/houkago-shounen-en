@@ -1235,7 +1235,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "何それ～！？",
-  "en": "What's thaaat!?"
+  "en": "What do you meeean!?"
  },
  {
   "id": "S_day26:334",
@@ -1413,7 +1413,7 @@
   "box": "say",
   "speaker": "!たつや!",
   "jp": "うふふふ…、じゃ！　ボクも！",
-  "en": "Hee hee hee... Then I will, too!"
+  "en": "Hee hee hee... Then it's my turn, too!"
  },
  {
   "id": "S_day26:384",
@@ -1442,7 +1442,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ああ、!co11!たつや!!co15なら\\n絵も、すげえうまいし。",
-  "en": "Yeah, and !co11!たつや!!co15's crazy\\ngood at drawing, too."
+  "en": "Yeah, and !co11!たつや!!co15's really\\ngreat at drawing, too."
  },
  {
   "id": "S_day26:392",
@@ -1494,7 +1494,7 @@
   "speaker": "!よしお!",
   "jp": "何それ～！？",
   "same": "S_day26:332",
-  "en": ""
+  "en": "What kind of dream is thaaat!?"
  },
  {
   "id": "S_day26:406",
@@ -1545,7 +1545,7 @@
   "speaker": "!よしお!",
   "jp": "何それ～！？",
   "same": "S_day26:332",
-  "en": ""
+  "en": "What kind of dream is thaaat!?"
  },
  {
   "id": "S_day26:420",
@@ -1780,7 +1780,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そうそう、ぼくたち\\n友達だよ。",
-  "en": "That's right, we're your frieeends."
+  "en": "That's right, we're all frieeends."
  },
  {
   "id": "S_day26:480",
@@ -1913,7 +1913,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そうなんだよ\\nすっごく残念なんだけど。",
-  "en": "It's truuue. It's such an awful shame, but..."
+  "en": "It's true. It's such an awful shame, but..."
  },
  {
   "id": "S_day26:518",
@@ -1928,7 +1928,7 @@
   "speaker": "!おさむ!",
   "jp": "う、うん…。",
   "same": "S_0010:300",
-  "en": ""
+  "en": "Y-yeah..."
  },
  {
   "id": "S_day26:522",
@@ -2063,7 +2063,7 @@
   "speaker": "!おさむ!",
   "jp": "うん！",
   "same": "S_0020_e01:514",
-  "en": ""
+  "en": "I won't!"
  },
  {
   "id": "S_day26:560",
@@ -2114,7 +2114,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、そうだね。",
   "same": "S_0020c:990",
-  "en": ""
+  "en": "Yeah, I guess so."
  },
  {
   "id": "S_day26:574",
@@ -2298,7 +2298,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "さすがに、!co11!よしお!!co15を\\n乗っけてくわけにはいかないか…",
-  "en": "Even I can't carry !co11!よしお!!co15 on the back, huh..."
+  "en": "Guess giving !co11!よしお!!co15 a ride on the\\nback is asking too much, huh..."
  },
  {
   "id": "S_day26:626",
@@ -2393,7 +2393,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "や、やっぱりそうだよな～！",
-  "en": "Y-yeah, I figured you'd be!"
+  "en": "Y-yeah, so it ain't just me!"
  },
  {
   "id": "S_day26:644",

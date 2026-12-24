@@ -401,7 +401,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0120:104",
@@ -534,14 +534,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "図書館ならマンガも置いてあるしね。",
-  "en": "And the library's got manga too."
+  "en": "And the library's got comics too."
  },
  {
   "id": "S_0120:138",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "マンガ！？\\nよし、今度行ってみようっと。",
-  "en": "Manga!? Okay, I'm going there next time!"
+  "en": "Comics!? Okay, I'm going there next time!"
  },
  {
   "id": "S_0120:140",
@@ -562,7 +562,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "え～。　そんな所\\n用事もないのに行けないよ～。",
-  "en": "Awww. You can't just go in there\\nwhen you don't have a reason tooo."
+  "en": "Awww. You can't just go in there\\nwithout a reason, you knooow."
  },
  {
   "id": "S_0120:146",
@@ -584,7 +584,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "早く!co12あられ屋!co15に行こうよぉ～",
-  "en": "Let's hurry up and go to !co12Arareya!co15..."
+  "en": "C'mon, let's hurry up and\\ngo to !co12Arareya!co15 alreadyyy..."
  },
  {
   "id": "S_0120:152",
@@ -668,7 +668,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ふわぁ～\\nそれはうらやましいかもぉ～。",
-  "en": "Ohhh... Now that I'm kind of jealous ooof..."
+  "en": "Ohhh... Now that makes me kind of jealouuus..."
  },
  {
   "id": "S_0120:176",
@@ -717,7 +717,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "っとか言っちゃって\\nよくやるよなぁ、あいつ。",
-  "en": "She sure talks big, but man,\\nshe really goes for it."
+  "en": "She acts like it's nothin', but man,\\nshe sure works hard at it."
  },
  {
   "id": "S_0120:190",
@@ -950,7 +950,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11委員長!co15、ピアノが弾けるんだね～！\\nてっきり先生だと思ってたのに。",
-  "en": "The !co11Class Rep!co15 can play the piano!\\nAnd I was so sure it was a teacher."
+  "en": "The !co11Class Rep!co15 can play the piano!\\nAnd I was so sure it was Sensei."
  },
  {
   "id": "S_0120:246",
@@ -1113,7 +1113,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ここでピアノの音が\\n聞こえるらしいんだ。",
-  "en": "I guess you can hear a piano from here."
+  "en": "Apparently you can hear a piano from here."
  },
  {
   "id": "S_0120:292",

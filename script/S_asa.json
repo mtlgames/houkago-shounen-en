@@ -522,7 +522,7 @@
   "speaker": "!おさむ!",
   "jp": "うん…",
   "same": "S_0000:172",
-  "en": ""
+  "en": "No..."
  },
  {
   "id": "S_asa:120",
@@ -558,7 +558,7 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "この家で、育ったんだものね…",
-  "en": "And in this house, they grew up..."
+  "en": "And this is the house they grew up in..."
  },
  {
   "id": "S_asa:130",
@@ -628,7 +628,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（この学校にも、もう…）",
-  "en": "(This school, too... I'll never again...)"
+  "en": "(I won't be coming to this\\nschool anymore, either...)"
  },
  {
   "id": "S_asa:140",
@@ -643,7 +643,7 @@
   "speaker": "!おさむ!",
   "jp": "うん…",
   "same": "S_0000:172",
-  "en": ""
+  "en": "Okay..."
  },
  {
   "id": "S_asa:144",

@@ -852,7 +852,7 @@
   "speaker": "!おさむ!",
   "jp": "う、うん…そうだね。",
   "same": "S_0110:326",
-  "en": ""
+  "en": "Y-yeah... You're right."
  },
  {
   "id": "S_HEvent16:218",
@@ -1121,7 +1121,7 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "常識にとらわれちゃいけないって話よ。",
-  "en": "That one must not be a\\nprisoner of common sense."
+  "en": "That one must not be a\\nprisoner of convention."
  },
  {
   "id": "S_HEvent16:294",

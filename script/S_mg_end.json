@@ -746,7 +746,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、分かった！",
   "same": "S_0020_e01:544",
-  "en": ""
+  "en": "Okay, got it!"
  },
  {
   "id": "S_mg_end:198",
@@ -800,7 +800,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、分かった！",
   "same": "S_0020_e01:544",
-  "en": ""
+  "en": "Okay, got it!"
  },
  {
   "id": "S_mg_end:212",
@@ -1766,7 +1766,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "はっ！　ま、まさか…　これで５回目…",
-  "en": "Hah! I-it can't be... Is this the fifth time...?"
+  "en": "Ah! I-it can't be... Is this the fifth time...?"
  },
  {
   "id": "S_mg_end:472",
@@ -1803,7 +1803,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "はっ！　ま、まさか…　これで３回目…",
-  "en": "Hah! I-it can't be... Is this the third time...?"
+  "en": "Ah! I-it can't be... Is this the third time...?"
  },
  {
   "id": "S_mg_end:482",
@@ -1995,7 +1995,7 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "やった…　ぼくでも勝てた～。",
-  "en": "I did it... Even I can win..."
+  "en": "I did it... Even I managed to win..."
  },
  {
   "id": "S_mg_end:534",
@@ -2431,7 +2431,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "ぼく…　!co13めんこ!co15は苦手なんだ。\\n!co11!ひでき!!co15は得意みたいだけど。",
-  "en": "I'm... not much good at !co13menko!co15.\\n!co11!ひでき!!co15 seems to be, though."
+  "en": "I'm... not much good at !co13menko!co15.\\n!co11!ひでき!!co15 seems good at it, though."
  },
  {
   "id": "S_mg_end:652",
@@ -2445,21 +2445,21 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "たしか…　!co11!あつし!!co15は\\n!co13レース!co15が苦手だったと思うよ。",
-  "en": "I think... !co11!あつし!!co15\\nwasn't very good at !co13races!co15."
+  "en": "If I remember right...\\n!co11!あつし!!co15 isn't very good at !co13races!co15."
  },
  {
   "id": "S_mg_end:656",
   "box": "say",
   "speaker": "!いく!",
   "jp": "たしか…　!co11!ひでき!!co15は\\n!co13すもう!co15が苦手だったと思うよ。",
-  "en": "I think... !co11!ひでき!!co15 wasn't very good at !co13sumo!co15."
+  "en": "If I remember right...\\n!co11!ひでき!!co15 isn't very good at !co13sumo!co15."
  },
  {
   "id": "S_mg_end:658",
   "box": "say",
   "speaker": "!いく!",
   "jp": "たしか…　!co11!よしお!!co15も\\nぼく同じくらいだったと思うよ。",
-  "en": "I think... !co11!よしお!!co15 was about as good as me."
+  "en": "If I remember right...\\n!co11!よしお!!co15 is about as good as me."
  },
  {
   "id": "S_mg_end:660",

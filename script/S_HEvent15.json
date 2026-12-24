@@ -606,7 +606,7 @@
   "speaker": "!おさむ!",
   "jp": "そ、そう…",
   "same": "S_0220:268",
-  "en": ""
+  "en": "O-oh... I see..."
  },
  {
   "id": "S_HEvent15:162",
@@ -712,7 +712,7 @@
   "speaker": "!おさむ!",
   "jp": "は、はい…",
   "same": "S_0010c:150",
-  "en": ""
+  "en": "Y-yes, ma'am..."
  },
  {
   "id": "S_HEvent15:192",
@@ -776,7 +776,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "いつもクラスのためにがんばってくれて\\nありがとう、だって！　!wa030へへへ～。",
-  "en": "She said, \"Thank you for always working\\nso hard for the class\"!!wa030 Heh heh heh!"
+  "en": "She said, \"Thank you for always working\\nso hard for the class!\"!wa030 Heh heh heh!"
  },
  {
   "id": "S_HEvent15:210",
@@ -848,7 +848,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "いつか、大ケガしても知らないから…",
-  "en": "One day he'll get seriously hurt,\\nand don't say I didn't warn him..."
+  "en": "One day he'll get seriously hurt,\\nand he can't say I didn't warn him..."
  },
  {
   "id": "S_HEvent15:230",
@@ -918,7 +918,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "!co11!おさむ!!co15。",
-  "en": ""
+  "en": "!co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent15:250",
@@ -1500,7 +1500,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "今年こそ、泳げるようになりたいな～…",
-  "en": "This is the year I want to learn to swim it..."
+  "en": "This is the year I want to learn to swim..."
  },
  {
   "id": "S_HEvent15:414",

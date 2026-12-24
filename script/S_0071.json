@@ -436,7 +436,7 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "うううぅ～…",
-  "en": "Uuuuu..."
+  "en": "Waaaah..."
  },
  {
   "id": "S_0071:114",
@@ -1479,7 +1479,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0071:400",
@@ -1549,7 +1549,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うううっ、猫ちゃん、かわいそう！\\nレーズンパン、ばっかりじゃない。",
-  "en": "Uuu, poor kitty! It's nothing but raisin bread!"
+  "en": "Awww, poor kitty!\\nIt's nothing but raisin bread!"
  },
  {
   "id": "S_0071:420",
@@ -1638,7 +1638,7 @@
   "speaker": "!おさむ!",
   "jp": "う、うん…",
   "same": "S_0010:220",
-  "en": ""
+  "en": "W-well..."
  },
  {
   "id": "S_0071:444",
@@ -2078,7 +2078,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ちゃんと見てあげないと\\nかわいそうだよ。",
-  "en": "If you don't look after it\\nproperly, it's just too sad."
+  "en": "The poor thing needs you\\nto look after it properly."
  },
  {
   "id": "S_0071:568",
@@ -2114,14 +2114,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ホントだ…\\nどこにもいないや…",
-  "en": "It's true... It's not anywhere..."
+  "en": "They're right... It's not here anywhere..."
  },
  {
   "id": "S_0071:578",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!おさむ!!co15～\\n…どういうこと？",
-  "en": "!co11!おさむ!!co15... What's going ooon?"
+  "en": "Ohhh, !co11!おさむ!!co15... What's going on?"
  },
  {
   "id": "S_0071:580",

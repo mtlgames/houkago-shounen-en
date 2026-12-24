@@ -414,7 +414,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "うふふ、!co11!おさむ!!co15\\nまた学校で会おうね。",
-  "en": "Hee hee. I'll see you at\\nschool again, !co11!おさむ!!co15."
+  "en": "Hee hee. See you at school, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent14:108",
@@ -615,7 +615,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "毎日、好き勝手に遊んじゃって\\n探しに行く姉の身にもなってほしいわ…",
-  "en": "Every day she plays wherever she likes...\\nI wish she'd think of her poor sister..."
+  "en": "Every day she plays wherever she likes...\\nPity the sister who has to find her..."
  },
  {
   "id": "S_HEvent14:164",
@@ -629,7 +629,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ふふ…　そうね。",
-  "en": "Hee hee... They do, don't they?"
+  "en": "Hee hee... Yes, that's true."
  },
  {
   "id": "S_HEvent14:168",
@@ -864,7 +864,7 @@
   "speaker": "!おさむ!",
   "jp": "……？　どうしたの？",
   "same": "S_0241:156",
-  "en": ""
+  "en": "......? What's so funny?"
  },
  {
   "id": "S_HEvent14:234",
@@ -1085,7 +1085,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "やっぱり、!co11!おさむ!!co15は\\n元気にしてるほうがいいわね。",
-  "en": "!co11!おさむ!!co15, you're so much\\nnicer when you're cheerful."
+  "en": "!co11!おさむ!!co15, being cheerful\\nsuits you so much better."
  },
  {
   "id": "S_HEvent14:296",
@@ -1373,7 +1373,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へぇ～、!co11!はるみ!!co15は\\nいい、お嫁さんになれそうだね。",
-  "en": "Wow, !co11!はるみ!!co15, I bet you'll\\nmake a good bride someday."
+  "en": "Wow, !co11!はるみ!!co15, I bet you'll\\nmake a good wife someday."
  },
  {
   "id": "S_HEvent14:376",
@@ -1893,7 +1893,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "でしょ？　…でも、そこが\\nカワイイのよね。　うふふふ…",
-  "en": "Isn't it? ...But that's just what\\nmakes it so cute. Hee hee hee..."
+  "en": "I know. ...But that's just what\\nmakes it so cute. Hee hee hee..."
  },
  {
   "id": "S_HEvent14:512",
@@ -2052,7 +2052,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　どうなんだろう？",
-  "en": "Hmm... I wonder."
+  "en": "Hmm... I wonder if they do?"
  },
  {
   "id": "S_HEvent14:556",
@@ -2392,7 +2392,7 @@
   "speaker": "!おさむ!",
   "jp": "……？　どうしたの？",
   "same": "S_0241:156",
-  "en": ""
+  "en": "......? What's so funny?"
  },
  {
   "id": "S_HEvent14:648",
@@ -2435,7 +2435,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "でしょ？　だから、思い出して\\n笑っちゃったの。",
-  "en": "Isn't it? So I remembered it,\\nand it made me laugh."
+  "en": "I know. So when I remembered it,\\nI just had to laugh."
  },
  {
   "id": "S_HEvent14:660",

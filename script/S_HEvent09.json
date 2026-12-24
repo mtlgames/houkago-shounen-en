@@ -457,7 +457,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "飛行船ってさ…",
-  "en": "You know blimps...?"
+  "en": "You know airships...?"
  },
  {
   "id": "S_HEvent09:120",
@@ -624,7 +624,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（空の高さなんて、変わるのかな？）",
-  "en": "(Does the sky really change how high it is?)"
+  "en": "(Does the sky really get higher and lower?)"
  },
  {
   "id": "S_HEvent09:166",
@@ -1809,7 +1809,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "チャルメラが吹けるんだよ。\\nすごいよね。",
-  "en": "...and play the noodle cart tune on it.\\nIsn't that amazing?"
+  "en": "...and play the ramen man's tune on it.\\nIsn't that amazing?"
  },
  {
   "id": "S_HEvent09:486",
@@ -1823,7 +1823,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（ひょっとして、チャルメラしか\\n　吹けなかったりして…）",
-  "en": "(What if the noodle cart tune is\\nthe only thing he can play...?)"
+  "en": "(What if the ramen man's tune\\nis the only thing he can play...?)"
  },
  {
   "id": "S_HEvent09:490",
@@ -1940,7 +1940,7 @@
   "jp": "うん、あるよ",
   "ptr": "5530",
   "same": "S_0210.ws:1084",
-  "en": ""
+  "en": "Yeah, I have"
  },
  {
   "id": "S_HEvent09.ws:fa4",
@@ -1971,7 +1971,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、あるよ。",
   "same": "S_0210:114",
-  "en": ""
+  "en": "Yeah, I have."
  },
  {
   "id": "S_HEvent09:522",

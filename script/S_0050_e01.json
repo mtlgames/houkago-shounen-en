@@ -456,7 +456,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12学校の鉄棒!co15で\\n何かが起きそうな気がするよ。",
-  "en": "...Around noon, I've a feeling something\\nwill happen at the !co12school's horizontal bars!co15."
+  "en": "...Around noon, I've a feeling something\\nwill happen at the !co12bars at school!co15."
  },
  {
   "id": "S_0050_e01:120",
@@ -687,7 +687,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12学校の鉄棒!co15へ、行ってごらん。",
-  "en": "...When it's snack time, go and have\\na look at the !co12school's horizontal bars!co15."
+  "en": "...When it's snack time, go and\\nhave a look at the !co12bars at school!co15."
  },
  {
   "id": "S_0050_e01:186",
@@ -919,7 +919,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12学校の鉄棒!co15に\\n行ってみたらどうだい？",
-  "en": "...Come evening, why not go and have a\\nlook at the !co12school's horizontal bars!co15, eh?"
+  "en": "...Come evening, why not go and\\nhave a look at the !co12bars at school!co15, eh?"
  },
  {
   "id": "S_0050_e01:252",
@@ -1151,7 +1151,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12学校の鉄棒!co15に\\n行ってみたらいいかもねえ。",
-  "en": "...Tomorrow, you might do well to have\\na look at the !co12school's horizontal bars!co15."
+  "en": "...Tomorrow, you might do well to\\nhave a look at the !co12bars at school!co15."
  },
  {
   "id": "S_0050_e01:318",
@@ -1328,7 +1328,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "たぶん、!co12神社!co15に何か関係があるような…",
-  "en": "It might have something to\\ndo with the !co12shrine!co15, I fancy..."
+  "en": "It might have something to\\ndo with the !co12shrine!co15, I reckon..."
  },
  {
   "id": "S_0050_e01:368",
@@ -1399,7 +1399,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "ムリだと思ったときは\\nあきらめることも大事だからね。",
-  "en": "When you think you can't make it,\\nknowing when to give up matters too."
+  "en": "If it looks like too much for you,\\nknowing when to give up matters too."
  },
  {
   "id": "S_0050_e01:388",

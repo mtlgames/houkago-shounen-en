@@ -592,7 +592,7 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "というわけで、バックドロップ\\nかけさせてくれよ。",
-  "en": "So lemme do a backdrop on ya."
+  "en": "So lemme do a back suplex on ya."
  },
  {
   "id": "S_HEvent07:158",
@@ -642,7 +642,7 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "なんだよ、役に立たねえなぁ…",
-  "en": "Sheesh, you're no use..."
+  "en": "Sheesh, fat lotta good you are..."
  },
  {
   "id": "S_HEvent07:172",
@@ -811,7 +811,7 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "………なんだよ？",
-  "en": ".........What?"
+  "en": ".........Whaddya want?"
  },
  {
   "id": "S_HEvent07:220",
@@ -1272,7 +1272,7 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "まったく、いいかげんなヤツだよな！？",
-  "en": "Sheesh, she can't do anything right, huh!?"
+  "en": "Sheesh, can't count on her for anythin', huh!?"
  },
  {
   "id": "S_HEvent07:350",
@@ -1294,7 +1294,7 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "まったく、いいかげんなヤツだぜ。",
-  "en": "Sheesh, she can't do anything right."
+  "en": "Sheesh, can't count on her for anythin'."
  },
  {
   "id": "S_HEvent07:356",
@@ -1337,7 +1337,7 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "お前は、オレたちの代表なんだから\\nどこ行っても、負けんじゃねぇぞ…",
-  "en": "You're standin' for all of us, so don't\\nlose to anybody, wherever ya go..."
+  "en": "You're representin' all of us, so don't\\nlose to anybody, wherever ya go..."
  },
  {
   "id": "S_HEvent07:368",
@@ -1499,7 +1499,7 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "思いっきりけったほうが\\nぜったい、おもしろいのによ。",
-  "en": "Kickin' it as hard as ya can's\\ngotta be way more fun."
+  "en": "It's gotta be way more fun to\\njust kick it as hard as ya can."
  },
  {
   "id": "S_HEvent07:412",
@@ -1580,7 +1580,7 @@
   "speaker": "!おさむ!",
   "jp": "う、うん…",
   "same": "S_0010:220",
-  "en": ""
+  "en": "O-okay..."
  },
  {
   "id": "S_HEvent07:434",
@@ -1900,7 +1900,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ないよ、そんなの～！",
-  "en": "No, I've never done that!"
+  "en": "No, I haven't! No way!"
  },
  {
   "id": "S_HEvent07:516",

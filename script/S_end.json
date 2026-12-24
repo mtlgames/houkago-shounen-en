@@ -539,7 +539,7 @@
   "box": "narration",
   "jp": "…あの頃、描いていた夢とは\\n少しちがうかもしれないけど",
   "ptr": "405d",
-  "en": "...Perhaps it is a little different\\nfrom the dreams we had back then"
+  "en": "...Perhaps life is a little different\\nfrom the dreams we had back then"
  },
  {
   "id": "S_end.ws:12ea",
@@ -602,7 +602,7 @@
   "box": "narration",
   "jp": "…僕は、生まれ育った昭和町から\\n遠く離れた町に転校してしまったけれど",
   "ptr": "40fe",
-  "en": "...I changed schools, to a town far from\\nShowa-cho, where I was born and raised"
+  "en": "...I moved to a school far from Showa-cho,\\nthe town where I was born and raised"
  },
  {
   "id": "S_end.ws:1492",
@@ -703,14 +703,14 @@
   "box": "narration",
   "jp": "…そして、!かおる!は\\nとなり町にある保育園で",
   "ptr": "4320",
-  "en": "...And !かおる!, at a nursery\\nschool in the next town over"
+  "en": "...And !かおる!, I heard, became a teacher"
  },
  {
   "id": "S_end.ws:1710",
   "box": "narration",
   "jp": "保母さんになったと聞いた",
   "ptr": "432f",
-  "en": "became a nursery teacher, I heard"
+  "en": "at a nursery school in the next town over"
  },
  {
   "id": "S_end.ws:172a",
@@ -851,7 +851,7 @@
   "box": "narration",
   "jp": "…僕は、生まれ育った昭和町から\\n遠く離れた町に転校したあと",
   "ptr": "4493",
-  "en": "...After I changed schools, to a town far from\\nShowa-cho, where I was born and raised"
+  "en": "...After I moved to a school far from\\nShowa-cho, where I was born and raised"
  },
  {
   "id": "S_end.ws:1a6e",
@@ -907,7 +907,7 @@
   "box": "narration",
   "jp": "あたりまえのように\\n幸せな毎日を過ごした、昭和町",
   "ptr": "453a",
-  "en": "Showa-cho, where I spent each\\nhappy day as if it were only natural"
+  "en": "Showa-cho, where I took\\neach happy day for granted"
  },
  {
   "id": "S_end.ws:1be8",
@@ -1021,14 +1021,14 @@
   "box": "narration",
   "jp": "…いまではイラストレーターの\\n仕事をしている!たつや!から",
   "ptr": "46be",
-  "en": "...!たつや! now works as\\nan illustrator, and from him"
+  "en": "...!たつや!, who now\\nworks as an illustrator"
  },
  {
   "id": "S_end.ws:1ea4",
   "box": "narration",
   "jp": "僕のもとに送られてきた\\n生まれた町の、風景画…",
   "ptr": "46cd",
-  "en": "there came to me a landscape\\nof the town where I was born..."
+  "en": "sent me a landscape of the\\ntown where I was born..."
  },
  {
   "id": "S_end.ws:1ed2",

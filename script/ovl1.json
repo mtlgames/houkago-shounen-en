@@ -304,7 +304,7 @@
   "id": "ovl1:020bf404",
   "jp": "ちえの輪",
   "ptr": "020befe0",
-  "en": "Puzzle Ring"
+  "en": "Wire Puzzle"
  },
  {
   "id": "ovl1:020bf410",
@@ -316,7 +316,7 @@
   "id": "ovl1:020bf41c",
   "jp": "記念切手",
   "ptr": "020bf2a0",
-  "en": "Expo Stamp"
+  "en": "Souvenir Stamp"
  },
  {
   "id": "ovl1:020bf428",
@@ -1199,7 +1199,7 @@
   "id": "ovl1:020c01a0",
   "jp": "cまゆみcが学校で@拾った指輪。@ジャンケンで@勝ち取った。",
   "ptr": "020bf33c",
-  "en": "{Mayumi found} this@ring at school. I@won it at rock,@paper, scissors."
+  "en": "{Mayumi's} find from@school. I won it at@rock, paper,@scissors."
  },
  {
   "id": "ovl1:020c01d8",
@@ -1277,7 +1277,7 @@
   "id": "ovl1:020c04a0",
   "jp": "引っ越しの前日cまゆみcと一緒に撮ってもらった思い出の写真。",
   "ptr": "020bf234",
-  "en": "{Mayumi's} and my@keepsake photo@from the day before@we moved."
+  "en": "A keepsake photo@of {Mayumi and me}@from the day before@we moved."
  },
  {
   "id": "ovl1:020c04dc",
@@ -1583,7 +1583,7 @@
   "id": "ovl1:020c1228",
   "jp": "特撮ヒーロー。@すべてがナゾの@宇宙忍者。@何時に放送されて@いるのかもナゾ。",
   "ptr": "020bf074",
-  "en": "Live-action hero. A@space ninja, all@mystery. Even his@time slot is one."
+  "en": "Live-action hero. A@space ninja. All is@mystery, even what@time he's on."
  },
  {
   "id": "ovl1:020c1274",
@@ -2006,7 +2006,7 @@
   "id": "ovl1:020c2f7c",
   "jp": "ここまでのプレイを",
   "ptr": "020b2ad8",
-  "en": "This is how far you have played."
+  "en": "This is your progress so far."
  },
  {
   "id": "ovl1:020c2f90",
@@ -2319,7 +2319,7 @@
   "id": "ovl1:020c405c",
   "jp": "ちえの輪　　　　　　　３０枚",
   "ptr": "020c3c90",
-  "en": "Puzzle Ring         30 medals"
+  "en": "Wire Puzzle         30 medals"
  },
  {
   "id": "ovl1:020c407c",
@@ -2379,7 +2379,7 @@
   "id": "ovl1:020c415c",
   "jp": "もうコレクションに入ってるけど…",
   "ptr": "020a5228",
-  "en": "It's in your collection..."
+  "en": "You already have it..."
  },
  {
   "id": "ovl1:020c4180",

@@ -412,7 +412,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_geko:98",
@@ -427,7 +427,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、いいよ。",
   "same": "S_0100:214",
-  "en": ""
+  "en": "Sure, okay."
  },
  {
   "id": "S_geko:102",
@@ -512,7 +512,7 @@
   "speaker": "!おさむ!",
   "jp": "あ、そうなんだ…",
   "same": "S_0130:1038",
-  "en": ""
+  "en": "Oh, really...?"
  },
  {
   "id": "S_geko.ws:1118",
@@ -528,7 +528,7 @@
   "speaker": "!はるみ!",
   "jp": "兄弟でも、似てる人と\\nそうでない人がいるよね。",
   "ptr": "37b2",
-  "en": "Even with brothers and sisters,\\nsome look alike and some don't, do they?"
+  "en": "Even with brothers and sisters,\\nsome look alike and some don't, right?"
  },
  {
   "id": "S_geko.ws:1150",
@@ -560,7 +560,7 @@
   "speaker": "!はるみ!",
   "jp": "うちも、!co11!おさむ!!co15んちも\\n似てるほうかもね。",
   "ptr": "37db",
-  "en": "I think in my family and in yours,\\n!co11!おさむ!!co15, we do look alike."
+  "en": "Maybe we're the look-alike kind,\\nboth my family and yours, !co11!おさむ!!co15."
  },
  {
   "id": "S_geko.ws:11ac",
@@ -797,7 +797,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、いいよ。",
   "same": "S_0100:214",
-  "en": ""
+  "en": "Sure, okay."
  },
  {
   "id": "S_geko:182",
@@ -864,7 +864,7 @@
   "speaker": "!かおる!",
   "jp": "ふふふ、ま、あたしってば\\nオトコオンナ…みたいに",
   "ptr": "3b72",
-  "en": "Hee hee hee, well, y'know me.\\n\"Tomboy\"... and stuff like that..."
+  "en": "Hee hee hee, well, y'know, I'm the\\ntype who gets called \"tomboy\"..."
  },
  {
   "id": "S_geko.ws:1296",
@@ -880,7 +880,7 @@
   "speaker": "!かおる!",
   "jp": "言われちゃうタイプだから？",
   "ptr": "3b86",
-  "en": "I'm just the type who gets\\ncalled names like that, right?"
+  "en": "...and stuff like that, right?"
  },
  {
   "id": "S_geko.ws:12bc",
@@ -911,7 +911,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ほら、みんなが笑いかけて\\nくれたじゃない？",
-  "en": "You know, everybody gave\\nme a smile, didn't they?"
+  "en": "You know how everybody smiled at me?"
  },
  {
   "id": "S_geko:196",
@@ -1083,7 +1083,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、いいよ。",
   "same": "S_0100:214",
-  "en": ""
+  "en": "Sure, okay."
  },
  {
   "id": "S_geko:240",
@@ -1252,7 +1252,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、同じ人間だもん！",
-  "en": "Yeah, we're both human, aren't we?"
+  "en": "Yeah, he's only human, same as me!"
  },
  {
   "id": "S_geko:266",
@@ -1280,7 +1280,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11委員長!co15もがんばって取りなよ！",
-  "en": "You try hard and get them too, !co11Class Rep!co15!"
+  "en": "You should go for them too, !co11Class Rep!co15!"
  },
  {
   "id": "S_geko:274",
@@ -1699,7 +1699,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、いいよ。",
   "same": "S_0100:214",
-  "en": ""
+  "en": "Sure, okay."
  },
  {
   "id": "S_geko:376",
@@ -1939,7 +1939,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うう、ボクだって負けないよ！",
-  "en": "Urgh, I won't lose, either!"
+  "en": "Urgh, well, I won't lose to you!"
  },
  {
   "id": "S_geko:422",
@@ -1974,7 +1974,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "じゃあ、また明日ね！　グッバイ！",
-  "en": "Okay, see ya tomorrow! Goodbye!"
+  "en": "Okay, see ya tomorrow! Bye-bye, baby!"
  },
  {
   "id": "S_geko:432",
@@ -2012,7 +2012,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、いいよ。",
   "same": "S_0100:214",
-  "en": ""
+  "en": "Sure, okay."
  },
  {
   "id": "S_geko:442",
@@ -2309,7 +2309,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "特に、晩ごはんのときは\\nテレビは消すことになってるから。",
-  "en": "We have a rule that the TV\\ngoes off, especially at dinner."
+  "en": "Especially at dinner.\\nThe rule is, the TV goes off."
  },
  {
   "id": "S_geko:498",
@@ -2330,7 +2330,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ええ～～、テレビ見れないなんて\\n耐えられない…",
-  "en": "Ewww, no TV? I could never stand it..."
+  "en": "Ohhh nooo, no TV? I could never stand it..."
  },
  {
   "id": "S_geko:504",

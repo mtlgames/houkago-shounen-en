@@ -898,7 +898,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "このスケベ！",
-  "en": "You naughty boy, you!"
+  "en": "Ya little perv, you!"
  },
  {
   "id": "S_HEvent03:244",
@@ -1088,14 +1088,14 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "はい、６回～！",
-  "en": "Okay, here come six of 'em!"
+  "en": "Okay, ya asked for it! Six slaps, comin' up!"
  },
  {
   "id": "S_HEvent03:294",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "まあ、夏にやることでもないな。",
-  "en": "'Course, it's not really a game for summertime."
+  "en": "'Course, it's too darn hot\\nout for a slappin' game."
  },
  {
   "id": "S_HEvent03:296",
@@ -1336,7 +1336,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレでよかったら、相談のるぜ？",
-  "en": "Ya can talk to me about it, if I'll do."
+  "en": "Ya can talk to me about it, if I'm any help."
  },
  {
   "id": "S_HEvent03:364",
@@ -1875,7 +1875,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、そうだね。",
   "same": "S_0020c:990",
-  "en": ""
+  "en": "Yeah, you're right."
  },
  {
   "id": "S_HEvent03:516",
@@ -2094,7 +2094,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あ～ぁ、全部「うそでした～」!wa030\\nってことにならねえかなぁ～…",
-  "en": "Aaah, if only it'd all turn out to be\\none big \"Just kiddiiing!\"!wa030 y'know...?"
+  "en": "Aaah, if only somebody'd go \"Just\\nkiddiiing!\"!wa030 and it was all a fib..."
  },
  {
   "id": "S_HEvent03:578",
@@ -2123,7 +2123,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "どうせ、またいつか会うんだから\\n元気よくわかれようぜ。",
-  "en": "We're gonna meet again someday\\nanyhow, so let's split up smilin'."
+  "en": "We're gonna meet again someday\\nanyhow, so let's part ways smilin'."
  },
  {
   "id": "S_HEvent03:586",
@@ -2268,7 +2268,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、そうだね。",
   "same": "S_0020c:990",
-  "en": ""
+  "en": "Yeah, you're right."
  },
  {
   "id": "S_HEvent03:626",
@@ -2290,7 +2290,7 @@
   "speaker": "!おさむ!",
   "jp": "ん？　どうしたの？",
   "same": "S_HEvent02:246",
-  "en": ""
+  "en": "Hm? What's so funny?"
  },
  {
   "id": "S_HEvent03:632",
@@ -2339,7 +2339,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "うぷぷ…　!wa030あのときの\\n姉ちゃんの顔ったら…",
-  "en": "Pfft heh heh... !wa030Ya shoulda seen\\nthe look on my sister's face..."
+  "en": "Pfft heh heh... !wa030Ya shoulda seen\\nthe looks on my sisters' faces..."
  },
  {
   "id": "S_HEvent03:646",
@@ -2737,7 +2737,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…オレ、えらい人の顔に\\nラクガキしすぎちゃってよ～。",
-  "en": "...Well, I doodled on the\\ngreat men's faces so much,"
+  "en": "...Well, I doodled on the\\nfamous guys' faces so much,"
  },
  {
   "id": "S_HEvent03:758",

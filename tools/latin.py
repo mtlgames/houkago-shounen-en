@@ -17,9 +17,9 @@ CELLS = list(dict.fromkeys(CELLS))
 PLAIN = str.maketrans({"\u2019": "'", "\u2018": "'", "\u201c": '"', "\u201d": '"', "\u2026": "...", "\u2014": "--", "\u2013": "-"})
 
 
-def load():
+def load(path=BDF):
     """{letter: (advance, [(x, y)] ink, y = 0 the top row of the cell)}, printable ASCII only."""
-    text = BDF.read_text(encoding="latin-1")
+    text = path.read_text(encoding="latin-1")
     ascent = int(re.search(r"^FONT_ASCENT (\d+)", text, re.M)[1])
     font = {}
     for m in re.finditer(r"^ENCODING (\d+)$.*?^DWIDTH (\d+).*?^BBX (\d+) (\d+) (-?\d+) (-?\d+)$.*?^BITMAP\n(.*?)^ENDCHAR", text, re.M | re.S):

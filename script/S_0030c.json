@@ -445,7 +445,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お父さんもお母さんも、大嫌い…",
-  "en": "Mayu hates Daddy and Mommy..."
+  "en": "Mayu hates Dad and Mom..."
  },
  {
   "id": "S_0030c:116",
@@ -817,7 +817,7 @@
   "speaker": "!おさむ!",
   "jp": "そっか…",
   "same": "S_0020c:976",
-  "en": ""
+  "en": "That's good..."
  },
  {
   "id": "S_0030c:216",
@@ -2969,7 +2969,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…と思ったけど、もうこんな時間か…",
-  "en": "...Or so I thought, but look at the time..."
+  "en": "...Then again, look how late it is..."
  },
  {
   "id": "S_0030c:674",

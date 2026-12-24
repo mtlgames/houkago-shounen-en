@@ -132,7 +132,7 @@ def highlight_problems(entry, en):
 def cook(entry, en):
     """What a translator wrote, as script/ stores it."""
     out = layout(entry, expand(en.strip()))
-    if entry["jp"].startswith("　　") and "～" in entry["jp"] and "\\n" not in out:  # a heading, centered with spaces
+    if entry["jp"].startswith("　　") and "box" in entry and "\\n" not in out:  # a heading, centered with spaces
         _, table, names = boxes()
         room = table[entry["box"]]["px"] - boxfit.px(boxfit.drawn(out, names[None], False)[0])
         out = " " * (room // 2 // boxfit.px(" ")) + out

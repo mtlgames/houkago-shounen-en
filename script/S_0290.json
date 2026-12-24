@@ -484,7 +484,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "まぁーた、食い物ですかい？\\nよたろうさんやぁ？",
-  "en": "Vittles agaaain, is it? Ye daft lad, Yotaro!"
+  "en": "Vittles agaaain, is it,\\nmy good neighbor Yotaro?"
  },
  {
   "id": "S_0290:128",
@@ -505,28 +505,28 @@
   "box": "narration",
   "jp": "…それまで僕は、将来のことなんて\\n考えたこともなかったけど",
   "ptr": "3600",
-  "en": "...Until then, I had never once\\nthought about the future."
+  "en": "...Until then, I had never once\\nthought about the future"
  },
  {
   "id": "S_0290.ws:1190",
   "box": "narration",
   "jp": "あの夕日を見たときから、少しずつ\\n真剣に考えるようになった気がする",
   "ptr": "360f",
-  "en": "But from the time I saw that sunset,\\nI think I slowly began to, in earnest."
+  "en": "But from the time I saw that sunset,\\nI think I slowly began to, in earnest"
  },
  {
   "id": "S_0290.ws:11d2",
   "box": "narration",
   "jp": "大人になっても、ずっと４人が\\n一緒にいられると思っていた",
   "ptr": "361e",
-  "en": "I thought the four of us would always\\nbe together, even as grown-ups."
+  "en": "I thought the four of us would always\\nbe together, even as grown-ups"
  },
  {
   "id": "S_0290.ws:120a",
   "box": "narration",
   "jp": "このときは、まだ…",
   "ptr": "3633",
-  "en": "At that time, I still did..."
+  "en": "Back then, I still did..."
  },
  {
   "id": "S_0290:132",
@@ -1002,7 +1002,7 @@
   "speaker": "!いく!",
   "jp": "うん…",
   "same": "S_0160:106",
-  "en": ""
+  "en": "Mm..."
  },
  {
   "id": "S_0290:258",
@@ -1076,7 +1076,7 @@
   "speaker": "!いく!",
   "jp": "うん…",
   "same": "S_0160:106",
-  "en": ""
+  "en": "Yeah..."
  },
  {
   "id": "S_0290:278",
@@ -1205,7 +1205,7 @@
   "speaker": "!おさむ!",
   "jp": "へえ、そうなんだ～。",
   "same": "S_0080:644",
-  "en": ""
+  "en": "Wow, you did?"
  },
  {
   "id": "S_0290:314",
@@ -1322,7 +1322,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0290:346",
@@ -1420,14 +1420,14 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "それに…修学旅行で一緒に\\nまくら投げもできないじゃない…",
-  "en": "We were all gonna go on the class trip\\ntogether, and to the autumn festival..."
+  "en": "And we can't have pillow fights\\ntogether on the class trip..."
  },
  {
   "id": "S_0290:374",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…秋祭りも、!co11!おさむ!!co15と一緒に\\nみこし、かつげないな…",
-  "en": "...And at the autumn festival, we can't\\ncarry the shrine float with !co11!おさむ!!co15..."
+  "en": "...We can't carry the portable shrine\\nwith !co11!おさむ!!co15 at the autumn festival..."
  },
  {
   "id": "S_0290:376",
@@ -1546,14 +1546,14 @@
   "box": "narration",
   "jp": "彼らとなら、ずっと\\n友だちでいられると思った",
   "ptr": "4e4a",
-  "en": "I believed that with them,\\nI could stay friends forever."
+  "en": "I believed that with them,\\nI could stay friends forever"
  },
  {
   "id": "S_0290.ws:14d4",
   "box": "narration",
   "jp": "涙で交わした友情の証は、きっと永遠に\\n色あせることはないと思った。",
   "ptr": "4e59",
-  "en": "The proof of our friendship, sealed\\nwith tears, would surely never fade."
+  "en": "The proof of our friendship, sealed\\nwith tears, would surely never fade"
  },
  {
   "id": "S_0290.ws:1516",
@@ -1639,7 +1639,7 @@
   "speaker": "!かずゆき!",
   "jp": "ああ、そうだな。",
   "same": "S_0281:150",
-  "en": ""
+  "en": "Yeah, it sure does."
  },
  {
   "id": "S_0290:426",
@@ -1769,7 +1769,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…だから、!co11!おさむ!!co15。\\n!wa060…またね。",
-  "en": "...So, !co11!おさむ!!co15. !wa060...See you later."
+  "en": "...So, !co11!おさむ!!co15. !wa060...See you again."
  },
  {
   "id": "S_0290:462",

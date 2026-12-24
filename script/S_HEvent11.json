@@ -913,14 +913,14 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "どうしよう…",
-  "en": "What do I do...?"
+  "en": "What should Mayu do...?"
  },
  {
   "id": "S_HEvent11:238",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "このままじゃ、!co11!のりこ!!co15と\\n遊べなくなっちゃうよぅ…",
-  "en": "If this keeps up, Mayu can't\\nplay with !co11!のりこ!!co15 anymore..."
+  "en": "If this keeps up, Mayu won't get\\nto play with !co11!のりこ!!co15 anymore..."
  },
  {
   "id": "S_HEvent11:240",
@@ -1046,7 +1046,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "も～！　お兄ちゃん、あっち行ってよ。\\nいま、だいじな話してるんだから。",
-  "en": "Geez! Go away, Onii-chan!\\nWe're having a very important talk!"
+  "en": "Jeez! Go away, Onii-chan!\\nWe're having a very important talk!"
  },
  {
   "id": "S_HEvent11:276",
@@ -1060,7 +1060,7 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "あの…　プリンとゼリーって\\nどっちがおいしいのかな？　って…",
-  "en": "Um... We were wondering which\\nis yummier, pudding or jelly..."
+  "en": "Um... We were wondering which\\nis yummier, pudding or gelatin..."
  },
  {
   "id": "S_HEvent11:280",
@@ -1095,7 +1095,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え～、でもゼリーもおいしいよ～？",
-  "en": "Awww, but jelly's yummy, tooo!"
+  "en": "Awww, but gelatin's yummy, tooo!"
  },
  {
   "id": "S_HEvent11:290",
@@ -1464,14 +1464,14 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "でも、言ったらお父さんとお母さん…\\n困らせちゃうから…",
-  "en": "But if I say so, Dad and Mom...\\nThey'll be all upset..."
+  "en": "But if Mayu says so, it'll make things hard...\\nfor Dad and Mom..."
  },
  {
   "id": "S_HEvent11:394",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "でも…　!wa030グス…\\nやっぱり…　!wa030やだ…",
-  "en": "But... !wa030Sniff... I just... !wa030I don't wanna..."
+  "en": "But... !wa030Sniff... Mayu just... !wa030doesn't wanna..."
  },
  {
   "id": "S_HEvent11:396",
@@ -1485,14 +1485,14 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "グス…\\nやっぱり…　!wa030引っ越しやだ…",
-  "en": "Sniff... I just... !wa030I don't wanna move..."
+  "en": "Sniff... Mayu just... !wa030doesn't wanna move..."
  },
  {
   "id": "S_HEvent11:400",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "グス…\\n!co11!のりこ!!co15と、もっと遊びたいよ～…",
-  "en": "Sniff... I wanna play with !co11!のりこ!!co15 mooore..."
+  "en": "Sniff... Mayu wants to play\\nwith !co11!のりこ!!co15 mooore..."
  },
  {
   "id": "S_HEvent11:402",
@@ -1520,7 +1520,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うぅ…　!co11!のりこ!!co15と\\nはなれたくないよぅ…",
-  "en": "Uuu... !co11!のりこ!!co15, I don't\\nwanna be apart from you..."
+  "en": "Uuu... !co11!のりこ!!co15, Mayu doesn't\\nwanna be apart from you..."
  },
  {
   "id": "S_HEvent11:410",

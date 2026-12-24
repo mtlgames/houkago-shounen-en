@@ -858,7 +858,7 @@
   "speaker": "!おさむ!",
   "jp": "う、うん…",
   "same": "S_0010:220",
-  "en": ""
+  "en": "S-sure..."
  },
  {
   "id": "S_0160:232",
@@ -1138,7 +1138,7 @@
   "speaker": "!おさむ!",
   "jp": "大丈夫だから、気にしないで。",
   "same": "S_0050:420",
-  "en": ""
+  "en": "I'm okay, so don't worry about me."
  },
  {
   "id": "S_0160:280",
@@ -1377,7 +1377,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "あ、そうか。そうだよね。",
-  "en": "Oh, okay. Yeah, I guess so."
+  "en": "Oh, right. Yeah, that makes sense."
  },
  {
   "id": "S_0160:342",
@@ -1398,14 +1398,14 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "えっ、あ…　あの!wa030!co11!おさむ!!co15が\\nどんな所に住むのかなぁ～と思って。",
-  "en": "Huh? Oh... Um, !wa030I just wondered what\\nkind of place !co11!おさむ!!co15'll be living in."
+  "en": "Huh? Oh... Um, !wa030I just wondered what\\nkind of place you'll live in, !co11!おさむ!!co15."
  },
  {
   "id": "S_0160:348",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "そ、それに…　!wa030ホラ！　年賀状！",
-  "en": "A-and besides... !wa030See! New Year's cards!"
+  "en": "A-and besides... !wa030Y'know! New Year's cards!"
  },
  {
   "id": "S_0160:350",
@@ -1532,7 +1532,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "うふふふふ…　!wa060ねぇ!co11!おさむ!!co15!wa030\\n…あたしたち…",
-  "en": "Hehehehe... !wa060Hey, !co11!おさむ!!co15?!wa030\\n...You and me..."
+  "en": "Hee hee hee... !wa060Hey, !co11!おさむ!!co15...!wa030 You and me..."
  },
  {
   "id": "S_0160:386",
@@ -1758,7 +1758,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "もういいよ！",
-  "en": "That's enough!"
+  "en": "Just forget it!"
  },
  {
   "id": "S_0160:448",

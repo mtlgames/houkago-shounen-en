@@ -407,7 +407,7 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!せつこ!!co15のお母さん、ずっと\\nおなか大きかったものね～。",
-  "en": "!co11!せつこ!!co15's mother was expecting\\nfor such a long time, wasn't she?"
+  "en": "!co11!せつこ!!co15's mother had been\\nshowing for months, hadn't she?"
  },
  {
   "id": "S_0020_e01:106",
@@ -435,7 +435,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え～、何それ～！？",
-  "en": "Whaaat!? No fair!"
+  "en": "Whaaat!? What's that supposed to mean!?"
  },
  {
   "id": "S_0020_e01:114",
@@ -993,7 +993,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ま、やんちゃするのもいいが\\nほどほどにな。",
-  "en": "Well, a little roughhousing's fine,\\nbut don't overdo it, son."
+  "en": "Well, a little mischief's fine,\\nbut don't overdo it, son."
  },
  {
   "id": "S_0020_e01:272",
@@ -1206,7 +1206,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "お兄ちゃんは、今日\\nなんと!数!回もできました～！",
-  "en": "Today, your big brother did\\nit a whopping !数! times!"
+  "en": "Today, your big brother's hula\\nhoop count hit a whopping !数!!"
  },
  {
   "id": "S_0020_e01:332",
@@ -1321,7 +1321,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…まゆ、ホッピングは苦手だから\\nあんまりできないんだよね～。",
-  "en": "...Mayu's not so good at the pogo\\nstick, so I can't do very many."
+  "en": "...Mayu's not so good at the pogo\\nstick, so Mayu can't do very many."
  },
  {
   "id": "S_0020_e01:364",
@@ -1479,7 +1479,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…父さんが子どものときは\\n１０回くらいが、やっとだったから",
-  "en": "...When your dad was a kid,\\n10 or so was the best I could manage."
+  "en": "...When I was a kid, 10 or so was\\nabout the best I could manage."
  },
  {
   "id": "S_0020_e01:408",
@@ -1827,7 +1827,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0020_e01:506",
@@ -1876,7 +1876,7 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "勉強でも、いちばんになってくれたら\\nうれしいんだけどな～。",
-  "en": "I'd be happy if you were the\\nbest in class at studying, too."
+  "en": "I'd be happy if you were the best\\nin your class at schoolwork, too."
  },
  {
   "id": "S_0020_e01:520",
@@ -1999,7 +1999,7 @@
   "speaker": "!お母さん!",
   "jp": "ふふふ、そうね。",
   "same": "S_0020_e01:376",
-  "en": ""
+  "en": "Hehe, she certainly is."
  },
  {
   "id": "S_0020_e01:554",
@@ -2083,7 +2083,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ま、とにかく長生きってことだな！",
-  "en": "W-well, let's just say she's had a good long life!"
+  "en": "Well, anyway, let's just say\\nshe's lived a good long time!"
  },
  {
   "id": "S_0020_e01:578",
@@ -2418,7 +2418,7 @@
   "box": "say",
   "speaker": "テレビ",
   "jp": "「…次の競技は、いよいよお待ちかね\\n　お父さんも注目の騎馬戦です！」",
-  "en": "\"...Next, the event you've all been waiting for!\\nDads, it's the cavalry battle!\""
+  "en": "\"...Next, the one you've all waited for!\\nDads, eyes front: the cavalry battle!\""
  },
  {
   "id": "S_0020_e01:672",

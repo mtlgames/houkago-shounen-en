@@ -387,7 +387,7 @@
   "speaker": "!おさむ!",
   "jp": "う、うん…",
   "same": "S_0010:220",
-  "en": ""
+  "en": "O-okay..."
  },
  {
   "id": "S_mg_start:100",
@@ -409,7 +409,7 @@
   "speaker": "!おさむ!",
   "jp": "う、うん…",
   "same": "S_0010:220",
-  "en": ""
+  "en": "O-okay..."
  },
  {
   "id": "S_mg_start:106",
@@ -431,7 +431,7 @@
   "speaker": "!おさむ!",
   "jp": "う、うん…",
   "same": "S_0010:220",
-  "en": ""
+  "en": "O-okay..."
  },
  {
   "id": "S_mg_start:112",
@@ -475,7 +475,7 @@
   "speaker": "!おさむ!",
   "jp": "う、うん…",
   "same": "S_0010:220",
-  "en": ""
+  "en": "O-okay..."
  },
  {
   "id": "S_mg_start:124",
@@ -519,7 +519,7 @@
   "speaker": "!おさむ!",
   "jp": "う、うん…",
   "same": "S_0010:220",
-  "en": ""
+  "en": "O-okay..."
  },
  {
   "id": "S_mg_start:136",
@@ -1237,7 +1237,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "遊んであげてもいいけど\\nお人形さん持ってきてよねー。",
-  "en": "Mayu'll play with you, but you\\ngotta bring your dollies, okaaay?"
+  "en": "Mayu'll play with you, but you\\ngotta bring the dollies, okaaay?"
  },
  {
   "id": "S_mg_start:236",
@@ -1629,7 +1629,7 @@
   "speaker": "!おさむ!",
   "jp": "…うん！",
   "same": "S_0140:1626",
-  "en": ""
+  "en": "...Yeah!"
  },
  {
   "id": "S_mg_start:320",
@@ -1644,7 +1644,7 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "遊んでばっかりいないで\\nちゃんと宿題もやりなさいね。",
-  "en": "Don't just play all the time.\\nDo your homework properly, too."
+  "en": "Now, don't just play all day.\\nBe sure to do your homework, too."
  },
  {
   "id": "S_mg_start:324",

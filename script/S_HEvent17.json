@@ -479,7 +479,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "うん！　ならよし！",
-  "en": "Yep! That's all right, then!"
+  "en": "Yep! Then we're good!"
  },
  {
   "id": "S_HEvent17:126",
@@ -514,7 +514,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あたし、今まで５年間\\n１回も休んだことないんだぜぃ！",
-  "en": "Five years so far, and I\\nhaven't missed a single day!"
+  "en": "Five years runnin', and I haven't\\nmissed a single day, no sir!"
  },
  {
   "id": "S_HEvent17:136",
@@ -549,7 +549,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "記録は、自分とのたたかいなのだ！\\n…なんてね。",
-  "en": "A record is a battle against yourself!\\n...Or so they say."
+  "en": "A record is a battle against yourself!\\n...Just kiddin'."
  },
  {
   "id": "S_HEvent17:146",
@@ -792,7 +792,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、もう大丈夫だよ。",
   "same": "S_HEvent02:494",
-  "en": ""
+  "en": "Yeah, I'm all right now."
  },
  {
   "id": "S_HEvent17:214",
@@ -827,7 +827,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あんな子が、お姉ちゃんだったら\\nうれしいものなのかな…",
-  "en": "I wonder if you'd be happy to have\\na girl like that for a big sister..."
+  "en": "I wonder if a kid would be happy to\\nhave a girl like that for a big sister..."
  },
  {
   "id": "S_HEvent17:224",
@@ -1210,7 +1210,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "でしょ！？",
-  "en": "I know, right!?"
+  "en": "See what I mean!?"
  },
  {
   "id": "S_HEvent17:322",
@@ -1400,7 +1400,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "うぅ…　弟かな…　妹かな…\\nはやく会いたい！",
-  "en": "Ooh... A brother...?\\nA sister...? I wanna meet 'em!"
+  "en": "Ooh... A brother...? A sister...?\\nI can't wait to meet 'em!"
  },
  {
   "id": "S_HEvent17:376",
@@ -1428,7 +1428,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あたしの指を、ギュってにぎって…\\nそれがまた…　カワイイんだ…",
-  "en": "It squeezes my finger real tight...\\nAnd that's just... so cute..."
+  "en": "That baby squeezes my finger real tight...\\nAnd that's just... so cute..."
  },
  {
   "id": "S_HEvent17:384",

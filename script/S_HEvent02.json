@@ -428,7 +428,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "へへへ、まあな～！",
-  "en": "Heh heh heh, sure was!"
+  "en": "Heh heh heh, you bet!"
  },
  {
   "id": "S_HEvent02:112",
@@ -450,7 +450,7 @@
   "speaker": "!おさむ!",
   "jp": "うん！",
   "same": "S_0020_e01:514",
-  "en": ""
+  "en": "Sure thing!"
  },
  {
   "id": "S_HEvent02:118",
@@ -558,7 +558,7 @@
   "speaker": "!おさむ!",
   "jp": "うん！",
   "same": "S_0020_e01:514",
-  "en": ""
+  "en": "Sure thing!"
  },
  {
   "id": "S_HEvent02:146",
@@ -959,7 +959,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "何か、ずるいと思わねぇか？",
-  "en": "Don't you think that's kind of unfair?"
+  "en": "That's just not fair, don't you think?"
  },
  {
   "id": "S_HEvent02:256",
@@ -1516,7 +1516,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よう、!co11!おさむ!!co15か。",
-  "en": "Yo, it's !co11!おさむ!!co15."
+  "en": "Oh, it's you, !co11!おさむ!!co15. Yo."
  },
  {
   "id": "S_HEvent02:404",
@@ -1976,7 +1976,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よし、善は急げだ！\\nこんど監督にお願いしてみようっと。",
-  "en": "All right, no time to lose!\\nI'm gonna go ask the coach."
+  "en": "All right, no time to lose!\\nI'm gonna ask the coach to set it up."
  },
  {
   "id": "S_HEvent02:534",
@@ -2437,7 +2437,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "最初は早く夏休みになれ！　!wa030って\\n言ってたくせに。",
-  "en": "At first you were all, \"Hurry up,\\nsummer vacation!\" !wa030remember?"
+  "en": "At first you kept saying, \"Hurry up,\\nsummer vacation!\" !wa030remember?"
  },
  {
   "id": "S_HEvent02:664",
@@ -2500,7 +2500,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "お前がいなくなるのに、俺たちだけで\\n使い続けるのも…ちょっとな。",
-  "en": "With you gone, if just the rest\\nof us keep using it... It's kinda..."
+  "en": "But us using it without you, after you're gone...\\nIt just feels kinda wrong."
  },
  {
   "id": "S_HEvent02:682",
@@ -2550,7 +2550,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "うん！　たのんだよ！",
-  "en": "Yeah! I'm counting on you!"
+  "en": "Yeah! You can count on us!"
  },
  {
   "id": "S_HEvent02:696",
@@ -2645,7 +2645,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、そうだね！",
   "same": "S_HEvent02:648",
-  "en": ""
+  "en": "Yeah, it sure was!"
  },
  {
   "id": "S_HEvent02:722",
@@ -3235,7 +3235,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あの、スコーン！って飛ぶ感じが\\n気持ちいいんだよな～。",
-  "en": "The way it goes flying off,\\nSPROING! It feels so good."
+  "en": "The way it goes sailing off,\\nTHWACK! It feels so good."
  },
  {
   "id": "S_HEvent02:888",

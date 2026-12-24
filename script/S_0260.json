@@ -451,7 +451,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "テレビがあると、なんだか\\n自分の家みたいでいいよな！",
-  "en": "With a TV here, it kinda feels\\nlike our own house. I like it!"
+  "en": "With a TV here, it kinda feels like home. I like it!"
  },
  {
   "id": "S_0260:118",
@@ -465,7 +465,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "このテレビ、ひょっとして\\n!co11!おさむ!!co15が持ってきたの？",
-  "en": "Is this TV, by any chance...\\nsomething you brought, !co11!おさむ!!co15?"
+  "en": "Hey, !co11!おさむ!!co15, are you the one\\nwho brought this TV here?"
  },
  {
   "id": "S_0260:122",
@@ -538,7 +538,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "このおじさん、おもしろいよね～。",
-  "en": "This man's so funny, isn't heee?"
+  "en": "This man's sooo funny, isn't he?"
  },
  {
   "id": "S_0260:142",
@@ -744,7 +744,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…!co13マシン!co15には、色んな\\n特徴があるみたいだけどな。",
-  "en": "...But it looks like the !co13machines!co15\\nall have their own strong points."
+  "en": "...But it looks like the !co13machines!co15\\nall have their own quirks."
  },
  {
   "id": "S_0260:200",
@@ -880,7 +880,7 @@
   "speaker": "!かずゆき!",
   "jp": "そうそう。",
   "same": "S_0070:674",
-  "en": ""
+  "en": "Yep, that's right."
  },
  {
   "id": "S_0260:238",
@@ -936,7 +936,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co12１枚!co15見つけたら!co11!よしお!!co15が!wa030\\nそんで、!co12３枚!co15でオレが",
-  "en": "Find !co12one cap!co15, and it's !co11!よしお!!co15.\\n!wa030Then !co12three caps!co15, and it's me."
+  "en": "Find !co12one cap!co15, and !co11!よしお!!co15'll teach ya.\\n!wa030Then !co12three caps!co15, and I will."
  },
  {
   "id": "S_0260:254",
@@ -993,7 +993,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "え～と…「タナの中」ってとこかな。",
-  "en": "Lessee... \"Inside a shelf,\" I guess."
+  "en": "Lessee... \"On a shelf,\" I guess."
  },
  {
   "id": "S_0260:270",
@@ -1239,7 +1239,7 @@
   "speaker": "!おさむ!",
   "jp": "わ、わかった。",
   "same": "S_0230:350",
-  "en": ""
+  "en": "O-okay, let's do it."
  },
  {
   "id": "S_0260:338",
@@ -1267,7 +1267,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…\\nそれは、いないんじゃないかな？",
-  "en": "Hmm... That's probably impossible, isn't it?"
+  "en": "Hmm... I don't think there's\\nanybody like that, is there?"
  },
  {
   "id": "S_0260:346",
@@ -1275,21 +1275,21 @@
   "speaker": "!よしお!",
   "jp": "でしょ～？",
   "same": "S_0071:268",
-  "en": ""
+  "en": "Riiight?"
  },
  {
   "id": "S_0260:348",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "もし、おかしとか、ぜんぶの種類\\n買ったことのある人がいたら…",
-  "en": "If there's somebody who's bought\\nevery single kind of sweet..."
+  "en": "If there was somebody who'd bought\\nevery kind of sweet and stuff..."
  },
  {
   "id": "S_0260:350",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ちょっと、うらやましいよね～。",
-  "en": "I'm kinda jealous of theeem."
+  "en": "I'd be kinda jeaaalous."
  },
  {
   "id": "S_0260:352",
@@ -1447,7 +1447,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "な、なんだよ。",
-  "en": "Wh-whaddya lookin' at?"
+  "en": "Wh-what're ya lookin' at?"
  },
  {
   "id": "S_0260:396",
@@ -1540,7 +1540,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なっげぇ一瞬だな。",
-  "en": "Longest second ever."
+  "en": "That was one looong second."
  },
  {
   "id": "S_0260:414",
@@ -1932,7 +1932,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よし。　そんじゃぁ\\n寝る所とか作らなくちゃな。",
-  "en": "All right. Then can we set up\\na place to sleep and stuff?"
+  "en": "All right. Then we've gotta\\nmake a place to sleep and stuff."
  },
  {
   "id": "S_0260:524",
@@ -1940,7 +1940,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、そうだね。",
   "same": "S_0020c:990",
-  "en": ""
+  "en": "Yeah, good idea."
  },
  {
   "id": "S_0260:526",
@@ -1954,7 +1954,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "それだそれ。蚊取り線香…\\nいや、蚊帳も持ってくるか。",
-  "en": "That's it, that's it. Mosquito coils...\\nNo, let's bring a mosquito net, too."
+  "en": "That's it, that's it. Mosquito coils...\\nHey, let's bring a mosquito net, too."
  },
  {
   "id": "S_0260:530",
@@ -2018,7 +2018,7 @@
   "speaker": "!おさむ!",
   "jp": "そうそう！",
   "same": "S_0030:354",
-  "en": ""
+  "en": "Yeah, that's right!"
  },
  {
   "id": "S_0260:548",
@@ -2039,7 +2039,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "う、うん…　わかった。\\nがんばってお願いしてみるよぅ～…",
-  "en": "O-okay... I'll do my best to ask herrr..."
+  "en": "O-okay... I'll try reeeally\\nhard to get her to say yes..."
  },
  {
   "id": "S_0260:554",
@@ -2144,7 +2144,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "なんだよぉ～\\n!co11ロバ助師匠!co15は、ぼくのヒーローだぞ。",
-  "en": "What do you meeean?\\n!co11Master Robasuke!co15's my hero."
+  "en": "Aw, come ooon! !co11Master Robasuke!co15's my hero."
  },
  {
   "id": "S_0260:584",
@@ -2271,7 +2271,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへへ、例えばだよ。\\nた・と・え・ば。",
-  "en": "Heh heh heh, just for example.\\nFor, ex, am, ple."
+  "en": "Heh heh heh, just for example.\\nFor... ex... am... ple."
  },
  {
   "id": "S_0260:620",
@@ -2320,7 +2320,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "でも…\\n１００回も山に登る自信ないなあ。",
-  "en": "But... I don't think I can climb a hill 100 times."
+  "en": "But... I don't think I can climb\\nthat hill a hundred whole times."
  },
  {
   "id": "S_0260:634",
@@ -2650,7 +2650,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "けっこう、えらいんだよな\\n!co11!あつし!!co15のヤツ。",
-  "en": "He's a pretty good guy, that !co11!あつし!!co15."
+  "en": "Ya gotta hand it to him, that !co11!あつし!!co15."
  },
  {
   "id": "S_0260:724",
@@ -2672,7 +2672,7 @@
   "speaker": "!おさむ!",
   "jp": "う、うん…",
   "same": "S_0010:220",
-  "en": ""
+  "en": "N-not really..."
  },
  {
   "id": "S_0260:730",
@@ -2987,7 +2987,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "よほど変なもん、食べたんじゃない？",
-  "en": "Did you eat something really, really funny?"
+  "en": "You must've eaten something\\nreeeally weird, huh?"
  },
  {
   "id": "S_0260:796",
@@ -3910,7 +3910,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "今度また\\n!co11!まこと!!co15に聞いてみるか。",
-  "en": "Let's ask !co11!まこと!!co15 about it next time."
+  "en": "Let's ask !co11!まこと!!co15 again sometime."
  },
  {
   "id": "S_0260:1056",
@@ -3918,7 +3918,7 @@
   "speaker": "!おさむ!",
   "jp": "そうだね。",
   "same": "S_0260:896",
-  "en": ""
+  "en": "Yeah, let's."
  },
  {
   "id": "S_0260:1058",
@@ -4011,14 +4011,14 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あ、ほら。\\n!co11!よしお!!co15の首にさー",
-  "en": "Oh, y'know. On !co11!よしお!!co15's neck,"
+  "en": "Oh, y'know. Remember how !co11!よしお!!co15 got"
  },
  {
   "id": "S_0260:1084",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "水が落ちてきたろ？\\nあんときのこと！",
-  "en": "that water dripped down,\\nright? We mean that!"
+  "en": "that drip of water down his neck?\\nThat's what we mean!"
  },
  {
   "id": "S_0260:1086",
@@ -4067,7 +4067,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うふふ、…でも、みんなも\\n怖かったでしょ？",
-  "en": "Heh heh, ...but you guys were\\nscared too, weren't you?"
+  "en": "Hee hee, ...but you guys were\\nscared too, weren't you?"
  },
  {
   "id": "S_0260:1100",
@@ -4081,7 +4081,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレはべつに\\nそれほどじゃぁなかったぜぇ～",
-  "en": "Me, I wasn't all that scared."
+  "en": "Me? Nah, I wasn't all that scaaared."
  },
  {
   "id": "S_0260:1104",
@@ -4289,7 +4289,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、分かった。",
   "same": "S_0000:132",
-  "en": ""
+  "en": "Okay, got it."
  },
  {
   "id": "S_0260:1158",
@@ -4340,7 +4340,7 @@
   "speaker": "!よしお!",
   "jp": "!co11おばあちゃん!co15\\nやさしかったね…",
   "same": "S_0050:490",
-  "en": ""
+  "en": "!co11Granny!co15 was so nice to us..."
  },
  {
   "id": "S_0260:1172",
@@ -4354,7 +4354,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（この!co12ひみつ基地!co15にも…　!wa030もう\\n　来ることはないのかな…）",
-  "en": "(This !co12secret base!co15, too...\\n!wa030I wonder if I'll never come here again...)"
+  "en": "(This !co12secret base!co15, too...\\n!wa030Maybe I'll never come here again...)"
  },
  {
   "id": "S_0260:1176",
@@ -4518,7 +4518,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "うめぇ…",
-  "en": "That's good..."
+  "en": "Man, that's good..."
  },
  {
   "id": "S_0260:1216",
@@ -4581,7 +4581,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あははは…、やだねぇ。",
-  "en": "Ahahaha... This is no good."
+  "en": "Ahahaha... Aw, jeez, would ya look at me."
  },
  {
   "id": "S_0260:1234",
@@ -4717,7 +4717,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "やっぱり\\n１００回には足りないか。",
-  "en": "So we're short of 100, after all."
+  "en": "So none of us made it to 100, huh."
  },
  {
   "id": "S_0260:1272",
@@ -4739,7 +4739,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ、そんなにやったの？",
-  "en": "Huh, you did it that many times?"
+  "en": "Huh!? You did it that many times?"
  },
  {
   "id": "S_0260:1278",
@@ -4907,7 +4907,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "急に、なんだか考えごとしてた\\nみたいだからさ。",
-  "en": "You got all lost in thought\\nall of a sudden, is all."
+  "en": "You just looked lost in thought all of a sudden."
  },
  {
   "id": "S_0260:1324",
@@ -4915,7 +4915,7 @@
   "speaker": "!おさむ!",
   "jp": "う、うん…。",
   "same": "S_0010:300",
-  "en": ""
+  "en": "Y-yeah..."
  },
  {
   "id": "S_0260:1326",
@@ -4950,7 +4950,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そういえばそうだね。",
-  "en": "Now that you mention it, we haaave."
+  "en": "Now that you mention it, we really have."
  },
  {
   "id": "S_0260:1336",
@@ -4986,7 +4986,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（ここにも…　!wa030もう\\n　来ることはないのかな…）",
-  "en": "(This place, too... !wa030I wonder if\\nI'll never come here again...)"
+  "en": "(This place, too...\\n!wa030Maybe I'll never come here again...)"
  },
  {
   "id": "S_0260:1346",
@@ -5043,7 +5043,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "みんなの分も彫って…と\\n!wa060…これでよし！",
-  "en": "Now to carve everybody else...\\n!wa060...There, all done!"
+  "en": "Now to carve everybody else's...\\n!wa060...There, all done!"
  },
  {
   "id": "S_0260:1362",
@@ -5238,7 +5238,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "落語家は正座して話さないとダメだから\\nこのくらい、やわらかくないとね～。",
-  "en": "Rakugo storytellers have to kneel when\\nthey talk, so it's gotta be sooo soft."
+  "en": "Rakugo storytellers have to kneel when\\nthey talk, so it's gotta be this soooft."
  },
  {
   "id": "S_0260:1414",
@@ -5469,7 +5469,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "この棚って、みんな\\n何を入れてるんだろ…？",
-  "en": "I wonder what everybody keeps in this shelf..."
+  "en": "I wonder what everybody keeps on this shelf..."
  },
  {
   "id": "S_0260:1478",
@@ -5648,70 +5648,70 @@
   "box": "say",
   "speaker": "",
   "jp": "　　　　　　!co13「おしえて」",
-  "en": "!co13\"Oshiete\""
+  "en": "                            !co13\"Oshiete\""
  },
  {
   "id": "S_0260:1528",
   "box": "say",
   "speaker": "",
   "jp": "　　　　!co13「宇宙戦艦ヤマト」",
-  "en": "!co13\"Space Battleship Yamato\""
+  "en": "               !co13\"Space Battleship Yamato\""
  },
  {
   "id": "S_0260:1530",
   "box": "say",
   "speaker": "",
   "jp": "　　　!co13「山口さんちのツトム君」",
-  "en": "!co13\"Yamaguchi-san Chi no Tsutomu-kun\""
+  "en": "       !co13\"Yamaguchi-san Chi no Tsutomu-kun\""
  },
  {
   "id": "S_0260:1532",
   "box": "say",
   "speaker": "",
   "jp": "　　　　　　!co13「青春時代」",
-  "en": "!co13\"Seishun Jidai\""
+  "en": "                        !co13\"Seishun Jidai\""
  },
  {
   "id": "S_0260:1534",
   "box": "say",
   "speaker": "",
   "jp": "　　　　　!co13「大都会のテーマ」",
-  "en": "!co13\"Daitokai\" Theme"
+  "en": "                       !co13\"Daitokai\" Theme"
  },
  {
   "id": "S_0260:1536",
   "box": "say",
   "speaker": "",
   "jp": "　　　!co13「帰らざる日のために」",
-  "en": "!co13\"Kaerazaru Hi no Tame ni\""
+  "en": "                !co13\"Kaerazaru Hi no Tame ni\""
  },
  {
   "id": "S_0260:1538",
   "box": "say",
   "speaker": "",
   "jp": "　　　!co13「Ｇメン’７５のテーマ」",
-  "en": "!co13\"G-Men '75\" Theme"
+  "en": "                     !co13\"G-Men '75\" Theme"
  },
  {
   "id": "S_0260:1540",
   "box": "say",
   "speaker": "",
   "jp": "　　　　!co13「かけめぐる青春」",
-  "en": "!co13\"Kakemeguru Seishun\""
+  "en": "                   !co13\"Kakemeguru Seishun\""
  },
  {
   "id": "S_0260:1542",
   "box": "say",
   "speaker": "",
   "jp": "　　　!co13「進め！ゴレンジャー」",
-  "en": "!co13\"Susume! Gorenger\""
+  "en": "                    !co13\"Susume! Gorenger\""
  },
  {
   "id": "S_0260:1544",
   "box": "say",
   "speaker": "",
   "jp": "　　　　　　!co13「学園天国」",
-  "en": "!co13\"Gakuen Tengoku\""
+  "en": "                      !co13\"Gakuen Tengoku\""
  },
  {
   "id": "S_0260:1546",
@@ -5845,7 +5845,7 @@
   "box": "say",
   "speaker": "",
   "jp": "　　　～壁のラクガキについて～",
-  "en": "About Wall Doodles"
+  "en": "                     About Wall Doodles"
  },
  {
   "id": "S_0260:1584",

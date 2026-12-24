@@ -9,6 +9,7 @@ import ndspy.rom
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 import check_rom  # noqa: E402
+import draw  # noqa: E402
 import engine  # noqa: E402
 import gametext  # noqa: E402
 import layers  # noqa: E402
@@ -50,6 +51,7 @@ def build(orig, script):
     for mod in engine.SITES:
         new_code.setdefault(mod, code[mod])
     engine.patch(new_files, new_code, code["arm9"], gametext.nicknames(script))
+    new_files.update(draw.files(draw.reader(orig)))
     return build_bytes(orig, new_files, new_code)
 
 

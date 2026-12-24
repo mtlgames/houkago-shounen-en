@@ -379,7 +379,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "もうすぐ夏だからねぇ～。\\n…アイス、もう１本食べよっかなぁ～？",
-  "en": "Well, it's almost summer...\\nMaybe I'll have one more ice pop?"
+  "en": "Well, it's almost summer...\\nMaybe I'll have one more ice cream?"
  },
  {
   "id": "S_0050:98",
@@ -781,7 +781,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "ふふふふ。\\nでも、その神様はとても厳格な方でねえ",
-  "en": "Hehehe. But that god is a\\nvery strict one, mind you."
+  "en": "Hohoho. But that god is a\\nvery strict one, mind you."
  },
  {
   "id": "S_0050:212",
@@ -830,7 +830,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "ふふ、あわてないで、最後までお聞き。\\nまずはねえ、!co12神社!co15でお参りして",
-  "en": "Hehe, don't rush me, and listen to the end.\\nFirst, you pray at the !co12shrine!co15"
+  "en": "Hoho, don't rush me, and listen to the end.\\nFirst, you pray at the !co12shrine!co15"
  },
  {
   "id": "S_0050:226",
@@ -1054,7 +1054,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "まあ、気は長い神様だからのう\\n毎日じゃなくてもコツコツ登っていれば",
-  "en": "Well, it's a patient god. Not every day,\\neven, but keep climbing bit by bit,"
+  "en": "Well, it's a patient god. It needn't be\\nevery day. Keep climbing bit by bit,"
  },
  {
   "id": "S_0050:290",
@@ -1238,7 +1238,7 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "なんだよ、つまんねえやつだな！\\n負けるのが怖いんだろ～？",
-  "en": "Whaddya mean, ya bore! Scared of losin', huh?"
+  "en": "Aw, c'mon, yer no fun! Scared of losin', huh?"
  },
  {
   "id": "S_0050:338",
@@ -1591,7 +1591,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "大丈夫だから、気にしないで。",
-  "en": "I'm fine, so don't worry about me."
+  "en": "I'm okay, so don't worry about me."
  },
  {
   "id": "S_0050:422",
@@ -1696,7 +1696,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "そうかいそうかい\\nそりゃ、良かったねえ。",
-  "en": "Is that so, is that so? Well, isn't that grand."
+  "en": "Is that so, now? Well, isn't that grand."
  },
  {
   "id": "S_0050:448",
@@ -1861,7 +1861,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11おばあちゃん!co15\\nやさしかったね…",
-  "en": "!co11Granny!co15 was so niiice..."
+  "en": "!co11Granny!co15 was really nice to us..."
  },
  {
   "id": "S_0050:492",
@@ -1897,7 +1897,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼくもだ…。",
-  "en": "Me neitherrr..."
+  "en": "Me neither..."
  },
  {
   "id": "S_0050:502",
@@ -1961,7 +1961,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "気のせいじゃないの？",
-  "en": "Aren't you just imagining iiit?"
+  "en": "Aren't you just imagining it?"
  },
  {
   "id": "S_0050:512",
@@ -2598,7 +2598,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "いまじゃ、すっかり\\nガンコ者になったみたいだけどねえ。",
-  "en": "These days he's turned into a\\nright old grump, by the look of it."
+  "en": "These days he's turned into a\\nstubborn old mule, by the look of it."
  },
  {
   "id": "S_0050:692",
@@ -2626,7 +2626,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "見ているだけで、しあわせに\\nなれそうな気がするよ。",
-  "en": "Just looking at him,\\nI feel as if I could be happy."
+  "en": "Just looking at him is enough\\nto make a body feel happy."
  },
  {
   "id": "S_0050:700",
@@ -2719,7 +2719,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "危ないから、ぜったいに\\nイタズラなんかしちゃダメだよ。",
-  "en": "It's dangerous, so don't you\\never go playing pranks on it."
+  "en": "It's dangerous, so don't you\\never go fooling around with it."
  },
  {
   "id": "S_0050:726",
@@ -2734,7 +2734,7 @@
   "speaker": "!おさむ!",
   "jp": "う、うん…",
   "same": "S_0010:220",
-  "en": ""
+  "en": "O-okay..."
  },
  {
   "id": "S_0050:730",
@@ -2791,7 +2791,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "願いごとを書いておくと、神様が\\nかなえてくれると言われてるんだよ。",
-  "en": "They say if you write your wish\\non one, the gods will grant it."
+  "en": "They say if you write your wish\\non one, the god will grant it."
  },
  {
   "id": "S_0050:746",
@@ -2862,7 +2862,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "他ではもう、あまり\\n見かけなくなったけど",
-  "en": "You hardly see them\\nanywhere else any more, but..."
+  "en": "You hardly see them\\nanywhere else anymore, but..."
  },
  {
   "id": "S_0050:766",
@@ -2956,7 +2956,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "!co12駅前!co15の横に、掲示板があるだろ？",
-  "en": "You know the bulletin board\\nbeside the !co12station front!co15?"
+  "en": "You know the bulletin board\\njust !co12outside the station!co15?"
  },
  {
   "id": "S_0050:792",
@@ -2985,7 +2985,7 @@
   "speaker": "!おさむ!",
   "jp": "う、うん…",
   "same": "S_0010:220",
-  "en": ""
+  "en": "I-I won't..."
  },
  {
   "id": "S_0050:800",
@@ -3013,7 +3013,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "おかしなんかを買いたいときは\\nばあちゃんに言っておくれよ。",
-  "en": "When you want to buy candy\\nor the like, you just tell Granny."
+  "en": "When you want to buy candy\\nand such, you just tell Granny."
  },
  {
   "id": "S_0050:808",
@@ -3027,7 +3027,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "それから…",
-  "en": "And then..."
+  "en": "And one more thing..."
  },
  {
   "id": "S_0050:812",
@@ -3468,7 +3468,7 @@
   "speaker": "!おばあちゃん!",
   "jp": "おや、やめるのかい？",
   "same": "S_0050:908",
-  "en": ""
+  "en": "Oh, stopping already, are you?"
  },
  {
   "id": "S_0050:918",
@@ -3755,7 +3755,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…アイスって、食べすぎると\\nおなかこわしちゃうんだよね～…",
-  "en": "...If you eat too much ice cream,\\nyou get a stomachache, don't you..."
+  "en": "...Eat too much ice cream,\\nand you end up with a stomachache..."
  },
  {
   "id": "S_0050:994",

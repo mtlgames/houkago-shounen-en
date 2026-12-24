@@ -46,7 +46,7 @@
   "box": "say",
   "speaker": "",
   "jp": "!co11!あつし!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": "Maybe !co11!あつし!!co15 likes me a little less now..."
+  "en": "!co11!あつし!!co15 might not like\\nme quite as much now..."
  },
  {
   "id": "S_0000:16",
@@ -60,7 +60,7 @@
   "box": "say",
   "speaker": "",
   "jp": "!co11!かずゆき!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": "Maybe !co11!かずゆき!!co15 likes me a little less now..."
+  "en": "!co11!かずゆき!!co15 might not like\\nme quite as much now..."
  },
  {
   "id": "S_0000:20",
@@ -74,7 +74,7 @@
   "box": "say",
   "speaker": "",
   "jp": "!co11!よしお!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": "Maybe !co11!よしお!!co15 likes me a little less now..."
+  "en": "!co11!よしお!!co15 might not like\\nme quite as much now..."
  },
  {
   "id": "S_0000:24",
@@ -88,7 +88,7 @@
   "box": "say",
   "speaker": "",
   "jp": "!co11!ひでき!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": "Maybe !co11!ひでき!!co15 likes me a little less now..."
+  "en": "!co11!ひでき!!co15 might not like\\nme quite as much now..."
  },
  {
   "id": "S_0000:28",
@@ -102,7 +102,7 @@
   "box": "say",
   "speaker": "",
   "jp": "!co11!だいすけ!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": "Maybe !co11!だいすけ!!co15 likes me a little less now..."
+  "en": "!co11!だいすけ!!co15 might not like\\nme quite as much now..."
  },
  {
   "id": "S_0000:32",
@@ -116,7 +116,7 @@
   "box": "say",
   "speaker": "",
   "jp": "!co11!たけし!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": "Maybe !co11!たけし!!co15 likes me a little less now..."
+  "en": "!co11!たけし!!co15 might not like\\nme quite as much now..."
  },
  {
   "id": "S_0000:36",
@@ -130,7 +130,7 @@
   "box": "say",
   "speaker": "",
   "jp": "!co11!ともひろ!!co15にちょっと\\n嫌われちゃったかも…",
-  "en": "Maybe !co11!ともひろ!!co15\\nlikes me a little less now..."
+  "en": "!co11!ともひろ!!co15 might not\\nlike me quite as much now..."
  },
  {
   "id": "S_0000:40",
@@ -354,7 +354,7 @@
   "box": "say",
   "speaker": "!かずゆき!の声",
   "jp": "おーい。\\n猫の飼い主探し終了。",
-  "en": "Heeey! That's it for the cat owner hunt."
+  "en": "Heeey! We're done lookin' for\\nsomebody to take the cat."
  },
  {
   "id": "S_0000:104",
@@ -536,7 +536,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "猫の飼い主探し終了。",
-  "en": "That's it for the cat owner hunt."
+  "en": "We're done lookin' for\\nsomebody to take the cat."
  },
  {
   "id": "S_0000:156",
@@ -642,7 +642,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そっか…なるほど…。\\nよし、とにかくみんなに話してみよう。",
-  "en": "Oh... I guess you're right...\\nOkay, let's go tell everybody, anyway."
+  "en": "O-oh... I guess you're right...\\nOkay, let's go tell everybody, anyway."
  },
  {
   "id": "S_0000:186",

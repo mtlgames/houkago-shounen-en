@@ -571,7 +571,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "…あいつ、幼稚園のときから\\nズルばっかりして",
-  "en": "...Even back in kindergarten,\\nhe did nothing but cheat,"
+  "en": "...Even back in kindergarten,\\nhe was always pulling sneaky tricks,"
  },
  {
   "id": "S_0150:148",
@@ -607,7 +607,7 @@
   "speaker": "!だいすけ!",
   "jp": "う、うん…",
   "same": "S_0140:180",
-  "en": ""
+  "en": "O-okay..."
  },
  {
   "id": "S_0150:158",
@@ -1003,7 +1003,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…!co11!たけし!!co15、なんで妹の人形\\n学校に持ってきてたの？",
-  "en": "...!co11!たけし!!co15, why were you bringing\\nyour sister's doll to school?"
+  "en": "...!co11!たけし!!co15, why'd you have\\nyour sister's doll at school?"
  },
  {
   "id": "S_0150:262",
@@ -1024,7 +1024,7 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…!co11ユキコ!co15がよ、オレのケガ見て\\nランドセルに入れてたんだよ。",
-  "en": "...!co11Yukiko!co15 saw I was hurt, see,\\nand she stuck it in my school bag."
+  "en": "...!co11Yukiko!co15 saw I got hurt, so she\\nwent and stuck it in my school bag."
  },
  {
   "id": "S_0150:268",
@@ -1477,7 +1477,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あたりまえでしょ！　今日の当番は\\nあんたたちなんだから。",
-  "en": "Well, sure! You two are\\nthe ones on duty today!"
+  "en": "Of course I did!\\nYou two are the ones on duty today!"
  },
  {
   "id": "S_0150:396",
@@ -1646,7 +1646,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…こ、細かいことを気にするのは\\nおやめなさいですよ。",
-  "en": "...P-pray do be stopping with\\nthe minding of little things."
+  "en": "...P-pray do cease to fret over\\ntrifles, if you'd be so kindly."
  },
  {
   "id": "S_0150:444",
@@ -1989,14 +1989,14 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0150:540",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレ、いいもの持ってくから\\nあとで見せてやるよ。",
-  "en": "I'm bringing something good,\\nso I'll show you guys later."
+  "en": "I'm bringin' somethin' good,\\nso I'll show ya later!"
  },
  {
   "id": "S_0150:542",
@@ -2059,7 +2059,7 @@
   "box": "say",
   "speaker": "",
   "jp": "　　　　～移動・会話について～",
-  "en": "About Moving and Talking"
+  "en": "                About Moving and Talking"
  },
  {
   "id": "S_0150:560",
@@ -2129,7 +2129,7 @@
   "box": "say",
   "speaker": "",
   "jp": "　　　　　～地図について～",
-  "en": "About the Map"
+  "en": "                        About the Map"
  },
  {
   "id": "S_0150:580",
@@ -2466,7 +2466,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "てなことで…。\\nお後がよろしいようで",
-  "en": "And so, with that...\\nOn that note, folks!"
+  "en": "Well, that's about it... And on that note, folks!"
  },
  {
   "id": "S_0150:676",
@@ -2869,7 +2869,7 @@
   "speaker": "!おさむ!",
   "jp": "う、うん…",
   "same": "S_0010:220",
-  "en": ""
+  "en": "S-sure..."
  },
  {
   "id": "S_0150:790",
@@ -2962,7 +2962,7 @@
   "speaker": "!おさむ!",
   "jp": "大丈夫だから、気にしないで。",
   "same": "S_0050:420",
-  "en": ""
+  "en": "I'm okay, so don't worry."
  },
  {
   "id": "S_0150:804",
@@ -2977,7 +2977,7 @@
   "speaker": "!おさむ!",
   "jp": "ほっといてよ…",
   "same": "S_0050:426",
-  "en": ""
+  "en": "Leave me alone..."
  },
  {
   "id": "S_0150:808",
@@ -3045,7 +3045,7 @@
   "speaker": "!おさむ!",
   "jp": "大丈夫だから、気にしないで。",
   "same": "S_0050:420",
-  "en": ""
+  "en": "I'm okay, so don't worry."
  },
  {
   "id": "S_0150:822",
@@ -3060,7 +3060,7 @@
   "speaker": "!おさむ!",
   "jp": "ほっといてよ…",
   "same": "S_0050:426",
-  "en": ""
+  "en": "Leave me alone..."
  },
  {
   "id": "S_0150:826",
@@ -3193,7 +3193,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "!co11!おさむ!!co15。\\nがんばって、ちゃんと",
-  "en": "!co11!おさむ!!co15...\\nPlease do your best..."
+  "en": "!co11!おさむ!!co15... Please, try as hard as you can..."
  },
  {
   "id": "S_0150:864",
@@ -3266,7 +3266,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "うふふ、ロマンチックねぇ～。",
-  "en": "Hehe, how romantic..."
+  "en": "Hee hee, how romantic..."
  },
  {
   "id": "S_0150:884",
@@ -3416,7 +3416,7 @@
   "speaker": "!おさむ!",
   "jp": "うん。",
   "same": "S_0010:286",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "S_0150:926",
@@ -3585,7 +3585,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "でも、なにも!co11!おさむ!!co15が\\n転校しちゃわなくたっていいじゃん…。",
-  "en": "But that doesn't mean !co11!おさむ!!co15\\nhas to be the one who goes..."
+  "en": "But why's it gotta be you that goes, !co11!おさむ!!co15...?"
  },
  {
   "id": "S_0150:974",
@@ -3765,7 +3765,7 @@
   "speaker": "!おさむ!",
   "jp": "う、うん…。",
   "same": "S_0010:300",
-  "en": ""
+  "en": "Y-yeah..."
  },
  {
   "id": "S_0150:1024",
@@ -3843,7 +3843,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "!co11!おさむ!!co15が転校するなんて\\nぜんぜん知らなかったよぉ…",
-  "en": "I never had the slightest idea\\n!co11!おさむ!!co15 was changing schools..."
+  "en": "I never had the slightest idea you\\nwere changing schools, !co11!おさむ!!co15..."
  },
  {
   "id": "S_0150:1046",
@@ -3943,7 +3943,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "うふっ。いいからいいから。",
-  "en": "Hehe. Never mind, never mind."
+  "en": "Hee hee. Never mind, never mind."
  },
  {
   "id": "S_0150:1074",
@@ -4054,7 +4054,7 @@
   "speaker": "!おさむ!",
   "jp": "…うん！",
   "same": "S_0140:1626",
-  "en": ""
+  "en": "...Okay!"
  },
  {
   "id": "S_0150:1104",

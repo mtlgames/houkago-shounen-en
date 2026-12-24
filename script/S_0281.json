@@ -624,7 +624,7 @@
   "speaker": "!おさむ!",
   "jp": "うん…！",
   "same": "S_0220.ws:14c6",
-  "en": ""
+  "en": "Yeah...!"
  },
  {
   "id": "S_0281.ws:1036",
@@ -647,7 +647,7 @@
   "box": "place",
   "jp": "山道（上）",
   "ptr": "4515",
-  "en": "Upper Mountain Path"
+  "en": "Upper Hill Path"
  },
  {
   "id": "S_0281:166",

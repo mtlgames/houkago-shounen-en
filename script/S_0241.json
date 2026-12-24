@@ -466,7 +466,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "お互い、お兄ちゃんって大変だよね…",
-  "en": "I don't think it's ever easy,\\nbeing a big brother, do you...?"
+  "en": "It's tough being a big brother,\\nhuh? For you and me both..."
  },
  {
   "id": "S_0241:122",
@@ -544,7 +544,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "何をやっても失敗ばっかりで\\nダメな男の人のことなんだよ…",
-  "en": "He flops at everything he tries.\\nHe's a man who's just no good..."
+  "en": "He's this guy who's just no good.\\nHe flops at everything he tries..."
  },
  {
   "id": "S_0241:144",
@@ -864,7 +864,7 @@
   "box": "choice",
   "jp": "話が上手なところ",
   "ptr": "57a0",
-  "en": "You tell things well"
+  "en": "You're a good storyteller"
  },
  {
   "id": "S_0241.ws:103e",
@@ -878,7 +878,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "話が上手なところ？",
-  "en": "You tell things well?"
+  "en": "You're a good storyteller?"
  },
  {
   "id": "S_0241:222",
@@ -906,7 +906,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "落語がうまいとか、話がうまいとか\\n言ってほしかったな～…",
-  "en": "I wish you'd said I'm good at rakugo,\\nor good at telling thiiings..."
+  "en": "I wish you'd said I'm good at rakugo,\\nor a good storytellerrr..."
  },
  {
   "id": "S_0241:230",

@@ -387,7 +387,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "おにぎりみたいな形してるな～\\nと思って。",
-  "en": "I was just thinking it's shaped like a rice baaall."
+  "en": "I was just thinking it's shaped like a riiice ball."
  },
  {
   "id": "S_HEvent04:100",
@@ -542,7 +542,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co12あられ屋!co15行くと、いっつも\\nなに買おうかまよっちゃうよねぇ～。",
-  "en": "Whenever I go to !co12Arareya!co15,\\nI can never decide what to buyyy."
+  "en": "Whenever I go to !co12Arareya!co15,\\nI can neeever decide what to buy."
  },
  {
   "id": "S_HEvent04:144",
@@ -585,7 +585,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うん、!co11!まこと!!co15に\\n聞いたんだよ～。",
-  "en": "Uh-huh, !co11!まこと!!co15 told me sooo."
+  "en": "Uh-huh, !co11!まこと!!co15 tooold me."
  },
  {
   "id": "S_HEvent04:156",
@@ -1273,7 +1273,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "体育でプール入ったからかな…？",
-  "en": "Maybe it's 'cause we had pool in gym class...?"
+  "en": "Maybe it's 'cause we went\\nswimming in gym class...?"
  },
  {
   "id": "S_HEvent04:348",
@@ -1337,7 +1337,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "う～ん…　スパイ手帳って\\n高いよねぇ。",
-  "en": "Hmmm... Spy notebooks sure are expensive."
+  "en": "Hmmm... Spy Notebooks sure are expensive."
  },
  {
   "id": "S_HEvent04:366",
@@ -1537,7 +1537,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いま考えると、道も知らずに\\nよく行ってこれたよね～。",
-  "en": "Now that I think of it, we made it there\\nand back without knowing the way."
+  "en": "I can't believe we got there and\\nback without even knowing the way."
  },
  {
   "id": "S_HEvent04:422",
@@ -1572,7 +1572,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふふふ…　でも、帰りのことは\\nおぼえてないんでしょ？",
-  "en": "Hee hee hee... But you don't\\nremember the way home, do you?"
+  "en": "Heh heh heh... But you don't\\nremember the way home, do you?"
  },
  {
   "id": "S_HEvent04:432",
@@ -1608,7 +1608,7 @@
   "speaker": "!おさむ!",
   "jp": "ホントにねぇ…",
   "same": "S_HEvent04:418",
-  "en": ""
+  "en": "It really was..."
  },
  {
   "id": "S_HEvent04:442",
@@ -2154,7 +2154,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そしたら、黒いとこと黄色いとこ\\n一緒に食べるのが好きなんだ～。",
-  "en": "Then I like to eat the dark part\\nand the yellow part togetherrr."
+  "en": "Then I like to eat the dark part\\nand the yellow part togeeether."
  },
  {
   "id": "S_HEvent04:590",

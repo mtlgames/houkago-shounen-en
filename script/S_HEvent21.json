@@ -899,7 +899,7 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "いつもの調子でさわぎすぎて\\nムリさせちゃダメよ？",
-  "en": "Don't get as rowdy as you always\\ndo and wear him out, now."
+  "en": "Don't get carried away like\\nalways and wear him out, now."
  },
  {
   "id": "S_HEvent21:244",
@@ -957,6 +957,6 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "あら、!co11!おさむ!!co15…\\n…まだ帰ってなかったの？",
-  "en": "Why, !co11!おさむ!!co15...\\n...Haven't you gone home yet?"
+  "en": "Why, !co11!おさむ!!co15...\\nHaven't you gone home yet?"
  }
 ]

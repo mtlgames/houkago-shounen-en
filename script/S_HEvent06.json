@@ -437,7 +437,7 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "うぅ～ん…",
-  "en": "Ummm..."
+  "en": "Hmmm..."
  },
  {
   "id": "S_HEvent06:114",
@@ -708,7 +708,7 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "だって、キレイな水じゃないと\\n金魚たちがかわいそうだから…",
-  "en": "But if the water isn't clean,\\nI'd feel sorry for the goldfish..."
+  "en": "But I'd feel sorry for the goldfish\\nif their water wasn't clean..."
  },
  {
   "id": "S_HEvent06:190",
@@ -722,7 +722,7 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "この前、!co12裏山!co15でリスを見たけど…\\nちっちゃくて、かわいかったなぁ…",
-  "en": "I saw a squirrel on the !co12back hill!co15...\\nIt was so tiny and cute..."
+  "en": "I saw a squirrel on the !co12back hill!co15\\nthe other day... So tiny and cute..."
  },
  {
   "id": "S_HEvent06:194",
@@ -764,7 +764,7 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "だよね！",
-  "en": "I know, right!?"
+  "en": "Y-yeah! Wouldn't you!?"
  },
  {
   "id": "S_HEvent06:206",
@@ -957,7 +957,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!だいすけ!!co15には!co11!だいすけ!!co15の\\nいいところがあるよ。",
-  "en": "You've got your own good points,\\n!co11!だいすけ!!co15. You're !co11!だいすけ!!co15."
+  "en": "!co11!だいすけ!!co15, you've got good\\npoints that only !co11!だいすけ!!co15 has."
  },
  {
   "id": "S_HEvent06:260",
@@ -1093,7 +1093,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん…　!co11!だいすけ!!co15にまで\\n心配かけてたなんて…　ごめんね。",
-  "en": "Y-yeah... I even made you\\nworry, !co11!だいすけ!!co15... I'm sorry."
+  "en": "Y-yeah... I had even you worried,\\n!co11!だいすけ!!co15... I'm sorry."
  },
  {
   "id": "S_HEvent06:298",
@@ -1165,7 +1165,7 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "うん…　昔\\n!co11!たけし!!co15に誘われて…",
-  "en": "Y-yeah... A long time ago,\\n!co11!たけし!!co15 asked me to..."
+  "en": "Y-yeah... A long time ago,\\n!co11!たけし!!co15 talked me into it..."
  },
  {
   "id": "S_HEvent06:318",
@@ -1249,7 +1249,7 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "う～ん…",
-  "en": "Ummm..."
+  "en": "Hmmm..."
  },
  {
   "id": "S_HEvent06:342",
@@ -1277,7 +1277,7 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…さみしくなっちゃうね…",
-  "en": "...It's going to be lonely..."
+  "en": "...It's going to be so lonely without you..."
  },
  {
   "id": "S_HEvent06:350",
