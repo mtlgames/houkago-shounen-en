@@ -372,7 +372,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なんだろう？　!co12居間!co15のほうから\\n物音がするけど…",
-  "en": ""
+  "en": "What's that?\\nI hear something from the !co12living room!co15..."
  },
  {
   "id": "S_asa.ws:f6e",
@@ -387,70 +387,70 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "お父さん…？　何やってるの？",
-  "en": ""
+  "en": "Dad...? What are you doing?"
  },
  {
   "id": "S_asa:98",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "あ、!co11!おさむ!!co15か。おはよう。",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15. Good morning, son."
  },
  {
   "id": "S_asa:100",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "おはよう。",
-  "en": ""
+  "en": "Good morning."
  },
  {
   "id": "S_asa:102",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "あ、ほら。昨日の晩、言ったろ？\\nブリキのロボット…",
-  "en": ""
+  "en": "You know that tin robot I\\ntold you about last night...?"
  },
  {
   "id": "S_asa:104",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "どこにしまったかなと思って。",
-  "en": ""
+  "en": "I was wondering where I'd put it."
  },
  {
   "id": "S_asa:106",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "たしか、このへんにしまっておいた\\n気がするんだけどなぁ…。",
-  "en": ""
+  "en": "I had a feeling I'd tucked it\\naway somewhere around here..."
  },
  {
   "id": "S_asa:108",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふふ、よほど大切な\\nロボットだったんだね？",
-  "en": ""
+  "en": "Hehe, that robot must have\\nbeen really special to you, huh?"
  },
  {
   "id": "S_asa:110",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "そりゃぁそうさ…。",
-  "en": ""
+  "en": "You bet it was..."
  },
  {
   "id": "S_asa:112",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "おかしいなぁ\\nどこいっちゃったかなぁ。",
-  "en": ""
+  "en": "That's funny. Now where\\ncould it have gotten to?"
  },
  {
   "id": "S_asa:114",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（お父さんが大切にしていたものか…）",
-  "en": ""
+  "en": "(Something Dad treasured, huh...)"
  },
  {
   "id": "S_asa.ws:fbe",
@@ -483,7 +483,7 @@
   "speaker": "!おさむ!",
   "jp": "いってきまーす。",
   "ptr": "3815",
-  "en": ""
+  "en": "I'm off to school!"
  },
  {
   "id": "S_asa.ws:fec",
@@ -499,7 +499,7 @@
   "speaker": "!おさむ!",
   "jp": "ち、遅刻だ～！",
   "ptr": "38f6",
-  "en": ""
+  "en": "I-I'm gonna be late!"
  },
  {
   "id": "S_asa.ws:1006",
@@ -514,7 +514,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…お前たち、忘れ物はないか。",
-  "en": ""
+  "en": "...Now, you two, you haven't\\nforgotten anything, have you?"
  },
  {
   "id": "S_asa:118",
@@ -537,28 +537,28 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "この家には、思い出が\\nいっぱい詰まってるな…",
-  "en": ""
+  "en": "This house is just full of memories, isn't it..."
  },
  {
   "id": "S_asa:124",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ええ…",
-  "en": ""
+  "en": "Yes, it is..."
  },
  {
   "id": "S_asa:126",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!おさむ!!co15も、!co11!まゆみ!!co15も\\nこの家で生まれて…",
-  "en": ""
+  "en": "!co11!おさむ!!co15 and !co11!まゆみ!!co15 were\\nboth born in this house..."
  },
  {
   "id": "S_asa:128",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "この家で、育ったんだものね…",
-  "en": ""
+  "en": "And in this house, they grew up..."
  },
  {
   "id": "S_asa:130",
@@ -573,14 +573,14 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…さあ、そろそろ行こうか。",
-  "en": ""
+  "en": "...All right, time we were on our way."
  },
  {
   "id": "S_asa:134",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ええ…　!wa030行きましょう。",
-  "en": ""
+  "en": "Yes... !wa030Let's go."
  },
  {
   "id": "S_asa.ws:105e",
@@ -613,7 +613,7 @@
   "speaker": "!おさむ!",
   "jp": "（さよなら…　!wa030ボクが生まれた家）",
   "ptr": "3e60",
-  "en": ""
+  "en": "(Goodbye... !wa030house where I was born.)"
  },
  {
   "id": "S_asa:136",
@@ -628,14 +628,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（この学校にも、もう…）",
-  "en": ""
+  "en": "(This school, too... I'll never again...)"
  },
  {
   "id": "S_asa:140",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…!co11!おさむ!!co15、行くわよ。",
-  "en": ""
+  "en": "...!co11!おさむ!!co15, dear, we're going."
  },
  {
   "id": "S_asa:142",
@@ -658,20 +658,20 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（さよなら、昭和町…）",
-  "en": ""
+  "en": "(Goodbye, Showa-cho...)"
  },
  {
   "id": "S_asa:148",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃん、なにしてるのー？",
-  "en": ""
+  "en": "Onii-chan, whatcha doooing?"
  },
  {
   "id": "S_asa:150",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…なんでもないよ…。",
-  "en": ""
+  "en": "...It's nothing..."
  }
 ]

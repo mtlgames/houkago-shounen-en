@@ -435,7 +435,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…お昼頃、!co12通学路!co15で\\n何かが起きそうな気がするよ。",
-  "en": "...Around noon, I've a feeling something\\nwill happen on the !co12road to school!co15."
+  "en": "...Around noon, I've a feeling something\\nwill happen on the !co12school road!co15."
  },
  {
   "id": "S_0050_e01:114",
@@ -666,7 +666,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…おやつの時間になったら\\n!co12通学路!co15へ、行ってごらん。",
-  "en": "...When it's snack time, go and\\nhave a look on the !co12road to school!co15."
+  "en": "...When it's snack time, go and\\nhave a look on the !co12school road!co15."
  },
  {
   "id": "S_0050_e01:180",
@@ -898,7 +898,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…夕方になったら、!co12通学路!co15に\\n行ってみたらどうだい？",
-  "en": "...Come evening, why not go and\\nhave a look on the !co12road to school!co15, eh?"
+  "en": "...Come evening, why not go and\\nhave a look on the !co12school road!co15, eh?"
  },
  {
   "id": "S_0050_e01:246",
@@ -1130,7 +1130,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…明日は、!co12通学路!co15に\\n行ってみたらいいかもねえ。",
-  "en": "...Tomorrow, you might do well to\\nhave a look on the !co12road to school!co15."
+  "en": "...Tomorrow, you might do well to\\nhave a look on the !co12school road!co15."
  },
  {
   "id": "S_0050_e01:312",
@@ -1392,7 +1392,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "…それはそうと、あんまり\\n遅くならないうちに帰って来るんだよ。",
-  "en": "...Be that as it may, see that you\\ncome home before it gets too late."
+  "en": "...Anyhow, see that you come\\nhome before it gets too late."
  },
  {
   "id": "S_0050_e01:386",

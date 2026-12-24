@@ -372,14 +372,14 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "中で!co11!あつし!!co15たちが待ってるよ。",
-  "en": ""
+  "en": "!co11!あつし!!co15 and the guys are waiting inside."
  },
  {
   "id": "S_0250:96",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あ、!co11!おさむ!!co15！\\n!co12ひみつ基地!co15はここだよ。",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15! The !co12secret base!co15 is right here."
  },
  {
   "id": "S_0250.ws:fbc",
@@ -393,35 +393,35 @@
   "box": "say",
   "speaker": "",
   "jp": "　　　　～ホッピングのコツ～",
-  "en": ""
+  "en": "                        Pogo Stick Tips"
  },
  {
   "id": "S_0250:100",
   "box": "say",
   "speaker": "",
   "jp": "はじめにＡボタンを押すことで\\nホッピングが開始されます。",
-  "en": ""
+  "en": "First, press the A Button to\\nstart hopping on the pogo stick."
  },
  {
   "id": "S_0250:102",
   "box": "say",
   "speaker": "",
   "jp": "!co13着地したときに再びＡボタンを押す!co15と\\nつづけてジャンプすることができます。",
-  "en": ""
+  "en": "!co13Press the A Button again as\\nyou land!co15 to go on jumping."
  },
  {
   "id": "S_0250:104",
   "box": "say",
   "speaker": "",
   "jp": "ボタンを押すタイミングが悪いと\\nホッピングから降りてしまいます。",
-  "en": ""
+  "en": "If you press the button at the wrong\\nmoment, you'll come off the pogo stick."
  },
  {
   "id": "S_0250:106",
   "box": "say",
   "speaker": "",
   "jp": "連続でたくさんジャンプすると\\nだんだん速くなるので注意。",
-  "en": ""
+  "en": "The more you jump in a row,\\nthe faster it gets, so be careful."
  },
  {
   "id": "S_0250:108",
@@ -436,7 +436,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ？　!co13ホッピング!co15が落ちてる…\\n誰かが置いてったのかな？",
-  "en": ""
+  "en": "Huh? There's a !co13pogo stick!co15 lying here...\\nDid somebody leave it behind?"
  },
  {
   "id": "S_0250:112",
@@ -451,7 +451,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!数!回か…",
-  "en": ""
+  "en": "I got !数!, huh..."
  },
  {
   "id": "S_0250:116",
@@ -482,7 +482,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "もう少しだったと思うんだけどなあ…",
-  "en": ""
+  "en": "I think I was almost there, too..."
  },
  {
   "id": "S_0250:124",
@@ -505,35 +505,35 @@
   "box": "say",
   "speaker": "",
   "jp": "　　　　～フラフープのコツ～",
-  "en": ""
+  "en": "                        Hula Hoop Tips"
  },
  {
   "id": "S_0250:130",
   "box": "say",
   "speaker": "",
   "jp": "!co13フラフープが横に来たときに\\nタイミングよくＡボタンを押す!co15と",
-  "en": ""
+  "en": "!co13Press the A Button at the right moment,\\nwhen the hula hoop comes to the side!co15,"
  },
  {
   "id": "S_0250:132",
   "box": "say",
   "speaker": "",
   "jp": "回しつづけることができます。",
-  "en": ""
+  "en": "and you can keep it spinning."
  },
  {
   "id": "S_0250:134",
   "box": "say",
   "speaker": "",
   "jp": "ボタンを押すタイミングが悪いと\\nフラフープは下へ落ちてしまいます。",
-  "en": ""
+  "en": "If you press the button at the wrong\\nmoment, the hula hoop will drop down."
  },
  {
   "id": "S_0250:136",
   "box": "say",
   "speaker": "",
   "jp": "フラフープをたくさん回すと\\nだんだん速くなるので注意。",
-  "en": ""
+  "en": "The more you spin the hula hoop,\\nthe faster it gets, so be careful."
  },
  {
   "id": "S_0250:138",
@@ -548,7 +548,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co13フラフープ!co15が落ちてる…　誰のかな？",
-  "en": ""
+  "en": "There's a !co13hula hoop!co15 lying here...\\nI wonder whose it is."
  },
  {
   "id": "S_0250:142",
@@ -595,7 +595,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いいとこまで、いったんだけどなあ…",
-  "en": ""
+  "en": "I was doing pretty well there, too..."
  },
  {
   "id": "S_0250:154",
@@ -610,7 +610,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "はぁ…　ちょっとしかできなかった…",
-  "en": ""
+  "en": "Haah... I could only do a few..."
  },
  {
   "id": "S_0250:158",

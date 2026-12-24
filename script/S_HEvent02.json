@@ -372,77 +372,77 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あっ、!co11!おさむ!!co15！\\n聞いてくれよ！",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15! Listen to this!"
  },
  {
   "id": "S_HEvent02:96",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "この前、言ってた\\n野球の大会なんだけどさ…",
-  "en": ""
+  "en": "You know that baseball\\ntournament I told you about...?"
  },
  {
   "id": "S_HEvent02:98",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、うん。どうだったの？",
-  "en": ""
+  "en": "Oh, yeah. How did it go?"
  },
  {
   "id": "S_HEvent02:100",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ふっふっふ、驚くなよ？",
-  "en": ""
+  "en": "Heh heh heh, you ready for this?"
  },
  {
   "id": "S_HEvent02:102",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なんと、優勝だったんだ！！",
-  "en": ""
+  "en": "We won the whole thing!!"
  },
  {
   "id": "S_HEvent02:104",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ、ホントに！？　すごいね～！！",
-  "en": ""
+  "en": "Huh, really!? That's amazing!!"
  },
  {
   "id": "S_HEvent02:106",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺、決勝でサヨナラホームラン\\n打ったんだぜ～！！",
-  "en": ""
+  "en": "I hit the game-winning home run in the final!!"
  },
  {
   "id": "S_HEvent02:108",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "すごいや、!co11!あつし!!co15！\\n大活躍だね～！",
-  "en": ""
+  "en": "Wow, !co11!あつし!!co15! You were the star!"
  },
  {
   "id": "S_HEvent02:110",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "へへへ、まあな～！",
-  "en": ""
+  "en": "Heh heh heh, sure was!"
  },
  {
   "id": "S_HEvent02:112",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!あつし!!co15\\n練習がんばってたもんね。",
-  "en": ""
+  "en": "Well, you did practice really hard, !co11!あつし!!co15."
  },
  {
   "id": "S_HEvent02:114",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おう、!co11!おさむ!!co15も\\n応援してくれてありがとうな。",
-  "en": ""
+  "en": "Yeah, and thanks for cheering me on, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent02:116",
@@ -457,7 +457,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…そうだ、これやるよ。",
-  "en": ""
+  "en": "...Oh yeah, here, take this."
  },
  {
   "id": "S_HEvent02:120",
@@ -504,7 +504,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おう、準優勝だったぜ！",
-  "en": ""
+  "en": "Yeah, we came in second!"
  },
  {
   "id": "S_HEvent02:132",
@@ -527,14 +527,14 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…決勝じゃ負けちまったけど",
-  "en": ""
+  "en": "...We lost in the final, though."
  },
  {
   "id": "S_HEvent02:138",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "けっこう、いい試合だったし\\n思い残すことはないかな。",
-  "en": ""
+  "en": "But it was a pretty good game,\\nso I've got no regrets."
  },
  {
   "id": "S_HEvent02:140",
@@ -589,14 +589,14 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "それが、３位だったんだよな～。",
-  "en": ""
+  "en": "Well, we came in third."
  },
  {
   "id": "S_HEvent02:154",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "３位か～、すごいね！",
-  "en": ""
+  "en": "Third place? That's great!"
  },
  {
   "id": "S_HEvent02:156",
@@ -611,28 +611,28 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…でも、もうちょっとで\\n優勝できた気がするんだよな～。",
-  "en": ""
+  "en": "...But I feel like we were\\nthis close to winning it all."
  },
  {
   "id": "S_HEvent02:160",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっか、惜しかったね。",
-  "en": ""
+  "en": "I see. That's too bad."
  },
  {
   "id": "S_HEvent02:162",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…ま、秋にも大会があるから\\n次こそ優勝できるように、がんばるよ。",
-  "en": ""
+  "en": "...Well, there's another one in the fall.\\nI'll work hard so we win that one!"
  },
  {
   "id": "S_HEvent02:164",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっか～、秋にも大会があるんだ。\\nボク、応援してるね。",
-  "en": ""
+  "en": "Oh, there's another one in the fall?\\nI'll be cheering for you."
  },
  {
   "id": "S_HEvent02:166",
@@ -647,63 +647,63 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ん？　!co11!おさむ!!co15か。",
-  "en": ""
+  "en": "Hm? Oh, it's you, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent02:170",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!あつし!!co15、今日は\\nトレーニングしてないの？",
-  "en": ""
+  "en": "!co11!あつし!!co15, aren't you training today?"
  },
  {
   "id": "S_HEvent02:172",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "え？　…ああ\\n大会はもう終わったからな。",
-  "en": ""
+  "en": "Huh? ...Oh. The tournament's already over."
  },
  {
   "id": "S_HEvent02:174",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ、そうなの？　結果は…？",
-  "en": ""
+  "en": "Huh, it is? How did you do...?"
  },
  {
   "id": "S_HEvent02:176",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…いや、それがさ",
-  "en": ""
+  "en": "...Well, see..."
  },
  {
   "id": "S_HEvent02:178",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ベスト４まで行ったんだけど\\n負けちまったんだよな～。",
-  "en": ""
+  "en": "We made it to the final four, but then we lost."
  },
  {
   "id": "S_HEvent02:180",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ベスト４か…　それって\\nけっこうすごいんじゃないの？",
-  "en": ""
+  "en": "The final four... Isn't that pretty amazing?"
  },
  {
   "id": "S_HEvent02:182",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "う～ん、まあまあかな～。",
-  "en": ""
+  "en": "Hmm, it's not bad, I guess."
  },
  {
   "id": "S_HEvent02:184",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…せめて３位に残れたら\\nよかったんだけどな。",
-  "en": ""
+  "en": "...I just wish we'd at least gotten third place."
  },
  {
   "id": "S_HEvent02:186",
@@ -782,42 +782,42 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "１回戦で、負けちまったんだ…",
-  "en": ""
+  "en": "We lost in the first round..."
  },
  {
   "id": "S_HEvent02:206",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ…！　そうなんだ…",
-  "en": ""
+  "en": "Oh...! I see..."
  },
  {
   "id": "S_HEvent02:208",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…だから俺、もっともっと練習して",
-  "en": ""
+  "en": "...So I've got to practice way, way more..."
  },
  {
   "id": "S_HEvent02:210",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "秋の大会は、優勝できるように\\nがんばらないと…",
-  "en": ""
+  "en": "I've got to work hard so we\\ncan win the fall tournament..."
  },
  {
   "id": "S_HEvent02:212",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっか…　秋にも大会があるんだ。",
-  "en": ""
+  "en": "I see... So there's another one in the fall."
  },
  {
   "id": "S_HEvent02:214",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!あつし!!co15、がんばってね！",
-  "en": ""
+  "en": "Good luck, !co11!あつし!!co15!"
  },
  {
   "id": "S_HEvent02:216",
@@ -832,84 +832,84 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!あつし!!co15、この前のボール\\n取り返してきたよ。",
-  "en": ""
+  "en": "!co11!あつし!!co15, I got your ball back,\\nthe one from the other day."
  },
  {
   "id": "S_HEvent02:220",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…え？　なんのボール？",
-  "en": ""
+  "en": "...Huh? What ball?"
  },
  {
   "id": "S_HEvent02:222",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ほら、!co11カミナリおやじ!co15の家に\\n投げちゃったやつ。",
-  "en": ""
+  "en": "You know, the one you threw\\ninto !co11Old Man Thunder!co15's yard."
  },
  {
   "id": "S_HEvent02:224",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あ、そっか！　あのときの。",
-  "en": ""
+  "en": "Oh, right! That one."
  },
  {
   "id": "S_HEvent02:226",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "すげえな、!co11!おさむ!!co15！\\nあのボール、取ってきたのかよ？",
-  "en": ""
+  "en": "Wow, !co11!おさむ!!co15! You went and got that ball?"
  },
  {
   "id": "S_HEvent02:228",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、!co11!かずゆき!!co15に教えてもらった\\n穴から取れたんだ。",
-  "en": ""
+  "en": "Yeah, I got it through a\\nhole !co11!かずゆき!!co15 told me about."
  },
  {
   "id": "S_HEvent02:230",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "へえ～、勇気あるなあ！",
-  "en": ""
+  "en": "Whoa, you've got guts!"
  },
  {
   "id": "S_HEvent02:232",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、ちょっと怖かったけどね。",
-  "en": ""
+  "en": "Yeah, it was a little scary, though."
  },
  {
   "id": "S_HEvent02:234",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "いや、ホントすげえなあ…",
-  "en": ""
+  "en": "No, seriously, that's awesome..."
  },
  {
   "id": "S_HEvent02:236",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…あ、そうだ！　俺の!co13牛乳キャップ!co15\\n!co11!おさむ!!co15にやるよ。",
-  "en": ""
+  "en": "...Oh, I know! !co11!おさむ!!co15,\\nyou can have my !co13milk cap!co15."
  },
  {
   "id": "S_HEvent02:238",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ、いいの？",
-  "en": ""
+  "en": "Huh, are you sure?"
  },
  {
   "id": "S_HEvent02:240",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おう。\\nボール取ってきてくれたからな！",
-  "en": ""
+  "en": "Yeah. You got my ball back for me!"
  },
  {
   "id": "S_HEvent02:242",
@@ -924,70 +924,70 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あ、!co11!おさむ!!co15。\\nちょっと聞いてくれよ～。",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15. Listen to this, will you?"
  },
  {
   "id": "S_HEvent02:246",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ん？　どうしたの？",
-  "en": ""
+  "en": "Hm? What's the matter?"
  },
  {
   "id": "S_HEvent02:248",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "うちの母ちゃんがよぉ…",
-  "en": ""
+  "en": "It's my mom..."
  },
  {
   "id": "S_HEvent02:250",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺が服を汚して帰ったら\\nすんげぇ怒るクセに",
-  "en": ""
+  "en": "When I come home with dirty\\nclothes, she gets crazy mad..."
  },
  {
   "id": "S_HEvent02:252",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "アニキが野球の練習で汚して帰っても\\n全然、怒んねぇんだよ。",
-  "en": ""
+  "en": "But when my big brother gets his\\ndirty at baseball, she's not mad at all."
  },
  {
   "id": "S_HEvent02:254",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "何か、ずるいと思わねぇか？",
-  "en": ""
+  "en": "Don't you think that's kind of unfair?"
  },
  {
   "id": "S_HEvent02:256",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!あつし!!co15は、遊びで\\n汚すからだよ…",
-  "en": ""
+  "en": "That's because you get yours\\ndirty playing around, !co11!あつし!!co15..."
  },
  {
   "id": "S_HEvent02:258",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "くっそ～～～\\nこうなったら、毎日野球で汚してやる。",
-  "en": ""
+  "en": "Dang iiit! Then I'll get mine dirty\\nat baseball every single day!"
  },
  {
   "id": "S_HEvent02:260",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "宿題、まだやってなかったな…",
-  "en": ""
+  "en": "I still haven't done my homework..."
  },
  {
   "id": "S_HEvent02:262",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ま、いっか！\\n宿題やんなくても、死なないしな！",
-  "en": ""
+  "en": "Aw, who cares! Nobody ever\\ndied from not doing homework!"
  },
  {
   "id": "S_HEvent02:264",
@@ -1002,112 +1002,112 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ、!co11!あつし!!co15。\\nさかあがりの練習？",
-  "en": ""
+  "en": "Hi, !co11!あつし!!co15. Practicing your back hip circle?"
  },
  {
   "id": "S_HEvent02:268",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おう！",
-  "en": ""
+  "en": "Yeah!"
  },
  {
   "id": "S_HEvent02:270",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "体育のとき、うまくできなかったのが\\nくやしくってな！",
-  "en": ""
+  "en": "I couldn't do it right in P.E.,\\nand it's been bugging me!"
  },
  {
   "id": "S_HEvent02:272",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっか、もうちょっとだったもんね。\\nがんばってね！",
-  "en": ""
+  "en": "I see. You were so close, too. Good luck!"
  },
  {
   "id": "S_HEvent02:274",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おう！　あとはコツさえつかめば\\nこっちのもんよ！",
-  "en": ""
+  "en": "Yeah! Once I get the knack\\nof it, I've got it made!"
  },
  {
   "id": "S_HEvent02:276",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "コツさえつかめばこっちのもんよ！",
-  "en": ""
+  "en": "Once I get the knack of it, I've got it made!"
  },
  {
   "id": "S_HEvent02:278",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "もうすぐ夏だな…",
-  "en": ""
+  "en": "It's almost summer..."
  },
  {
   "id": "S_HEvent02:280",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "夏といえば虫とり！",
-  "en": ""
+  "en": "And summer means bug catching!"
  },
  {
   "id": "S_HEvent02:282",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "虫といえばカブトムシ！",
-  "en": ""
+  "en": "And bugs means rhino beetles!"
  },
  {
   "id": "S_HEvent02:284",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "だよな！？",
-  "en": ""
+  "en": "Am I right!?"
  },
  {
   "id": "S_HEvent02:286",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え、え～と…\\n!wa030うん…　そうだね。あはは…",
-  "en": ""
+  "en": "U-ummm... !wa030Yeah... I guess so. Ahaha..."
  },
  {
   "id": "S_HEvent02:288",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co12基地!co15で合宿か…　!co11!おさむ!!co15\\nなかなかいいこと思いつくな。",
-  "en": ""
+  "en": "A sleepover at the !co12base!co15... !co11!おさむ!!co15,\\nyou come up with some pretty good ideas."
  },
  {
   "id": "S_HEvent02:290",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あ～、早く夏休みにならねぇかな！",
-  "en": ""
+  "en": "Man, I wish summer vacation\\nwould hurry up and get here!"
  },
  {
   "id": "S_HEvent02:292",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "基地合宿のとき、晩メシは\\nカレーにしようぜ！",
-  "en": ""
+  "en": "For dinner at the base\\nsleepover, let's have curry!"
  },
  {
   "id": "S_HEvent02:294",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なあ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent02:296",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "去年の林間学校のきもだめし\\nおぼえてるか？",
-  "en": ""
+  "en": "Remember the test of courage\\nat school camp last year?"
  },
  {
   "id": "S_HEvent02:298",
@@ -1122,98 +1122,98 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "たしか、ホンモノの幽霊が出た！って\\n大さわぎになったよね。",
-  "en": ""
+  "en": "Everybody was in an uproar,\\nyelling \"It's a real ghost!\" right?"
  },
  {
   "id": "S_HEvent02:302",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そうそう！　その幽霊だけど\\n実は、!co11!井上先生!!co15だったらしいぜ？",
-  "en": ""
+  "en": "Yeah, yeah! Well, I heard that\\nghost was actually !co11!井上先生!!co15!"
  },
  {
   "id": "S_HEvent02:304",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え、そうだったの？",
-  "en": ""
+  "en": "Huh, it was?"
  },
  {
   "id": "S_HEvent02:306",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ちょっと、本気で\\n怖がらせ過ぎたみたいだな。",
-  "en": ""
+  "en": "Looks like she got too\\nserious about scaring us."
  },
  {
   "id": "S_HEvent02:308",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うんうん、女子なんか\\n何人か泣いてたしねぇ…",
-  "en": ""
+  "en": "Yeah, some of the girls were even crying..."
  },
  {
   "id": "S_HEvent02:310",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "んで…　!co11!井上先生!!co15、そのあと\\n校長先生に怒られたんだってよ。",
-  "en": ""
+  "en": "And then... I heard !co11!井上先生!!co15\\ngot yelled at by the principal."
  },
  {
   "id": "S_HEvent02:312",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ははは…、そんなことがあったんだ。",
-  "en": ""
+  "en": "Ha ha ha... I had no idea that happened."
  },
  {
   "id": "S_HEvent02:314",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "基地の合宿も、あれくらい\\n盛り上げたいよな！",
-  "en": ""
+  "en": "I want our base sleepover\\nto be just as exciting!"
  },
  {
   "id": "S_HEvent02:316",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "最近、落ちてる!co13空きビン!co15が\\n減ったよなぁ…",
-  "en": ""
+  "en": "There aren't as many !co13empty\\nbottles!co15 lying around lately..."
  },
  {
   "id": "S_HEvent02:318",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "誰かが拾ってんのかな？",
-  "en": ""
+  "en": "Is somebody picking them up?"
  },
  {
   "id": "S_HEvent02:320",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よう、!co11!おさむ!!co15。!co13空ビン!co15\\n!co12あられ屋!co15持って行ってるか？",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15. You been taking\\n!co13empty bottles!co15 to !co12Arareya!co15?"
  },
  {
   "id": "S_HEvent02:322",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "チリもつもれば、なんとやら。\\nけっこう、いいこづかいになるぜ？",
-  "en": ""
+  "en": "Every little bit adds up to... something\\nor other. It's pretty good pocket money!"
  },
  {
   "id": "S_HEvent02:324",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "う～ん…　新しく!co13めんこ!co15買いたいけど\\nこづかいなくなってきたしなぁ…",
-  "en": ""
+  "en": "Hmm... I want to buy some new !co13menko!co15,\\nbut I'm running low on pocket money..."
  },
  {
   "id": "S_HEvent02:326",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co13空ビン!co15でも拾ってこようかなぁ～。",
-  "en": ""
+  "en": "Maybe I'll go pick up some\\n!co13empty bottles!co15 or something."
  },
  {
   "id": "S_HEvent02:328",
@@ -1228,7 +1228,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "クワガタとカブトムシ\\nどっちが強いと思う？",
-  "en": ""
+  "en": "Which do you think is stronger,\\na stag beetle or a rhino beetle?"
  },
  {
   "id": "S_HEvent02:332",
@@ -1243,21 +1243,21 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "いいから！\\nどっちが強いと思う？",
-  "en": ""
+  "en": "Just tell me! Which one's stronger?"
  },
  {
   "id": "S_HEvent02.ws:f6c",
   "box": "choice",
   "jp": "クワガタ",
   "ptr": "67e6",
-  "en": ""
+  "en": "Stag beetle"
  },
  {
   "id": "S_HEvent02.ws:f76",
   "box": "choice",
   "jp": "カブトムシ",
   "ptr": "67e8",
-  "en": ""
+  "en": "Rhino beetle"
  },
  {
   "id": "S_HEvent02.ws:14ce",
@@ -1273,84 +1273,84 @@
   "speaker": "!おさむ!",
   "jp": "え～と…　そんじゃぁ～",
   "ptr": "42c4",
-  "en": ""
+  "en": "Ummm... Well, then..."
  },
  {
   "id": "S_HEvent02:336",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やっぱり、クワガタじゃない？",
-  "en": ""
+  "en": "I'd say the stag beetle, right?"
  },
  {
   "id": "S_HEvent02:338",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "え～～～？\\nなんでだよ～～～。",
-  "en": ""
+  "en": "Whaaat? How come!?"
  },
  {
   "id": "S_HEvent02:340",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "クワガタなんて、ひっくり返されたら\\n終わりだぜ？",
-  "en": ""
+  "en": "Flip a stag beetle over and\\nit's finished, you know?"
  },
  {
   "id": "S_HEvent02:342",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "絶対カブトだって！",
-  "en": ""
+  "en": "It's got to be the rhino beetle!"
  },
  {
   "id": "S_HEvent02:344",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なのに、!co11!かずゆき!!co15のヤツ",
-  "en": ""
+  "en": "But that !co11!かずゆき!!co15 goes and says,"
  },
  {
   "id": "S_HEvent02:346",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "「カブトなんか、クワガタに\\n　ちょん切られて終わりだ～」",
-  "en": ""
+  "en": "\"One snip from a stag beetle,\\nand your rhino beetle's done for!\""
  },
  {
   "id": "S_HEvent02:348",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なんて言うんだぜ？\\nそんなわけないよな？",
-  "en": ""
+  "en": "Can you believe he said that? No way, right?"
  },
  {
   "id": "S_HEvent02:350",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうかなぁ～～？",
-  "en": ""
+  "en": "I don't know about thaaat..."
  },
  {
   "id": "S_HEvent02:352",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "カブトムシかな。",
-  "en": ""
+  "en": "I'd say the rhino beetle."
  },
  {
   "id": "S_HEvent02:354",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "やっぱ、そうだよな！",
-  "en": ""
+  "en": "Yeah, I knew it!"
  },
  {
   "id": "S_HEvent02:356",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "さすが！　\\n!co11!おさむ!!co15は分かってるぜ！",
-  "en": ""
+  "en": "That's my !co11!おさむ!!co15! You know your stuff!"
  },
  {
   "id": "S_HEvent02:358",
@@ -1381,21 +1381,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うんうん、そうだよね。",
-  "en": ""
+  "en": "Yeah, you're right."
  },
  {
   "id": "S_HEvent02:366",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よ～し、こうなったら…",
-  "en": ""
+  "en": "All right! That settles it..."
  },
  {
   "id": "S_HEvent02:368",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "めちゃくちゃ強いカブトムシを\\n見つけてきてやる！",
-  "en": ""
+  "en": "I'm gonna go find the\\ntoughest rhino beetle ever!"
  },
  {
   "id": "S_HEvent02:370",
@@ -1410,77 +1410,77 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ、!co11!あつし!!co15\\n何してるの？",
-  "en": ""
+  "en": "Hi, !co11!あつし!!co15. What are you doing?"
  },
  {
   "id": "S_HEvent02:374",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ちょっと、考えごとをな。",
-  "en": ""
+  "en": "Just doing some thinking."
  },
  {
   "id": "S_HEvent02:376",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "また、似合わないことを…",
-  "en": ""
+  "en": "That's not like you at all..."
  },
  {
   "id": "S_HEvent02:378",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "さっき、!co11!かおる!!co15に\\n会ったんだけどよ。",
-  "en": ""
+  "en": "I ran into !co11!かおる!!co15 just now."
  },
  {
   "id": "S_HEvent02:380",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あいつ、なにかってぇと俺たちに\\nつっかかってくるよな…",
-  "en": ""
+  "en": "She picks a fight with us\\nover every little thing..."
  },
  {
   "id": "S_HEvent02:382",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なんでだ？",
-  "en": ""
+  "en": "What's that about?"
  },
  {
   "id": "S_HEvent02:384",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　!co11!かおる!!co15って\\n男子みたいだよね。",
-  "en": ""
+  "en": "Hmm... !co11!かおる!!co15's kind of\\nlike one of the boys, isn't she?"
  },
  {
   "id": "S_HEvent02:386",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そうだな！\\n!co11!おさむ!!co15の言うとおり！",
-  "en": ""
+  "en": "Yeah! It's just like !co11!おさむ!!co15 says!"
  },
  {
   "id": "S_HEvent02:388",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "きっと、あいつは男なんだ！",
-  "en": ""
+  "en": "I bet she IS a boy!"
  },
  {
   "id": "S_HEvent02:390",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ちょ、ちょっと…\\nボクが言ったって、言わないでよ？",
-  "en": ""
+  "en": "H-hey... Don't tell her I said that, okay?"
  },
  {
   "id": "S_HEvent02:392",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "うん！\\n!co11!かおる!!co15は男にちがいない！",
-  "en": ""
+  "en": "Yep! !co11!かおる!!co15's gotta be a boy!"
  },
  {
   "id": "S_HEvent02:394",
@@ -1495,56 +1495,56 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "お前も、トレーニングか？\\nそれとも、おてんと参り？",
-  "en": ""
+  "en": "You here to train too?\\nOr is it the Sun Pilgrimage?"
  },
  {
   "id": "S_HEvent02:398",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺は、もちろん両方だ！",
-  "en": ""
+  "en": "Me, I'm doing both, of course!"
  },
  {
   "id": "S_HEvent02:400",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ、!co11!あつし!!co15",
-  "en": ""
+  "en": "Hi, !co11!あつし!!co15."
  },
  {
   "id": "S_HEvent02:402",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よう、!co11!おさむ!!co15か。",
-  "en": ""
+  "en": "Yo, it's !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent02:404",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…なぁ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "...Say, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent02:406",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!まこと!!co15って、いつも\\n本ばっかり読んでるよな？",
-  "en": ""
+  "en": "!co11!まこと!!co15's always got her nose in a book, right?"
  },
  {
   "id": "S_HEvent02:408",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　ああ…　そうだね。",
-  "en": ""
+  "en": "Huh? Oh... Yeah, she does."
  },
  {
   "id": "S_HEvent02:410",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "アレって、字ばっかりだけど\\nおもしろいのかな？",
-  "en": ""
+  "en": "Those things are nothing but words.\\nAre they any good?"
  },
  {
   "id": "S_HEvent02:412",
@@ -1559,49 +1559,49 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あいつ、この前なんか\\nニヤニヤ笑いながら読んでたんだぜ？",
-  "en": ""
+  "en": "The other day she was reading\\none with this big creepy grin!"
  },
  {
   "id": "S_HEvent02:416",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "いったい、なんの本\\n読んでんだろうな？",
-  "en": ""
+  "en": "What the heck kind of book was it?"
  },
  {
   "id": "S_HEvent02:418",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　そう言われると\\n気になるねぇ…",
-  "en": ""
+  "en": "Hmm... Now that you say it,\\nI'm kind of curious too..."
  },
  {
   "id": "S_HEvent02:420",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なんの本、読んでるんだろうな？",
-  "en": ""
+  "en": "What kind of book is she reading, anyway?"
  },
  {
   "id": "S_HEvent02:422",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よう、!co11!おさむ!!co15。\\n!co13スー消し!co15、集まってるか？",
-  "en": ""
+  "en": "Yo, !co11!おさむ!!co15. How's your !co13car\\neraser!co15 collection going?"
  },
  {
   "id": "S_HEvent02:424",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co12あられ屋!co15で買えない、めずらしいのを\\n持ってるヤツもいるから",
-  "en": ""
+  "en": "Some guys have rare ones\\nyou can't buy at !co12Arareya!co15,"
  },
  {
   "id": "S_HEvent02:426",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "勝負したら、もらえるかもな！",
-  "en": ""
+  "en": "so play them for it, and you might win one!"
  },
  {
   "id": "S_HEvent02:428",
@@ -1616,35 +1616,35 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "切手なんて、どれも同じだよな？",
-  "en": ""
+  "en": "Stamps are all the same, right?"
  },
  {
   "id": "S_HEvent02:432",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　そんなことないと思うけど…\\nどうして？",
-  "en": ""
+  "en": "Huh? I don't think so... Why?"
  },
  {
   "id": "S_HEvent02:434",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!ともひろ!!co15のヤツ、めずらしい\\n切手を集めてるらしくてよ",
-  "en": ""
+  "en": "!co11!ともひろ!!co15's collecting rare stamps, it turns out,"
  },
  {
   "id": "S_HEvent02:436",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "いま、探してる切手の特徴を\\n色々説明されたんだけど…",
-  "en": ""
+  "en": "and he told me all about the\\nones he's looking for now..."
  },
  {
   "id": "S_HEvent02:438",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "さっぱり意味が分かんねぇんだよ。",
-  "en": ""
+  "en": "I didn't get one word of it."
  },
  {
   "id": "S_HEvent02:440",
@@ -1659,84 +1659,84 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "じゃあ、めずらしい切手見つけたら\\n持っていってあげようかな。",
-  "en": ""
+  "en": "Then if I find a rare stamp,\\nmaybe I'll take it to him."
  },
  {
   "id": "S_HEvent02:444",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…でも、切手なんて\\nどれも同じだよな？",
-  "en": ""
+  "en": "...But stamps are all the same, right?"
  },
  {
   "id": "S_HEvent02:446",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "最近、よく!co12駅前!co15で!co11!ひでき!!co15を\\n見かけるんだけどさ。",
-  "en": ""
+  "en": "I keep seeing !co11!ひでき!!co15\\noutside the !co12station!co15 lately."
  },
  {
   "id": "S_HEvent02:448",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…あいつ、電車で\\nどっか行ってんのかな？",
-  "en": ""
+  "en": "...You think he's taking the train someplace?"
  },
  {
   "id": "S_HEvent02:450",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "う～ん…\\nネコって、なに食うんだろうな？",
-  "en": ""
+  "en": "Hmm... What do cats eat, anyway?"
  },
  {
   "id": "S_HEvent02:452",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あのネコに給食持ってくときによ",
-  "en": ""
+  "en": "You know when we take\\nschool lunch to that cat?"
  },
  {
   "id": "S_HEvent02:454",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "先生に見つからないように\\n隠して行くのがおもしろいよな！",
-  "en": ""
+  "en": "Sneaking it past Sensei is the best part!"
  },
  {
   "id": "S_HEvent02:456",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よう、!co11!おさむ!!co15！",
-  "en": ""
+  "en": "Yo, !co11!おさむ!!co15!"
  },
  {
   "id": "S_HEvent02:458",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…やあ。",
-  "en": ""
+  "en": "...Hi."
  },
  {
   "id": "S_HEvent02:460",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…最近お前、元気ないな。",
-  "en": ""
+  "en": "...You've been kinda down lately."
  },
  {
   "id": "S_HEvent02:462",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なんかあったのか？",
-  "en": ""
+  "en": "Did something happen?"
  },
  {
   "id": "S_HEvent02:464",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "大丈夫…なんでもないから。",
-  "en": ""
+  "en": "I'm fine... It's nothing."
  },
  {
   "id": "S_HEvent02:466",
@@ -1750,7 +1750,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なんかあったら、いつでも相談しろよ？",
-  "en": ""
+  "en": "If something's up, you come\\ntalk to me anytime, got it?"
  },
  {
   "id": "S_HEvent02:470",
@@ -1765,63 +1765,63 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なんか困ってるんだったら\\n俺たちに言えよ？",
-  "en": ""
+  "en": "If you're in some kind of\\ntrouble, you tell us, got it?"
  },
  {
   "id": "S_HEvent02:474",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "う～ん、元気がないみたいだけど\\n大丈夫か？",
-  "en": ""
+  "en": "Hmm, you don't look so good. You okay?"
  },
  {
   "id": "S_HEvent02:476",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…　!wa030大丈夫だよ。",
-  "en": ""
+  "en": "Yeah... !wa030I'm okay."
  },
  {
   "id": "S_HEvent02:478",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そうかなぁ…？\\nそうは見えないけどなぁ…",
-  "en": ""
+  "en": "You sure...? You don't look okay to me..."
  },
  {
   "id": "S_HEvent02:480",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "はは…　!wa030お前が引っ越すなんてな…",
-  "en": ""
+  "en": "Ha ha... !wa030I can't believe you're moving away..."
  },
  {
   "id": "S_HEvent02:482",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "まぁ、ちょっと離れるだけだし\\nどうってことねぇよな…　ははは…",
-  "en": ""
+  "en": "Well, you'll just be a little ways off.\\nIt's no big deal... Ha ha ha..."
  },
  {
   "id": "S_HEvent02:484",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "う～ん…　!wa030お前が引っ越しちまうって\\nまだ、よく分かんねぇけど…",
-  "en": ""
+  "en": "Hmm... !wa030You moving away...\\nIt still hasn't sunk in, but..."
  },
  {
   "id": "S_HEvent02:486",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ま、どうってことないよな？",
-  "en": ""
+  "en": "Well, it's no big deal, right?"
  },
  {
   "id": "S_HEvent02:488",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "どこにいたって、友だちってことに\\n変わりないしな！",
-  "en": ""
+  "en": "We're still friends, no matter where you are!"
  },
  {
   "id": "S_HEvent02:490",
@@ -1836,154 +1836,154 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "お前、引っ越しちまうからって\\nまだ落ち込んでるんじゃないか？",
-  "en": ""
+  "en": "You're not still moping about\\nmoving away, are you?"
  },
  {
   "id": "S_HEvent02:494",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、もう大丈夫だよ。",
-  "en": ""
+  "en": "No, I'm all right now."
  },
  {
   "id": "S_HEvent02:496",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "男だったら、小さいことでクヨクヨ\\nしてんじゃねぇぞ？　!wa030うはははは！",
-  "en": ""
+  "en": "A man doesn't mope over every\\nlittle thing, you hear? !wa030Wahahaha!"
  },
  {
   "id": "S_HEvent02:498",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "もう大丈夫だってば。",
-  "en": ""
+  "en": "I told you, I'm all right now."
  },
  {
   "id": "S_HEvent02:500",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺は男だからな。",
-  "en": ""
+  "en": "Me, I'm a man, see?"
  },
  {
   "id": "S_HEvent02:502",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ちょっとだけ寂しいけど…\\nなんてことないぜ！!wa030　うははは……",
-  "en": ""
+  "en": "I'll miss you a little...\\nbut it's nothing!!wa030 Wahahaha......"
  },
  {
   "id": "S_HEvent02:504",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…はぁ。",
-  "en": ""
+  "en": "...Sigh."
  },
  {
   "id": "S_HEvent02:506",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "やっぱ…　!wa030ちっと寂しいわ…",
-  "en": ""
+  "en": "Okay... !wa030I'm gonna miss you some..."
  },
  {
   "id": "S_HEvent02:508",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "もう、!co11!あつし!!co15、元気出してよ。",
-  "en": ""
+  "en": "Oh, come on, !co11!あつし!!co15, cheer up."
  },
  {
   "id": "S_HEvent02:510",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（なんでボクがなぐさめてるんだろ？）",
-  "en": ""
+  "en": "(Why am I the one cheering HIM up?)"
  },
  {
   "id": "S_HEvent02:512",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "やっぱ…　ちっと寂しいわ…",
-  "en": ""
+  "en": "Yeah... I'm gonna miss you some..."
  },
  {
   "id": "S_HEvent02:514",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "へへへ、!co11!おさむ!!co15知ってるか？",
-  "en": ""
+  "en": "Heh heh heh. Hey, !co11!おさむ!!co15, you know what?"
  },
  {
   "id": "S_HEvent02:516",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "うちのチームって、けっこう遠くの町の\\nチームと練習試合するんだぜ？",
-  "en": ""
+  "en": "Our team plays practice games with\\nteams from towns pretty far away!"
  },
  {
   "id": "S_HEvent02:518",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へぇ～、そうなんだ…",
-  "en": ""
+  "en": "Wow, I didn't know that..."
  },
  {
   "id": "S_HEvent02:520",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…で、それがどうかしたの？",
-  "en": ""
+  "en": "...So, what about it?"
  },
  {
   "id": "S_HEvent02:522",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "にぶいヤツだな～。つまり…",
-  "en": ""
+  "en": "Man, are you slow. What I mean is..."
  },
  {
   "id": "S_HEvent02:524",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "いつか、お前が引っ越す町のチームとも\\n試合するかも！　!wa060ってことだよ。",
-  "en": ""
+  "en": "One day we might play the team\\nfrom your new town! !wa060Get it?"
  },
  {
   "id": "S_HEvent02:526",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "はは…　!wa030じゃあ、向こうでも\\n会えるかもしれないね。",
-  "en": ""
+  "en": "Ha ha... !wa030Then maybe we can\\nsee each other there, too."
  },
  {
   "id": "S_HEvent02:528",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おう！　そんときゃ、電話するから\\nお前んちに泊めてくれよ？",
-  "en": ""
+  "en": "Yeah! I'll call you up when we do,\\nso let me stay at your place, okay?"
  },
  {
   "id": "S_HEvent02:530",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん！　もちろんだよ。",
-  "en": ""
+  "en": "Yeah! Of course!"
  },
  {
   "id": "S_HEvent02:532",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よし、善は急げだ！\\nこんど監督にお願いしてみようっと。",
-  "en": ""
+  "en": "All right, no time to lose!\\nI'm gonna go ask the coach."
  },
  {
   "id": "S_HEvent02:534",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そんときゃ、お前んちに泊めてくれよ？",
-  "en": ""
+  "en": "Let me stay at your place\\nwhen we play there, okay?"
  },
  {
   "id": "S_HEvent02:536",
@@ -1998,42 +1998,42 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ、!co11!あつし!!co15。\\nおつかい？",
-  "en": ""
+  "en": "Hi, !co11!あつし!!co15. Running an errand?"
  },
  {
   "id": "S_HEvent02:540",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おう、とうふ買いにきたんだけどよ…",
-  "en": ""
+  "en": "Yeah, I came out to buy tofu, but..."
  },
  {
   "id": "S_HEvent02:542",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ラッパの音聞いて、走ってきたのに\\nもう、いなくなってんだよ…",
-  "en": ""
+  "en": "I heard the horn and came running,\\nand the tofu man's already gone..."
  },
  {
   "id": "S_HEvent02:544",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "とうふ屋のラッパって\\nどこから聞こえてくるんだろうね。",
-  "en": ""
+  "en": "I wonder where the tofu\\nman's horn is coming from."
  },
  {
   "id": "S_HEvent02:546",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "とうふ屋のラッパって\\nちょっと悲しい感じするよな。",
-  "en": ""
+  "en": "The tofu man's horn sounds\\nkinda sad, don't you think?"
  },
  {
   "id": "S_HEvent02:548",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ、!co11!あつし!!co15。",
-  "en": ""
+  "en": "Hi, !co11!あつし!!co15."
  },
  {
   "id": "S_HEvent02:550",
@@ -2048,14 +2048,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "おーい、!co11!あつし!!co15～？",
-  "en": ""
+  "en": "Heeey, !co11!あつし!!co15?"
  },
  {
   "id": "S_HEvent02:554",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…あ、よう！!co11!おさむ!!co15。",
-  "en": ""
+  "en": "...Oh, yo! !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent02:556",
@@ -2070,84 +2070,84 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おう…　!wa030うち、今日の晩飯\\nアニキが作るんだけどよ…",
-  "en": ""
+  "en": "Yeah... !wa030My brother's making\\ndinner at our house tonight..."
  },
  {
   "id": "S_HEvent02:560",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "アニキの作る飯…　まずいんだよなぁ…",
-  "en": ""
+  "en": "My brother's cooking... It's awful..."
  },
  {
   "id": "S_HEvent02:562",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～と…",
-  "en": ""
+  "en": "Um..."
  },
  {
   "id": "S_HEvent02:564",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "が、がんばれ。",
-  "en": ""
+  "en": "H-hang in there."
  },
  {
   "id": "S_HEvent02:566",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ちぇ、ひとごとだと思って。",
-  "en": ""
+  "en": "Tch. Easy for you to say."
  },
  {
   "id": "S_HEvent02:568",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…アニキ、今日の晩メシ\\n何を作るんだろう…",
-  "en": ""
+  "en": "...I wonder what my brother's\\nmaking for dinner tonight..."
  },
  {
   "id": "S_HEvent02:570",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ、!co11!あつし!!co15。\\n今日もトレーニング？",
-  "en": ""
+  "en": "Hi, !co11!あつし!!co15. Training again today?"
  },
  {
   "id": "S_HEvent02:572",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "いや…　今日は「おてんと参り」だ。",
-  "en": ""
+  "en": "Nah... Today I'm doing the \"Sun Pilgrimage.\""
  },
  {
   "id": "S_HEvent02:574",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "絶対にかなえなきゃいけないことが\\nできたからな…",
-  "en": ""
+  "en": "There's a wish now that's\\njust gotta come true..."
  },
  {
   "id": "S_HEvent02:576",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ…　!wa030そうか…!wa030\\nありがとう…",
-  "en": ""
+  "en": "Oh... !wa030I see...!wa030 Thanks..."
  },
  {
   "id": "S_HEvent02:578",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "へへ…　!wa030いいってことよ。\\n俺の願いでもあるしな。",
-  "en": ""
+  "en": "Heh heh... !wa030Don't mention it. It's my wish, too."
  },
  {
   "id": "S_HEvent02:580",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "こんなことしなくても、俺たちなら\\n大丈夫とは思うけど…!wa030いちおうな。",
-  "en": ""
+  "en": "I think we'll be okay even without\\nall this, but...!wa030 just in case."
  },
  {
   "id": "S_HEvent02:582",
@@ -2162,35 +2162,35 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺、今度の日曜に試合があるんだ。",
-  "en": ""
+  "en": "I've got a game this Sunday."
  },
  {
   "id": "S_HEvent02:586",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、そうらしいね。",
-  "en": ""
+  "en": "Yeah, so I heard."
  },
  {
   "id": "S_HEvent02:588",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ああ、４番の俺が打てば\\nチームに勢いがつくからな。",
-  "en": ""
+  "en": "Yeah. I bat fourth, so if I get a hit,\\nthe whole team gets fired up."
  },
  {
   "id": "S_HEvent02:590",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "かっとばしてくるぜ！",
-  "en": ""
+  "en": "I'm gonna knock it out of the park!"
  },
  {
   "id": "S_HEvent02:592",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、がんばって！",
-  "en": ""
+  "en": "Yeah, good luck!"
  },
  {
   "id": "S_HEvent02:594",
@@ -2205,196 +2205,196 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ、!co11!あつし!!co15。\\n今度の試合に向けて、調子はどう？",
-  "en": ""
+  "en": "Hi, !co11!あつし!!co15. Are you in\\ngood shape for the game?"
  },
  {
   "id": "S_HEvent02:598",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よう、!co11!おさむ!!co15。\\n調子はバッチリ！",
-  "en": ""
+  "en": "Yo, !co11!おさむ!!co15. I'm in perfect shape!"
  },
  {
   "id": "S_HEvent02:600",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "試合が待ち遠しいぜ！",
-  "en": ""
+  "en": "I can't wait for that game!"
  },
  {
   "id": "S_HEvent02:602",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "お？　!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Oh? !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent02:604",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺、いまトレーニング中だから\\nまたこんど遊ぼうぜ！",
-  "en": ""
+  "en": "I'm in the middle of training,\\nso let's play some other time!"
  },
  {
   "id": "S_HEvent02:606",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ…　こんなとこでトレーニング？",
-  "en": ""
+  "en": "Huh...? You're training in a place like this?"
  },
  {
   "id": "S_HEvent02:608",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おうよ！　どんな所でも\\n鍛えることはできるからな！",
-  "en": ""
+  "en": "You bet! You can build muscle anyplace!"
  },
  {
   "id": "S_HEvent02:610",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あいかわらず、すごいなぁ…",
-  "en": ""
+  "en": "You're amazing, as always..."
  },
  {
   "id": "S_HEvent02:612",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よせやい、テレるぜ！",
-  "en": ""
+  "en": "Aw, knock it off, you're making me blush!"
  },
  {
   "id": "S_HEvent02:614",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "もう一休みしたら\\nトレーニング再開だ！",
-  "en": ""
+  "en": "One more little break, then it's back to training!"
  },
  {
   "id": "S_HEvent02:616",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "最近、色々あったけど…　なんか\\n考えるの、めんどくさくなってきた…",
-  "en": ""
+  "en": "A lot's happened lately, but...\\nI'm kinda sick of thinking about it..."
  },
  {
   "id": "S_HEvent02:618",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "お前と一緒にいられるうちに\\nなんか…　こう…",
-  "en": ""
+  "en": "While you're still here with us,\\nI wanna do something... you know..."
  },
  {
   "id": "S_HEvent02:620",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…でっかいことしてぇな。",
-  "en": ""
+  "en": "...something BIG."
  },
  {
   "id": "S_HEvent02:622",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "でっかいことかぁ…",
-  "en": ""
+  "en": "Something big, huh..."
  },
  {
   "id": "S_HEvent02:624",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "でっかいこと、てなんだろね？",
-  "en": ""
+  "en": "What would count as something big?"
  },
  {
   "id": "S_HEvent02:626",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "さあな…　まあ\\n一生忘れない何かだよ。",
-  "en": ""
+  "en": "Beats me... Something we'd\\nnever forget as long as we live."
  },
  {
   "id": "S_HEvent02:628",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あはは…　それってむずかしいなぁ。",
-  "en": ""
+  "en": "Ahaha... That's a tough one."
  },
  {
   "id": "S_HEvent02:630",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なんか…　こう…\\nでっかいことしてぇな。",
-  "en": ""
+  "en": "I just wanna... you know... do something BIG."
  },
  {
   "id": "S_HEvent02:632",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "う～ん…",
-  "en": ""
+  "en": "Hmm..."
  },
  {
   "id": "S_HEvent02:634",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "どうしたの!co11!あつし!!co15。",
-  "en": ""
+  "en": "What's wrong, !co11!あつし!!co15?"
  },
  {
   "id": "S_HEvent02:636",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "う～ん…、お前がいなくなるってのが\\nピンとこなくてな。",
-  "en": ""
+  "en": "Hmm... You not being here anymore...\\nI just can't picture it."
  },
  {
   "id": "S_HEvent02:638",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "はは…\\nうん…　ボクもよくわかんないや。",
-  "en": ""
+  "en": "Ha ha... Yeah... I don't really get it either."
  },
  {
   "id": "S_HEvent02:640",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そうだよな、今まで一緒にいて\\nあたりまえだったしな。",
-  "en": ""
+  "en": "Right? Up to now, us being\\ntogether was just how things were."
  },
  {
   "id": "S_HEvent02:642",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうだよね…",
-  "en": ""
+  "en": "Yeah, it was..."
  },
  {
   "id": "S_HEvent02:644",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "まあ、考えてもしかたないや。",
-  "en": ""
+  "en": "Well, no use thinking about it."
  },
  {
   "id": "S_HEvent02:646",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "今は、近くにいるんだから\\n思いっきり楽しもうぜ。",
-  "en": ""
+  "en": "You're right here with us now,\\nso let's have all the fun we can."
  },
  {
   "id": "S_HEvent02:648",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、そうだね！",
-  "en": ""
+  "en": "Yeah, let's!"
  },
  {
   "id": "S_HEvent02:650",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "先のこと考えるなんて\\n俺たちらしくないしな！",
-  "en": ""
+  "en": "Worrying about what's ahead just isn't like us!"
  },
  {
   "id": "S_HEvent02:652",
@@ -2409,119 +2409,119 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺たち、離れてたって友だちだぜ？",
-  "en": ""
+  "en": "We're friends even if we're far apart, okay?"
  },
  {
   "id": "S_HEvent02:656",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…　わかってる。",
-  "en": ""
+  "en": "Yeah... I know."
  },
  {
   "id": "S_HEvent02:658",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ちぇ、夏休みになんか\\nならなきゃいいのに…",
-  "en": ""
+  "en": "Tch. I wish summer vacation\\nwould never come..."
  },
  {
   "id": "S_HEvent02:660",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "はは…　!co11!あつし!!co15",
-  "en": ""
+  "en": "Ha ha... !co11!あつし!!co15..."
  },
  {
   "id": "S_HEvent02:662",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "最初は早く夏休みになれ！　!wa030って\\n言ってたくせに。",
-  "en": ""
+  "en": "At first you were all, \"Hurry up,\\nsummer vacation!\" !wa030remember?"
  },
  {
   "id": "S_HEvent02:664",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "まあな…　あの時は\\nお前がいなくなっちまうなんて",
-  "en": ""
+  "en": "Yeah, well... Back then, I didn't know"
  },
  {
   "id": "S_HEvent02:666",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "知らなかったしな…",
-  "en": ""
+  "en": "you were gonna go away on us..."
  },
  {
   "id": "S_HEvent02:668",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "もうすぐ、夏休みになっちまうな…",
-  "en": ""
+  "en": "It's almost summer vacation..."
  },
  {
   "id": "S_HEvent02:670",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よう、!co11!おさむ!!co15…\\nもうすぐだな…",
-  "en": ""
+  "en": "Yo, !co11!おさむ!!co15... Not much longer now..."
  },
  {
   "id": "S_HEvent02:672",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　あ…\\n…うん。",
-  "en": ""
+  "en": "Huh? Oh... ...Yeah."
  },
  {
   "id": "S_HEvent02:674",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "お前がいなくなったら\\n!co12基地!co15、どうするかな…",
-  "en": ""
+  "en": "Once you're gone, what do\\nwe do about the !co12base!co15...?"
  },
  {
   "id": "S_HEvent02:676",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "どう…　って？",
-  "en": ""
+  "en": "What do you mean... do about it?"
  },
  {
   "id": "S_HEvent02:678",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ほら、４人で作った基地だろ？",
-  "en": ""
+  "en": "I mean, the four of us built it, right?"
  },
  {
   "id": "S_HEvent02:680",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "お前がいなくなるのに、俺たちだけで\\n使い続けるのも…ちょっとな。",
-  "en": ""
+  "en": "With you gone, if just the rest\\nof us keep using it... It's kinda..."
  },
  {
   "id": "S_HEvent02:682",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そんな…！",
-  "en": ""
+  "en": "Don't say that...!"
  },
  {
   "id": "S_HEvent02:684",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボク…　いつか絶対\\nここに戻ってくるよ！",
-  "en": ""
+  "en": "I'm... I'm coming back here\\nsomeday, no matter what!"
  },
  {
   "id": "S_HEvent02:686",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そのときに、!co12基地!co15が無くなってたら…\\nさみしいよ。",
-  "en": ""
+  "en": "If the !co12base!co15 was gone when I did... I'd be sad."
  },
  {
   "id": "S_HEvent02:688",
@@ -2536,21 +2536,21 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…そっか。そうだよな！!wa030\\nすまん！　!wa030悪かった！",
-  "en": ""
+  "en": "...Yeah. You're right!!wa030 Sorry! !wa030My mistake!"
  },
  {
   "id": "S_HEvent02:692",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co12基地!co15のことは、俺たちにまかせとけ！",
-  "en": ""
+  "en": "You leave the !co12base!co15 to us!"
  },
  {
   "id": "S_HEvent02:694",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "うん！　たのんだよ！",
-  "en": ""
+  "en": "Yeah! I'm counting on you!"
  },
  {
   "id": "S_HEvent02:696",
@@ -2565,56 +2565,56 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "いや～、しかし。\\n海、楽しかったなぁ。",
-  "en": ""
+  "en": "Man, I gotta say, the sea sure was fun."
  },
  {
   "id": "S_HEvent02:700",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうだね～。\\n本当に自転車でいけちゃったね。",
-  "en": ""
+  "en": "It sure was. We really did\\nmake it there on our bikes."
  },
  {
   "id": "S_HEvent02:702",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボク、あのあと、しばらく足が\\nガクガクだったよ…",
-  "en": ""
+  "en": "My legs were like jelly for\\na good while after that..."
  },
  {
   "id": "S_HEvent02:704",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "はっはっは！\\n!co11!おさむ!!co15は鍛え方が足りないな！",
-  "en": ""
+  "en": "Ha ha ha! !co11!おさむ!!co15, you need more training!"
  },
  {
   "id": "S_HEvent02:706",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "毎日運動してる!co11!あつし!!co15と\\n一緒にしないでよ。",
-  "en": ""
+  "en": "Don't compare me to you, !co11!あつし!!co15.\\nYou work out every day."
  },
  {
   "id": "S_HEvent02:708",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "はっはっはっは！",
-  "en": ""
+  "en": "Ha ha ha ha!"
  },
  {
   "id": "S_HEvent02:710",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…また、一緒に行きたいな。",
-  "en": ""
+  "en": "...I wanna go there together again."
  },
  {
   "id": "S_HEvent02:712",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…そうだね。\\nまた、いつか必ず。",
-  "en": ""
+  "en": "...Me too. We'll go again someday, for sure."
  },
  {
   "id": "S_HEvent02:714",
@@ -2637,7 +2637,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺たちだけで出かけるの\\nおもしろかったな！",
-  "en": ""
+  "en": "Heading out all on our own sure was fun!"
  },
  {
   "id": "S_HEvent02:720",
@@ -2652,42 +2652,42 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "また、自転車でどっか行きてえな…",
-  "en": ""
+  "en": "I wanna ride our bikes someplace again..."
  },
  {
   "id": "S_HEvent02:724",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、それだと…\\n!co11!よしお!!co15来るかなぁ？",
-  "en": ""
+  "en": "Oh, but if we do that... will !co11!よしお!!co15 come?"
  },
  {
   "id": "S_HEvent02:726",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "海に行ったとき、かなり\\nつらそうだったし。",
-  "en": ""
+  "en": "He had a pretty hard time of\\nit when we went to the sea."
  },
  {
   "id": "S_HEvent02:728",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "う～ん…　そうなると、次は電車かな？",
-  "en": ""
+  "en": "Hmm... Then I guess it's the train next time?"
  },
  {
   "id": "S_HEvent02:730",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "みんなで楽しまないと、意味ないしな。",
-  "en": ""
+  "en": "It's no good unless we all have fun."
  },
  {
   "id": "S_HEvent02:732",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あははは。そうだね。",
-  "en": ""
+  "en": "Ahahaha. That's true."
  },
  {
   "id": "S_HEvent02:734",
@@ -2702,84 +2702,84 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "海に行ったの、楽しかったんだけど…",
-  "en": ""
+  "en": "Going to the sea was fun, but..."
  },
  {
   "id": "S_HEvent02:738",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あんなに母ちゃんが\\n怒るとは思わなかったぜ…",
-  "en": ""
+  "en": "I never thought my mom\\nwould get THAT mad..."
  },
  {
   "id": "S_HEvent02:740",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ちょっと、やりすぎたかもなぁ…",
-  "en": ""
+  "en": "Maybe we did go a little too far..."
  },
  {
   "id": "S_HEvent02:742",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なぁ、!co11!おさむ!!co15…",
-  "en": ""
+  "en": "Say, !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent02:744",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!たつや!!co15って、今までずっと\\n一人だったのかなぁ…？",
-  "en": ""
+  "en": "You think !co11!たつや!!co15's been\\nall alone this whole time...?"
  },
  {
   "id": "S_HEvent02:746",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺だったら、寂しくて\\nがまんできねえよ。",
-  "en": ""
+  "en": "If it was me, I'd get so lonely,\\nI couldn't stand it."
  },
  {
   "id": "S_HEvent02:748",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…そうだね。\\nボクも…　無理だと思う。",
-  "en": ""
+  "en": "...Yeah. I don't think... I could either."
  },
  {
   "id": "S_HEvent02:750",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "だからさ！　これからは俺たちが\\nあいつの友だちになろうぜ！",
-  "en": ""
+  "en": "So listen! From now on,\\nwe're gonna be his friends!"
  },
  {
   "id": "S_HEvent02:752",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん！　そうだね！",
-  "en": ""
+  "en": "Yeah! Let's do it!"
  },
  {
   "id": "S_HEvent02:754",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "へへへ…　友だちになったからには\\n手加減しねえぞ。",
-  "en": ""
+  "en": "Heh heh heh... Now that we're friends,\\nI'm not going easy on him."
  },
  {
   "id": "S_HEvent02:756",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "イヤってほど、かまってやる！",
-  "en": ""
+  "en": "I'm gonna hang around him till he's sick of me!"
  },
  {
   "id": "S_HEvent02:758",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ほ、ほどほどにね…",
-  "en": ""
+  "en": "D-don't overdo it, okay...?"
  },
  {
   "id": "S_HEvent02:760",
@@ -2794,91 +2794,91 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!たつや!!co15のヤツ\\n絵が上手くていいなぁ…",
-  "en": ""
+  "en": "!co11!たつや!!co15's so good at drawing. Lucky guy..."
  },
  {
   "id": "S_HEvent02:764",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あいつ…　将来、漫画家とかに\\nなればいいのにな。",
-  "en": ""
+  "en": "He oughta... be a manga artist\\nor something when he grows up."
  },
  {
   "id": "S_HEvent02:766",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!たつや!!co15のやつ…\\n大丈夫かな？",
-  "en": ""
+  "en": "!co11!たつや!!co15... You think he's okay?"
  },
  {
   "id": "S_HEvent02:768",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!たつや!!co15…　やっぱ\\n海に連れてったのがまずかったのかな…",
-  "en": ""
+  "en": "!co11!たつや!!co15... Maybe we shouldn't\\nhave taken him to the sea..."
  },
  {
   "id": "S_HEvent02:770",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "で、でも、!co11!たつや!!co15\\nすごくよろこんでたし…",
-  "en": ""
+  "en": "B-but !co11!たつや!!co15 was so happy about it..."
  },
  {
   "id": "S_HEvent02:772",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "きっと、すぐよくなるよ…",
-  "en": ""
+  "en": "I'm sure he'll be better in no time..."
  },
  {
   "id": "S_HEvent02:774",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "だと、いいんだけどな。",
-  "en": ""
+  "en": "I sure hope so."
  },
  {
   "id": "S_HEvent02:776",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!たつや!!co15…\\nはやく元気になるといいな。",
-  "en": ""
+  "en": "!co11!たつや!!co15... I hope he gets well soon."
  },
  {
   "id": "S_HEvent02:778",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺、たまにはここで\\n宿題してみようかな…",
-  "en": ""
+  "en": "Maybe I'll try doing my\\nhomework here for a change..."
  },
  {
   "id": "S_HEvent02:780",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11カミナリおやじ!co15、今日もいるかな…？",
-  "en": ""
+  "en": "I wonder if !co11Old Man Thunder!co15's around today..."
  },
  {
   "id": "S_HEvent02:782",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "う～ん…　給食のカレーって\\nなんで、あんなにうまいんだろう…",
-  "en": ""
+  "en": "Hmm... How come the curry at\\nschool lunch is so darn good...?"
  },
  {
   "id": "S_HEvent02:784",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "もう、毎日カレーでも\\nイイくらいだよな。",
-  "en": ""
+  "en": "I wouldn't mind if it was curry every single day."
  },
  {
   "id": "S_HEvent02:786",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "う～ん…\\n何かおもしろいこと、ねえかな…",
-  "en": ""
+  "en": "Hmm... Isn't there anything fun to do...?"
  },
  {
   "id": "S_HEvent02:788",
@@ -2893,42 +2893,42 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…なぁ、今日の給食って\\nうまかったよな？",
-  "en": ""
+  "en": "...Say, school lunch was good today, right?"
  },
  {
   "id": "S_HEvent02:792",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、おいしかったね。",
-  "en": ""
+  "en": "Yeah, it was tasty."
  },
  {
   "id": "S_HEvent02:794",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "だよなぁ？　なのに\\n!co11!だいすけ!!co15残してたよなぁ…",
-  "en": ""
+  "en": "Right? And !co11!だいすけ!!co15 went\\nand left some of his..."
  },
  {
   "id": "S_HEvent02:796",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…!co11!だいすけ!!co15ってさ、なんで\\nあんなに嫌いなものが多いんだろうね？",
-  "en": ""
+  "en": "...Why are there so many\\nthings !co11!だいすけ!!co15 doesn't like?"
  },
  {
   "id": "S_HEvent02:798",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "さぁな～\\n給食って、うまいと思うんだけどな～。",
-  "en": ""
+  "en": "Beats me. I think school lunch is good."
  },
  {
   "id": "S_HEvent02:800",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "給食って、うまいと思うんだけどな～。",
-  "en": ""
+  "en": "I think school lunch is good."
  },
  {
   "id": "S_HEvent02:802",
@@ -2951,98 +2951,98 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なぁなぁ！　さっき!co12!あぜ道!!co15で\\nすげぇでかいカエル見たんだけどよ",
-  "en": ""
+  "en": "Hey, hey! I just saw this huge\\nfrog on the !co12paddy path!co15!"
  },
  {
   "id": "S_HEvent02:808",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "今度、つかまえに行かねぇか？",
-  "en": ""
+  "en": "Wanna go catch it sometime?"
  },
  {
   "id": "S_HEvent02:810",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～、やだよ。気持ち悪いし。",
-  "en": ""
+  "en": "Ew, no way. Frogs are gross."
  },
  {
   "id": "S_HEvent02:812",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ちぇ、つきあい悪りぃな。",
-  "en": ""
+  "en": "Tch. You're no fun."
  },
  {
   "id": "S_HEvent02:814",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あのでかさ…\\nありゃぁ、きっとトノサマガエルだな。",
-  "en": ""
+  "en": "The size of that thing...\\nI bet it's a pond frog, the lord of 'em all."
  },
  {
   "id": "S_HEvent02:816",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あ、!co11!おさむ!!co15。\\n聞いてくれよ！",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15. Listen to this!"
  },
  {
   "id": "S_HEvent02:818",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なになに？",
-  "en": ""
+  "en": "What, what?"
  },
  {
   "id": "S_HEvent02:820",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "この前、うちのチームの監督が\\nギックリ腰で練習試合に",
-  "en": ""
+  "en": "The other day, our team's\\ncoach threw his back out"
  },
  {
   "id": "S_HEvent02:822",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "来れなくなったんだけど…",
-  "en": ""
+  "en": "and couldn't make it to our practice game..."
  },
  {
   "id": "S_HEvent02:824",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なんと！俺が代わりに\\n監督をやったんだぜ～！",
-  "en": ""
+  "en": "And guess what! I got to be the coach instead!"
  },
  {
   "id": "S_HEvent02:826",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "おぉ～！\\nすごいすごい！",
-  "en": ""
+  "en": "Whoa! That's amazing!"
  },
  {
   "id": "S_HEvent02:828",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "へへへ…\\nまぁ、６年生だった、てのもあるけど",
-  "en": ""
+  "en": "Heh heh heh... Well,\\nit's partly 'cause I'm in sixth grade,"
  },
  {
   "id": "S_HEvent02:830",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "みんなに指示を出すのって\\nなかなかおもしろかったぜ。",
-  "en": ""
+  "en": "but giving everybody orders was pretty fun."
  },
  {
   "id": "S_HEvent02:832",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "また、監督やってみてぇな～。",
-  "en": ""
+  "en": "I wanna be coach again sometime."
  },
  {
   "id": "S_HEvent02:834",
@@ -3057,70 +3057,70 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ。!co11!あつし!!co15",
-  "en": ""
+  "en": "Hi, !co11!あつし!!co15."
  },
  {
   "id": "S_HEvent02:838",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なあ、さっき、!co11!ともひろ!!co15に\\n会ったんだけどよ",
-  "en": ""
+  "en": "Hey, I ran into !co11!ともひろ!!co15 just now,"
  },
  {
   "id": "S_HEvent02:840",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あいつ、密室がどうとか\\nアリバイがなんだとか…",
-  "en": ""
+  "en": "and he was going on about locked\\nrooms and alibis and stuff..."
  },
  {
   "id": "S_HEvent02:842",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "１人でブツブツ言ってたんだよ…\\n大丈夫かな？",
-  "en": ""
+  "en": "Muttering away, all by himself...\\nYou think he's okay?"
  },
  {
   "id": "S_HEvent02:844",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "探偵ゴッコでもしてんのか？",
-  "en": ""
+  "en": "Is he playing detective or something?"
  },
  {
   "id": "S_HEvent02:846",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なあ、!co11!おさむ!!co15！",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15!"
  },
  {
   "id": "S_HEvent02:848",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ちり紙交換って、なんかズルいよな～。",
-  "en": ""
+  "en": "The wastepaper man's kind\\nof a cheat, don't you think?"
  },
  {
   "id": "S_HEvent02:850",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "新聞とか、雑誌とか\\nあんなにいっぱい持っていったのに",
-  "en": ""
+  "en": "We gave him this huge pile of\\nnewspapers and magazines,"
  },
  {
   "id": "S_HEvent02:852",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "トイレットペーパー\\nちょっとしか、くれないんだぜ。",
-  "en": ""
+  "en": "and all we got back was\\na tiny bit of toilet paper!"
  },
  {
   "id": "S_HEvent02:854",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "もっとくれりゃイイのにな。",
-  "en": ""
+  "en": "He oughta give us more than that."
  },
  {
   "id": "S_HEvent02:856",
@@ -3143,63 +3143,63 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なぁ、プールの日って、朝から\\nズボンの下に海パンはいてくよな？",
-  "en": ""
+  "en": "Say, on pool days, you wear your swim\\ntrunks to school under your pants, right?"
  },
  {
   "id": "S_HEvent02:862",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、はいてくよ？",
-  "en": ""
+  "en": "Yeah, I do."
  },
  {
   "id": "S_HEvent02:864",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "でも、それでパンツ持ってくの\\n忘れたことって、ないか？",
-  "en": ""
+  "en": "But did you ever forget to\\nbring your underpants?"
  },
  {
   "id": "S_HEvent02:866",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ～、あるある。",
-  "en": ""
+  "en": "Oh, yeah, I've done that."
  },
  {
   "id": "S_HEvent02:868",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そういうときってさ\\nお前、どうしてる？",
-  "en": ""
+  "en": "So when that happens, what do you do?"
  },
  {
   "id": "S_HEvent02:870",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そりゃぁ…　はいてないけど…",
-  "en": ""
+  "en": "Well... I just go without, but..."
  },
  {
   "id": "S_HEvent02:872",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そうだよな！？",
-  "en": ""
+  "en": "You do, right!?"
  },
  {
   "id": "S_HEvent02:874",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よかった、俺だけじゃなかった！",
-  "en": ""
+  "en": "Phew, it's not just me!"
  },
  {
   "id": "S_HEvent02:876",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "パンツは忘れないようにしないとな。",
-  "en": ""
+  "en": "Better not forget those underpants."
  },
  {
   "id": "S_HEvent02:878",
@@ -3214,56 +3214,56 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "スーパーボールで野球すると\\nぜったい、なくなっちまうよな～。",
-  "en": ""
+  "en": "If you play baseball with a superball,\\nyou always end up losing it."
  },
  {
   "id": "S_HEvent02:882",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、特に!co11!あつし!!co15が打ったら\\n遠くまで飛んでっちゃうしね。",
-  "en": ""
+  "en": "Yeah, especially when you hit it,\\n!co11!あつし!!co15. It flies off so far."
  },
  {
   "id": "S_HEvent02:884",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "へへへ…",
-  "en": ""
+  "en": "Heh heh heh..."
  },
  {
   "id": "S_HEvent02:886",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あの、スコーン！って飛ぶ感じが\\n気持ちいいんだよな～。",
-  "en": ""
+  "en": "The way it goes flying off,\\nSPROING! It feels so good."
  },
  {
   "id": "S_HEvent02:888",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いままで、なくしたスーパーボールって\\n何コくらいになるんだろ？",
-  "en": ""
+  "en": "I wonder how many\\nsuperballs we've lost by now."
  },
  {
   "id": "S_HEvent02:890",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "お、お前…　やなこと言うなあ…",
-  "en": ""
+  "en": "H-hey... Did you have to bring that up...?"
  },
  {
   "id": "S_HEvent02:892",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!あつし!!co15が打つと\\nだいたい無くなるよね。",
-  "en": ""
+  "en": "Whenever you hit one, !co11!あつし!!co15,\\nwe pretty much lose it."
  },
  {
   "id": "S_HEvent02:894",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "もう、その話はやめようぜ…",
-  "en": ""
+  "en": "Can we quit talking about that already...?"
  },
  {
   "id": "S_HEvent02:896",

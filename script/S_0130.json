@@ -1599,7 +1599,7 @@
   "speaker": "!おさむ!",
   "jp": "そ、そうだね…",
   "same": "S_0010:190",
-  "en": ""
+  "en": "Y-yeah, I guess it would..."
  },
  {
   "id": "S_0130:418",
@@ -1891,7 +1891,7 @@
   "box": "say",
   "speaker": "",
   "jp": "　　　～メニュー画面について～",
-  "en": "-- About the Menu Screen --"
+  "en": "                 About the Menu Screen"
  },
  {
   "id": "S_0130:492",
@@ -1941,7 +1941,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、分かった。",
   "same": "S_0000:132",
-  "en": ""
+  "en": "Yeah, okay."
  },
  {
   "id": "S_0130:498",
@@ -3712,7 +3712,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "でもさぁ、卒業するまでの間だけでも\\n…この学校にいたいなぁ…って。",
-  "en": "But, you know... even if it's just until\\nwe graduate... I want to stay here..."
+  "en": "But I want to stay at this school...\\neven if it's only till we graduate..."
  },
  {
   "id": "S_0130:980",
@@ -4008,7 +4008,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "転校しないでいい方法なんて言うから\\n何かと思ったら、!co11!よしお!!co15ちかよ～。",
-  "en": "He said there's a way you don't have\\nto transfer, and it's !co11!よしお!!co15's place?"
+  "en": "So his big plan to not change schools\\nwas just !co11!よしお!!co15's place? C'mon!"
  },
  {
   "id": "S_0130:1064",
@@ -4709,7 +4709,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "!co11!あつし!!co15たちが!co12通学路!co15で\\n待ってるってさ。",
-  "en": "!co11!あつし!!co15 and those guys say\\nthey're waiting on !co12School Road!co15."
+  "en": "!co11!あつし!!co15 and those guys say they're\\nwaiting on the !co12school road!co15."
  },
  {
   "id": "S_0130:1256",

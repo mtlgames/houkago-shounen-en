@@ -372,119 +372,119 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…あれ？　!co11!おさむ!!co15。\\nその消しゴム、どこで拾ったの？",
-  "en": ""
+  "en": "...Huh? !co11!おさむ!!co15,\\nwhere'd you find that eraser?"
  },
  {
   "id": "S_HEvent18:96",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、これ？",
-  "en": ""
+  "en": "Oh, this?"
  },
  {
   "id": "S_HEvent18:98",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co12廊下!co15のロッカーに落ちてたんだけど…\\nもしかして、!co11!みよ!!co15の？",
-  "en": ""
+  "en": "It was lying by the lockers in the !co12hallway!co15...\\nIs it yours, !co11!みよ!!co15?"
  },
  {
   "id": "S_HEvent18:100",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "うん、そうだよ。\\nずっと探してたんだ～。",
-  "en": ""
+  "en": "Uh-huh, that's mine!\\nI've been looking for it all over!"
  },
  {
   "id": "S_HEvent18:102",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…中に名前が書いてあるけど…？",
-  "en": ""
+  "en": "...There's a name written inside it...?"
  },
  {
   "id": "S_HEvent18:104",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "え～、見たの～？\\n!co11!おさむ!!co15のエッチ～。",
-  "en": ""
+  "en": "Eeek, you peeked?\\n!co11!おさむ!!co15, you naughty boy!"
  },
  {
   "id": "S_HEvent18:106",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ！？　…エ、エ…",
-  "en": ""
+  "en": "What!? ...N-n-naugh..."
  },
  {
   "id": "S_HEvent18:108",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ふふふ、なんちゃって～。",
-  "en": ""
+  "en": "Hee hee hee, just kidding!"
  },
  {
   "id": "S_HEvent18:110",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…これはね、おまじないなんだけど…",
-  "en": ""
+  "en": "...You see, this is a magic charm..."
  },
  {
   "id": "S_HEvent18:112",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…好きな人の名前を書いて\\n誰にも見られずに使い切ると",
-  "en": ""
+  "en": "...You write the name of the boy you like,\\nand if you use it all up without anyone seeing,"
  },
  {
   "id": "S_HEvent18:114",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "その人と、両思いになれるんだって～。",
-  "en": ""
+  "en": "then he'll fall in love with you, too!"
  },
  {
   "id": "S_HEvent18:116",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…えっ！　そうだったんだ…\\nご、ごめんね。",
-  "en": ""
+  "en": "...Oh! So that's what it was... S-sorry."
  },
  {
   "id": "S_HEvent18:118",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ううん、いーのいーの。\\nどうせかなわぬ恋だから。",
-  "en": ""
+  "en": "Nah, it's fine, it's fine!\\nIt's a hopeless love, anyway."
  },
  {
   "id": "S_HEvent18:120",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "か、かなわぬ恋…？",
-  "en": ""
+  "en": "H-hopeless love...?"
  },
  {
   "id": "S_HEvent18:122",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…!co11!みよ!!co15、もしかして\\n!co11!ひでき!!co15のことが、その…",
-  "en": ""
+  "en": "...!co11!みよ!!co15, do you, um... !co11!ひでき!!co15... I mean..."
  },
  {
   "id": "S_HEvent18:124",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "え？　!co11!おさむ!!co15も\\n!co11!ひでき!!co15のこと知ってるの？",
-  "en": ""
+  "en": "Huh? You know about\\n!co11!ひでき!!co15 too, !co11!おさむ!!co15?"
  },
  {
   "id": "S_HEvent18:126",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "最近デビューしたばっかりの\\n新人アイドルなんだよ。",
-  "en": ""
+  "en": "He's a brand-new idol\\nwho just made his debut!"
  },
  {
   "id": "S_HEvent18:128",
@@ -499,63 +499,63 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "コマーシャルにもいっぱい出ててね\\nすごくカッコイイんだよ～。",
-  "en": ""
+  "en": "He's in tons of commercials,\\nand he's sooo cool!"
  },
  {
   "id": "S_HEvent18:132",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "な、何それ…",
-  "en": ""
+  "en": "Wh-what the heck...?"
  },
  {
   "id": "S_HEvent18:134",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!おさむ!!co15、消しゴム\\n見つけてくれてありがとね～。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, thanks a bunch\\nfor finding my eraser!"
  },
  {
   "id": "S_HEvent18:136",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!ひでき!!co15と同じ名前の\\n　アイドルってこと…？）",
-  "en": ""
+  "en": "(So there's an idol with the\\nsame name as !co11!ひでき!!co15...?)"
  },
  {
   "id": "S_HEvent18:138",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（なんか、まぎらわしいなあ…）",
-  "en": ""
+  "en": "(Talk about confusing...)"
  },
  {
   "id": "S_HEvent18:140",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "やっほ～♪\\n!co11!おさむ!!co15、元気～？",
-  "en": ""
+  "en": "Yoo-hoo♪ !co11!おさむ!!co15, how are you?"
  },
  {
   "id": "S_HEvent18:142",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ、!co11!みよ!!co15。",
-  "en": ""
+  "en": "Hi, !co11!みよ!!co15."
  },
  {
   "id": "S_HEvent18:144",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ありゃ？\\n今日はひとりで遊んでるの？",
-  "en": ""
+  "en": "Oh? Are you playing all by yourself today?"
  },
  {
   "id": "S_HEvent18:146",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あ！　もしかして\\nみんなとケンカしたとか！",
-  "en": ""
+  "en": "Ooh! Did you have a fight\\nwith the gang or something!?"
  },
  {
   "id": "S_HEvent18:148",
@@ -570,105 +570,105 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あははは！　そんなわけないか～。",
-  "en": ""
+  "en": "Ahahaha! No way, right?"
  },
  {
   "id": "S_HEvent18:152",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!おさむ!!co15たち\\nなかよしだもんね～。",
-  "en": ""
+  "en": "You guys are such good friends, !co11!おさむ!!co15!"
  },
  {
   "id": "S_HEvent18:154",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "いいな～。",
-  "en": ""
+  "en": "Lucky you!"
  },
  {
   "id": "S_HEvent18:156",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!みよ!!co15って、ホント\\n　いつも明るいなぁ…）",
-  "en": ""
+  "en": "(!co11!みよ!!co15's always so cheerful...)"
  },
  {
   "id": "S_HEvent18:158",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "[09]あははは！　親友っていいよね～。",
-  "en": ""
+  "en": "Ahahaha! Aren't best friends the greatest?"
  },
  {
   "id": "S_HEvent18:160",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ねぇねぇ!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Hey, hey, !co11!おさむ!!co15!"
  },
  {
   "id": "S_HEvent18:162",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "駅前の掲示板に「シュガーレス」の\\nポスターはってあるでしょ？",
-  "en": ""
+  "en": "You know the Sugarless poster on\\nthe notice board outside the station?"
  },
  {
   "id": "S_HEvent18:164",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…あれ、勝手に持ってかえっちゃ\\nダメかな？",
-  "en": ""
+  "en": "...You think it'd be bad if I\\njust took it home with me?"
  },
  {
   "id": "S_HEvent18:166",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ダ、ダメだよ～…",
-  "en": ""
+  "en": "Y-you can't do that..."
  },
  {
   "id": "S_HEvent18:168",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "えへへ…　やっぱり？",
-  "en": ""
+  "en": "Hehe... I figured."
  },
  {
   "id": "S_HEvent18:170",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!おさむ!!co15って\\n意外とマジメなのね～。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, you're more of a\\ngoody-goody than I thought!"
  },
  {
   "id": "S_HEvent18:172",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あたし…　早く大人になりたいな。",
-  "en": ""
+  "en": "I wanna... hurry and grow up."
  },
  {
   "id": "S_HEvent18:174",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "大人になって\\n夢をかなえるのが夢なの！",
-  "en": ""
+  "en": "My dream is to grow up and\\nmake my dream come true!"
  },
  {
   "id": "S_HEvent18:176",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…あれ？　なんか\\n夢が夢って、おかしいね？",
-  "en": ""
+  "en": "...Huh? A dream about a dream?\\nThat sounds kinda funny, doesn't it?"
  },
  {
   "id": "S_HEvent18:178",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…夢をかなえるには\\n大人にならなきゃね。",
-  "en": ""
+  "en": "...You've gotta grow up to\\nmake your dream come true."
  },
  {
   "id": "S_HEvent18:180",
@@ -683,126 +683,126 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!おさむ!!co15って\\n背の順でどのあたり？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, when we line up\\nby height, where are you?"
  },
  {
   "id": "S_HEvent18:184",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～っと…\\nまん中くらいかな？",
-  "en": ""
+  "en": "Ummm... Somewhere in the middle, I guess?"
  },
  {
   "id": "S_HEvent18:186",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ふ～ん…\\nで、あのさあのさ！",
-  "en": ""
+  "en": "Uh-huh... So, listen, listen!"
  },
  {
   "id": "S_HEvent18:188",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "一番前のひとって「前ならえ」のとき\\n腰に手を当てるでしょ？",
-  "en": ""
+  "en": "You know how the first one in line\\ndoes \"Arms out!\" with hands on hips?"
  },
  {
   "id": "S_HEvent18:190",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あれ…　カッコイイよねぇ～…",
-  "en": ""
+  "en": "Isn't that... just sooo cool...?"
  },
  {
   "id": "S_HEvent18:192",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そうかな？",
-  "en": ""
+  "en": "I-is it?"
  },
  {
   "id": "S_HEvent18:194",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "だって、一人だけ\\nちがうポーズなんだよ？",
-  "en": ""
+  "en": "I mean, you're the only one\\nwho gets a different pose!"
  },
  {
   "id": "S_HEvent18:196",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あたし、いつか\\nあれやりたいんだけど…",
-  "en": ""
+  "en": "I wanna do that someday, but..."
  },
  {
   "id": "S_HEvent18:198",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ズーっと!co11!ちかこ!!co15に\\n負けてるのよね。",
-  "en": ""
+  "en": "!co11!ちかこ!!co15 beats me every siiingle time."
  },
  {
   "id": "S_HEvent18:200",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "いいな～、!co11!ちかこ!!co15\\nいちばん小さくて…",
-  "en": ""
+  "en": "!co11!ちかこ!!co15's so lucky,\\nbeing the very smallest..."
  },
  {
   "id": "S_HEvent18:202",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（小さいのがうらやましいなんて…\\n　かわってるなぁ）",
-  "en": ""
+  "en": "(She's jealous of someone for\\nbeing small... What an odd girl.)"
  },
  {
   "id": "S_HEvent18:204",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "[09]!co11!ちかこ!!co15の背が\\n急に伸びたりしないかな…？",
-  "en": ""
+  "en": "Maybe !co11!ちかこ!!co15 will suddenly shoot up...?"
  },
  {
   "id": "S_HEvent18:206",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ、!co11!みよ!!co15。\\nこんなとこでなにしてるの？",
-  "en": ""
+  "en": "Hi, !co11!みよ!!co15. What are you doing here?"
  },
  {
   "id": "S_HEvent18:208",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ここの階段…",
-  "en": ""
+  "en": "These stairs..."
  },
  {
   "id": "S_HEvent18:210",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "手すりをピューってすべったら\\n楽しそうだよね～。",
-  "en": ""
+  "en": "Wouldn't it be fun to go wheee,\\nright down the banister?"
  },
  {
   "id": "S_HEvent18:212",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…たしかに。\\n!co11!みよ!!co15やってみたら？",
-  "en": ""
+  "en": "...Yeah, it would.\\nWhy don't you try it, !co11!みよ!!co15?"
  },
  {
   "id": "S_HEvent18:214",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "え～…",
-  "en": ""
+  "en": "Whaaat...?"
  },
  {
   "id": "S_HEvent18:216",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "大丈夫だよ、ボクが見ててあげるから。",
-  "en": ""
+  "en": "You'll be fine. I'll be right here watching."
  },
  {
   "id": "S_HEvent18:218",
@@ -824,105 +824,105 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あたし…　スカートなんですけど…",
-  "en": ""
+  "en": "I... happen to be wearing a skirt..."
  },
  {
   "id": "S_HEvent18:224",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あ、ごめん。",
-  "en": ""
+  "en": "...Oh. Sorry."
  },
  {
   "id": "S_HEvent18:226",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ズボンのときにチャレンジしてみるわ。",
-  "en": ""
+  "en": "I'll take the challenge on\\na day I'm wearing pants!"
  },
  {
   "id": "S_HEvent18:228",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ねぇ!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15?"
  },
  {
   "id": "S_HEvent18:230",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "男の子って、!co11!はるみ!!co15\\nみたいな子がいいのかしら？",
-  "en": ""
+  "en": "Do boys like girls like !co11!はるみ!!co15 best?"
  },
  {
   "id": "S_HEvent18:232",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　人によると思うけど…",
-  "en": ""
+  "en": "Huh? I think it depends on the boy..."
  },
  {
   "id": "S_HEvent18:234",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ふ～む…\\nあたしの聞いたところでは",
-  "en": ""
+  "en": "Hmmm... Well, from what I hear,"
  },
  {
   "id": "S_HEvent18:236",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!はるみ!!co15って\\n男子に人気があるみたいなのよ…",
-  "en": ""
+  "en": "!co11!はるみ!!co15 is super popular with the boys..."
  },
  {
   "id": "S_HEvent18:238",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "アイドルを目指すあたしとしては\\nしっかり研究しとかないと…",
-  "en": ""
+  "en": "As a future idol, I've gotta\\nstudy up on these things..."
  },
  {
   "id": "S_HEvent18:240",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "[09]やっぱり、男の子のハートをつかむには\\nおしとやかな方がいいのかしら…",
-  "en": ""
+  "en": "Maybe you've gotta be\\nladylike to win a boy's heart..."
  },
  {
   "id": "S_HEvent18:242",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ねえねえ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Hey, hey, !co11!おさむ!!co15!"
  },
  {
   "id": "S_HEvent18:244",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…冷たいと思ってたのに\\n実はやさしい人だったりすると",
-  "en": ""
+  "en": "...When you think somebody's cold,\\nbut it turns out he's really nice..."
  },
  {
   "id": "S_HEvent18:246",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "キュンってしない？",
-  "en": ""
+  "en": "doesn't your heart just go thump?"
  },
  {
   "id": "S_HEvent18:248",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "キュ…　キュン…？",
-  "en": ""
+  "en": "Th... Thump...?"
  },
  {
   "id": "S_HEvent18:250",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "たとえば…　!co11!たけし!!co15なんて\\nそんな感じだよね。",
-  "en": ""
+  "en": "Like, for example... !co11!たけし!!co15!\\nHe's kinda like that, right?"
  },
  {
   "id": "S_HEvent18:252",
@@ -937,91 +937,91 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "意外性って、大事よね♪",
-  "en": ""
+  "en": "It's all about the element of surprise♪"
  },
  {
   "id": "S_HEvent18:256",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!いく!!co15って…\\nふしぎな感じだよね～。",
-  "en": ""
+  "en": "!co11!いく!!co15 is... kinda mysterious, isn't he?"
  },
  {
   "id": "S_HEvent18:258",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あんまりしゃべったことないけど…\\nああいう子ってなんか気になるわ～。",
-  "en": ""
+  "en": "I've hardly ever talked to him, but...\\na boy like that makes you wonder!"
  },
  {
   "id": "S_HEvent18:260",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "好きなテレビ番組ってさ\\nあっという間に終わっちゃうよね。",
-  "en": ""
+  "en": "Your favorite TV shows are\\nover before you know it, right?"
  },
  {
   "id": "S_HEvent18:262",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "パパが見てる時代劇なんて\\nなかなか終わんないのに…",
-  "en": ""
+  "en": "But those samurai dramas Papa\\nwatches just go on and on..."
  },
  {
   "id": "S_HEvent18:264",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "不思議なかんじよね～♪",
-  "en": ""
+  "en": "Isn't it the strangest thing♪"
  },
  {
   "id": "S_HEvent18:266",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あら？!co11!おさむ!!co15、元気ないの？",
-  "en": ""
+  "en": "Oh? !co11!おさむ!!co15, are you feeling down?"
  },
  {
   "id": "S_HEvent18:268",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "んー、でも、カゲのある\\n!co11!おさむ!!co15もすてきよ♪",
-  "en": ""
+  "en": "Mmm, but !co11!おさむ!!co15 with a\\ndark side is pretty dreamy, too♪"
  },
  {
   "id": "S_HEvent18:270",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "この前、!co11!いく!!co15が\\n何か探してたみたいだけど…",
-  "en": ""
+  "en": "!co11!いく!!co15 was looking for\\nsomething the other day..."
  },
  {
   "id": "S_HEvent18:272",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "見つかったのかな？",
-  "en": ""
+  "en": "I wonder if he found it."
  },
  {
   "id": "S_HEvent18:274",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "たしか…\\nグライダーがどうしたとか…",
-  "en": ""
+  "en": "I think it was... something about a glider..."
  },
  {
   "id": "S_HEvent18:276",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あ、そ～れ。\\nおなか!wa020す～!wa010い!wa010た～♪",
-  "en": ""
+  "en": "And-a one, and-a two!\\nMy tum-!wa020my's !wa010all !wa010empty♪"
  },
  {
   "id": "S_HEvent18:278",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "今日の!wa020ごはんは～　!wa020なん!wa010だろ!wa010な～♪",
-  "en": ""
+  "en": "What's for !wa020dinner, !wa020what !wa010will it !wa010be♪"
  },
  {
   "id": "S_HEvent18:280",
@@ -1036,168 +1036,168 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…あ！\\nやだ！!co11!おさむ!!co15、聞いてた？",
-  "en": ""
+  "en": "...Oh! Oh no! !co11!おさむ!!co15, were you listening?"
  },
  {
   "id": "S_HEvent18:284",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "えへへ…　いまのはね\\n「おなかがすいた歌」だよ。",
-  "en": ""
+  "en": "Hehe... That was \"The Hungry Tummy Song.\""
  },
  {
   "id": "S_HEvent18:286",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（そのまんまだなあ…）",
-  "en": ""
+  "en": "(It's exactly what it sounds like...)"
  },
  {
   "id": "S_HEvent18:288",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "意外と、こういうところから名曲が…!wa030\\n…生まれないか。",
-  "en": ""
+  "en": "You never know, a hit song could come\\nfrom something like...!wa030 ...Nah, I guess not."
  },
  {
   "id": "S_HEvent18:290",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "う～ん…",
-  "en": ""
+  "en": "Hmmm..."
  },
  {
   "id": "S_HEvent18:292",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "最近デビューした\\n「!co11!ひでき!!co15」から",
-  "en": ""
+  "en": "That \"!co11!ひでき!!co15\" who just made his debut..."
  },
  {
   "id": "S_HEvent18:294",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "目がはなせないわ…",
-  "en": ""
+  "en": "I just can't take my eyes off him..."
  },
  {
   "id": "S_HEvent18:296",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…あ、そろそろ帰らないと。\\nママが心配しちゃう。",
-  "en": ""
+  "en": "...Oh, I've gotta go home soon.\\nMama will worry."
  },
  {
   "id": "S_HEvent18:298",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ねぇ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15?"
  },
  {
   "id": "S_HEvent18:300",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ウイスキーボンボンって\\n食べたことある？",
-  "en": ""
+  "en": "Have you ever had a whiskey bonbon?"
  },
  {
   "id": "S_HEvent18:302",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ううん…　ないけど。",
-  "en": ""
+  "en": "Nope... I haven't."
  },
  {
   "id": "S_HEvent18:304",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "う～ん…　やっぱりか…",
-  "en": ""
+  "en": "Hmmm... I figured..."
  },
  {
   "id": "S_HEvent18:306",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あれは、大人のおかしだから\\n食べちゃダメ！",
-  "en": ""
+  "en": "\"Those are candies for grown-ups,\\nso you can't eat them!\""
  },
  {
   "id": "S_HEvent18:308",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ってパパに言われたんだけど…",
-  "en": ""
+  "en": "That's what Papa told me, but..."
  },
  {
   "id": "S_HEvent18:310",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "そんなふうに言われると…\\nよけいに…　!wa030…ねぇ？",
-  "en": ""
+  "en": "when somebody says it like that...\\nit just makes you...!wa030 ...you know?"
  },
  {
   "id": "S_HEvent18:312",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "早く大人になって、ウイスキーボンボン\\n食べてみたいな～♪",
-  "en": ""
+  "en": "I wanna hurry and grow up so\\nI can try a whiskey bonbon♪"
  },
  {
   "id": "S_HEvent18:314",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "この前、ママと一緒に\\n買い物に行ったんだけどね…",
-  "en": ""
+  "en": "So I went shopping with\\nMama the other day, right...?"
  },
  {
   "id": "S_HEvent18:316",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "うちのママ、近所のおばさんと\\nず～っと立ち話してるんだよ～？",
-  "en": ""
+  "en": "And Mama stood there chatting\\nwith a neighbor lady foreeever!"
  },
  {
   "id": "S_HEvent18:318",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "もう、やんなっちゃう。",
-  "en": ""
+  "en": "Ugh, what a drag."
  },
  {
   "id": "S_HEvent18:320",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…ま、お買い物は楽しいから\\n一緒に行くけどさ～。",
-  "en": ""
+  "en": "...Well, shopping's fun,\\nso I go with her anyway."
  },
  {
   "id": "S_HEvent18:322",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "さすがに、夏が近づくと暑いよね…",
-  "en": ""
+  "en": "It's sure getting hot now\\nthat summer's almost here..."
  },
  {
   "id": "S_HEvent18:324",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "バテないように、いっぱい食べて\\n体力つけなきゃ…",
-  "en": ""
+  "en": "I've gotta eat lots and build up\\nmy strength so I don't wilt..."
  },
  {
   "id": "S_HEvent18:326",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "やだ、!co11!おさむ!!co15\\n元気になっちゃったの？",
-  "en": ""
+  "en": "Aww, !co11!おさむ!!co15, you cheered up already?"
  },
  {
   "id": "S_HEvent18:328",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あたしの歌で元気づけてあげようと\\n思ってたのに…",
-  "en": ""
+  "en": "And here I was gonna\\ncheer you up with a song..."
  },
  {
   "id": "S_HEvent18:330",
@@ -1212,35 +1212,35 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あ、!co11!おさむ!!co15。\\nやっほー♪",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15. Yoo-hoo! ♪"
  },
  {
   "id": "S_HEvent18:334",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ねえ、!co11!みよ!!co15って\\n毎日練習でつかれたりしないの？",
-  "en": ""
+  "en": "Hey, !co11!みよ!!co15, don't you get\\ntired, practicing every day?"
  },
  {
   "id": "S_HEvent18:336",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "練習じゃなくてレッスンね♪",
-  "en": ""
+  "en": "It's not practice, it's lessons! ♪"
  },
  {
   "id": "S_HEvent18:338",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ん～…　そりゃあ、あたしだって\\nレッスンで疲れることもあるけど…",
-  "en": ""
+  "en": "Hmm... Well, sure, even I get tired\\nfrom my lessons sometimes..."
  },
  {
   "id": "S_HEvent18:340",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "目標めざしてガンバルのって\\n楽しいのよ♪",
-  "en": ""
+  "en": "But working hard for your goal is fun! ♪"
  },
  {
   "id": "S_HEvent18:342",
@@ -1255,189 +1255,189 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!みよ!!co15って\\n　なんかすごいな…）",
-  "en": ""
+  "en": "(!co11!みよ!!co15's kind of amazing...)"
  },
  {
   "id": "S_HEvent18:346",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "[09]あたし、いつも何かしてないと\\nダメなの。",
-  "en": ""
+  "en": "I've just gotta be doing something all the time."
  },
  {
   "id": "S_HEvent18:348",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ねえ、!co11!みよ!!co15って\\nいつからアイドル目指してるの？",
-  "en": ""
+  "en": "Hey, !co11!みよ!!co15, how long\\nhave you wanted to be an idol?"
  },
  {
   "id": "S_HEvent18:350",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "え？　ん～と…\\nいつからかなぁ…？",
-  "en": ""
+  "en": "Huh? Ummm... Since when, I wonder...?"
  },
  {
   "id": "S_HEvent18:352",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "うちって、ママも昔歌手目指してて…",
-  "en": ""
+  "en": "See, my mama was trying\\nto be a singer once, too..."
  },
  {
   "id": "S_HEvent18:354",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "家に色々あったから、気づいたら\\nあたしも目指してたなぁ…",
-  "en": ""
+  "en": "There was all this singer stuff at home,\\nand before I knew it, I wanted it too..."
  },
  {
   "id": "S_HEvent18:356",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～、!co11!みよ!!co15の\\nお母さんって歌手？",
-  "en": ""
+  "en": "Whoa, !co11!みよ!!co15, your mom's a singer?"
  },
  {
   "id": "S_HEvent18:358",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "んふふ。　!wa030…を、目指してたのよ。",
-  "en": ""
+  "en": "Hee hee. !wa030...She was trying to be one."
  },
  {
   "id": "S_HEvent18:360",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あたしが産まれて\\nやめちゃったんだって。",
-  "en": ""
+  "en": "She gave it up when I was born, she says."
  },
  {
   "id": "S_HEvent18:362",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ、ふ～ん…\\nそうなんだ…",
-  "en": ""
+  "en": "O-oh... I see..."
  },
  {
   "id": "S_HEvent18:364",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…だから、あたしがアイドル\\n目指すって言ったら",
-  "en": ""
+  "en": "...So when I said I was gonna be an idol,"
  },
  {
   "id": "S_HEvent18:366",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "お母さん、よろこんじゃって！",
-  "en": ""
+  "en": "Mama was over the moon!"
  },
  {
   "id": "S_HEvent18:368",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…ほら、あたしってカワイイでしょ？\\nママの分もがんばんなきゃ～って。",
-  "en": ""
+  "en": "...I mean, I'm cute, right?\\nSo I've gotta do my best for Mama, too!"
  },
  {
   "id": "S_HEvent18:370",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうだったんだ…\\n!co11!みよ!!co15ガンバッテね！",
-  "en": ""
+  "en": "So that's why... Good luck, !co11!みよ!!co15!"
  },
  {
   "id": "S_HEvent18:372",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "うん、これからも\\n応援よろしくね♪",
-  "en": ""
+  "en": "Thanks! Keep on cheering for me, okay? ♪"
  },
  {
   "id": "S_HEvent18:374",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "これからも応援よろしくね♪",
-  "en": ""
+  "en": "Keep on cheering for me, okay? ♪"
  },
  {
   "id": "S_HEvent18:376",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ねぇ、!co11!おさむ!!co15…",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent18:378",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!いく!!co15って…\\nこのままいなくなったりしないよね？",
-  "en": ""
+  "en": "!co11!いく!!co15's... not gonna just\\ndisappear on us, is he?"
  },
  {
   "id": "S_HEvent18:380",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!いく!!co15…\\n大丈夫かな…",
-  "en": ""
+  "en": "I hope !co11!いく!!co15's okay..."
  },
  {
   "id": "S_HEvent18:382",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!おさむ!!co15が転校しちゃうなんて…\\nやだ～…",
-  "en": ""
+  "en": "!co11!おさむ!!co15, you're changing\\nschools...? Nooo..."
  },
  {
   "id": "S_HEvent18:384",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!おさむ!!co15～…\\n転校してもあたしのこと忘れないでね…",
-  "en": ""
+  "en": "!co11!おさむ!!co15... Don't forget me,\\neven at your new school..."
  },
  {
   "id": "S_HEvent18:386",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…　いつか!co11!みよ!!co15が\\nアイドルになったら応援に行くね…",
-  "en": ""
+  "en": "I won't... When you're an idol someday,\\n!co11!みよ!!co15, I'll come cheer for you..."
  },
  {
   "id": "S_HEvent18:388",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ぜったいだよ～…？",
-  "en": ""
+  "en": "You promiiise...?"
  },
  {
   "id": "S_HEvent18:390",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ぜったい、応援に来てよね…",
-  "en": ""
+  "en": "You've just gotta come\\ncheer for me, promise..."
  },
  {
   "id": "S_HEvent18:392",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ふぅ…　いっぱいダンスしたから\\nおなかすいちゃったな～…",
-  "en": ""
+  "en": "Whew... I danced so much,\\nnow I'm staaarving..."
  },
  {
   "id": "S_HEvent18:394",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あ～あ、今日はなんだか\\n疲れちゃったな～…",
-  "en": ""
+  "en": "Ahh, I'm kinda worn out today..."
  },
  {
   "id": "S_HEvent18:396",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ちかれたび～。",
-  "en": ""
+  "en": "I'm plumb tuckered!"
  },
  {
   "id": "S_HEvent18:398",
@@ -1452,7 +1452,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ねえ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent18:402",
@@ -1475,14 +1475,14 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あれ…　!co11!おさむ!!co15もお出かけ？",
-  "en": ""
+  "en": "Oh... Are you going out too, !co11!おさむ!!co15?"
  },
  {
   "id": "S_HEvent18:408",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あたしと「愛のとうひこう」してみる？",
-  "en": ""
+  "en": "Wanna run away with me\\non a \"Flight of Love\"?"
  },
  {
   "id": "S_HEvent18:410",
@@ -1497,7 +1497,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（意味、分かってるのかな…）",
-  "en": ""
+  "en": "(Does she even know what that means...?)"
  },
  {
   "id": "S_HEvent18:414",
@@ -1512,119 +1512,119 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!おさむ!!co15って、自分の部屋に\\nポスターはってる？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, have you got\\nany posters up in your room?"
  },
  {
   "id": "S_HEvent18:418",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、はってるけど？",
-  "en": ""
+  "en": "Yeah, I do. Why?"
  },
  {
   "id": "S_HEvent18:420",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ふ～ん…　じゃあ、あたしも\\nはってみようかな～。",
-  "en": ""
+  "en": "Hmmm... Then maybe I'll put one up too!"
  },
  {
   "id": "S_HEvent18:422",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…なんのポスター？",
-  "en": ""
+  "en": "...A poster of what?"
  },
  {
   "id": "S_HEvent18:424",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ふふ～ん、なんだと思う？",
-  "en": ""
+  "en": "Hee hee, what do you think?"
  },
  {
   "id": "S_HEvent18.ws:1026",
   "box": "choice",
   "jp": "アイドルのポスター",
   "ptr": "523e",
-  "en": ""
+  "en": "An idol poster"
  },
  {
   "id": "S_HEvent18.ws:103a",
   "box": "choice",
   "jp": "野球のポスター",
   "ptr": "5240",
-  "en": ""
+  "en": "A baseball poster"
  },
  {
   "id": "S_HEvent18.ws:104a",
   "box": "choice",
   "jp": "プロレスのポスター",
   "ptr": "5242",
-  "en": ""
+  "en": "A wrestling poster"
  },
  {
   "id": "S_HEvent18:426",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "アイドルのポスターでしょ？",
-  "en": ""
+  "en": "It's an idol poster, right?"
  },
  {
   "id": "S_HEvent18:428",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ピンポーン！　正解～！",
-  "en": ""
+  "en": "Ding-dong! That's right!"
  },
  {
   "id": "S_HEvent18:430",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "２枚あるから、どっちにしようか\\n悩んでるんだよね～。",
-  "en": ""
+  "en": "I've got two of them, and I\\njust can't decide which one!"
  },
  {
   "id": "S_HEvent18:432",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "野球のポスターかな？",
-  "en": ""
+  "en": "Is it a baseball poster?"
  },
  {
   "id": "S_HEvent18:434",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "え～！　何それ～。",
-  "en": ""
+  "en": "Whaaat? As if!"
  },
  {
   "id": "S_HEvent18:436",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "そんなの、持ってないよ～。",
-  "en": ""
+  "en": "I don't have anything like that!"
  },
  {
   "id": "S_HEvent18:438",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "プロレスのポスターだったりして。",
-  "en": ""
+  "en": "Could it be a wrestling poster?"
  },
  {
   "id": "S_HEvent18:440",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あははは！　そんなわけないよ～！",
-  "en": ""
+  "en": "Ahahaha! No waaay!"
  },
  {
   "id": "S_HEvent18:442",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!おさむ!!co15、変なの～。",
-  "en": ""
+  "en": "You're so funny, !co11!おさむ!!co15!"
  },
  {
   "id": "S_HEvent18:444",
@@ -1639,14 +1639,14 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…給食に出るピーナッツバターって\\n甘くておいしいんだけど",
-  "en": ""
+  "en": "...The peanut butter we get at school\\nlunch is so sweet and yummy, but..."
  },
  {
   "id": "S_HEvent18:448",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "和食と一緒に出るのは\\nカンベンしてほしいよね～…",
-  "en": ""
+  "en": "I wish they wouldn't serve\\nit with Japanese food..."
  },
  {
   "id": "S_HEvent18:450",
@@ -1669,7 +1669,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "エンピツってさ、ＢよりＨＢのほうが\\n大人って感じがしない？",
-  "en": ""
+  "en": "You know pencils? Don't you think\\nHB feels more grown-up than B?"
  },
  {
   "id": "S_HEvent18:456",
@@ -1684,7 +1684,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "う～ん、だって大人はみんな\\nＨＢ使ってるし…",
-  "en": ""
+  "en": "Hmm, 'cause grown-ups all use HB..."
  },
  {
   "id": "S_HEvent18:460",
@@ -1699,14 +1699,14 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "フルーツポンチって、おいしいよね？\\nあたし、大好きなんだ～。",
-  "en": ""
+  "en": "Isn't fruit punch yummy? I just love it!"
  },
  {
   "id": "S_HEvent18:464",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…でも、ポンチってなんだろうね？",
-  "en": ""
+  "en": "...But what's the \"punch\" part, do you think?"
  },
  {
   "id": "S_HEvent18:466",
@@ -1729,28 +1729,28 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ときどき、給食でメロンパンが\\n出ることあるでしょ？",
-  "en": ""
+  "en": "You know how we sometimes\\nget melon bread at school lunch?"
  },
  {
   "id": "S_HEvent18:472",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "メロンパンって、おいしいよね～。",
-  "en": ""
+  "en": "Melon bread is soooo yummy."
  },
  {
   "id": "S_HEvent18:474",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "もっといっぱい出たらいいのに…",
-  "en": ""
+  "en": "I wish we got it way more often..."
  },
  {
   "id": "S_HEvent18:476",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent18:478",
@@ -1781,7 +1781,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…ま、おかし買ってくれるから\\n一緒に行くけどさ～。",
-  "en": ""
+  "en": "...Well, she buys me sweets,\\nso I go with her anyway."
  },
  {
   "id": "S_HEvent18:486",
@@ -1796,21 +1796,21 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "早く大人になりたいって\\n思ったこと、ない？",
-  "en": ""
+  "en": "Do you ever wish you'd hurry and grow up?"
  },
  {
   "id": "S_HEvent18:490",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "大人になったら、色んなことが\\nできそうな気がするよね～。",
-  "en": ""
+  "en": "It feels like you could do all sorts\\nof things once you're grown up!"
  },
  {
   "id": "S_HEvent18:492",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ママにも怒られないしさ～。",
-  "en": ""
+  "en": "And Mama couldn't scold me anymore, either!"
  },
  {
   "id": "S_HEvent18:494",
@@ -1825,21 +1825,21 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "押入れの中で、寝たことある？",
-  "en": ""
+  "en": "Have you ever slept inside a closet?"
  },
  {
   "id": "S_HEvent18:498",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "暗くて、静かで…\\nすっごく、気持ちいいんだよ～。",
-  "en": ""
+  "en": "It's dark, and it's quiet... It feels sooo good!"
  },
  {
   "id": "S_HEvent18:500",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!おさむ!!co15も、やってみたら？",
-  "en": ""
+  "en": "You should try it too, !co11!おさむ!!co15!"
  },
  {
   "id": "S_HEvent18:502",
@@ -1854,27 +1854,27 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "レストランって行ったことある？",
-  "en": ""
+  "en": "Have you ever been to a restaurant?"
  },
  {
   "id": "S_HEvent18:506",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "この前、パパとママに\\n連れてってもらったんだけどね",
-  "en": ""
+  "en": "Papa and Mama took me\\nto one the other day, see,"
  },
  {
   "id": "S_HEvent18:508",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "２人とも、いつもより\\nキレイにしちゃってさ～。",
-  "en": ""
+  "en": "and they both got all dressed up,\\nway fancier than usual!"
  },
  {
   "id": "S_HEvent18:510",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "な～んか、変な感じ。",
-  "en": ""
+  "en": "It felt kinda funny."
  }
 ]

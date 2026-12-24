@@ -380,63 +380,63 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "みんな、お待たせ！",
-  "en": ""
+  "en": "Sorry to keep you waiting, guys!"
  },
  {
   "id": "S_day26:98",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "いい天気だね。",
-  "en": ""
+  "en": "What lovely weather."
  },
  {
   "id": "S_day26:100",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うん、最高だね～。",
-  "en": ""
+  "en": "Yeah, it's the beeest."
  },
  {
   "id": "S_day26:102",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ボク、暑くなると思って\\nジュースを凍らせてきたんだ。",
-  "en": ""
+  "en": "I thought it would get hot,\\nso I froze some juice to bring along."
  },
  {
   "id": "S_day26:104",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おっ、ナイスアイデアだな～。",
-  "en": ""
+  "en": "Ooh, now that's a great idea!"
  },
  {
   "id": "S_day26:106",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…!co11!たつや!!co15、具合はいいの？",
-  "en": ""
+  "en": "...!co11!たつや!!co15, are you feeling okay?"
  },
  {
   "id": "S_day26:108",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "うん、バッチリだよ。",
-  "en": ""
+  "en": "Yes, I feel just fine."
  },
  {
   "id": "S_day26:110",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっか…　!wa030良かった。",
-  "en": ""
+  "en": "I see... !wa030I'm glad."
  },
  {
   "id": "S_day26:112",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "んじゃ、行こうぜ！",
-  "en": ""
+  "en": "Okay, let's get goin'!"
  },
  {
   "id": "S_day26:114",
@@ -451,7 +451,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "早く行こうぜ！",
-  "en": ""
+  "en": "C'mon, let's go already!"
  },
  {
   "id": "S_day26:118",
@@ -474,70 +474,70 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "このまま、川沿いに走っていけば\\n海まで着くよな…？",
-  "en": ""
+  "en": "If we just keep riding along the\\nriver, we'll hit the sea, right...?"
  },
  {
   "id": "S_day26:122",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、たぶん。",
-  "en": ""
+  "en": "Yeah, I think so."
  },
  {
   "id": "S_day26:124",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ま、とにかく行ってみようぜ！\\n!co11!よしお!!co15、最後までついてこいよ！",
-  "en": ""
+  "en": "Aw, let's just go and see!\\n!co11!よしお!!co15, you stick with us to the end!"
  },
  {
   "id": "S_day26:126",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うん…　!wa015がんばる！",
-  "en": ""
+  "en": "Okay... !wa015I'll do my best!"
  },
  {
   "id": "S_day26:128",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "!co11!あつし!!co15…　!wa015よろしくね。",
-  "en": ""
+  "en": "!co11!あつし!!co15... !wa015I'm in your hands."
  },
  {
   "id": "S_day26:130",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おう、まかせとけ！",
-  "en": ""
+  "en": "Yeah, leave it to me!"
  },
  {
   "id": "S_day26:132",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "風が気持ちいいね～！",
-  "en": ""
+  "en": "The wind feels sooo good!"
  },
  {
   "id": "S_day26:134",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "おう、最高だな！",
-  "en": ""
+  "en": "Yeah, can't beat it!"
  },
  {
   "id": "S_day26:136",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "みんな、スピードアップしようぜ～！",
-  "en": ""
+  "en": "Let's pick up the speed, guys!"
  },
  {
   "id": "S_day26:138",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ちょ、ちょっと待ってよ…！",
-  "en": ""
+  "en": "W-wait for meee...!"
  },
  {
   "id": "S_day26:140",
@@ -552,35 +552,35 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あんまりスピード上げたら\\n!co11!よしお!!co15がついてこられなくなるぞ！",
-  "en": ""
+  "en": "Go too fast and !co11!よしお!!co15\\nwon't be able to keep up!"
  },
  {
   "id": "S_day26:144",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なんだよ、しょうがねえなあ～…\\n!co11!よしお!!co15、がんばれよ！",
-  "en": ""
+  "en": "Aw, what a pain... Hang in there, !co11!よしお!!co15!"
  },
  {
   "id": "S_day26:146",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ひ、ひい…　ふう～…",
-  "en": ""
+  "en": "H-heee... Hooo..."
  },
  {
   "id": "S_day26:148",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "!co11!よしお!!co15、大丈夫…？",
-  "en": ""
+  "en": "!co11!よしお!!co15, are you all right...?"
  },
  {
   "id": "S_day26:150",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "はあ、はあ…　!wa015だ、大丈夫…！",
-  "en": ""
+  "en": "Haah, haah... !wa015I-I'm okaaay...!"
  },
  {
   "id": "S_day26.ws:faa",
@@ -594,14 +594,14 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんか道が悪くなってきたな！",
-  "en": ""
+  "en": "Road's gettin' kinda rough, huh!"
  },
  {
   "id": "S_day26:154",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "みんな、転ぶなよ！",
-  "en": ""
+  "en": "Don't fall off, guys!"
  },
  {
   "id": "S_day26:156",
@@ -616,14 +616,14 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ひ、ひい…　!wa030ひい…!wa030\\nふう…　!wa030ふう…",
-  "en": ""
+  "en": "H-heee... !wa030Heee...!wa030 Hooo... !wa030Hooo..."
  },
  {
   "id": "S_day26:160",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "!co11!よしお!!co15、がんばって！",
-  "en": ""
+  "en": "You can do it, !co11!よしお!!co15!"
  },
  {
   "id": "S_day26:162",
@@ -638,7 +638,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ね、ねえ…！　!wa030み…　みんな！!wa030\\nそろ…そろ…　!wa030休憩しようよ…！",
-  "en": ""
+  "en": "H-hey...! !wa030G-guys!!wa030 Isn't it about...\\n!wa030time for a breeeak...!?"
  },
  {
   "id": "S_day26:166",
@@ -653,70 +653,70 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!たつや!!co15、大丈夫か？\\n具合は悪くなってないかい？",
-  "en": ""
+  "en": "You okay, !co11!たつや!!co15?\\nNot feelin' sick or anything?"
  },
  {
   "id": "S_day26:170",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "うん、ぜんぜん平気だよ！",
-  "en": ""
+  "en": "No, I feel perfectly fine!"
  },
  {
   "id": "S_day26:172",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ふぅ～～、こういうのって。\\nサイクリング日和っつーのかな～。",
-  "en": ""
+  "en": "Phewww, I guess this is what\\nya call perfect cyclin' weather."
  },
  {
   "id": "S_day26:174",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ああ、もう最高。",
-  "en": ""
+  "en": "Yeah, it's the best."
  },
  {
   "id": "S_day26:176",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "はあ…　はあ…　ぜえぜえ…",
-  "en": ""
+  "en": "Haah... haah... wheeze..."
  },
  {
   "id": "S_day26:178",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "!co11!よしお!!co15…　大丈夫？",
-  "en": ""
+  "en": "!co11!よしお!!co15... Are you all right?"
  },
  {
   "id": "S_day26:180",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "はぁ…、ぼくも、誰かに乗せてもらえば\\nよかったかな…。",
-  "en": ""
+  "en": "Haah... Maybe I should've gotten\\nsomebody to give me a ride too..."
  },
  {
   "id": "S_day26:182",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なに言ってんだよ。\\nまだまだ先は長いぞ。",
-  "en": ""
+  "en": "What are you talking about?\\nWe've still got a long way to go."
  },
  {
   "id": "S_day26:184",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ちゃんとついてこいよ！",
-  "en": ""
+  "en": "You'd better keep up!"
  },
  {
   "id": "S_day26:186",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ううう、…お弁当まで、がんばる…！",
-  "en": ""
+  "en": "Uuugh... I'll hang on... until lunchtime...!"
  },
  {
   "id": "S_day26:188",
@@ -731,224 +731,224 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼく、そんなに最高じゃない…\\nぜえぜえ…",
-  "en": ""
+  "en": "For me, it's not really the beeest... Wheeze..."
  },
  {
   "id": "S_day26:192",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!よしお!!co15…　大丈夫？",
-  "en": ""
+  "en": "!co11!よしお!!co15... Are you okay?"
  },
  {
   "id": "S_day26:194",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ま…　まぁね…",
-  "en": ""
+  "en": "M... more or less..."
  },
  {
   "id": "S_day26:196",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!よしお!!co15、まだまだ先は長いぞ。\\nちゃんとついてこいよ！",
-  "en": ""
+  "en": "!co11!よしお!!co15, we've still got a long way to go.\\nYou'd better keep up!"
  },
  {
   "id": "S_day26:198",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "へぇ～い、お弁当食べるまで\\nがんばりまぁ～っす！ ",
-  "en": ""
+  "en": "Yes, siiir! I'll hang on till we eat our luuunch!"
  },
  {
   "id": "S_day26:200",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ね、ねえ…　!wa030はあ、はあ…\\n!wa030まだ…　!wa030お弁当じゃないの？",
-  "en": ""
+  "en": "H-hey... !wa030Haah, haah...\\n!wa030Isn't it... !wa030lunchtime yet...?"
  },
  {
   "id": "S_day26:202",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "もう、かなり来たよねぇ？",
-  "en": ""
+  "en": "We've come pretty far already, haven't we?"
  },
  {
   "id": "S_day26:204",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…わかんねえけど\\nそろそろ海に着くんじゃねえか？",
-  "en": ""
+  "en": "...Beats me, but we oughta hit\\nthe sea pretty soon, right?"
  },
  {
   "id": "S_day26:206",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ひい…　!wa020ふう…!wa020　ホ…!wa010　ホント！？",
-  "en": ""
+  "en": "Heee... !wa020Hooo...!wa020 R...!wa010 Really!?"
  },
  {
   "id": "S_day26:208",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "がんばれ、もうすこしだ！",
-  "en": ""
+  "en": "Hang in there, just a little more!"
  },
  {
   "id": "S_day26:210",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "!co11!あつし!!co15、大丈夫？",
-  "en": ""
+  "en": "!co11!あつし!!co15, are you all right?"
  },
  {
   "id": "S_day26:212",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "まっかせとけって。",
-  "en": ""
+  "en": "Leave it aaall to me."
  },
  {
   "id": "S_day26:214",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺たちが、ぜったい!co11!たつや!!co15を\\n海に連れてってやるからな！",
-  "en": ""
+  "en": "We're gonna get you to the sea,\\n!co11!たつや!!co15, no matter what!"
  },
  {
   "id": "S_day26:216",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "うん！",
-  "en": ""
+  "en": "Yes!"
  },
  {
   "id": "S_day26:218",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "みんな、がんばろうぜ！",
-  "en": ""
+  "en": "Let's give it all we've got, guys!"
  },
  {
   "id": "S_day26:220",
   "box": "say",
   "speaker": "みんな",
   "jp": "おう！",
-  "en": ""
+  "en": "Yeah!"
  },
  {
   "id": "S_day26:222",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ね、ねえ…　!wa030はあ、はあ…\\n!wa030まだ…　!wa030着かないのかな～…",
-  "en": ""
+  "en": "H-hey... !wa030Haah, haah...\\n!wa030Aren't we... !wa030there yeeet...?"
  },
  {
   "id": "S_day26:224",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ど、どうだろ…？",
-  "en": ""
+  "en": "I-I wonder..."
  },
  {
   "id": "S_day26:226",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…わかんねえけど\\nこれだけ来たんだし…",
-  "en": ""
+  "en": "...Beats me, but we've come this far, so..."
  },
  {
   "id": "S_day26:228",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "もう少しで着くんじゃねえか？",
-  "en": ""
+  "en": "We gotta be gettin' there pretty soon, right?"
  },
  {
   "id": "S_day26:230",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ひい…　!wa020ふう…　!wa020ホ…　!wa010ホントに！？",
-  "en": ""
+  "en": "Heee... !wa020Hooo... !wa020R... !wa010Really truly!?"
  },
  {
   "id": "S_day26:232",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "と、とにかく…\\nみんな、がんばろうぜ！",
-  "en": ""
+  "en": "A-anyway... let's keep at it, guys!"
  },
  {
   "id": "S_day26:234",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん…！",
-  "en": ""
+  "en": "Y-yeah...!"
  },
  {
   "id": "S_day26:236",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あ…!wa060　みんな！",
-  "en": ""
+  "en": "Ah...!wa060 Guys!"
  },
  {
   "id": "S_day26:238",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "海が見えたぞ…！！",
-  "en": ""
+  "en": "I can see the sea...!!"
  },
  {
   "id": "S_day26:240",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ホ…　ホントだ！　海だー！！",
-  "en": ""
+  "en": "F... For real! It's the seeea!!"
  },
  {
   "id": "S_day26:242",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "つ、着いた…　はあ、はあ…",
-  "en": ""
+  "en": "W-we made it... Haah, haah..."
  },
  {
   "id": "S_day26:244",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "やったぁ～！　やったな。\\n俺たちだけで、ここまで来たぜ…",
-  "en": ""
+  "en": "All riiight! We did it.\\nWe came all this way by ourselves..."
  },
  {
   "id": "S_day26:246",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "海だ…　ホントに、海まで\\n来たんだね…。",
-  "en": ""
+  "en": "The sea... We really did come\\nall the way to the sea..."
  },
  {
   "id": "S_day26:248",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "!co11!あつし!!co15、ありがとう。\\n…みんな、ありがとう！",
-  "en": ""
+  "en": "Thank you, !co11!あつし!!co15.\\n...Thank you, everyone!"
  },
  {
   "id": "S_day26:250",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "へへへっ、よかったなぁ\\n!co11!たつや!!co15ぁ～！",
-  "en": ""
+  "en": "Heh heh heh, isn't this great, !co11!たつや!!co15!"
  },
  {
   "id": "S_day26:252",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!たつや!!co15、これで今度は\\n海の絵も描けるよな！",
-  "en": ""
+  "en": "Now you can draw pictures\\nof the sea, too, !co11!たつや!!co15!"
  },
  {
   "id": "S_day26:254",
@@ -963,56 +963,56 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!たつや!!co15\\n　うれしそうだなあ…）",
-  "en": ""
+  "en": "(!co11!たつや!!co15 looks so happy...)"
  },
  {
   "id": "S_day26:258",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "はあ、はあ…　!wa030よかった…　!wa030よかった。",
-  "en": ""
+  "en": "Haah, haah... !wa030I'm so glad... !wa030So glad..."
  },
  {
   "id": "S_day26:260",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そ、そんじゃ…　!wa030お、お…　!wa030おべ…",
-  "en": ""
+  "en": "S-so then... !wa030L-lu... !wa030Lun..."
  },
  {
   "id": "S_day26:262",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ど、どうしたの…？　!co11!よしお!!co15。",
-  "en": ""
+  "en": "Wh-what's the matter...? !co11!よしお!!co15?"
  },
  {
   "id": "S_day26:264",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "お…　お弁当…",
-  "en": ""
+  "en": "Lu... Lunch..."
  },
  {
   "id": "S_day26:266",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おお、そうだな…！\\n腹もへったし、メシにしようぜ！",
-  "en": ""
+  "en": "Oh yeah, good idea...! I'm starving, so let's eat!"
  },
  {
   "id": "S_day26:268",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "やったぁ！",
-  "en": ""
+  "en": "Yaaay!"
  },
  {
   "id": "S_day26:270",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "うふふふ、!co11!よしお!!co15には、海より\\nお弁当だね！",
-  "en": ""
+  "en": "Hee hee hee, !co11!よしお!!co15 likes\\nlunch better than the sea!"
  },
  {
   "id": "S_day26:272",
@@ -1035,42 +1035,42 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "うっひょ～、やったね！\\n見ろ、俺たちだけで来れたじゃんかぁ！",
-  "en": ""
+  "en": "Woo-hoo, we did it! Look,\\nwe made it here all by ourselves!"
  },
  {
   "id": "S_day26:278",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "やったやったぁ～！",
-  "en": ""
+  "en": "We did it, we did iiit!"
  },
  {
   "id": "S_day26:280",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ひい……　!wa030ふう…　!wa030ぜえぜえ…",
-  "en": ""
+  "en": "Heee...... !wa030Hooo... !wa030Wheeze, wheeze..."
  },
  {
   "id": "S_day26:282",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!よしお!!co15、海だぞ…\\n俺たち、ついにやったぜ！ ",
-  "en": ""
+  "en": "!co11!よしお!!co15, it's the sea... We finally did it!"
  },
  {
   "id": "S_day26:284",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "う…　!wa030うん…　!wa030はあ、はあ…",
-  "en": ""
+  "en": "Y... !wa030Yeah... !wa030Haah, haah..."
  },
  {
   "id": "S_day26:286",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "お、お…　!wa030おべ…",
-  "en": ""
+  "en": "L-lu... !wa030Lun..."
  },
  {
   "id": "S_day26:288",
@@ -1093,21 +1093,21 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ははは、そうだな…！\\n腹もへったし、メシにしようぜ！",
-  "en": ""
+  "en": "Ha ha ha, good idea...!\\nI'm starving, so let's eat!"
  },
  {
   "id": "S_day26:294",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "やった…",
-  "en": ""
+  "en": "Yaaay..."
  },
  {
   "id": "S_day26:296",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ホントに…　ボクたちだけで\\n来たんだね。",
-  "en": ""
+  "en": "We really did... come here\\nall by ourselves, didn't we?"
  },
  {
   "id": "S_day26:298",
@@ -1122,14 +1122,14 @@
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ボク…　海に来るなんて\\nずっとムリだと思ってた…",
-  "en": ""
+  "en": "I... I always thought I could\\nnever come to the sea..."
  },
  {
   "id": "S_day26:302",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ホントに、みんなのおかげだ…",
-  "en": ""
+  "en": "It's truly all thanks to you, everyone..."
  },
  {
   "id": "S_day26:304",
@@ -1144,140 +1144,140 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへっ、…なんかさ",
-  "en": ""
+  "en": "Heh heh, ...y'know what?"
  },
  {
   "id": "S_day26:308",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレたち５人がそろえば\\nなんでもできそうな気がするよな。",
-  "en": ""
+  "en": "When the five of us get together,\\nfeels like we can do anything."
  },
  {
   "id": "S_day26:310",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おう、そうかもそうかも！",
-  "en": ""
+  "en": "Yeah, maybe we can! Maybe we can!"
  },
  {
   "id": "S_day26:312",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…　ホントにそんな気がする。",
-  "en": ""
+  "en": "Yeah... It really does feel that way."
  },
  {
   "id": "S_day26:314",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "たぶんさぁ、１人じゃ\\nムリだったかも知れないね。",
-  "en": ""
+  "en": "I guess maybe I couldn't have done it all alone."
  },
  {
   "id": "S_day26:316",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そりゃぁそうさぁ。\\nぜったい１人じゃ、ムリ！",
-  "en": ""
+  "en": "Well, of course nooot.\\nAlone, there's just no waaay!"
  },
  {
   "id": "S_day26:318",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ははは…\\n!co11!よしお!!co15、そう力説すんなって。",
-  "en": ""
+  "en": "Ha ha ha... No need to\\nput it so strongly, !co11!よしお!!co15."
  },
  {
   "id": "S_day26:320",
   "box": "say",
   "speaker": "みんな",
   "jp": "あはははは…！",
-  "en": ""
+  "en": "Ahahahaha...!"
  },
  {
   "id": "S_day26:322",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "まぁ、たしかにそうだ。みんなと\\n一緒だから、ここまで来たんだよな。",
-  "en": ""
+  "en": "Yeah, that's true, all right.\\nWe got this far 'cause we were together."
  },
  {
   "id": "S_day26:324",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よぉーし…！",
-  "en": ""
+  "en": "Allll right...!"
  },
  {
   "id": "S_day26:326",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレよぉ、ホント言うとさぁ。\\n自転車で海まで来るなんて",
-  "en": ""
+  "en": "Y'know, to tell ya the truth...\\ncomin' all the way to the sea by bike..."
  },
  {
   "id": "S_day26:328",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ムリじゃねーかなぁ\\nって思ってたんだ…",
-  "en": ""
+  "en": "I was kinda thinkin' there\\nwas no way we could do it..."
  },
  {
   "id": "S_day26:330",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なんだぁ、そうだったの？ ",
-  "en": ""
+  "en": "What? Is that what you thought?"
  },
  {
   "id": "S_day26:332",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "何それ～！？",
-  "en": ""
+  "en": "What's thaaat!?"
  },
  {
   "id": "S_day26:334",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "なんとかなるって言ったの\\n!co11!かずゆき!!co15じゃないか～！",
-  "en": ""
+  "en": "You're the one who said it'd\\nwork out somehow, !co11!かずゆき!!co15!"
  },
  {
   "id": "S_day26:336",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あははは…　だってよ～\\n車で１時間もかかるんだぜ。",
-  "en": ""
+  "en": "Ahahaha... I mean, c'mon,\\nit takes a whole hour by car."
  },
  {
   "id": "S_day26:338",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "道だって、知ってるわけじゃないし…\\nちょっとむりじゃねーかなって…。",
-  "en": ""
+  "en": "And it's not like we knew the way...\\nSo I figured it was kinda hopeless..."
  },
  {
   "id": "S_day26:340",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "いいかげんだなぁ。",
-  "en": ""
+  "en": "You're so irresponsible."
  },
  {
   "id": "S_day26:342",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへへっ…。",
-  "en": ""
+  "en": "Heh heh heh..."
  },
  {
   "id": "S_day26:344",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "でも、ちゃんと着いたじゃないか。\\n…俺たちだけでさ。",
-  "en": ""
+  "en": "But we got here, didn't we? ...All by ourselves."
  },
  {
   "id": "S_day26:346",
@@ -1292,56 +1292,56 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "じつはなぁ、俺も　…ちょっと\\nできるかなぁって思ってたんだ。",
-  "en": ""
+  "en": "To tell you the truth, I...\\nkinda wondered if we could do it, too."
  },
  {
   "id": "S_day26:350",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ええ？　!co11!あつし!!co15も？",
-  "en": ""
+  "en": "Huh? You too, !co11!あつし!!co15?"
  },
  {
   "id": "S_day26:352",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "でもまぁ、１人じゃ\\nムリだったかも知れないけど。",
-  "en": ""
+  "en": "I mean, maybe I couldn't have done it alone."
  },
  {
   "id": "S_day26:354",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…みんなと一緒なら\\nぜったい、来れると思った。",
-  "en": ""
+  "en": "...But with all you guys along,\\nI knew we'd make it for sure."
  },
  {
   "id": "S_day26:356",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "うん。そうそう。\\nオレもな？",
-  "en": ""
+  "en": "Yeah, that's it, that's it. Same here, y'know?"
  },
  {
   "id": "S_day26:358",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "みんなが一緒なら\\nなんとかなる気がしたんだよ…",
-  "en": ""
+  "en": "I had a feelin' that if we were all\\ntogether, it'd work out somehow..."
  },
  {
   "id": "S_day26:360",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うふふふ、…たしかに、そうかもね。",
-  "en": ""
+  "en": "Hee hee hee, ...you know, maybe you're right."
  },
  {
   "id": "S_day26:362",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "４人でなら、なんだってできちゃう\\nかもね。",
-  "en": ""
+  "en": "Maybe the four of us together\\ncan do just about anythiiing."
  },
  {
   "id": "S_day26:364",
@@ -1364,7 +1364,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺は　!wa030…野球選手に!wa030なるぞ～！！",
-  "en": ""
+  "en": "I'm gonna be... !wa030a baseball!wa030 player!!"
  },
  {
   "id": "S_day26:370",
@@ -1378,56 +1378,56 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "げっ、なんだよそれ～。",
-  "en": ""
+  "en": "Yikes, what's that all about?"
  },
  {
   "id": "S_day26:374",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "だって、せっかく海まで来たんだぜ？",
-  "en": ""
+  "en": "Well, we came all the way\\nto the sea, didn't we?"
  },
  {
   "id": "S_day26:376",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よくほら、テレビとかで\\nこうやって叫ぶじゃん？",
-  "en": ""
+  "en": "You know, like on TV,\\nwhen they yell stuff like this?"
  },
  {
   "id": "S_day26:378",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うふふ。うん、やるやる。\\nよ～し！　ぼくも…",
-  "en": ""
+  "en": "Hee hee. Yeah, they do,\\nthey do. Okaaay! Me too..."
  },
  {
   "id": "S_day26:380",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "落語家に!wa030なるぞ～！！!wa030",
-  "en": ""
+  "en": "I'm gonna be!wa030 a rakugo storytellerrr!!!wa030"
  },
  {
   "id": "S_day26:382",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "うふふふ…、じゃ！　ボクも！",
-  "en": ""
+  "en": "Hee hee hee... Then I will, too!"
  },
  {
   "id": "S_day26:384",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "…大人に!wa030なったら、!wa030画家に!wa030なるぞ～！",
-  "en": ""
+  "en": "...When I!wa030 grow up, !wa030I'm going to be!wa030 a painter!"
  },
  {
   "id": "S_day26:386",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうかぁ、!co11!たつや!!co15は\\n画家になるのが夢なんだね。",
-  "en": ""
+  "en": "I see, so your dream is to\\nbe a painter, !co11!たつや!!co15."
  },
  {
   "id": "S_day26:388",
@@ -1442,7 +1442,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ああ、!co11!たつや!!co15なら\\n絵も、すげえうまいし。",
-  "en": ""
+  "en": "Yeah, and !co11!たつや!!co15's crazy\\ngood at drawing, too."
  },
  {
   "id": "S_day26:392",
@@ -1457,28 +1457,28 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "よっしゃ！オレも！",
-  "en": ""
+  "en": "All right! My turn!"
  },
  {
   "id": "S_day26:396",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "宿題!wa030なんて、!wa030なくなっちまえ～！！",
-  "en": ""
+  "en": "I wish homework!wa030 would just!wa030 disappear!!"
  },
  {
   "id": "S_day26:398",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼくは、!wa030落語家になるぞ～！！\\nどうぞ、!wa030よろしくねぇ～。",
-  "en": ""
+  "en": "I'm gonna be !wa030a rakugo storytellerrr!!\\nAt your service,!wa030 good neighbors!"
  },
  {
   "id": "S_day26:400",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへへへ…　じゃあ、オレも！",
-  "en": ""
+  "en": "Heh heh heh heh... Then here I go, too!"
  },
  {
   "id": "S_day26:402",
@@ -1501,14 +1501,14 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "心の叫びっつーの？ ",
-  "en": ""
+  "en": "Call it a cry from the heart, eh?"
  },
  {
   "id": "S_day26:408",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "変なの～！",
-  "en": ""
+  "en": "You're so weird!"
  },
  {
   "id": "S_day26:410",
@@ -1523,21 +1523,21 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "さぁ、今度は!co11!おさむ!!co15の番だぜ。",
-  "en": ""
+  "en": "Okay, now it's your turn, !co11!おさむ!!co15."
  },
  {
   "id": "S_day26:414",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん…。よ～し！",
-  "en": ""
+  "en": "O-okay... Here goes!"
  },
  {
   "id": "S_day26:416",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ええ？　そういうのありかよ？",
-  "en": ""
+  "en": "Huh? You can yell stuff like that?"
  },
  {
   "id": "S_day26:418",
@@ -1552,7 +1552,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへへっ、心の叫びだっての。",
-  "en": ""
+  "en": "Heh heh heh, it's a cry from the heart, I tell ya."
  },
  {
   "id": "S_day26:422",
@@ -1567,63 +1567,63 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "さぁ、!co11!おさむ!!co15の番だぜ。",
-  "en": ""
+  "en": "Okay, it's your turn, !co11!おさむ!!co15."
  },
  {
   "id": "S_day26:426",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん…。\\nよぉ～し！ ",
-  "en": ""
+  "en": "O-okay... Heeere goes!"
  },
  {
   "id": "S_day26.ws:f72",
   "box": "choice",
   "jp": "バカヤロ～！！",
   "ptr": "7bea",
-  "en": ""
+  "en": "You big dummyyy!!"
  },
  {
   "id": "S_day26.ws:f82",
   "box": "choice",
   "jp": "!夢!になるぞ～！",
   "ptr": "7bec",
-  "en": ""
+  "en": "I'm gonna be... !夢!!"
  },
  {
   "id": "S_day26.ws:f94",
   "box": "choice",
   "jp": "お母さ～ん！！",
   "ptr": "7bee",
-  "en": ""
+  "en": "Mommm!!"
  },
  {
   "id": "S_day26:428",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "バッ!wa030カ!wa030ヤロ～！！",
-  "en": ""
+  "en": "You big!wa030 dum!wa030myyy!!"
  },
  {
   "id": "S_day26:430",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんだそりゃ～？",
-  "en": ""
+  "en": "What the heck was that?"
  },
  {
   "id": "S_day26:432",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへっ。な、なんとなく…\\n叫んでみた。",
-  "en": ""
+  "en": "Heh heh heh. I-I don't know...\\nI just felt like yelling it."
  },
  {
   "id": "S_day26:434",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "それも、心の叫びか？",
-  "en": ""
+  "en": "That a cry from the heart, too?"
  },
  {
   "id": "S_day26:436",
@@ -1638,21 +1638,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co13!夢!!co15に!wa030なるぞ～！",
-  "en": ""
+  "en": "I'm gonna be...!wa030 !co13!夢!!co15!"
  },
  {
   "id": "S_day26:440",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "おっ、いいね！",
-  "en": ""
+  "en": "Ooh, I like it!"
  },
  {
   "id": "S_day26:442",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "!co11!おさむ!!co15、かなうといいね。",
-  "en": ""
+  "en": "I hope it comes true, !co11!おさむ!!co15."
  },
  {
   "id": "S_day26:444",
@@ -1667,7 +1667,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!おさむ!!co15の夢も\\nかなうといいな。",
-  "en": ""
+  "en": "I hope your dream comes true too, !co11!おさむ!!co15."
  },
  {
   "id": "S_day26:448",
@@ -1682,168 +1682,168 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "お母!wa030さ～ん！！",
-  "en": ""
+  "en": "Mo!wa030mmm!!"
  },
  {
   "id": "S_day26:452",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…おいおい。",
-  "en": ""
+  "en": "...Hey, hey, c'mon."
  },
  {
   "id": "S_day26:454",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へ、へんかな？",
-  "en": ""
+  "en": "I-is that weird?"
  },
  {
   "id": "S_day26:456",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼくたち、もう６年生だよぉ？",
-  "en": ""
+  "en": "We're already in sixth graaade, you know?"
  },
  {
   "id": "S_day26:458",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!よしお!!co15に言われてりゃ\\nしょうがないな！",
-  "en": ""
+  "en": "When even !co11!よしお!!co15 says it,\\nyou're a hopeless case!"
  },
  {
   "id": "S_day26:460",
   "box": "say",
   "speaker": "５人",
   "jp": "あはははは！",
-  "en": ""
+  "en": "Ahahahaha!"
  },
  {
   "id": "S_day26:462",
   "box": "say",
   "speaker": "４人",
   "jp": "あはははは！",
-  "en": ""
+  "en": "Ahahahaha!"
  },
  {
   "id": "S_day26:464",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "…みんな、今日はホントにありがとう。",
-  "en": ""
+  "en": "...Everyone, thank you so much for today."
  },
  {
   "id": "S_day26:466",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なんだよ、急によぉ？",
-  "en": ""
+  "en": "What's this, all of a sudden?"
  },
  {
   "id": "S_day26:468",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "礼なんて言うなよ\\n友だちじゃんか。",
-  "en": ""
+  "en": "Aw, don't thank us. We're friends, ain't we?"
  },
  {
   "id": "S_day26:470",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "え…？　ともだち…\\nそっか…えへへへ。",
-  "en": ""
+  "en": "Huh...? Friends... I see... Hehehe."
  },
  {
   "id": "S_day26:472",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "そうだよね、友だちだよね\\nボクたち…。",
-  "en": ""
+  "en": "That's right, we are friends, aren't we..."
  },
  {
   "id": "S_day26:474",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なに言ってんだよ\\nあったりまえじゃねーか。",
-  "en": ""
+  "en": "What are you talking about? Of course we are!"
  },
  {
   "id": "S_day26:476",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なぁ、みんな？",
-  "en": ""
+  "en": "Right, guys?"
  },
  {
   "id": "S_day26:478",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そうそう、ぼくたち\\n友達だよ。",
-  "en": ""
+  "en": "That's right, we're your frieeends."
  },
  {
   "id": "S_day26:480",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あったりまえじゃねーか。",
-  "en": ""
+  "en": "'Course we are, what else?"
  },
  {
   "id": "S_day26:482",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "うん！みんなありがとう！\\nこれからもずっと、よろしくね！",
-  "en": ""
+  "en": "Yes! Thank you, everyone!\\nLet's be friends from now on, always!"
  },
  {
   "id": "S_day26:484",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（これからもずっと…）",
-  "en": ""
+  "en": "(From now on, always...)"
  },
  {
   "id": "S_day26:486",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "どうしたんだよ!co11!おさむ!!co15？",
-  "en": ""
+  "en": "What's the matter, !co11!おさむ!!co15?"
  },
  {
   "id": "S_day26:488",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "大人しくなっちゃって…\\nつかれたのか？",
-  "en": ""
+  "en": "You've gone all quiet... You tired?"
  },
  {
   "id": "S_day26:490",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、いや…\\nそうじゃないけど…",
-  "en": ""
+  "en": "Oh, no... It's not that..."
  },
  {
   "id": "S_day26:492",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "………ねえ、!co11!たつや!!co15。",
-  "en": ""
+  "en": ".........Hey, !co11!たつや!!co15."
  },
  {
   "id": "S_day26:494",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "え？",
-  "en": ""
+  "en": "Yes?"
  },
  {
   "id": "S_day26:496",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボク…　!co11!たつや!!co15に\\n言わなくちゃいけないことがあるんだ。",
-  "en": ""
+  "en": "There's... something I have\\nto tell you, !co11!たつや!!co15."
  },
  {
   "id": "S_day26:498",
@@ -1857,70 +1857,70 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!おさむ!!co15、…今それを言うのか？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, ...you're gonna tell him that now?"
  },
  {
   "id": "S_day26:502",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "だって\\n!co11!たつや!!co15は…友だちだから。",
-  "en": ""
+  "en": "Well, !co11!たつや!!co15's... my friend."
  },
  {
   "id": "S_day26:504",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…やっぱり、言わなくちゃ。",
-  "en": ""
+  "en": "...So I really have to tell him."
  },
  {
   "id": "S_day26:506",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "!co11!おさむ!!co15\\nいったいどうしたの？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, whatever is the matter?"
  },
  {
   "id": "S_day26:508",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あのね…。",
-  "en": ""
+  "en": "You see..."
  },
  {
   "id": "S_day26:510",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボク…　!wa060もうすぐ!wa060転校しちゃうんだ。",
-  "en": ""
+  "en": "I'm... !wa060going to change schools!wa060 soon."
  },
  {
   "id": "S_day26:512",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "え…！？",
-  "en": ""
+  "en": "What...!?"
  },
  {
   "id": "S_day26:514",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "やっぱし、驚くよなぁ。",
-  "en": ""
+  "en": "Yeah, figured that'd be a shock."
  },
  {
   "id": "S_day26:516",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そうなんだよ\\nすっごく残念なんだけど。",
-  "en": ""
+  "en": "It's truuue. It's such an awful shame, but..."
  },
  {
   "id": "S_day26:518",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ホントなの、!co11!おさむ!!co15？",
-  "en": ""
+  "en": "Is it true, !co11!おさむ!!co15?"
  },
  {
   "id": "S_day26:520",
@@ -1935,49 +1935,49 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "お父さんの、仕事の都合で…",
-  "en": ""
+  "en": "It's because of Dad's job..."
  },
  {
   "id": "S_day26:524",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "１学期が終わったら\\n遠い所へ引っ越しちゃんだ…",
-  "en": ""
+  "en": "When the first term's over,\\nwe're moving somewhere far away..."
  },
  {
   "id": "S_day26:526",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "………そうなんだ…。",
-  "en": ""
+  "en": ".........I see..."
  },
  {
   "id": "S_day26:528",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "…せっかく友だちに\\nなったのに…",
-  "en": ""
+  "en": "...And we only just became friends..."
  },
  {
   "id": "S_day26:530",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…ごめんね…",
-  "en": ""
+  "en": "Yeah... I'm sorry..."
  },
  {
   "id": "S_day26:532",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…まぁ、けどな。\\n俺たち５人はさ",
-  "en": ""
+  "en": "...But hey, listen. The five of us..."
  },
  {
   "id": "S_day26:534",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "これからもずっと友だちって\\nことに変りは無いんだ。",
-  "en": ""
+  "en": "We'll be friends from now on, always.\\nThat's not gonna change."
  },
  {
   "id": "S_day26:536",
@@ -1992,70 +1992,70 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そうそう。\\n離れてたって、どこにいたって",
-  "en": ""
+  "en": "Yeah, yeah. Even if we're far apart,\\nno matter where we are..."
  },
  {
   "id": "S_day26:540",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "友だちって事は、変わらないっての。",
-  "en": ""
+  "en": "We're still friends,\\nand nothin's gonna change that."
  },
  {
   "id": "S_day26:542",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そうだよ。",
-  "en": ""
+  "en": "That's riiight."
  },
  {
   "id": "S_day26:544",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!おさむ!!co15、遊びに\\n帰ってくるって言うし。",
-  "en": ""
+  "en": "And !co11!おさむ!!co15 says he'll\\ncome back to play with us."
  },
  {
   "id": "S_day26:546",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ほんと？",
-  "en": ""
+  "en": "Really?"
  },
  {
   "id": "S_day26:548",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…うん。\\nそんときは、みんなでまた遊ぼうね。",
-  "en": ""
+  "en": "...Yeah. When I do, let's all play together again."
  },
  {
   "id": "S_day26:550",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おう、ここにも来ようぜ。",
-  "en": ""
+  "en": "Yeah, and let's come back here, too!"
  },
  {
   "id": "S_day26:552",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "賛成！",
-  "en": ""
+  "en": "I'm all for iiit!"
  },
  {
   "id": "S_day26:554",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへへ…よぉーし。",
-  "en": ""
+  "en": "Heh heh heh... Aaall right."
  },
  {
   "id": "S_day26:556",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!おさむ!!co15\\n約束したかんな！",
-  "en": ""
+  "en": "That's a promise, !co11!おさむ!!co15! Don't ya forget it!"
  },
  {
   "id": "S_day26:558",
@@ -2070,21 +2070,21 @@
   "box": "say",
   "speaker": "!たつや!",
   "jp": "よーし、じゃあボク…\\n早く元気になって…",
-  "en": ""
+  "en": "All right, then I... I'll hurry up and get well..."
  },
  {
   "id": "S_day26:562",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "次は自分で自転車こいで…\\nまたみんなとここに来る！",
-  "en": ""
+  "en": "Next time I'll pedal my own bicycle...\\nand come here with everyone again!"
  },
  {
   "id": "S_day26:564",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おお、いいね。\\n!co11!たつや!!co15、がんばれよ。",
-  "en": ""
+  "en": "Yeah, I like it. You can do it, !co11!たつや!!co15!"
  },
  {
   "id": "S_day26:566",
@@ -2099,14 +2099,14 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ええ～っと、…ところでさぁ\\n帰るのって、また自転車だよね…？",
-  "en": ""
+  "en": "Ummm, ...say, guys? We're going\\nhome by bike again, aren't we...?"
  },
  {
   "id": "S_day26:570",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…さてと、そろそろ帰るか。",
-  "en": ""
+  "en": "...Okay, time we headed home."
  },
  {
   "id": "S_day26:572",
@@ -2121,105 +2121,105 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ええ～っと、…ところでさぁ",
-  "en": ""
+  "en": "Ummm, ...say, guys?"
  },
  {
   "id": "S_day26:576",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…帰るのって、また自転車だよね…？",
-  "en": ""
+  "en": "...We're going home by bike again, aren't we...?"
  },
  {
   "id": "S_day26:578",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "何言ってんだよ、あたりまえだろ？",
-  "en": ""
+  "en": "What're ya talkin' about? 'Course we are!"
  },
  {
   "id": "S_day26:580",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "また…　同じ道で帰るんだよね…",
-  "en": ""
+  "en": "So we have to go back...\\nthe same way we caaame..."
  },
  {
   "id": "S_day26:582",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "あ…　そっか…！",
-  "en": ""
+  "en": "Oh... That's right...!"
  },
  {
   "id": "S_day26:584",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "げっ！　しまったそうか！",
-  "en": ""
+  "en": "Yikes! Aw, nuts, he's right!"
  },
  {
   "id": "S_day26:586",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ぼちぼち帰んないと、ヤバイな。",
-  "en": ""
+  "en": "If we don't start back soon, we're in trouble."
  },
  {
   "id": "S_day26:588",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いまから帰ったら、何時になるんだろ…",
-  "en": ""
+  "en": "If we leave now, what time will\\nit be when we get home...?"
  },
  {
   "id": "S_day26:590",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "やっべ～よ！",
-  "en": ""
+  "en": "Oh, man, this is bad!"
  },
  {
   "id": "S_day26:592",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "母ちゃんに怒られる！",
-  "en": ""
+  "en": "My ma's gonna be mad at me!"
  },
  {
   "id": "S_day26:594",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "お、俺もだ…！",
-  "en": ""
+  "en": "M-mine too...!"
  },
  {
   "id": "S_day26:596",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "みんな、早く帰ろう！",
-  "en": ""
+  "en": "Let's hurry home, guys!"
  },
  {
   "id": "S_day26:598",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ううう…　そうだよなぁ。",
-  "en": ""
+  "en": "Uuugh... I knew iiit."
  },
  {
   "id": "S_day26:600",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "今からまた、自転車こいで\\n帰らなくちゃいけないんだ…",
-  "en": ""
+  "en": "Now we've got to pedal our\\nbikes aaall the way back home..."
  },
  {
   "id": "S_day26:602",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そう言やぁ、帰りのこと\\nすっかり忘れてたなぁ～！",
-  "en": ""
+  "en": "Come to think of it, I clean\\nforgot about the trip home!"
  },
  {
   "id": "S_day26:604",
@@ -2234,56 +2234,56 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "やっべ～！\\n母ちゃんに怒られる！",
-  "en": ""
+  "en": "Oh, man! My ma's gonna be mad at me!"
  },
  {
   "id": "S_day26:608",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "急いで帰ろう！",
-  "en": ""
+  "en": "Let's get home, quick!"
  },
  {
   "id": "S_day26:610",
   "box": "say",
   "speaker": "みんな",
   "jp": "ラ、ラジャー…！",
-  "en": ""
+  "en": "R-Roger...!"
  },
  {
   "id": "S_day26:612",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!よしお!!co15…　かなり\\nへばってるけど、大丈夫か？",
-  "en": ""
+  "en": "!co11!よしお!!co15's... pretty worn out. Think he's okay?"
  },
  {
   "id": "S_day26:614",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、大丈夫だと思うんだけど…",
-  "en": ""
+  "en": "Hmm, I think he's okay, but..."
  },
  {
   "id": "S_day26:616",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…俺のうしろに\\n乗っけてってやろうかな？",
-  "en": ""
+  "en": "...Maybe I should let him ride behind me?"
  },
  {
   "id": "S_day26:618",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ！　!co11!よしお!!co15を！？\\nそ、それはムリだと思うよ…",
-  "en": ""
+  "en": "What!? !co11!よしお!!co15!?\\nI-I don't think that's possible..."
  },
  {
   "id": "S_day26:620",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…う、う～ん。\\nやっぱりそうだよな…",
-  "en": ""
+  "en": "...H-hmm. Yeah, guess you're right..."
  },
  {
   "id": "S_day26:622",
@@ -2298,35 +2298,35 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "さすがに、!co11!よしお!!co15を\\n乗っけてくわけにはいかないか…",
-  "en": ""
+  "en": "Even I can't carry !co11!よしお!!co15 on the back, huh..."
  },
  {
   "id": "S_day26:626",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "もう少し、軽けりゃいいんだけどな。",
-  "en": ""
+  "en": "If only he were a little lighter."
  },
  {
   "id": "S_day26:628",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なあ、!co11!おさむ!!co15…\\n…海まで、ホントに行けると思うか？",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15... ...ya think we\\ncan really make it to the sea?"
  },
  {
   "id": "S_day26.ws:14b4",
   "box": "choice",
   "jp": "みんなと一緒なら、大丈夫だよ！",
   "ptr": "812e",
-  "en": ""
+  "en": "If we're all together, we'll be fine!"
  },
  {
   "id": "S_day26.ws:14d4",
   "box": "choice",
   "jp": "ちょっと不安だよね…",
   "ptr": "8130",
-  "en": ""
+  "en": "I'm kind of worried..."
  },
  {
   "id": "S_day26.ws:1538",
@@ -2350,28 +2350,28 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "みんなと一緒なら、大丈夫だよ！",
-  "en": ""
+  "en": "If we're all together, we'll be fine!"
  },
  {
   "id": "S_day26:632",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…そ、そうだよな！\\n心配なんか、いらねえよな！",
-  "en": ""
+  "en": "...Y-yeah, you said it!\\nWe got nothin' to worry about!"
  },
  {
   "id": "S_day26:634",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんつったってオレたち!数!人は\\n最強のチームだもんな！",
-  "en": ""
+  "en": "After all, the !数! of us make\\nthe strongest team there is!"
  },
  {
   "id": "S_day26:636",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なははは～！",
-  "en": ""
+  "en": "Nahahaha!"
  },
  {
   "id": "S_day26:638",
@@ -2386,21 +2386,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ちょっと不安だよね…",
-  "en": ""
+  "en": "I'm kind of worried..."
  },
  {
   "id": "S_day26:642",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "や、やっぱりそうだよな～！",
-  "en": ""
+  "en": "Y-yeah, I figured you'd be!"
  },
  {
   "id": "S_day26:644",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "いきおいで言っちまったけど\\n車で１時間もかかるんだぜ…？",
-  "en": ""
+  "en": "I got carried away and said we'd go,\\nbut it's a whole hour by car, y'know...?"
  },
  {
   "id": "S_day26:646",
@@ -2415,14 +2415,14 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…ま、ここまで来たら\\n行けるとこまで行くしかねえけどな！",
-  "en": ""
+  "en": "...Aw, well, we've come this far.\\nWe just gotta go as far as we can!"
  },
  {
   "id": "S_day26:650",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "はぁ…　疲れた～…",
-  "en": ""
+  "en": "Haah... I'm so tiiired..."
  },
  {
   "id": "S_day26:652",
@@ -2445,28 +2445,28 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ねえ、!co11!おさむ!!co15。\\nそろそろ、おなかすかない？",
-  "en": ""
+  "en": "Say, !co11!おさむ!!co15. Aren't you getting huuungry?"
  },
  {
   "id": "S_day26:658",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　まだ早いと思うけど…",
-  "en": ""
+  "en": "Huh? I think it's still too early..."
  },
  {
   "id": "S_day26:660",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そ、そうかな…？",
-  "en": ""
+  "en": "Y-you think so...?"
  },
  {
   "id": "S_day26:662",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…ぼく、お弁当いっぱい持ってきたけど\\n足りないかもなあ…",
-  "en": ""
+  "en": "...I brought lots and lots of lunch,\\nbut it might not be enough..."
  },
  {
   "id": "S_day26:664",
@@ -2481,14 +2481,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!よしお!!co15…　お弁当が重いから\\n　疲れちゃうんじゃないの…？）",
-  "en": ""
+  "en": "(!co11!よしお!!co15... Aren't you tired\\nbecause your lunch is so heavy...?)"
  },
  {
   "id": "S_day26:668",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "おにぎり、あと３つくらい\\n持ってくればよかったかなあ…",
-  "en": ""
+  "en": "Maybe I should've brought\\nabout three more rice baaalls..."
  },
  {
   "id": "S_day26:670",
@@ -2503,14 +2503,14 @@
   "box": "say",
   "speaker": "!たつや!",
   "jp": "海…　楽しみだなあ。",
-  "en": ""
+  "en": "The sea... I can hardly wait."
  },
  {
   "id": "S_day26:674",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…じゃあ、そろそろ行くか。",
-  "en": ""
+  "en": "...Okay, let's get moving."
  },
  {
   "id": "S_day26:676",
@@ -2525,35 +2525,35 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!よしお!!co15、行けるか？",
-  "en": ""
+  "en": "Ya good to go, !co11!よしお!!co15?"
  },
  {
   "id": "S_day26:680",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "う、うん！　大丈夫！",
-  "en": ""
+  "en": "Y-yeah! I'm okaaay!"
  },
  {
   "id": "S_day26:682",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "よ～し！　じゃ、はりきって行こうぜ！",
-  "en": ""
+  "en": "Aaall right! Then let's go get 'em!"
  },
  {
   "id": "S_day26:684",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ファイトォ～！！",
-  "en": ""
+  "en": "Fiiight..."
  },
  {
   "id": "S_day26:686",
   "box": "say",
   "speaker": "みんな",
   "jp": "いっぱ～つ！！",
-  "en": ""
+  "en": "...ON!"
  },
  {
   "id": "S_day26.ws:1632",

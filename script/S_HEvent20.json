@@ -372,14 +372,14 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "あら、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent20:96",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "…こんな所で何やってるの？\\nダメよ、勝手に入ってきちゃ。",
-  "en": ""
+  "en": "...What are you doing in a place like this?\\nYou can't just come walking in."
  },
  {
   "id": "S_HEvent20:98",
@@ -394,140 +394,140 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!おさむ!!co15、あんまり\\n遅くならないうちに帰ってきなさいね。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, be sure to come\\nhome before it gets too late."
  },
  {
   "id": "S_HEvent20:102",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "あんまり遅くまで起きてちゃダメよ。",
-  "en": ""
+  "en": "Don't stay up too late, now."
  },
  {
   "id": "S_HEvent20:104",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!おさむ!!co15、あんまり\\n夜ふかししちゃダメよ。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, no staying up till all hours, now."
  },
  {
   "id": "S_HEvent20:106",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!おさむ!!co15、宿題はやったの？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, have you done your homework?"
  },
  {
   "id": "S_HEvent20:108",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "テレビの人って、たいへんよね…",
-  "en": ""
+  "en": "It must be hard work, being on TV..."
  },
  {
   "id": "S_HEvent20:110",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "この女優さん、ステキよね～。",
-  "en": ""
+  "en": "Isn't this actress lovely?"
  },
  {
   "id": "S_HEvent20:112",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "あら、この女優さん私と同い年だわ…",
-  "en": ""
+  "en": "Oh, my. This actress is the same age as me..."
  },
  {
   "id": "S_HEvent20:114",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "あら…　このアナウンサー\\nネクタイが曲がってるわ。",
-  "en": ""
+  "en": "Oh, dear... This newscaster's tie is crooked."
  },
  {
   "id": "S_HEvent20:116",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "なんだか、イヤなニュースねえ…",
-  "en": ""
+  "en": "What dreadful news..."
  },
  {
   "id": "S_HEvent20:118",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "そろそろ…　引越しの準備\\nしとかなくちゃね。",
-  "en": ""
+  "en": "It's about time... we started\\ngetting ready for the move."
  },
  {
   "id": "S_HEvent20:120",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ねえ、お母さん。\\n今日の晩ごはん、何？",
-  "en": ""
+  "en": "Hey, Mom. What's for dinner tonight?"
  },
  {
   "id": "S_HEvent20:122",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ふふふ、何にしようかしらね？",
-  "en": ""
+  "en": "Hehe, now what shall I make?"
  },
  {
   "id": "S_HEvent20:124",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "いい子にしてたら、!co11!おさむ!!co15の\\n好きなおかずにしてあげようかな～。",
-  "en": ""
+  "en": "If you're a good boy, !co11!おさむ!!co15,\\nmaybe I'll make your favorite."
  },
  {
   "id": "S_HEvent20:126",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ、ホント？",
-  "en": ""
+  "en": "Huh? Really?"
  },
  {
   "id": "S_HEvent20:128",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ふふふ、いい子にしてたらね。",
-  "en": ""
+  "en": "Hehe, if you're a good boy."
  },
  {
   "id": "S_HEvent20:130",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "え～と…　あとは、お米屋さんと\\n八百屋さんと…",
-  "en": ""
+  "en": "Let's see... Next is the rice shop,\\nand the greengrocer's..."
  },
  {
   "id": "S_HEvent20:132",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（お母さん、買い物中なのかな？）",
-  "en": ""
+  "en": "(Is Mom in the middle of her shopping?)"
  },
  {
   "id": "S_HEvent20:134",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "え～と…　ひき肉２００グラムと\\n玉ネギ１コと…",
-  "en": ""
+  "en": "Let's see... 200 grams of\\nground meat, one onion..."
  },
  {
   "id": "S_HEvent20:136",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（今日のおかずのメモかな…？）",
-  "en": ""
+  "en": "(Is that her list for tonight's dinner...?)"
  },
  {
   "id": "S_HEvent20:138",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!おさむ!!co15、今日の晩ごはん\\nおいしかった？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, was tonight's dinner good?"
  },
  {
   "id": "S_HEvent20:140",
@@ -542,49 +542,49 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ふふふ、よかったわ。ありがと。",
-  "en": ""
+  "en": "Hehe, I'm so glad. Thank you."
  },
  {
   "id": "S_HEvent20:144",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "お料理の番組って、メモを取りたくても\\nすぐ終わっちゃうから",
-  "en": ""
+  "en": "I try to take notes from those cooking\\nshows, but they're over so fast,"
  },
  {
   "id": "S_HEvent20:146",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "追いつかないのよね～。",
-  "en": ""
+  "en": "I simply can't keep up!"
  },
  {
   "id": "S_HEvent20:148",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!おさむ!!co15、学校は楽しい？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, is school fun?"
  },
  {
   "id": "S_HEvent20:150",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、毎日みんなと遊べるからね！",
-  "en": ""
+  "en": "Yeah, I get to play with everybody every day!"
  },
  {
   "id": "S_HEvent20:152",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ふふ…　!wa030そう…",
-  "en": ""
+  "en": "Hehe... !wa030Is that so..."
  },
  {
   "id": "S_HEvent20:154",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "でも、さわぎすぎて先生に\\nご迷惑かけないようになさいね。",
-  "en": ""
+  "en": "But don't get so rowdy that you\\nmake trouble for your teacher."
  },
  {
   "id": "S_HEvent20:156",
@@ -599,35 +599,35 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!おさむ!!co15も!co11!まゆみ!!co15も…\\nこの家で育ってきたのよね…",
-  "en": ""
+  "en": "!co11!おさむ!!co15 and !co11!まゆみ!!co15...\\nYou both grew up in this house, didn't you..."
  },
  {
   "id": "S_HEvent20:160",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "……ん？　それがどうかしたの？",
-  "en": ""
+  "en": "......Hm? What about it?"
  },
  {
   "id": "S_HEvent20:162",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ううん…　!wa030なんでもないのよ…",
-  "en": ""
+  "en": "Oh, no... !wa030It's nothing..."
  },
  {
   "id": "S_HEvent20:164",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "……？　!wa030変なお母さん。",
-  "en": ""
+  "en": "......? !wa030You're being weird, Mom."
  },
  {
   "id": "S_HEvent20:166",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!おさむ!!co15…\\n引っ越しのことだけど…",
-  "en": ""
+  "en": "!co11!おさむ!!co15... About the move..."
  },
  {
   "id": "S_HEvent20:168",
@@ -650,7 +650,7 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!おさむ!!co15…、あんまり\\n落ち込まないで…　!wa060ね？",
-  "en": ""
+  "en": "!co11!おさむ!!co15... Try not to be too sad... !wa060All right?"
  },
  {
   "id": "S_HEvent20:174",
@@ -665,140 +665,140 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!まゆみ!!co15…\\n大丈夫かしら…",
-  "en": ""
+  "en": "!co11!まゆみ!!co15... I do hope she's all right..."
  },
  {
   "id": "S_HEvent20:178",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!おさむ!!co15…、　あなたも\\nまゆちゃんのこと見ててあげてね？",
-  "en": ""
+  "en": "!co11!おさむ!!co15... You keep an eye on\\nMayu-chan for me too, will you?"
  },
  {
   "id": "S_HEvent20:180",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…　いいよ。",
-  "en": ""
+  "en": "Yeah... Okay."
  },
  {
   "id": "S_HEvent20:182",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!おさむ!!co15もいつのまにか\\nお兄ちゃんになってたのね…",
-  "en": ""
+  "en": "!co11!おさむ!!co15, when did you turn into\\nsuch a good big brother...?"
  },
  {
   "id": "S_HEvent20:184",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "この前まで、ホント\\nきかん坊だったのに…",
-  "en": ""
+  "en": "Not long ago, you were such a little rascal..."
  },
  {
   "id": "S_HEvent20:186",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "２人とも、ちゃんと\\n大きくなってるのね…",
-  "en": ""
+  "en": "You really are growing up, the both of you..."
  },
  {
   "id": "S_HEvent20:188",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "そう…!co11きよみ先生!co15から\\n言ってもらったのね…",
-  "en": ""
+  "en": "I see... So !co11Kiyomi-sensei!co15\\ntold everyone for you..."
  },
  {
   "id": "S_HEvent20:190",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "じゃあ、お母さんも、みなさんの\\nお宅へごあいさつに行かなきゃ…",
-  "en": ""
+  "en": "Then I must call on all the families,\\ntoo, and say a proper goodbye..."
  },
  {
   "id": "S_HEvent20:192",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "みんなで、お別れ会を\\n開いてくれるんですって？",
-  "en": ""
+  "en": "I hear everyone's throwing\\nyou a farewell party?"
  },
  {
   "id": "S_HEvent20:194",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ほんとに、いい友だちばっかりで\\n良かったわね…",
-  "en": ""
+  "en": "You really do have such good friends,\\nevery one of them. I'm so glad..."
  },
  {
   "id": "S_HEvent20:196",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11きよみ先生!co15にも、今までホントに\\nお世話になったわねぇ…",
-  "en": ""
+  "en": "!co11Kiyomi-sensei!co15 has done so\\nmuch for us all this time, too..."
  },
  {
   "id": "S_HEvent20:198",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ねえ、!co11!おさむ!!co15…　みんなと\\n遊びに行くのは、かまわないけど…",
-  "en": ""
+  "en": "Listen, !co11!おさむ!!co15... I don't mind you\\ngoing out to play with everyone, but..."
  },
  {
   "id": "S_HEvent20:200",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "お母さん、もう\\nあんな心配はこりごりよ。",
-  "en": ""
+  "en": "I have had quite enough\\nof that kind of worrying."
  },
  {
   "id": "S_HEvent20:202",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ダメとは言わないけど、次からは\\nちゃんと話してちょうだいね。",
-  "en": ""
+  "en": "I won't say you can't, but next\\ntime, you tell me about it first."
  },
  {
   "id": "S_HEvent20:204",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "冒険だ、友情だ、って…",
-  "en": ""
+  "en": "Adventure this, friendship that..."
  },
  {
   "id": "S_HEvent20:206",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "まったく、誰に似たのかしら…",
-  "en": ""
+  "en": "Honestly, I wonder who you take after..."
  },
  {
   "id": "S_HEvent20:208",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "お父さんが、昔のことを\\n話してるみたいだけど…",
-  "en": ""
+  "en": "Your father seems to be telling\\nyou about his old days, but..."
  },
  {
   "id": "S_HEvent20:210",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "!co11!おさむ!!co15はマネしちゃだめよ？",
-  "en": ""
+  "en": "Don't you go copying him, !co11!おさむ!!co15, all right?"
  },
  {
   "id": "S_HEvent20:212",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "あんなの、かっこよくもなんとも\\nないんだから！",
-  "en": ""
+  "en": "There's nothing the least\\nbit cool about any of that!"
  },
  {
   "id": "S_HEvent20:214",
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "あんまり遅くまで起きてちゃダメよ。\\n明日、遅刻しても知らないわよ？",
-  "en": ""
+  "en": "Don't stay up too late, now.\\nIf you're late tomorrow, it's not my fault!"
  },
  {
   "id": "S_HEvent20:216",
@@ -813,14 +813,14 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ふふふ、ひみつ。",
-  "en": ""
+  "en": "Hehe, it's a secret."
  },
  {
   "id": "S_HEvent20:220",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～！　何それ～。",
-  "en": ""
+  "en": "Whaaat? No fair!"
  },
  {
   "id": "S_HEvent20:222",

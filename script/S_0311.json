@@ -412,20 +412,20 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ひょっとして、このラクガキも\\nお父さんが書いたのかなあ？",
-  "en": ""
+  "en": "...I wonder if Dad drew this doodle, too?"
  },
  {
   "id": "S_0311:100",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "このラクガキ、誰が描いたんだろう…",
-  "en": ""
+  "en": "I wonder who drew this doodle..."
  },
  {
   "id": "S_0311:102",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あんまりうまくないなあ。",
-  "en": ""
+  "en": "...It's not very good."
  }
 ]

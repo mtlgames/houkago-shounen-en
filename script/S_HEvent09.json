@@ -324,7 +324,7 @@
   "box": "say",
   "speaker": "",
   "jp": "!co13カード画面は、モード選択から\\nひらくことができます。",
-  "en": ""
+  "en": "!co13You can open the card screen\\nfrom the mode select menu."
  },
  {
   "id": "S_HEvent09:84",
@@ -393,21 +393,21 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "えっと…　ぼくに何か用？",
-  "en": ""
+  "en": "Um... Did you want me for something?"
  },
  {
   "id": "S_HEvent09:102",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、ううん…　なんでもない。",
-  "en": ""
+  "en": "N-no... It's nothing."
  },
  {
   "id": "S_HEvent09:104",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!いく!!co15って、いつも\\n　ぼーっとして何を考えてるんだろ？）",
-  "en": ""
+  "en": "(!co11!いく!!co15's always spacing out.\\nI wonder what he's thinking about?)"
  },
  {
   "id": "S_HEvent09:106",
@@ -421,7 +421,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!いく!!co15、何してんの？",
-  "en": ""
+  "en": "What are you doing, !co11!いく!!co15?"
  },
  {
   "id": "S_HEvent09:110",
@@ -436,56 +436,56 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "…うん、ちょっと考え事。",
-  "en": ""
+  "en": "...Yeah. Just thinking a little."
  },
  {
   "id": "S_HEvent09:114",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そっか…\\nなんか、おジャマだったかな…!wa030あはは…",
-  "en": ""
+  "en": "O-oh... I guess I'm kind of\\nin the way, huh...? !wa030Ahaha..."
  },
  {
   "id": "S_HEvent09:116",
   "box": "say",
   "speaker": "!いく!",
   "jp": "…ねえ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "...Hey, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent09:118",
   "box": "say",
   "speaker": "!いく!",
   "jp": "飛行船ってさ…",
-  "en": ""
+  "en": "You know blimps...?"
  },
  {
   "id": "S_HEvent09:120",
   "box": "say",
   "speaker": "!いく!",
   "jp": "すごく強い風が吹いたら、変な方向に\\n飛んでったりしないのかな？",
-  "en": ""
+  "en": "If a really strong wind blows...\\ndon't they fly off the wrong way?"
  },
  {
   "id": "S_HEvent09:122",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "さ、さあ…\\nどうなんだろうね…",
-  "en": ""
+  "en": "I-I don't know... I wonder..."
  },
  {
   "id": "S_HEvent09:124",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ、!co11!いく!!co15。",
-  "en": ""
+  "en": "Hi, !co11!いく!!co15."
  },
  {
   "id": "S_HEvent09:126",
   "box": "say",
   "speaker": "!いく!",
   "jp": "やあ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Hi, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent09:128",
@@ -508,14 +508,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!いく!!co15って、いつも\\n　ぼ～っとして）",
-  "en": ""
+  "en": "(!co11!いく!!co15's always spacing out like that.)"
  },
  {
   "id": "S_HEvent09:134",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（なに考えてるんだろう…）",
-  "en": ""
+  "en": "(I wonder what he's thinking about...)"
  },
  {
   "id": "S_HEvent09:136",
@@ -538,14 +538,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!いく!!co15。こんなところで\\n何してるの？",
-  "en": ""
+  "en": "!co11!いく!!co15. What are you doing in a place like this?"
  },
  {
   "id": "S_HEvent09:142",
   "box": "say",
   "speaker": "!いく!",
   "jp": "別に…",
-  "en": ""
+  "en": "Nothing..."
  },
  {
   "id": "S_HEvent09:144",
@@ -560,49 +560,49 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "ああ、そういえば。",
-  "en": ""
+  "en": "Oh, that's right."
  },
  {
   "id": "S_HEvent09:148",
   "box": "say",
   "speaker": "!いく!",
   "jp": "この前、!co11!たけし!!co15が\\nここでテストを燃やしてたんだよ。",
-  "en": ""
+  "en": "The other day...\\n!co11!たけし!!co15 was burning a test here."
  },
  {
   "id": "S_HEvent09:150",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ？　テストを！？",
-  "en": ""
+  "en": "Huh? A test!?"
  },
  {
   "id": "S_HEvent09:152",
   "box": "say",
   "speaker": "!いく!",
   "jp": "うん、点が悪かったんだってさ。",
-  "en": ""
+  "en": "Yeah. He got a bad score, he said."
  },
  {
   "id": "S_HEvent09:154",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ、ふ～ん…　なるほどね。",
-  "en": ""
+  "en": "O-oh... Yeah, that makes sense."
  },
  {
   "id": "S_HEvent09:156",
   "box": "say",
   "speaker": "!いく!",
   "jp": "火遊びは、よくないよね。",
-  "en": ""
+  "en": "Playing with fire... isn't good."
  },
  {
   "id": "S_HEvent09:158",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（…う～ん、そういう問題じゃ\\n　ないと思うんだけどなあ…）",
-  "en": ""
+  "en": "(...Hmm, I don't think that's\\nreally the problem here...)"
  },
  {
   "id": "S_HEvent09:160",
@@ -617,147 +617,147 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "だんだん空が高くなって…\\nもうすぐ夏って感じになってきたね～。",
-  "en": ""
+  "en": "The sky keeps getting higher...\\nIt feels like it's almost summer..."
  },
  {
   "id": "S_HEvent09:164",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（空の高さなんて、変わるのかな？）",
-  "en": ""
+  "en": "(Does the sky really change how high it is?)"
  },
  {
   "id": "S_HEvent09:166",
   "box": "say",
   "speaker": "!いく!",
   "jp": "飛行機って、地上から見ると\\nゆっくり動いてるけど",
-  "en": ""
+  "en": "Airplanes... From the ground,\\nthey look like they're moving slowly..."
  },
  {
   "id": "S_HEvent09:168",
   "box": "say",
   "speaker": "!いく!",
   "jp": "本当は、すごいスピードで\\n飛んでるんだよね…",
-  "en": ""
+  "en": "But really, they're flying incredibly fast..."
  },
  {
   "id": "S_HEvent09:170",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ふしぎだなぁ…",
-  "en": ""
+  "en": "It's so strange..."
  },
  {
   "id": "S_HEvent09:172",
   "box": "say",
   "speaker": "!いく!",
   "jp": "…!wa020…!wa020ここは、空が近くていいよねぇ。",
-  "en": ""
+  "en": "...!wa020...!wa020It's nice here. The sky's so close."
  },
  {
   "id": "S_HEvent09:174",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ねぇ、!co11!おさむ!!co15…",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent09:176",
   "box": "say",
   "speaker": "!いく!",
   "jp": "早く大人になりたいよね…",
-  "en": ""
+  "en": "Don't you want to grow up soon...?"
  },
  {
   "id": "S_HEvent09:178",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そう？",
-  "en": ""
+  "en": "Y-you think so?"
  },
  {
   "id": "S_HEvent09:180",
   "box": "say",
   "speaker": "!いく!",
   "jp": "うん…、やっぱり夢をかなえるには…\\nこどもじゃダメだと思うんだ…",
-  "en": ""
+  "en": "Yeah... To make a dream come true...\\nI don't think being a kid is enough..."
  },
  {
   "id": "S_HEvent09:182",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!いく!!co15…\\n　どうしたんだろう？）",
-  "en": ""
+  "en": "(!co11!いく!!co15... I wonder what's gotten into him?)"
  },
  {
   "id": "S_HEvent09:184",
   "box": "say",
   "speaker": "!いく!",
   "jp": "はやく大人になりたいなぁ…",
-  "en": ""
+  "en": "I want to grow up soon..."
  },
  {
   "id": "S_HEvent09:186",
   "box": "say",
   "speaker": "!いく!",
   "jp": "早く大人になって…\\nパイロットになりたいなぁ…",
-  "en": ""
+  "en": "I want to grow up soon... and be a pilot..."
  },
  {
   "id": "S_HEvent09:188",
   "box": "say",
   "speaker": "!いく!",
   "jp": "パイロットになるには、どうしたら\\nいいんだろうね？",
-  "en": ""
+  "en": "What do you have to do... to be a pilot?"
  },
  {
   "id": "S_HEvent09:190",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "さぁ…　やっぱり\\n勉強しないとダメじゃないのかな？",
-  "en": ""
+  "en": "Hmm... I guess you'd have\\nto study, wouldn't you?"
  },
  {
   "id": "S_HEvent09:192",
   "box": "say",
   "speaker": "!いく!",
   "jp": "そっか…　やっぱり勉強かぁ…",
-  "en": ""
+  "en": "Oh... Studying, huh..."
  },
  {
   "id": "S_HEvent09:194",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ねえ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent09:196",
   "box": "say",
   "speaker": "!いく!",
   "jp": "将来の夢がパイロットって\\nおかしいかな？",
-  "en": ""
+  "en": "Is it weird... that my dream\\nfor the future is to be a pilot?"
  },
  {
   "id": "S_HEvent09:198",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　!wa030別におかしくないと思うけど。\\nなんで？",
-  "en": ""
+  "en": "Huh? !wa030I don't think it's weird at all. How come?"
  },
  {
   "id": "S_HEvent09:200",
   "box": "say",
   "speaker": "!いく!",
   "jp": "うん…　父さんと母さんに言うと\\nあんまりいい顔しないんだ。",
-  "en": ""
+  "en": "Well... When I tell my mom and dad,\\nthey never look very happy about it."
  },
  {
   "id": "S_HEvent09:202",
   "box": "say",
   "speaker": "!いく!",
   "jp": "じいちゃんが飛行機乗りだった\\nせいかもしれないけど…",
-  "en": ""
+  "en": "Maybe that's because\\nGrandpa used to fly planes..."
  },
  {
   "id": "S_HEvent09:204",
@@ -772,7 +772,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "じいちゃんとの約束だし\\nパイロットになりたいなぁ…",
-  "en": ""
+  "en": "But I promised Grandpa.\\nI really want to be a pilot..."
  },
  {
   "id": "S_HEvent09:208",
@@ -787,42 +787,42 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "!co12裏山!co15でカブトムシの\\n幼虫を見つけたんだ。",
-  "en": ""
+  "en": "I found a rhino beetle grub on the !co12back hill!co15."
  },
  {
   "id": "S_HEvent09:212",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へえ～、いいなあ。",
-  "en": ""
+  "en": "Wow, lucky you."
  },
  {
   "id": "S_HEvent09:214",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ふ!wa010ふ!wa010ふ…　!wa030今度こそ\\nカブトムシになるはずだよ。",
-  "en": ""
+  "en": "Heh!wa010 heh!wa010 heh... !wa030It has to turn\\ninto a rhino beetle this time."
  },
  {
   "id": "S_HEvent09:216",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "今度こそ？",
-  "en": ""
+  "en": "This time?"
  },
  {
   "id": "S_HEvent09:218",
   "box": "say",
   "speaker": "!いく!",
   "jp": "…うん、去年も見つけたんだけどね",
-  "en": ""
+  "en": "...Mm. I found one last year, too, but..."
  },
  {
   "id": "S_HEvent09:220",
   "box": "say",
   "speaker": "!いく!",
   "jp": "カブトムシだと思ってたら\\nぜんぜん知らない虫になっちゃって…",
-  "en": ""
+  "en": "I thought it was a rhino beetle... And then it\\nturned into some bug I'd never seen before..."
  },
  {
   "id": "S_HEvent09:222",
@@ -837,7 +837,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（ど、どんな虫だったんだろ…）",
-  "en": ""
+  "en": "(Wh-what kind of bug was it...?)"
  },
  {
   "id": "S_HEvent09:226",
@@ -868,7 +868,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "おーい…",
-  "en": ""
+  "en": "Helloooo..."
  },
  {
   "id": "S_HEvent09:234",
@@ -883,56 +883,56 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（ダメだ、今日はかなり\\n　ぼ～っとしてる…）",
-  "en": ""
+  "en": "(It's no use. He's really\\noff in the clouds today...)"
  },
  {
   "id": "S_HEvent09:238",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ねえ、!co11!おさむ!!co15。\\nどこから空で、どこから宇宙だろうね…",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15. Where does the sky\\nstop, and where does space start...?"
  },
  {
   "id": "S_HEvent09:240",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　!wa030…さ、さぁ…",
-  "en": ""
+  "en": "Huh? !wa030...I-I don't know..."
  },
  {
   "id": "S_HEvent09:242",
   "box": "say",
   "speaker": "!いく!",
   "jp": "やっぱり、行ってみるしかないかなぁ…",
-  "en": ""
+  "en": "I guess I'll just have to go there and see..."
  },
  {
   "id": "S_HEvent09:244",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!いく!!co15って、とつぜん\\n　変なこと言い出すなぁ…）",
-  "en": ""
+  "en": "(!co11!いく!!co15 says the strangest\\nthings right out of the blue...)"
  },
  {
   "id": "S_HEvent09:246",
   "box": "say",
   "speaker": "!いく!",
   "jp": "どこから空で、どこから宇宙だろう…",
-  "en": ""
+  "en": "Where does the sky stop,\\nand where does space start...?"
  },
  {
   "id": "S_HEvent09:248",
   "box": "say",
   "speaker": "!いく!",
   "jp": "引っ越しか…",
-  "en": ""
+  "en": "Moving away, huh..."
  },
  {
   "id": "S_HEvent09:250",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ホントに、ざんねんだよ…",
-  "en": ""
+  "en": "It really is a shame..."
  },
  {
   "id": "S_HEvent09:252",
@@ -947,21 +947,21 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "!co11!おさむ!!co15のことだから、きっと\\n向こうでもうまくやれると思うよ…",
-  "en": ""
+  "en": "But it's you, !co11!おさむ!!co15.\\nI'm sure you'll do fine over there, too..."
  },
  {
   "id": "S_HEvent09:256",
   "box": "say",
   "speaker": "!いく!",
   "jp": "がんばってな。",
-  "en": ""
+  "en": "Good luck, okay?"
  },
  {
   "id": "S_HEvent09:258",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…　がんばるよ。\\n!co11!いく!!co15、ありがとね。",
-  "en": ""
+  "en": "Yeah... I'll do my best. Thanks, !co11!いく!!co15."
  },
  {
   "id": "S_HEvent09:260",
@@ -976,7 +976,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "お別れって…　残されるほうも\\nけっこうつらいもんだね…",
-  "en": ""
+  "en": "Goodbyes... They're pretty hard on\\nthe ones who get left behind, too..."
  },
  {
   "id": "S_HEvent09:264",
@@ -991,7 +991,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…やあ、!co11!いく!!co15。",
-  "en": ""
+  "en": "...Hi, !co11!いく!!co15."
  },
  {
   "id": "S_HEvent09:268",
@@ -1005,7 +1005,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "人って、死んだら\\nどこへ行くんだろうね…",
-  "en": ""
+  "en": "When people die...\\nwhere do they go, I wonder..."
  },
  {
   "id": "S_HEvent09:272",
@@ -1020,14 +1020,14 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "…じいちゃん、飛行機が好きだったから\\n空の方へ行けてたらいいなぁ…",
-  "en": ""
+  "en": "...Grandpa loved planes.\\nI hope he got to go up to the sky..."
  },
  {
   "id": "S_HEvent09:276",
   "box": "say",
   "speaker": "!いく!",
   "jp": "…じいちゃん、どうしてるかな。",
-  "en": ""
+  "en": "...I wonder how Grandpa's doing."
  },
  {
   "id": "S_HEvent09:278",
@@ -1042,14 +1042,14 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "ごめん…\\n今は、あんまりしゃべりたくないんだ…",
-  "en": ""
+  "en": "Sorry... I don't feel much\\nlike talking right now..."
  },
  {
   "id": "S_HEvent09:282",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!いく!!co15…\\n元気だしなよ。",
-  "en": ""
+  "en": "!co11!いく!!co15... Cheer up, okay?"
  },
  {
   "id": "S_HEvent09:284",
@@ -1064,14 +1064,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そんな!co11!いく!!co15見たら\\nおじいちゃんも心配するよ？",
-  "en": ""
+  "en": "Your grandpa would worry\\nif he saw you like this, !co11!いく!!co15."
  },
  {
   "id": "S_HEvent09:288",
   "box": "say",
   "speaker": "!いく!",
   "jp": "………そうだね。",
-  "en": ""
+  "en": ".........You're right."
  },
  {
   "id": "S_HEvent09:290",
@@ -1094,70 +1094,70 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!いく!!co15、どうしたの？",
-  "en": ""
+  "en": "!co11!いく!!co15, what's wrong?"
  },
  {
   "id": "S_HEvent09:296",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ああ、!co11!おさむ!!co15か…",
-  "en": ""
+  "en": "Oh, it's you, !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent09:298",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "何か考え事？",
-  "en": ""
+  "en": "Something on your mind?"
  },
  {
   "id": "S_HEvent09:300",
   "box": "say",
   "speaker": "!いく!",
   "jp": "この前、じいちゃんが倒れてさ…\\n今は家で寝てるけど…",
-  "en": ""
+  "en": "Grandpa collapsed the other day...\\nHe's at home in bed now, but..."
  },
  {
   "id": "S_HEvent09:302",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そうか…",
-  "en": ""
+  "en": "O-oh, I see..."
  },
  {
   "id": "S_HEvent09:304",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ま、口は元気みたいで\\nあれこれ言ってくるから",
-  "en": ""
+  "en": "Well, his mouth still works fine.\\nHe keeps telling me this and that..."
  },
  {
   "id": "S_HEvent09:306",
   "box": "say",
   "speaker": "!いく!",
   "jp": "大丈夫だと思うけどね。",
-  "en": ""
+  "en": "So I think he'll be all right."
  },
  {
   "id": "S_HEvent09:308",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっか。\\nはやく元気になるといいね。",
-  "en": ""
+  "en": "That's good. I hope he gets better soon."
  },
  {
   "id": "S_HEvent09:310",
   "box": "say",
   "speaker": "!いく!",
   "jp": "うん、ホントに。\\n!co11!おさむ!!co15、ありがとう。",
-  "en": ""
+  "en": "Mm, me too. Thank you, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent09:312",
   "box": "say",
   "speaker": "!いく!",
   "jp": "じいちゃん…\\n早く元気になるといいなあ。",
-  "en": ""
+  "en": "Grandpa... I hope he gets better soon."
  },
  {
   "id": "S_HEvent09:314",
@@ -1180,77 +1180,77 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "ねえ、!co11!おさむ!!co15…",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent09:320",
   "box": "say",
   "speaker": "!いく!",
   "jp": "うちのじいちゃんが、この前\\n倒れてから変なんだ…",
-  "en": ""
+  "en": "My grandpa's been strange ever\\nsince he collapsed the other day..."
  },
  {
   "id": "S_HEvent09:322",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "変…　って？",
-  "en": ""
+  "en": "Strange...? How?"
  },
  {
   "id": "S_HEvent09:324",
   "box": "say",
   "speaker": "!いく!",
   "jp": "なんか、約束ばっかりするんだ…",
-  "en": ""
+  "en": "He keeps making me promise him things..."
  },
  {
   "id": "S_HEvent09:326",
   "box": "say",
   "speaker": "!いく!",
   "jp": "母さんの言うことを聞け、とか\\n夢は絶対にあきらめるな、とか…",
-  "en": ""
+  "en": "Like, \"Listen to your mother,\" or \"Never,\\never give up on your dream\"..."
  },
  {
   "id": "S_HEvent09:328",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "それって、どこが変なの？",
-  "en": ""
+  "en": "What's so strange about that?"
  },
  {
   "id": "S_HEvent09:330",
   "box": "say",
   "speaker": "!いく!",
   "jp": "うん、変じゃないけど…\\nなんか、いつもとちがう気がするんだ…",
-  "en": ""
+  "en": "Well, it isn't strange, but...\\nIt just feels different from usual, somehow..."
  },
  {
   "id": "S_HEvent09:332",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ～ん…\\nよくわかんないや。",
-  "en": ""
+  "en": "Hmm... I don't really get it."
  },
  {
   "id": "S_HEvent09:334",
   "box": "say",
   "speaker": "!いく!",
   "jp": "じいちゃん…\\nはやく元気になるといいなあ。",
-  "en": ""
+  "en": "Grandpa... I hope he gets well soon."
  },
  {
   "id": "S_HEvent09:336",
   "box": "say",
   "speaker": "!いく!",
   "jp": "はぁ…　!wa030じいちゃん\\nはやく元気になるといいなあ。",
-  "en": ""
+  "en": "Haah... !wa030I hope Grandpa gets well soon."
  },
  {
   "id": "S_HEvent09:338",
   "box": "say",
   "speaker": "!いく!",
   "jp": "あんまり泣いてると\\nじいちゃんに怒られちゃうな。",
-  "en": ""
+  "en": "If I cry too much,\\nGrandpa's going to scold me."
  },
  {
   "id": "S_HEvent09:340",
@@ -1265,105 +1265,105 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "あ、!co11!おさむ!!co15！\\nこの辺に大きな図書館って、ないかな？\\n",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15! Is there a big\\nlibrary anywhere around here?"
  },
  {
   "id": "S_HEvent09:344",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え、と、となり町にあるみたいだけど。\\n…どうしたの？",
-  "en": ""
+  "en": "Huh? Th-there's one in the next\\ntown, I think. ...What's up?"
  },
  {
   "id": "S_HEvent09:346",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ぼく、じいちゃんと約束したからね。\\n夢をあきらめない、って。",
-  "en": ""
+  "en": "I made a promise to Grandpa.\\nThat I won't give up on my dream."
  },
  {
   "id": "S_HEvent09:348",
   "box": "say",
   "speaker": "!いく!",
   "jp": "だから、ちゃんと勉強して\\n本気でパイロットめざすんだ！",
-  "en": ""
+  "en": "So I'm going to study hard\\nand become a pilot. For real!"
  },
  {
   "id": "S_HEvent09:350",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうか…\\nボクも応援するよ、がんばってね！",
-  "en": ""
+  "en": "I see... I'll be rooting for you, too. Good luck!"
  },
  {
   "id": "S_HEvent09:352",
   "box": "say",
   "speaker": "!いく!",
   "jp": "うん、がんばるよ！",
-  "en": ""
+  "en": "Mm! I'll do my best!"
  },
  {
   "id": "S_HEvent09:354",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ちゃんと勉強して\\n本気でパイロットめざすんだ！",
-  "en": ""
+  "en": "I'm going to study hard and\\nbecome a pilot. For real!"
  },
  {
   "id": "S_HEvent09:356",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ぼく…　何があっても\\nパイロットになる夢はあきらめないよ。",
-  "en": ""
+  "en": "No matter what happens...\\nI won't give up on my dream of being a pilot."
  },
  {
   "id": "S_HEvent09:358",
   "box": "say",
   "speaker": "!いく!",
   "jp": "じいちゃんとの約束だからね。",
-  "en": ""
+  "en": "Because I promised Grandpa."
  },
  {
   "id": "S_HEvent09:360",
   "box": "say",
   "speaker": "!いく!",
   "jp": "今日はもう、帰ろうかな…",
-  "en": ""
+  "en": "Maybe I'll go home now..."
  },
  {
   "id": "S_HEvent09:362",
   "box": "say",
   "speaker": "!いく!",
   "jp": "なんか、おなかすいてきちゃったな…",
-  "en": ""
+  "en": "I'm kind of getting hungry..."
  },
  {
   "id": "S_HEvent09:364",
   "box": "say",
   "speaker": "!いく!",
   "jp": "あ、!co11!おさむ!!co15。知ってる？",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15. Guess what?"
  },
  {
   "id": "S_HEvent09:366",
   "box": "say",
   "speaker": "!いく!",
   "jp": "この前、!co11!たけし!!co15がね\\nここでテストの紙を燃やしてたんだよ。",
-  "en": ""
+  "en": "The other day, !co11!たけし!!co15 was\\nburning a test paper right here."
  },
  {
   "id": "S_HEvent09:368",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ？　ホントに…！？",
-  "en": ""
+  "en": "Huh? For real...!?"
  },
  {
   "id": "S_HEvent09:370",
   "box": "say",
   "speaker": "!いく!",
   "jp": "うん、点数が悪かったんだって。",
-  "en": ""
+  "en": "Mm. He said he got a bad grade."
  },
  {
   "id": "S_HEvent09:372",
@@ -1378,7 +1378,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "危ないから、やめたほうがいいのにね。",
-  "en": ""
+  "en": "It's dangerous. He shouldn't do that..."
  },
  {
   "id": "S_HEvent09:376",
@@ -1401,7 +1401,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "!co11!ともひろ!!co15が、なんだか\\nブツブツ言ってたみたいだけど…",
-  "en": ""
+  "en": "!co11!ともひろ!!co15\\nwas mumbling something to himself..."
  },
  {
   "id": "S_HEvent09:382",
@@ -1416,35 +1416,35 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "!co11カミナリおやじ!co15のウワサが\\nどうとかって…",
-  "en": ""
+  "en": "Something about a rumor...\\nabout !co11Old Man Thunder!co15..."
  },
  {
   "id": "S_HEvent09:386",
   "box": "say",
   "speaker": "!いく!",
   "jp": "なんのことだろ？",
-  "en": ""
+  "en": "I wonder what he meant."
  },
  {
   "id": "S_HEvent09:388",
   "box": "say",
   "speaker": "!いく!",
   "jp": "あれ…？",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "S_HEvent09.ws:f70",
   "box": "choice",
   "jp": "たぶん、東から",
   "ptr": "550a",
-  "en": ""
+  "en": "Probably the east"
  },
  {
   "id": "S_HEvent09.ws:f80",
   "box": "choice",
   "jp": "きっと、西から",
   "ptr": "550c",
-  "en": ""
+  "en": "The west, for sure"
  },
  {
   "id": "S_HEvent09.ws:1236",
@@ -1460,35 +1460,35 @@
   "speaker": "!いく!",
   "jp": "太陽って、東からのぼるんだっけ？\\n西からだっけ？",
   "ptr": "3faf",
-  "en": ""
+  "en": "The sun... Does it come up in the east?\\nOr was it the west?"
  },
  {
   "id": "S_HEvent09:390",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "たぶん、東からだったような…",
-  "en": ""
+  "en": "Probably the east, I think..."
  },
  {
   "id": "S_HEvent09:392",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ふーん、そっか。",
-  "en": ""
+  "en": "Hmm. Okay."
  },
  {
   "id": "S_HEvent09:394",
   "box": "say",
   "speaker": "!いく!",
   "jp": "…じゃあ、あの夕日は\\n西にあるってことだよね。",
-  "en": ""
+  "en": "...Then that sunset over\\nthere is in the west, right?"
  },
  {
   "id": "S_HEvent09:396",
   "box": "say",
   "speaker": "!いく!",
   "jp": "あれ…？　地球のどこから見ても\\n西にあるのかな…？",
-  "en": ""
+  "en": "Wait...? Is it in the west no matter\\nwhere on Earth you look from...?"
  },
  {
   "id": "S_HEvent09:398",
@@ -1503,14 +1503,14 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "…なんだか、よく分かんなく\\nなってきちゃった。",
-  "en": ""
+  "en": "...Now I'm all mixed up."
  },
  {
   "id": "S_HEvent09:402",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "きっと、西からじゃない？",
-  "en": ""
+  "en": "The west, for sure. Isn't it?"
  },
  {
   "id": "S_HEvent09:404",
@@ -1525,7 +1525,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "…ってことは、あっちは東？\\n反対が西だから、え～と…",
-  "en": ""
+  "en": "...So that way's east?\\nAnd the opposite is west, so... um..."
  },
  {
   "id": "S_HEvent09:408",
@@ -1556,7 +1556,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "ぼく…　ここに来ると、イヤなことが\\n忘れられる気がするんだ…",
-  "en": ""
+  "en": "When I come here...\\nI feel like I can forget the bad things..."
  },
  {
   "id": "S_HEvent09:416",
@@ -1571,35 +1571,35 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "地球の裏側って、どんな国が\\nあるんだっけ…？",
-  "en": ""
+  "en": "What countries are there on\\nthe other side of the world...?"
  },
  {
   "id": "S_HEvent09:420",
   "box": "say",
   "speaker": "!いく!",
   "jp": "飛行機だったら、あっという間に\\n行けちゃうんだろうな…",
-  "en": ""
+  "en": "In a plane, I bet you'd be there in no time..."
  },
  {
   "id": "S_HEvent09:422",
   "box": "say",
   "speaker": "!いく!",
   "jp": "この前…",
-  "en": ""
+  "en": "The other day..."
  },
  {
   "id": "S_HEvent09:424",
   "box": "say",
   "speaker": "!いく!",
   "jp": "!co11!たけし!!co15、!co12廊下!co15に\\n立たされてたよね…？",
-  "en": ""
+  "en": "!co11!たけし!!co15 had to stand out\\nin the !co12hallway!co15, didn't he...?"
  },
  {
   "id": "S_HEvent09:426",
   "box": "say",
   "speaker": "!いく!",
   "jp": "いつも、掃除サボってるからかな？",
-  "en": ""
+  "en": "Is it because he always skips cleaning duty?"
  },
  {
   "id": "S_HEvent09:428",
@@ -1614,14 +1614,14 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "…!co12通学路!co15に、ピンクのひよこ\\n売ってるおじさんいなかった？",
-  "en": ""
+  "en": "...Did you see a man selling pink\\nchicks on the !co12school road!co15?"
  },
  {
   "id": "S_HEvent09:432",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ぼく、買ってみようかなあ…",
-  "en": ""
+  "en": "Maybe I'll buy one..."
  },
  {
   "id": "S_HEvent09:434",
@@ -1636,49 +1636,49 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "コーラ飲むと、ホネがとけるって\\nホントなのかな…？",
-  "en": ""
+  "en": "Do you think it's true that\\ncola melts your bones...?"
  },
  {
   "id": "S_HEvent09:438",
   "box": "say",
   "speaker": "!いく!",
   "jp": "そしたら、大人も飲んじゃダメだよね？",
-  "en": ""
+  "en": "Then grown-ups shouldn't\\ndrink it either, right?"
  },
  {
   "id": "S_HEvent09:440",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ねえ、!co11!おさむ!!co15。知ってる？",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15. Guess what?"
  },
  {
   "id": "S_HEvent09:442",
   "box": "say",
   "speaker": "!いく!",
   "jp": "!co11!ひでき!!co15の色エンピツって\\n３２色もあるんだよ。",
-  "en": ""
+  "en": "!co11!ひでき!!co15 has thirty-two\\ndifferent colored pencils."
  },
  {
   "id": "S_HEvent09:444",
   "box": "say",
   "speaker": "!いく!",
   "jp": "いいよねえ…",
-  "en": ""
+  "en": "That must be nice..."
  },
  {
   "id": "S_HEvent09:446",
   "box": "say",
   "speaker": "!いく!",
   "jp": "!co11!ともひろ!!co15、読書感想文の\\nコンクールでね",
-  "en": ""
+  "en": "You know the book report contest?\\n!co11!ともひろ!!co15..."
  },
  {
   "id": "S_HEvent09:448",
   "box": "say",
   "speaker": "!いく!",
   "jp": "金を取ったことがあるんだって。\\nすごいよね～…",
-  "en": ""
+  "en": "He won the gold prize once.\\nIsn't that amazing...?"
  },
  {
   "id": "S_HEvent09:450",
@@ -1693,14 +1693,14 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "パラパラマンガ、描いたことある？",
-  "en": ""
+  "en": "Have you ever drawn a flip book?"
  },
  {
   "id": "S_HEvent09:454",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ぼく、ヒマなときに描いてるんだけど\\nいつも途中であきちゃうんだ…",
-  "en": ""
+  "en": "I draw them when I'm bored...\\nBut I always get tired of it halfway..."
  },
  {
   "id": "S_HEvent09:456",
@@ -1715,21 +1715,21 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "…飛行船って、見たことある？",
-  "en": ""
+  "en": "...Have you ever seen an airship?"
  },
  {
   "id": "S_HEvent09:460",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ぼく、一度でいいから乗ってみたいな…",
-  "en": ""
+  "en": "I'd love to ride in one, just once..."
  },
  {
   "id": "S_HEvent09:462",
   "box": "say",
   "speaker": "!いく!",
   "jp": "フワフワして、なんだか\\n気持ちよさそうだよね…",
-  "en": ""
+  "en": "All floaty and light...\\nIt looks like it'd feel really nice..."
  },
  {
   "id": "S_HEvent09:464",
@@ -1744,21 +1744,21 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "絵の具に入ってる、ビリジアンって\\nあるでしょ？",
-  "en": ""
+  "en": "You know that paint in the paint set,\\nthe one called \"viridian\"?"
  },
  {
   "id": "S_HEvent09:468",
   "box": "say",
   "speaker": "!いく!",
   "jp": "なんで「みどり」じゃないんだろうね？",
-  "en": ""
+  "en": "Why don't they just call it \"green\"?"
  },
  {
   "id": "S_HEvent09:470",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、たしかにそうだね…\\nなんでだろうね？",
-  "en": ""
+  "en": "Hmm, good point... I wonder why?"
  },
  {
   "id": "S_HEvent09:472",
@@ -1773,21 +1773,21 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "!co11!かずゆき!!co15が、!co12元町通り!co15で\\nザリガニ釣ってるみたいだけど…",
-  "en": ""
+  "en": "!co11!かずゆき!!co15's been catching\\ncrayfish on !co12Motomachi Street!co15..."
  },
  {
   "id": "S_HEvent09:476",
   "box": "say",
   "speaker": "!いく!",
   "jp": "!co12裏山の入り口!co15のほうが\\nよく釣れるのにね…",
-  "en": ""
+  "en": "But they bite a lot better by\\nthe !co12foot of the back hill!co15..."
  },
  {
   "id": "S_HEvent09:478",
   "box": "say",
   "speaker": "!いく!",
   "jp": "知らないのかな？",
-  "en": ""
+  "en": "Maybe he doesn't know?"
  },
  {
   "id": "S_HEvent09:480",
@@ -1802,28 +1802,28 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "知ってる？　!co11!かずゆき!!co15ってね\\nリコーダーでも、ハーモニカでも",
-  "en": ""
+  "en": "Guess what? !co11!かずゆき!!co15 can take\\na recorder, or a harmonica..."
  },
  {
   "id": "S_HEvent09:484",
   "box": "say",
   "speaker": "!いく!",
   "jp": "チャルメラが吹けるんだよ。\\nすごいよね。",
-  "en": ""
+  "en": "...and play the noodle cart tune on it.\\nIsn't that amazing?"
  },
  {
   "id": "S_HEvent09:486",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ～ん、そうなんだ…",
-  "en": ""
+  "en": "Huh, I didn't know that..."
  },
  {
   "id": "S_HEvent09:488",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（ひょっとして、チャルメラしか\\n　吹けなかったりして…）",
-  "en": ""
+  "en": "(What if the noodle cart tune is\\nthe only thing he can play...?)"
  },
  {
   "id": "S_HEvent09:490",
@@ -1838,42 +1838,42 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "…!co11!おさむ!!co15は、何曜日が好き？",
-  "en": ""
+  "en": "...What day of the week\\ndo you like, !co11!おさむ!!co15?"
  },
  {
   "id": "S_HEvent09:494",
   "box": "say",
   "speaker": "!いく!",
   "jp": "みんなは「秘境探検隊」があるから\\n木曜日だって言うんだけど…",
-  "en": ""
+  "en": "Everyone else says Thursday,\\nbecause \"Lost World Expedition\" is on..."
  },
  {
   "id": "S_HEvent09:496",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ぼく、月曜日が好きなんだ…",
-  "en": ""
+  "en": "But I like Mondays..."
  },
  {
   "id": "S_HEvent09:498",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ～ん…　なんで？",
-  "en": ""
+  "en": "Huh... How come?"
  },
  {
   "id": "S_HEvent09:500",
   "box": "say",
   "speaker": "!いく!",
   "jp": "だって、図工の時間があるから。",
-  "en": ""
+  "en": "Because we have arts and crafts."
  },
  {
   "id": "S_HEvent09:502",
   "box": "say",
   "speaker": "!いく!",
   "jp": "…図工って、楽しいと思わない？",
-  "en": ""
+  "en": "...Don't you think arts and crafts is fun?"
  },
  {
   "id": "S_HEvent09:504",
@@ -1888,28 +1888,28 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "黒板消しを掃除する機械、あるでしょ？",
-  "en": ""
+  "en": "You know that machine that\\ncleans the blackboard erasers?"
  },
  {
   "id": "S_HEvent09:508",
   "box": "say",
   "speaker": "!いく!",
   "jp": "あれ、なんていう名前か知ってる？",
-  "en": ""
+  "en": "Do you know what it's called?"
  },
  {
   "id": "S_HEvent09:510",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "さあ…　!co11!いく!!co15は知ってるの？",
-  "en": ""
+  "en": "No idea... Do you know, !co11!いく!!co15?"
  },
  {
   "id": "S_HEvent09:512",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ううん、知らないよ。\\n!co11!おさむ!!co15も知らないんだ…",
-  "en": ""
+  "en": "Nope, I don't. So you don't\\nknow either, !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent09:514",
@@ -1932,7 +1932,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "飛行機、乗ったことある？",
-  "en": ""
+  "en": "Have you ever been on a plane?"
  },
  {
   "id": "S_HEvent09.ws:f96",
@@ -1947,7 +1947,7 @@
   "box": "choice",
   "jp": "ないよ",
   "ptr": "5532",
-  "en": ""
+  "en": "No, never"
  },
  {
   "id": "S_HEvent09.ws:12bc",
@@ -1963,7 +1963,7 @@
   "speaker": "!おさむ!",
   "jp": "え、飛行機？",
   "ptr": "43ca",
-  "en": ""
+  "en": "Huh? A plane?"
  },
  {
   "id": "S_HEvent09:520",
@@ -1978,35 +1978,35 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "えっ…！　ホントに？",
-  "en": ""
+  "en": "Whoa...! Really?"
  },
  {
   "id": "S_HEvent09:524",
   "box": "say",
   "speaker": "!いく!",
   "jp": "いいな～…",
-  "en": ""
+  "en": "You're so lucky..."
  },
  {
   "id": "S_HEvent09:526",
   "box": "say",
   "speaker": "!いく!",
   "jp": "…ぼく、まだ乗ったことないけど",
-  "en": ""
+  "en": "...I haven't been on one yet, but..."
  },
  {
   "id": "S_HEvent09:528",
   "box": "say",
   "speaker": "!いく!",
   "jp": "いつか、飛行機に乗って\\n世界中を旅してみたいんだ…",
-  "en": ""
+  "en": "Someday I want to get on a plane\\nand travel all around the world..."
  },
  {
   "id": "S_HEvent09:530",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ないよ。",
-  "en": ""
+  "en": "No, never."
  },
  {
   "id": "S_HEvent09:532",
@@ -2021,13 +2021,13 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "空を飛ぶって、どんなだろうね？",
-  "en": ""
+  "en": "What do you think it's like,\\nflying through the sky?"
  },
  {
   "id": "S_HEvent09:536",
   "box": "say",
   "speaker": "!いく!",
   "jp": "きっと、気持ちいいんだろうなあ…",
-  "en": ""
+  "en": "I bet it feels wonderful..."
  }
 ]

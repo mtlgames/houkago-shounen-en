@@ -661,7 +661,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "銀玉鉄砲は、威力が弱いから\\n当たっても平気なのになあ…",
-  "en": "Silver-pellet guns are so weak,\\nit doesn't even hurt if you get hit..."
+  "en": "Pellet guns are so weak,\\nit doesn't even hurt if you get hit..."
  },
  {
   "id": "S_0020c:178",
@@ -1403,7 +1403,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "王子様風？\\n白かったら、王子様なのか？",
-  "en": "Like a prince?\\nSo if you're white, you're a prince?"
+  "en": "Like a prince? So being white\\nas a sheet makes you a prince?"
  },
  {
   "id": "S_0020c:388",
@@ -5088,7 +5088,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "そうかぁ…。そうだよなぁ",
-  "en": "I see... Well, sure he does."
+  "en": "I see... Yeah, that must be it."
  },
  {
   "id": "S_0020c:1416",
@@ -5159,7 +5159,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "こら、!co11!おさむ!!co15…。",
-  "en": "Hey there, !co11!おさむ!!co15..."
+  "en": "Now then, !co11!おさむ!!co15..."
  },
  {
   "id": "S_0020c:1436",
@@ -5393,7 +5393,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "!co11!のりこ!!co15にあげようかな～。\\nこういうの、好きそうだし。",
-  "en": "Maybe I'll give it to !co11!のりこ!!co15.\\nI bet she likes this kind of thing."
+  "en": "Maybe Mayu will give it to !co11!のりこ!!co15.\\nShe'd like this kind of thing."
  },
  {
   "id": "S_0020c:1502",
@@ -6258,7 +6258,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、はい…。",
-  "en": "Oh, yes, Dad...?"
+  "en": "Oh... Yes, Dad."
  },
  {
   "id": "S_0020c:1726",
@@ -6642,7 +6642,7 @@
   "speaker": "!はるみ!",
   "jp": "…ねぇ、なんで私には\\n教えてくれなかったの？",
   "ptr": "8f4a",
-  "en": "...Tell me, why was I the\\nonly one you didn't tell?"
+  "en": "...Why didn't you tell me about it, too?"
  },
  {
   "id": "S_0020c.ws:1688",
@@ -6826,7 +6826,7 @@
   "speaker": "!はるみ!",
   "jp": "どこへでも行っちゃえ！",
   "ptr": "91b9",
-  "en": "Go away, wherever you like!"
+  "en": "Go on, then! Go wherever you want!"
  },
  {
   "id": "S_0020c:1856",
@@ -7626,7 +7626,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、!co12神社!co15の神様にね\\n!co11!たつや!!co15が",
-  "en": "Yeah. We asked the !co12shrine!co15\\ngod to please let !co11!たつや!!co15..."
+  "en": "Yeah. !co11!たつや!!co15, we asked the\\n!co12shrine!co15 god to please let you..."
  },
  {
   "id": "S_0020c:2082",
@@ -8035,7 +8035,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ふわぁ～、ねむくなってきちゃった…",
-  "en": "*Yaaawn*... Mayu's getting sleepy..."
+  "en": "Fwaaah... Mayu's getting sleepy..."
  },
  {
   "id": "S_0020c:2196",
@@ -8356,7 +8356,7 @@
   "box": "say",
   "speaker": "",
   "jp": "　　　　～セーブについて～",
-  "en": "-- About Saving --"
+  "en": "                         About Saving"
  },
  {
   "id": "S_0020c:2286",

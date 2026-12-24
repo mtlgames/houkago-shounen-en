@@ -372,14 +372,14 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…ん？　また対戦すんのか？",
-  "en": ""
+  "en": "...Hm? You wanna play again?"
  },
  {
   "id": "S_mg_start:96",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そろそろトレーニングしたいからさ\\n今度にしようぜ。",
-  "en": ""
+  "en": "I wanna get some training in,\\nso let's do it another time."
  },
  {
   "id": "S_mg_start:98",
@@ -394,14 +394,14 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "げっ、またかよ？",
-  "en": ""
+  "en": "Yikes, again?"
  },
  {
   "id": "S_mg_start:102",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "対戦ばっかじゃつまんねえから\\nもうやめとこうぜ。",
-  "en": ""
+  "en": "Nothin' but matches gets borin',\\nso let's call it quits already."
  },
  {
   "id": "S_mg_start:104",
@@ -416,14 +416,14 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "えっ、まだ対戦やるの？",
-  "en": ""
+  "en": "Huh? You still wanna play?"
  },
  {
   "id": "S_mg_start:108",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "もう疲れちゃったよ～。\\n…また今度にしない？",
-  "en": ""
+  "en": "I'm all worn ouuut...\\nCan't we do it another time?"
  },
  {
   "id": "S_mg_start:110",
@@ -438,14 +438,14 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "え…　まだやるのかい？\\nまったく、キミも飽きないよな。",
-  "en": ""
+  "en": "Oh... You want more? Really,\\nyou never tire of this, do you?"
  },
  {
   "id": "S_mg_start:114",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "悪いけど、そんなにヒマじゃないんだ。",
-  "en": ""
+  "en": "Forgive me, but I'm not quite that idle."
  },
  {
   "id": "S_mg_start:116",
@@ -460,14 +460,14 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ま、また対戦するの…？",
-  "en": ""
+  "en": "A-another match...?"
  },
  {
   "id": "S_mg_start:120",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "なんか、疲れちゃったから…\\n…ご、ごめんね。",
-  "en": ""
+  "en": "I'm sort of tired, so... ...S-sorry."
  },
  {
   "id": "S_mg_start:122",
@@ -482,14 +482,14 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "なんだよ、!co11!おさむ!!co15！",
-  "en": ""
+  "en": "Whaddya want, !co11!おさむ!!co15!"
  },
  {
   "id": "S_mg_start:126",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "そんなに何度もお前の相手してやると\\n思ってんのか？　ガハハ！",
-  "en": ""
+  "en": "Ya think I'm gonna play ya over\\nand over like that? Gahaha!"
  },
  {
   "id": "S_mg_start:128",
@@ -504,14 +504,14 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "……またですか～？",
-  "en": ""
+  "en": "......Agaaain?"
  },
  {
   "id": "S_mg_start:132",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼく、読みたい本があるので…\\n今度にしてください。",
-  "en": ""
+  "en": "There is a book I wish to read...\\nAnother time, please."
  },
  {
   "id": "S_mg_start:134",
@@ -526,14 +526,14 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "…ふ～ん、!co11!おさむ!!co15って\\n遊ぶのが大好きなんだね。",
-  "en": ""
+  "en": "...Ohhh. You really love to play,\\ndon't you, !co11!おさむ!!co15?"
  },
  {
   "id": "S_mg_start:138",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ぼく、疲れちゃったから…\\n今日はもういいや。",
-  "en": ""
+  "en": "I got tired... I've had enough for today."
  },
  {
   "id": "S_mg_start:140",
@@ -548,14 +548,14 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "えっ！　まだやるの…？\\nあんたって、そういうとこあるよね～。",
-  "en": ""
+  "en": "Huh!? You still wanna play...?\\nThat's just like you, isn't it?"
  },
  {
   "id": "S_mg_start:144",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あたし、飽きちゃったから\\n今日はもうおしまい。",
-  "en": ""
+  "en": "I'm sick of it, so that's it for today."
  },
  {
   "id": "S_mg_start:146",
@@ -570,14 +570,14 @@
   "box": "choice",
   "jp": "スー消し（レース）",
   "ptr": "55a4",
-  "en": ""
+  "en": "Car Erasers (Race)"
  },
  {
   "id": "S_mg_start.ws:fce",
   "box": "choice",
   "jp": "スー消し（すもう）",
   "ptr": "55a6",
-  "en": ""
+  "en": "Car Erasers (Sumo)"
  },
  {
   "id": "S_mg_start.ws:fe8",
@@ -592,7 +592,7 @@
   "box": "choice",
   "jp": "めんこ",
   "ptr": "55d4",
-  "en": ""
+  "en": "Menko"
  },
  {
   "id": "S_mg_start.ws:100a",
@@ -664,7 +664,7 @@
   "speaker": "!あつし!",
   "jp": "おっ、俺と対戦するか？",
   "ptr": "3409",
-  "en": ""
+  "en": "Oh, you wanna take me on?"
  },
  {
   "id": "S_mg_start.ws:1048",
@@ -680,21 +680,21 @@
   "speaker": "!あつし!",
   "jp": "どれで対戦するんだ？",
   "ptr": "3427",
-  "en": ""
+  "en": "What're we playing?"
  },
  {
   "id": "S_mg_start:148",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "じゃあ、対戦に使う\\n!co13マシン!co15を選んでくれよ。",
-  "en": ""
+  "en": "Okay, pick the !co13machine!co15 you're gonna use."
  },
  {
   "id": "S_mg_start:150",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "じゃあ、対戦に使う\\n!co13めんこ!co15を選んでくれよ。",
-  "en": ""
+  "en": "Okay, pick the !co13menko!co15 you're gonna use."
  },
  {
   "id": "S_mg_start:152",
@@ -717,7 +717,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（う～ん…　いまは\\n　やめといたほうがいいかな）",
-  "en": ""
+  "en": "(Hmm... Maybe I'd better not right now.)"
  },
  {
   "id": "S_mg_start.ws:1068",
@@ -733,7 +733,7 @@
   "speaker": "!かずゆき!",
   "jp": "おっ、いいね。対戦しようぜ！",
   "ptr": "3551",
-  "en": ""
+  "en": "Ooh, nice! Let's have a match!"
  },
  {
   "id": "S_mg_start.ws:1092",
@@ -749,21 +749,21 @@
   "speaker": "!かずゆき!",
   "jp": "好きなの選んでいいぜ。",
   "ptr": "356f",
-  "en": ""
+  "en": "Take your pick, pal."
  },
  {
   "id": "S_mg_start:158",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "んじゃ、!co13マシン!co15はどれを使うんだ？",
-  "en": ""
+  "en": "So, which !co13machine!co15 are ya gonna use?"
  },
  {
   "id": "S_mg_start:160",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "んじゃ、!co13めんこ!co15はどれを使うんだ",
-  "en": ""
+  "en": "So, which !co13menko!co15 are ya gonna use?"
  },
  {
   "id": "S_mg_start:162",
@@ -803,7 +803,7 @@
   "speaker": "!よしお!",
   "jp": "え、ぼくと対戦するの？",
   "ptr": "368d",
-  "en": ""
+  "en": "Huh? You're gonna play against me?"
  },
  {
   "id": "S_mg_start.ws:10d8",
@@ -819,21 +819,21 @@
   "speaker": "!よしお!",
   "jp": "じゃあ…　どれにする？",
   "ptr": "36ab",
-  "en": ""
+  "en": "Okay... Which one do you wanna play?"
  },
  {
   "id": "S_mg_start:168",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…えっと、じゃあ\\n対戦に使う!co13マシン!co15を選んでね。",
-  "en": ""
+  "en": "...Um, okay, pick the !co13machine!co15 you want to use."
  },
  {
   "id": "S_mg_start:170",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…えっと、じゃあ\\n対戦に使う!co13めんこ!co15を選んでね。",
-  "en": ""
+  "en": "...Um, okay, pick the !co13menko!co15 you want to use."
  },
  {
   "id": "S_mg_start:172",
@@ -873,7 +873,7 @@
   "speaker": "!ひでき!",
   "jp": "対戦？　あんまりキミの相手をしてる\\n時間はないんだけどなあ…",
   "ptr": "37d8",
-  "en": ""
+  "en": "A match? I haven't much time\\nto spend on you, you know..."
  },
  {
   "id": "S_mg_start.ws:1140",
@@ -889,21 +889,21 @@
   "speaker": "!ひでき!",
   "jp": "まあ、ちょっとだけならいいか。\\n…どれで遊ぶんだい？",
   "ptr": "37f6",
-  "en": ""
+  "en": "Well, I suppose I can spare a moment.\\n...What shall we play?"
  },
  {
   "id": "S_mg_start:178",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミは、どんな!co13マシン!co15を\\n持ってるんだい？",
-  "en": ""
+  "en": "And what sort of !co13machine!co15 do you have?"
  },
  {
   "id": "S_mg_start:180",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミは、どんな!co13めんこ!co15を\\n持ってるんだい？",
-  "en": ""
+  "en": "And what sort of !co13menko!co15 do you have?"
  },
  {
   "id": "S_mg_start:182",
@@ -943,7 +943,7 @@
   "speaker": "!だいすけ!",
   "jp": "ぼ、ぼくと対戦するの…？\\n弱いけどいい？",
   "ptr": "3923",
-  "en": ""
+  "en": "Y-you want to play me...?\\nI'm no good at it, is that okay?"
  },
  {
   "id": "S_mg_start.ws:11b2",
@@ -959,14 +959,14 @@
   "speaker": "!だいすけ!",
   "jp": "わ、分かった…　どれにする？",
   "ptr": "3941",
-  "en": ""
+  "en": "O-okay... Which one do you want?"
  },
  {
   "id": "S_mg_start:188",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "が、がんばるぞ…",
-  "en": ""
+  "en": "I-I'll do my best..."
  },
  {
   "id": "S_mg_start:190",
@@ -1014,7 +1014,7 @@
   "speaker": "!たけし!",
   "jp": "…お前、オレと対戦すんのかよ。\\n勝てると思ってんのか？",
   "ptr": "3a6e",
-  "en": ""
+  "en": "...You wanna take me on?\\nYa think ya can win?"
  },
  {
   "id": "S_mg_start.ws:121c",
@@ -1030,14 +1030,14 @@
   "speaker": "!たけし!",
   "jp": "ふ～ん…　じゃあ\\nどれにするか選べよ。",
   "ptr": "3a8c",
-  "en": ""
+  "en": "Hmmm... Okay, pick your game."
  },
  {
   "id": "S_mg_start:198",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ま、どれにしても\\n勝つのはオレだけどな。",
-  "en": ""
+  "en": "Well, whichever ya pick,\\nI'm gonna be the one who wins."
  },
  {
   "id": "S_mg_start:200",
@@ -1085,7 +1085,7 @@
   "speaker": "!ともひろ!",
   "jp": "対戦ですか？　いいですね。",
   "ptr": "3bbb",
-  "en": ""
+  "en": "A match? That sounds good."
  },
  {
   "id": "S_mg_start.ws:1274",
@@ -1101,21 +1101,21 @@
   "speaker": "!ともひろ!",
   "jp": "そうこなくっちゃ！　何にするかは\\n!co11!おさむ!!co15が選んでいいですよ。",
   "ptr": "3bd9",
-  "en": ""
+  "en": "That is the spirit!\\nYou may choose what we play, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_start:208",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15、!co13マシン!co15選びは\\n勝負のカギですよ。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, your choice of\\n!co13machine!co15 is the key to the match."
  },
  {
   "id": "S_mg_start:210",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15、!co13めんこ!co15選びは\\n勝負のカギですよ。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, your choice of\\n!co13menko!co15 is the key to the match."
  },
  {
   "id": "S_mg_start:212",
@@ -1155,7 +1155,7 @@
   "speaker": "!いく!",
   "jp": "ぼくと対戦するの？",
   "ptr": "3d08",
-  "en": ""
+  "en": "You want to play me...?"
  },
  {
   "id": "S_mg_start.ws:12e4",
@@ -1171,21 +1171,21 @@
   "speaker": "!いく!",
   "jp": "いいけど…　ぼく\\nスー消しのほうが得意かな。",
   "ptr": "3d26",
-  "en": ""
+  "en": "Okay... But I think I'm better at car erasers."
  },
  {
   "id": "S_mg_start:218",
   "box": "say",
   "speaker": "!いく!",
   "jp": "!co13マシン!co15は、選ばなくていいの？",
-  "en": ""
+  "en": "Don't you need to pick a !co13machine!co15...?"
  },
  {
   "id": "S_mg_start:220",
   "box": "say",
   "speaker": "!いく!",
   "jp": "!co13めんこ!co15は、選ばなくていいの？",
-  "en": ""
+  "en": "Don't you need to pick a !co13menko!co15...?"
  },
  {
   "id": "S_mg_start:222",
@@ -1216,28 +1216,28 @@
   "box": "say",
   "speaker": "!たつや!",
   "jp": "あ、ごめんね。",
-  "en": ""
+  "en": "Oh, I'm sorry."
  },
  {
   "id": "S_mg_start:230",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ボク、そういう遊びは\\nやったことがないから…",
-  "en": ""
+  "en": "I've never played games like that, you see..."
  },
  {
   "id": "S_mg_start:232",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃん、まゆと遊びたいの？\\nめずらしい～。",
-  "en": ""
+  "en": "Onii-chan, you wanna play\\nwith Mayu? That's a first!"
  },
  {
   "id": "S_mg_start:234",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "遊んであげてもいいけど\\nお人形さん持ってきてよねー。",
-  "en": ""
+  "en": "Mayu'll play with you, but you\\ngotta bring your dollies, okaaay?"
  },
  {
   "id": "S_mg_start:236",
@@ -1260,14 +1260,14 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "あ、あたし…　そういうの\\nよく分かんない…",
-  "en": ""
+  "en": "U-um... I don't really get those things..."
  },
  {
   "id": "S_mg_start:242",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "またそんなので遊んでるの？\\n男子って、子供だよね～。",
-  "en": ""
+  "en": "Are you playing with those things again?\\nBoys really are such babies."
  },
  {
   "id": "S_mg_start:244",
@@ -1290,35 +1290,35 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "あの、ごめんね。\\nそういうの、私はよくわからないから…",
-  "en": ""
+  "en": "Um, I'm sorry. I don't really\\nunderstand those things..."
  },
  {
   "id": "S_mg_start:250",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そうだよね。",
-  "en": ""
+  "en": "Y-yeah, I guess not."
  },
  {
   "id": "S_mg_start:252",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "…あ、そうだ。\\nさっきね、!co12あられ屋!co15のクジで",
-  "en": ""
+  "en": "...Oh, that's right. Just now,\\nin the prize draw at !co12Arareya!co15,"
  },
  {
   "id": "S_mg_start:254",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "「なんとか消しゴム」が\\n当たったんだけど…",
-  "en": ""
+  "en": "I won a \"something-or-other eraser\"..."
  },
  {
   "id": "S_mg_start:256",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "!co11!おさむ!!co15、いる？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, would you like it?"
  },
  {
   "id": "S_mg_start:258",
@@ -1333,28 +1333,28 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "これ、!co13ガチャだま!co15に入ってない\\nめずらしい!co13マシン!co15だよ！",
-  "en": ""
+  "en": "This is a rare !co13machine!co15!\\nYou can't get it as a !co13capsule toy!co15!"
  },
  {
   "id": "S_mg_start:262",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "すごいよ、!co11!はるみ!!co15！\\nボクにくれるの…？",
-  "en": ""
+  "en": "Wow, !co11!はるみ!!co15! Can I really have it...?"
  },
  {
   "id": "S_mg_start:264",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "うん、あげる。\\n私はいらないから。",
-  "en": ""
+  "en": "Yes, it's yours. I don't need it."
  },
  {
   "id": "S_mg_start:266",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やった！　ありがとう～！！",
-  "en": ""
+  "en": "Yesss! Thank you!!"
  },
  {
   "id": "S_mg_start:268",
@@ -1377,21 +1377,21 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "…それ、学校には\\n持ってきたらダメだからね。",
-  "en": ""
+  "en": "...You mustn't bring those\\nto school, understand?"
  },
  {
   "id": "S_mg_start:274",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "男の子の遊びって、単純だよね。",
-  "en": ""
+  "en": "Boys' games are so simple."
  },
  {
   "id": "S_mg_start:276",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…ま、単純だから\\nおもしろいのかもしれないけど。",
-  "en": ""
+  "en": "...Well, perhaps they are fun\\nprecisely because they are simple."
  },
  {
   "id": "S_mg_start:278",
@@ -1415,7 +1415,7 @@
   "speaker": "!せつこ!",
   "jp": "えっ、あたしと勝負するの？",
   "ptr": "416c",
-  "en": ""
+  "en": "Huh? You wanna take me on?"
  },
  {
   "id": "S_mg_start.ws:1358",
@@ -1431,21 +1431,21 @@
   "speaker": "!せつこ!",
   "jp": "…しかたない、相手してやるか。\\nあたし、めんこだったら自信あるよ。",
   "ptr": "418a",
-  "en": ""
+  "en": "...Oh, all right, I'll play ya.\\nIf it's menko, I'm pretty sure of myself!"
  },
  {
   "id": "S_mg_start:280",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "えっと、じゃあ\\n対戦に使う!co13マシン!co15を選んでよ。",
-  "en": ""
+  "en": "Lemme see, pick the !co13machine!co15 you're gonna use!"
  },
  {
   "id": "S_mg_start:282",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "えっと、じゃあ\\n対戦に使う!co13めんこ!co15を選んでよ。",
-  "en": ""
+  "en": "Lemme see, pick the !co13menko!co15 you're gonna use!"
  },
  {
   "id": "S_mg_start:284",
@@ -1476,21 +1476,21 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "う～ん、あんまり興味ないなあ…",
-  "en": ""
+  "en": "Hmmm, that's not really my thing..."
  },
  {
   "id": "S_mg_start:292",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…父さんも子供のころは\\n色んな遊びをしたもんだ。",
-  "en": ""
+  "en": "...Your dad played all sorts of\\ngames as a boy, too, you know."
  },
  {
   "id": "S_mg_start:294",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "!co11!おさむ!!co15、遊ぶのはかまわないが\\nちゃんと勉強もするんだぞ。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, I don't mind you playing,\\nbut be sure to study, too."
  },
  {
   "id": "S_mg_start:296",
@@ -1505,7 +1505,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…よし、じゃあ\\nたまには父さんと遊ぶか！",
-  "en": ""
+  "en": "...All right, how about a\\ngame with your dad for once!"
  },
  {
   "id": "S_mg_start:300",
@@ -1529,7 +1529,7 @@
   "speaker": "!お父さん!",
   "jp": "!co11!おさむ!!co15、父さんと勝負だ！",
   "ptr": "4344",
-  "en": ""
+  "en": "!co11!おさむ!!co15, it's you against your dad!"
  },
  {
   "id": "S_mg_start.ws:13d6",
@@ -1545,7 +1545,7 @@
   "speaker": "!お父さん!",
   "jp": "父さんと勝負するか？",
   "ptr": "435b",
-  "en": ""
+  "en": "Want to take on your dad?"
  },
  {
   "id": "S_mg_start.ws:13f8",
@@ -1561,14 +1561,14 @@
   "speaker": "!お父さん!",
   "jp": "何で遊ぶんだ？",
   "ptr": "4379",
-  "en": ""
+  "en": "What'll we play?"
  },
  {
   "id": "S_mg_start:302",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ふふふ、なんだか\\n楽しくなってきたなあ！",
-  "en": ""
+  "en": "Heh heh heh, now this is getting fun!"
  },
  {
   "id": "S_mg_start:304",
@@ -1599,14 +1599,14 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…こら、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "...Now look here, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_start:312",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "こんな時間に遊んでばっかりいると\\n母さんに怒られるぞ。",
-  "en": ""
+  "en": "Keep playing around at this hour and\\nyour mom will give you a scolding."
  },
  {
   "id": "S_mg_start:314",
@@ -1621,7 +1621,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ふふ、また休みの日にでも\\n一緒に遊ぼうな。",
-  "en": ""
+  "en": "Heh heh, let's play together\\nagain on my next day off."
  },
  {
   "id": "S_mg_start:318",
@@ -1644,20 +1644,20 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "遊んでばっかりいないで\\nちゃんと宿題もやりなさいね。",
-  "en": ""
+  "en": "Don't just play all the time.\\nDo your homework properly, too."
  },
  {
   "id": "S_mg_start:324",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!おさむ!!co15、オモチャは学校に\\n持ってきてはいけませんよ。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, you mustn't bring toys to school."
  },
  {
   "id": "S_mg_start:326",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（いまは遊んでる場合じゃないや…）",
-  "en": ""
+  "en": "(This is no time to be playing...)"
  }
 ]

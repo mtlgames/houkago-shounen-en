@@ -372,112 +372,112 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ここ…　!wa030だな。",
-  "en": ""
+  "en": "This... !wa030is it, huh."
  },
  {
   "id": "S_0300:96",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、そうみたいだね…",
-  "en": ""
+  "en": "Yeah, I think so..."
  },
  {
   "id": "S_0300:98",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ひぇぇぇ～～、なんだか、ブキミな風…",
-  "en": ""
+  "en": "Eeeek, what a creepy wiiind..."
  },
  {
   "id": "S_0300:100",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ちょっと…　寒くない？",
-  "en": ""
+  "en": "...Isn't it... kind of cold?"
  },
  {
   "id": "S_0300:102",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "き、気のせいだろ？",
-  "en": ""
+  "en": "I-it's just your imagination, okay?"
  },
  {
   "id": "S_0300:104",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんか…　!wa030出そうな…　!wa030フンイキ…",
-  "en": ""
+  "en": "Feels like... !wa030somethin's gonna... !wa030pop out..."
  },
  {
   "id": "S_0300:106",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "や、やめてよぉ、!co11!かずゆき!!co15～！ \\nねぇ、もう帰らない？",
-  "en": ""
+  "en": "Q-quit it, !co11!かずゆき!!co15! Hey,\\ncan't we go home nooow?"
  },
  {
   "id": "S_0300:108",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "もう、探検、十分だと思うけど？",
-  "en": ""
+  "en": "I think we've done plenty\\nof exploring, don't youuu?"
  },
  {
   "id": "S_0300:110",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "何バカなこと言ってんだよ。\\nせっかく、ここまで来たんじゃないか。",
-  "en": ""
+  "en": "Don't talk stupid.\\nWe came all this way, didn't we?"
  },
  {
   "id": "S_0300:112",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そうだよ、そんなことじゃ\\n!co11カワブチ隊長!co15みたいになれないぞ！",
-  "en": ""
+  "en": "Yeah, you'll never be like !co11Captain\\nKawabuchi!co15 with that attitude!"
  },
  {
   "id": "S_0300:114",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "べ、別になりたくないってば…",
-  "en": ""
+  "en": "I-I never said I wanted to beee..."
  },
  {
   "id": "S_0300:116",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…大丈夫だよ、!co11!よしお!!co15\\nみんな一緒なんだから。",
-  "en": ""
+  "en": "...It's okay, !co11!よしお!!co15. We're all here together."
  },
  {
   "id": "S_0300:118",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そ、そりゃぁそうだけど…\\n…!co11!おさむ!!co15、怖くないの？",
-  "en": ""
+  "en": "W-well, yeah, but...\\n...!co11!おさむ!!co15, aren't you scared?"
  },
  {
   "id": "S_0300:120",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　まぁ…ちょっと怖いけど\\nでも、せっかくここまで来たんだし…",
-  "en": ""
+  "en": "Huh? Well... a little,\\nbut we did come all this way..."
  },
  {
   "id": "S_0300:122",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うう…、いやだなぁ…。",
-  "en": ""
+  "en": "Uuugh... I don't like thiiis..."
  },
  {
   "id": "S_0300:124",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よし、じゃあ行くぜ！",
-  "en": ""
+  "en": "All right, let's go!"
  },
  {
   "id": "S_0300:126",
@@ -508,7 +508,7 @@
   "speaker": "!あつし!",
   "jp": "おい…　!co11!よしお!!co15\\nあんまりくっつくなって。",
   "ptr": "365e",
-  "en": ""
+  "en": "Hey... !co11!よしお!!co15, quit clinging to me."
  },
  {
   "id": "S_0300.ws:1054",
@@ -524,7 +524,7 @@
   "speaker": "!あつし!",
   "jp": "気持ち悪いな…",
   "ptr": "3672",
-  "en": ""
+  "en": "It's creepy..."
  },
  {
   "id": "S_0300.ws:106e",
@@ -540,7 +540,7 @@
   "speaker": "!よしお!",
   "jp": "だ、だって…。\\n!co11!おさむ!!co15、手を握ってもいい？",
   "ptr": "368f",
-  "en": ""
+  "en": "B-but... !co11!おさむ!!co15, can I hold your hand?"
  },
  {
   "id": "S_0300:128",
@@ -562,98 +562,98 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そうかぁ…、ひょっとして\\nこの!co12トンネル!co15…？",
-  "en": ""
+  "en": "Oh, yeah... This !co12tunnel!co15, could it be...?"
  },
  {
   "id": "S_0300:132",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "どうしたの？　!co11!かずゆき!!co15？",
-  "en": ""
+  "en": "What's up, !co11!かずゆき!!co15?"
  },
  {
   "id": "S_0300:134",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "いや、今ふっと思い出したんだけどな。\\nこの!co12トンネル!co15、ひょっとして前に",
-  "en": ""
+  "en": "Nah, somethin' just came back to me.\\nThis !co12tunnel!co15... It might be the one"
  },
  {
   "id": "S_0300:136",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "父ちゃんが言ってたヤツじゃないか\\nと思ってな。",
-  "en": ""
+  "en": "my dad told me about once."
  },
  {
   "id": "S_0300:138",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "お前の父ちゃんが？",
-  "en": ""
+  "en": "Your dad?"
  },
  {
   "id": "S_0300:140",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "うん…。それがさ…",
-  "en": ""
+  "en": "Yeah... Y'see..."
  },
  {
   "id": "S_0300:142",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "昔、!co12昭和町のトンネル!co15で事故が\\nあってな。",
-  "en": ""
+  "en": "A long time ago, there was an\\naccident in a !co12tunnel in Showa-cho!co15."
  },
  {
   "id": "S_0300:144",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "何人もの人が生き埋めになったって\\n話よぉー。",
-  "en": ""
+  "en": "They say a whole buncha\\npeople got buried alive..."
  },
  {
   "id": "S_0300:146",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ええ～？　!wa060そ!wa010そ!wa010そ!wa010そ、それが!wa010\\nこの!co12トンネル!co15だっていうのぉ？",
-  "en": ""
+  "en": "Whaaat? !wa060Y-!wa010y-!wa010y-!wa010you mean it was!wa010 this !co12tunnel!co15!?"
  },
  {
   "id": "S_0300:148",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "いや、わかんねーけどさぁ。",
-  "en": ""
+  "en": "Nah, I dunno for sure."
  },
  {
   "id": "S_0300:150",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "その事故があってから、!co12トンネル!co15\\n入れなくなったっていうから…。",
-  "en": ""
+  "en": "But after that accident, they say nobody\\ncould go in the !co12tunnel!co15 anymore..."
  },
  {
   "id": "S_0300:152",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "やっぱり、この!co12トンネル!co15ってことかぁ？",
-  "en": ""
+  "en": "So it's gotta be this !co12tunnel!co15, huh?"
  },
  {
   "id": "S_0300:154",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぎゃぁ～～、早く帰ろう\\n帰ろうよ!co11!おさむ!!co15！",
-  "en": ""
+  "en": "Eeeeek! Let's go home, quick!\\nLet's go home, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0300:156",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ちょっと!co11!よしお!!co15\\nひっぱらないでよぉー！",
-  "en": ""
+  "en": "Hey, !co11!よしお!!co15, don't pull on me!"
  },
  {
   "id": "S_0300.ws:10c2",
@@ -667,42 +667,42 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "おい…　なんだこれ。",
-  "en": ""
+  "en": "Hey... What's this?"
  },
  {
   "id": "S_0300:160",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "絵が描いてあるね。",
-  "en": ""
+  "en": "It's a drawing."
  },
  {
   "id": "S_0300:162",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "大人が描いたようには見えないな…",
-  "en": ""
+  "en": "Doesn't look like a grown-up drew it..."
  },
  {
   "id": "S_0300:164",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "イタズラ描き…？",
-  "en": ""
+  "en": "Is it a doodle...?"
  },
  {
   "id": "S_0300:166",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そうみたいだな…",
-  "en": ""
+  "en": "Looks like it..."
  },
  {
   "id": "S_0300:168",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんで、こんな所に…",
-  "en": ""
+  "en": "What's it doin' in a place like this...?"
  },
  {
   "id": "S_0300.ws:10d6",
@@ -725,7 +725,7 @@
   "speaker": "!おさむ!",
   "jp": "う～ん、この!co12トンネル!co15、どこまで\\n続くんだろう…",
   "ptr": "3d7d",
-  "en": ""
+  "en": "Hmm, I wonder how far this !co12tunnel!co15 goes..."
  },
  {
   "id": "S_0300.ws:112c",
@@ -741,28 +741,28 @@
   "speaker": "!よしお!",
   "jp": "ぼく…　!wa015もう帰りたい。",
   "ptr": "3da0",
-  "en": ""
+  "en": "I... !wa015I wanna go home nooow."
  },
  {
   "id": "S_0300:170",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…帰ってもいいけど\\n!co11!よしお!!co15１人で帰れよ？",
-  "en": ""
+  "en": "...You can go home, but you're\\ngoin' by yourself, !co11!よしお!!co15."
  },
  {
   "id": "S_0300:172",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "えっ！　!wa015１人で帰れるわけないよ…！",
-  "en": ""
+  "en": "What!? !wa015I can't go home by myseeelf...!"
  },
  {
   "id": "S_0300:174",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "じゃあ、一緒に行くしかないな。",
-  "en": ""
+  "en": "Then you've got no choice\\nbut to come with us."
  },
  {
   "id": "S_0300:176",
@@ -777,7 +777,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぎゃ～っ！！",
-  "en": ""
+  "en": "GYAAAAH!!"
  },
  {
   "id": "S_0300:180",
@@ -791,21 +791,21 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "な、なんだよ…！",
-  "en": ""
+  "en": "Wh-what the heck...!?"
  },
  {
   "id": "S_0300:184",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "く…　首に…何か…！\\n死ぬ！死んじゃう！",
-  "en": ""
+  "en": "M... my neck... Something...!\\nI'm dying! I'm gonna diiie!"
  },
  {
   "id": "S_0300:186",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ころされる～～～～！",
-  "en": ""
+  "en": "It's gonna kiiill meee!"
  },
  {
   "id": "S_0300:188",
@@ -819,35 +819,35 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…天井から水が\\n落ちてきただけじゃないのか…？",
-  "en": ""
+  "en": "...Wasn't that just water\\ndripping from the ceiling...?"
  },
  {
   "id": "S_0300:192",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "へ…？",
-  "en": ""
+  "en": "Huh...?"
  },
  {
   "id": "S_0300:194",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あ………\\nほんとだ…",
-  "en": ""
+  "en": "Oh......... You're right..."
  },
  {
   "id": "S_0300:196",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なんだぁ!co11!よしお!!co15\\n驚かさないでよぉー。",
-  "en": ""
+  "en": "Oh, come on, !co11!よしお!!co15.\\nDon't scare us like that!"
  },
  {
   "id": "S_0300:198",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "びくびくしてるからだよ！",
-  "en": ""
+  "en": "That's what you get for bein' so jumpy!"
  },
  {
   "id": "S_0300:200",
@@ -862,7 +862,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "………おさわがせしました…",
-  "en": ""
+  "en": ".........S-sorry for the fuss..."
  },
  {
   "id": "S_0300.ws:1200",
@@ -892,14 +892,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "こういうところに、けっこう\\nいいものが落ちてたりするんだよね～。",
-  "en": ""
+  "en": "You know, there's often good\\nstuff lying around in places like this."
  },
  {
   "id": "S_0300:210",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あっ、何か発見！",
-  "en": ""
+  "en": "...Oh, I found something!"
  },
  {
   "id": "S_0300:212",
@@ -914,41 +914,41 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…!co11!かずゆき!!co15、いつの間に\\n隠したんだろう？",
-  "en": ""
+  "en": "...When did !co11!かずゆき!!co15 hide it here?"
  },
  {
   "id": "S_0300:216",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "他にも何か、めずらしいもの\\n落ちてないかな～。",
-  "en": ""
+  "en": "I wonder if there's anything\\nelse unusual lying around."
  },
  {
   "id": "S_0300:218",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…う～ん、そんなにいくつも\\n落ちてるわけないか。",
-  "en": ""
+  "en": "...Hmm, I guess there wouldn't\\nbe that many of them."
  },
  {
   "id": "S_0300:220",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "こういうところに、何かいいものが\\n落ちてたりしないかなあ…？",
-  "en": ""
+  "en": "I wonder if there's anything good\\nlying around in a place like this..."
  },
  {
   "id": "S_0300:222",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あっ！　なんか光ったぞ！",
-  "en": ""
+  "en": "...Oh! Something sparkled!"
  },
  {
   "id": "S_0300:224",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "な、なんだ…　ただのガラスかあ…。",
-  "en": ""
+  "en": "Aw, wh-what...? It's just glass..."
  }
 ]

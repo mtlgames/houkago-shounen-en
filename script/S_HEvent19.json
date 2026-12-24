@@ -372,21 +372,21 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "!co11!おさむ!!co15、あんまり\\n遅くならないうちに帰ってくるんだぞ。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, see that you come\\nhome before it gets too late."
  },
  {
   "id": "S_HEvent19:96",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "お父さん。なんか買いに来たの？",
-  "en": ""
+  "en": "Dad! Did you come to buy something?"
  },
  {
   "id": "S_HEvent19:98",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…あ、!co11!おさむ!!co15か。\\nちょっとタバコをな。",
-  "en": ""
+  "en": "...Oh, it's you, !co11!おさむ!!co15. Just some cigarettes."
  },
  {
   "id": "S_HEvent19:100",
@@ -401,7 +401,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "たまには、旅行もいいかもな…",
-  "en": ""
+  "en": "A trip might be nice, once in a while..."
  },
  {
   "id": "S_HEvent19:104",
@@ -456,84 +456,84 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "!co11!おさむ!!co15、もうそろそろ\\n寝たらどうだ…？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, isn't it about time you went to bed...?"
  },
  {
   "id": "S_HEvent19:118",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "そろそろ寝るか…",
-  "en": ""
+  "en": "Time to turn in, I guess..."
  },
  {
   "id": "S_HEvent19:120",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…なんだ、まだ起きてたのか？",
-  "en": ""
+  "en": "...What, are you still up?"
  },
  {
   "id": "S_HEvent19:122",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ほらほら、子どもは早く寝なさい。",
-  "en": ""
+  "en": "Come on, now, children should be off to bed."
  },
  {
   "id": "S_HEvent19:124",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "は、はーい…",
-  "en": ""
+  "en": "O-okay..."
  },
  {
   "id": "S_HEvent19:126",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "このコマーシャル、おもしろいな…",
-  "en": ""
+  "en": "This commercial's a funny one..."
  },
  {
   "id": "S_HEvent19:128",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "…そろそろ、ピッチャー交代だな。",
-  "en": ""
+  "en": "...About time they changed pitchers."
  },
  {
   "id": "S_HEvent19:130",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "う～ん…　ここで代打か…",
-  "en": ""
+  "en": "Hmm... A pinch hitter, at this point...?"
  },
  {
   "id": "S_HEvent19:132",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "今年は、どこが優勝するかな…",
-  "en": ""
+  "en": "I wonder who'll win the pennant this year..."
  },
  {
   "id": "S_HEvent19:134",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "そろそろ…　引っ越しの準備\\nしとかないとな。",
-  "en": ""
+  "en": "We'd better start...\\ngetting ready for the move soon."
  },
  {
   "id": "S_HEvent19:136",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "これにて、一件落着～。",
-  "en": ""
+  "en": "And with that, the case is clooosed!"
  },
  {
   "id": "S_HEvent19:138",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "はっはっは。",
-  "en": ""
+  "en": "Ha ha ha."
  },
  {
   "id": "S_HEvent19:140",
@@ -548,49 +548,49 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（…お父さん、酔ってる？）",
-  "en": ""
+  "en": "(...Is Dad drunk?)"
  },
  {
   "id": "S_HEvent19:144",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "今日もいっぱい遊んできたか？",
-  "en": ""
+  "en": "Did you get plenty of playing done today?"
  },
  {
   "id": "S_HEvent19:146",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "!co11!おさむ!!co15…この町が好きか？",
-  "en": ""
+  "en": "!co11!おさむ!!co15... Do you like this town?"
  },
  {
   "id": "S_HEvent19:148",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "この家にも\\nもうだいぶ住んでるなぁ…",
-  "en": ""
+  "en": "We've been living in this house\\na good long while now, too..."
  },
  {
   "id": "S_HEvent19:150",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "う～ん…、どこにしまったかなぁ？",
-  "en": ""
+  "en": "Hmmm... Now where did I put that?"
  },
  {
   "id": "S_HEvent19:152",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "そういや昔…\\nどっかへ持って行ったような…",
-  "en": ""
+  "en": "Come to think of it, way back when...\\nI believe I took it off somewhere..."
  },
  {
   "id": "S_HEvent19:154",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "しかたないんだよ\\n!co11!おさむ!!co15…",
-  "en": ""
+  "en": "It can't be helped, !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent19:156",
@@ -605,7 +605,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "!co11!おさむ!!co15…\\nそんなにしょげるなよ…",
-  "en": ""
+  "en": "!co11!おさむ!!co15... Don't be so\\ndown in the dumps, son..."
  },
  {
   "id": "S_HEvent19:160",
@@ -620,7 +620,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "なあ、!co11!おさむ!!co15。\\n今日もいい天気だったなぁ…",
-  "en": ""
+  "en": "You know, !co11!おさむ!!co15, it was\\nanother fine day today..."
  },
  {
   "id": "S_HEvent19:164",
@@ -635,133 +635,133 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "!co11!まゆみ!!co15は、まだ落ち込んでるのか…\\nそうか…",
-  "en": ""
+  "en": "So !co11!まゆみ!!co15's still feeling low... I see..."
  },
  {
   "id": "S_HEvent19:168",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "!co11!まゆみ!!co15のことは…\\n母さんにまかせたほうがいいのかなぁ…",
-  "en": ""
+  "en": "Maybe !co11!まゆみ!!co15 is best left to your mom..."
  },
  {
   "id": "S_HEvent19:170",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "もう夏だな…",
-  "en": ""
+  "en": "Summer's here already..."
  },
  {
   "id": "S_HEvent19:172",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "今日は暑いな…",
-  "en": ""
+  "en": "It's a hot one today..."
  },
  {
   "id": "S_HEvent19:174",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "お前たちも、いつのまにか\\n大きくなってたんだなぁ…",
-  "en": ""
+  "en": "You two sure got big while I wasn't looking..."
  },
  {
   "id": "S_HEvent19:176",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "すまんな\\n大人の都合で振り回して…",
-  "en": ""
+  "en": "I'm sorry, son. You kids get dragged\\naround for grown-up reasons..."
  },
  {
   "id": "S_HEvent19:178",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "男の友情ってやつに、距離は関係ない\\nどこにいたって変らない…",
-  "en": ""
+  "en": "Distance means nothing to men's friendship.\\nIt stays the same wherever you are..."
  },
  {
   "id": "S_HEvent19:180",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "って、父さんは思うんだ。",
-  "en": ""
+  "en": "At least, that's what your dad thinks."
  },
  {
   "id": "S_HEvent19:182",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "親友ってのは、何年ぶりかに会っても\\nすぐに昔みたいに話せるもんだぞ。",
-  "en": ""
+  "en": "With a best friend, you can meet\\nafter years and talk just like old times."
  },
  {
   "id": "S_HEvent19:184",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ふしぎだよなぁ…",
-  "en": ""
+  "en": "It's a funny thing, isn't it..."
  },
  {
   "id": "S_HEvent19:186",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "先生から、みんなに言ってもらったか…",
-  "en": ""
+  "en": "So your teacher told everybody for you..."
  },
  {
   "id": "S_HEvent19:188",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "じゃあ、みんなにきちんと\\nお別れ言っとかないとな。",
-  "en": ""
+  "en": "Then you'd better say a\\nproper goodbye to them all."
  },
  {
   "id": "S_HEvent19:190",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "先生にも、ちゃんとお別れを\\n言っておくんだぞ…",
-  "en": ""
+  "en": "And be sure to say a proper\\ngoodbye to your teacher, too..."
  },
  {
   "id": "S_HEvent19:192",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "う～ん…　子供だけで冒険か～。",
-  "en": ""
+  "en": "Hmmm... An adventure with just you kids, eh?"
  },
  {
   "id": "S_HEvent19:194",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "やっぱり、男の子はそうじゃないとな！\\nはははは！",
-  "en": ""
+  "en": "Now that's how a boy should be! Ha ha ha ha!"
  },
  {
   "id": "S_HEvent19:196",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "お父さんも子供の頃は\\nいろいろやったけど…",
-  "en": ""
+  "en": "Your dad got up to all sorts\\nof things as a boy, too, but..."
  },
  {
   "id": "S_HEvent19:198",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "親になると、心配になるもんだなぁ。\\nう～む…",
-  "en": ""
+  "en": "Once you're a parent,\\nyou do get to worrying. Hmmm..."
  },
  {
   "id": "S_HEvent19:200",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "!co111!おさむ!!co15、あんまり\\n無茶はするなよ？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, don't do anything\\ntoo reckless, all right?"
  },
  {
   "id": "S_HEvent19:202",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "今日も、母さんのごはん\\nおいしかったなあ。",
-  "en": ""
+  "en": "Mom's cooking was mighty good again today."
  },
  {
   "id": "S_HEvent19:204",
@@ -776,42 +776,42 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あれ、お父さん。どこか行ってたの？",
-  "en": ""
+  "en": "...Huh? Dad, did you go somewhere?"
  },
  {
   "id": "S_HEvent19:208",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "え？　あ、ああ…　ちょっと\\n映画を見に行ってたんだよ。",
-  "en": ""
+  "en": "Eh? Oh, w-well...\\nI just went to see a little movie."
  },
  {
   "id": "S_HEvent19:210",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～！　お父さんだけ、ズルいな～。",
-  "en": ""
+  "en": "Whaaat? All by yourself? No fair, Dad!"
  },
  {
   "id": "S_HEvent19:212",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "いや、映画って言っても…",
-  "en": ""
+  "en": "Well, when I say a movie..."
  },
  {
   "id": "S_HEvent19:214",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボクも連れてってほしかったな～。",
-  "en": ""
+  "en": "I wish you'd taken me, too..."
  },
  {
   "id": "S_HEvent19:216",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "そ、そうだな…　じゃあ、また今度な。",
-  "en": ""
+  "en": "Y-yes, well... Some other time, then."
  },
  {
   "id": "S_HEvent19:218",

@@ -199,7 +199,7 @@ def problems(entry, en, terms):
     # beet: descs padded with spaces to a measured wrap of 36 split words in a box that wraps at 38
     if re.search(r" {3,}", plain.strip(BLANK)) and not re.search(f"[{BLANK}]{{2,}}", jp):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
-    want = Counter(t.lower() for t in TOKEN.findall(MENDED.get(entry["id"], jp)) if not free(t))
+    want = Counter(t.lower() for t in TOKEN.findall(MENDED.get(entry["id"], jp).replace("[09]", "")) if not free(t))  # [09]: a stray tab
     have = Counter(t.lower() for t in TOKEN.findall(en) if not free(t))
     if want != have:
         out.append(f"control codes differ: JP {dict(want)} EN {dict(have)}")
@@ -454,15 +454,15 @@ def pairs(names, out, lang2=None):
                 text.append("   ...")
             e, k = entries[n], keys[n]
             text.append(f"{'>>' if k in want else '  '} {k} | {short(e.get('speaker', ''))} | {short(e['jp'])}")
-            text.append(f"   {flat(new.get(k) or shown(e, by_id))}")
+            text.append(f"   {flat(shown(e, by_id) or new.get(k, ''))}")
             if lang2:
                 text.append(f"   [{lang2}] {e.get(lang2, '')}")
     text.append(f"## END - {len(want)} entries")  # reviewers stop after one Read pass; this tells them they did
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text("\n".join(text) + "\n", encoding="utf-8", newline="\n")
     # the English each reviewed line had, so `fix --since` won't put a fix over a line edited after the review
-    shown = {k: new.get(k, entries_by_key.get(k, "")) for k in want}
-    (out.parent / f"{out.name}.hashes").write_text("".join(f"{k}\t{digest(v)}\n" for k, v in sorted(shown.items())),
+    seen = {k: entries_by_key.get(k) or new.get(k, "") for k in want}
+    (out.parent / f"{out.name}.hashes").write_text("".join(f"{k}\t{digest(v)}\n" for k, v in sorted(seen.items())),
                                                    encoding="utf-8", newline="\n")
     print(f"{len(want)} entries to {out}")
     return 0

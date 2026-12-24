@@ -380,7 +380,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あ、!co11!おさむ!!co15！　聞いてくれよ。",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15! Get a load of this."
  },
  {
   "id": "S_0240:98",
@@ -395,63 +395,63 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "姉ちゃんたち、ちっとも\\nこりないみたいなんだよな～。",
-  "en": ""
+  "en": "My sisters don't seem to have\\nlearned their lesson one bit, y'know?"
  },
  {
   "id": "S_0240:102",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "せっかく、ザリガニ使って\\n仕返ししてやったのにな～。",
-  "en": ""
+  "en": "And after I went and got back\\nat 'em with those crayfish, too."
  },
  {
   "id": "S_0240:104",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あんなアイドルなんて\\nどこがいいんだよ、まったく。",
-  "en": ""
+  "en": "Sheesh, what's so great about\\nthose dumb idols, anyway?"
  },
  {
   "id": "S_0240:106",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "「シュガーレス」でしょ？\\n女子に人気があるみたいだね。",
-  "en": ""
+  "en": "You mean \"Sugarless,\" right?\\nI hear the girls really like them."
  },
  {
   "id": "S_0240:108",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "えっ？\\n!co11!おさむ!!co15、知ってるのか？",
-  "en": ""
+  "en": "Huh? You know about 'em, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0240:110",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、!co11!みよ!!co15も\\n「シュガーレス」のファンなんだって。",
-  "en": ""
+  "en": "Yeah. !co11!みよ!!co15 says she's\\na \"Sugarless\" fan, too."
  },
  {
   "id": "S_0240:112",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "う、うそ！？\\n!co11!みよ!!co15が…？",
-  "en": ""
+  "en": "N-no way!? !co11!みよ!!co15 is...?"
  },
  {
   "id": "S_0240:114",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、いつも歌番組を見て\\n研究してるって言ってたよ。",
-  "en": ""
+  "en": "Yeah, she told me she always watches\\nthe song shows to study them."
  },
  {
   "id": "S_0240:116",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そ、そうか…　そうなのか…",
-  "en": ""
+  "en": "O-oh... So that's how it is..."
  },
  {
   "id": "S_0240:118",
@@ -474,7 +474,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あ、!co11!おさむ!!co15、どこいくの？\\n!co12ひみつ基地!co15は、そっちじゃないよ～。",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15, where are you going?\\nThe !co12secret base!co15 isn't that waaay."
  },
  {
   "id": "S_0240.ws:10d4",

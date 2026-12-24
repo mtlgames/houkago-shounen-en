@@ -372,49 +372,49 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あれ、!co11委員長!co15？\\nこんな所で何してんだよ。",
-  "en": ""
+  "en": "Huh? !co11Class Rep!co15?\\nWhat're you doing out here?"
  },
  {
   "id": "S_0180:96",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ん…？　!wa030!co11!かずゆき!!co15？",
-  "en": ""
+  "en": "Hm...? !wa030!co11!かずゆき!!co15?"
  },
  {
   "id": "S_0180:98",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ああ～～、ひょっとして、!co11委員長!co15も\\nナゾのクラスメートに会いに来たの？",
-  "en": ""
+  "en": "Ohhh! !co11Class Rep!co15, did you come to\\nmeet the Mystery Classmate, too?"
  },
  {
   "id": "S_0180:100",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ナゾ？\\n何よそれ？",
-  "en": ""
+  "en": "Mystery?\\nWhat are you talking about?"
  },
  {
   "id": "S_0180:102",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "あんたたちこそ、何しに来たのよ？",
-  "en": ""
+  "en": "What are you boys doing here,\\nI'd like to know?"
  },
  {
   "id": "S_0180:104",
   "box": "say",
   "speaker": "？？？",
   "jp": "!co11!ちかこ!ちゃん!co15、どうしたの？",
-  "en": ""
+  "en": "!co11!ちかこ!-chan!co15, is something wrong?"
  },
  {
   "id": "S_0180:106",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "あ…　!wa015!co11!たつや!!co15。",
-  "en": ""
+  "en": "Oh... !wa015!co11!たつや!!co15."
  },
  {
   "id": "S_0180:108",
@@ -429,49 +429,49 @@
   "box": "say",
   "speaker": "!たつや!",
   "jp": "え～と…\\nキミたちは…　誰？",
-  "en": ""
+  "en": "Um...\\nWho... might you be?"
  },
  {
   "id": "S_0180:112",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ああ、この子たち\\nクラスの男子よ。",
-  "en": ""
+  "en": "Oh, these are some\\nof the boys from our class."
  },
  {
   "id": "S_0180:114",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "へえ…　そうなんだ…!wa030\\nあの…　!wa030はじめまして…",
-  "en": ""
+  "en": "Oh... Is that so...?!wa030\\nUm... !wa030It's nice to meet you..."
  },
  {
   "id": "S_0180:116",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…なんだよー、幽霊なんかじゃ\\nねぇーじゃん。",
-  "en": ""
+  "en": "...Aw, c'mon, he's no ghost at all!"
  },
  {
   "id": "S_0180:118",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "誰だよ、幽霊なんて言ったの。",
-  "en": ""
+  "en": "Who's the one who said\\nit was a ghost, anyway?"
  },
  {
   "id": "S_0180:120",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!かずゆき!!co15、お前だろ？",
-  "en": ""
+  "en": "!co11!かずゆき!!co15, wasn't that you?"
  },
  {
   "id": "S_0180:122",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へっ？　オレ？\\nそうだっけ？",
-  "en": ""
+  "en": "Huh? Me?\\nWas it, now?"
  },
  {
   "id": "S_0180:124",
@@ -486,147 +486,147 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "…ちょっと、あんたたち！\\n",
-  "en": ""
+  "en": "...Excuse me, you boys!"
  },
  {
   "id": "S_0180:128",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ちゃんとあいさつくらいしなさいよ。",
-  "en": ""
+  "en": "You could at least introduce\\nyourselves properly!"
  },
  {
   "id": "S_0180:130",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ふふ…　なんだかにぎやかだね。",
-  "en": ""
+  "en": "Hehe... It's gotten so lively here."
  },
  {
   "id": "S_0180:132",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ボク、!co11!たつや!!co15。",
-  "en": ""
+  "en": "I'm !co11!たつや!!co15."
  },
  {
   "id": "S_0180:134",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あ、俺、!co11!あつし!!co15。",
-  "en": ""
+  "en": "Oh, I'm !co11!あつし!!co15."
  },
  {
   "id": "S_0180:136",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボク、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "I'm !co11!おさむ!!co15."
  },
  {
   "id": "S_0180:138",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへっ、!co11!かずゆき!!co15って\\n呼んでくんな。",
-  "en": ""
+  "en": "Heh heh, just call me\\n!co11!かずゆき!!co15, my good man."
  },
  {
   "id": "S_0180:140",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "で、こいつは!co11!よしお!!co15。",
-  "en": ""
+  "en": "And this here's !co11!よしお!!co15."
  },
  {
   "id": "S_0180:142",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co12あられ屋!co15のラムネがいつも品切れなのは\\n!co11!よしお!!co15のせいだぜ。",
-  "en": ""
+  "en": "If !co12Arareya!co15's always sold out of\\nRamune, it's all !co11!よしお!!co15's fault."
  },
  {
   "id": "S_0180:144",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ちょっと、へんなこと言わないでよ～。",
-  "en": ""
+  "en": "Heeey, don't go saying weird stuff!"
  },
  {
   "id": "S_0180:146",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…あ、よろしくね！",
-  "en": ""
+  "en": "...Oh, nice to meet you!"
  },
  {
   "id": "S_0180:148",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "よろしくみんな。",
-  "en": ""
+  "en": "Nice to meet you, everyone."
  },
  {
   "id": "S_0180:150",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "…で、!co12あられ屋!co15ってなに？",
-  "en": ""
+  "en": "...So, what is !co12Arareya!co15?"
  },
  {
   "id": "S_0180:152",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ええ～？\\n!co12あられ屋!co15知らないのかよぉ？",
-  "en": ""
+  "en": "Whaaat?\\nYou don't know !co12Arareya!co15?"
  },
  {
   "id": "S_0180:154",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ばあちゃんがやってる\\n駄菓子屋だよ、駄菓子屋！",
-  "en": ""
+  "en": "It's a penny candy store that\\nthis old granny runs. Penny candy!"
  },
  {
   "id": "S_0180:156",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "そうかぁ、…駄菓子屋さんかぁ。",
-  "en": ""
+  "en": "I see... A penny candy store..."
  },
  {
   "id": "S_0180:158",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ボク、行ったことないもんなぁ…。",
-  "en": ""
+  "en": "I've never been to one, you see..."
  },
  {
   "id": "S_0180:160",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "そんなことより、!co11!たつや!!co15\\nこんなに外に出て大丈夫なの？",
-  "en": ""
+  "en": "Never mind that! !co11!たつや!!co15, are you\\nsure you should be out here like this?"
  },
  {
   "id": "S_0180:162",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "うん、今日は調子いいんだ。\\n少しくらいならへいきだよ。",
-  "en": ""
+  "en": "Yes, I'm feeling good today.\\nA little while won't hurt me."
  },
  {
   "id": "S_0180:164",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…!co11!たつや!!co15、どこか悪いの？",
-  "en": ""
+  "en": "...!co11!たつや!!co15, are you siiick?"
  },
  {
   "id": "S_0180:166",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "うん…あまり詳しく知らないけど\\n激しい運動とかダメなんだ。",
-  "en": ""
+  "en": "Yes... I don't know the details, but\\nI'm not allowed to run around too hard."
  },
  {
   "id": "S_0180:168",
@@ -641,70 +641,70 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "学校に来てないのって…",
-  "en": ""
+  "en": "So the reason you don't\\ncome to school is..."
  },
  {
   "id": "S_0180:172",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "うん…　ホントは\\nみんなと一緒に遊びたいんだけど。",
-  "en": ""
+  "en": "That's right... I really do\\nwish I could play with everyone."
  },
  {
   "id": "S_0180:174",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "しかたないよね。",
-  "en": ""
+  "en": "But it can't be helped."
  },
  {
   "id": "S_0180:176",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "みんな、そういうことだから\\nあんまりうるさくしちゃダメよ。",
-  "en": ""
+  "en": "So you see how it is, boys.\\nYou mustn't make too much noise."
  },
  {
   "id": "S_0180:178",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "わ、わかってるよぉ…",
-  "en": ""
+  "en": "W-we knooow..."
  },
  {
   "id": "S_0180:180",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "しかし、七不思議でも\\nなんでもなかったな。",
-  "en": ""
+  "en": "Man, so much for the Seven Mysteries.\\nTurned out to be nothing at all."
  },
  {
   "id": "S_0180:182",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "え…　七不思議って？",
-  "en": ""
+  "en": "Oh...? What are the Seven Mysteries?"
  },
  {
   "id": "S_0180:184",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ああ…　それがさ。",
-  "en": ""
+  "en": "Oh... Well, y'see..."
  },
  {
   "id": "S_0180:186",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "うちのクラスに、ナゾのクラスメートが\\nいるっていうウワサがあるって…",
-  "en": ""
+  "en": "There's this rumor going around that\\nour class has a Mystery Classmate..."
  },
  {
   "id": "S_0180:188",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "それが七不思議なの？",
-  "en": ""
+  "en": "And that is one\\nof the Seven Mysteries?"
  },
  {
   "id": "S_0180:190",
@@ -719,49 +719,49 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "んもうっ！　バカバカしい。\\n何よ、ナゾのクラスメートって。",
-  "en": ""
+  "en": "Honestly! How perfectly silly.\\nA Mystery Classmate, of all things!"
  },
  {
   "id": "S_0180:194",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "だ、だって…\\nみんなも知らなかったし。",
-  "en": ""
+  "en": "B-but... nobody else\\nknew about him, eeeither."
  },
  {
   "id": "S_0180:196",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "あははは！\\nボク、七不思議になってたの？",
-  "en": ""
+  "en": "Ahahaha!\\nI was one of the Seven Mysteries?"
  },
  {
   "id": "S_0180:198",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "なんだか、うれしいなあ。",
-  "en": ""
+  "en": "That makes me kind of happy."
  },
  {
   "id": "S_0180:200",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "え、うれしい、って…",
-  "en": ""
+  "en": "What? It makes you happy...?"
  },
  {
   "id": "S_0180:202",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "だって本当のボクは学校に行けないのに",
-  "en": ""
+  "en": "Well, the real me\\ncan't go to school..."
  },
  {
   "id": "S_0180:204",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "七不思議では、クラスに\\nいる事になってるんだもん。",
-  "en": ""
+  "en": "...but in the Seven Mysteries,\\nI'm right there in class with everyone."
  },
  {
   "id": "S_0180:206",
@@ -775,133 +775,133 @@
   "box": "say",
   "speaker": "!たつや!",
   "jp": "おかげで今日は\\nクラスのみんなと会えたし。",
-  "en": ""
+  "en": "And thanks to that, today\\nI got to meet my classmates."
  },
  {
   "id": "S_0180:210",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そうだぞ、!co11委員長!co15。オレたちは\\n!co11!たつや!!co15に会いに来たんだ。",
-  "en": ""
+  "en": "That's right, !co11Class Rep!co15. We came\\nhere just to see !co11!たつや!!co15!"
  },
  {
   "id": "S_0180:212",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "…もう、調子いいんだから。",
-  "en": ""
+  "en": "...Honestly, you're such a smooth talker."
  },
  {
   "id": "S_0180:214",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "でも、今日はもう帰らないと。\\n!co11!たつや!!co15が疲れちゃうよ。",
-  "en": ""
+  "en": "But it's time we went home for today.\\nYou'll tire !co11!たつや!!co15 out."
  },
  {
   "id": "S_0180:216",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へいへい。",
-  "en": ""
+  "en": "Yeah, yeah."
  },
  {
   "id": "S_0180:218",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えーと、今日はいきなり\\n来ちゃってごめんね。",
-  "en": ""
+  "en": "Um, sorry for showing up\\nout of the blue today."
  },
  {
   "id": "S_0180:220",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ううん\\nにぎやかで楽しかったよ。",
-  "en": ""
+  "en": "Oh, no.\\nIt was lively, and I had fun."
  },
  {
   "id": "S_0180:222",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "良かったら、また遊びに来てね。",
-  "en": ""
+  "en": "If you like,\\nplease come and visit again."
  },
  {
   "id": "S_0180:224",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おう、俺たちはえんりょしないぜ。",
-  "en": ""
+  "en": "You bet! We're not the shy type!"
  },
  {
   "id": "S_0180:226",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "もう！バカな事言ってないで帰るわよ！",
-  "en": ""
+  "en": "Honestly! Stop talking nonsense.\\nWe are going home!"
  },
  {
   "id": "S_0180:228",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "じゃあね、!co11!たつや!!co15。",
-  "en": ""
+  "en": "Goodbye, !co11!たつや!!co15."
  },
  {
   "id": "S_0180:230",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "うん、またね。",
-  "en": ""
+  "en": "Yes, see you again."
  },
  {
   "id": "S_0180:232",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "うん、バイバイ。",
-  "en": ""
+  "en": "Okay, bye-bye."
  },
  {
   "id": "S_0180:234",
   "box": "say",
   "speaker": "",
   "jp": "バイバーイ。",
-  "en": ""
+  "en": "Bye-bye!"
  },
  {
   "id": "S_0180:236",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!たつや!!co15、今日は\\n具合どうかな？",
-  "en": ""
+  "en": "I wonder how !co11!たつや!!co15's\\nfeeling todaaay."
  },
  {
   "id": "S_0180:238",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "元気だといいよね～。\\nまた色々話したいし。",
-  "en": ""
+  "en": "I hope he's doing okay.\\nThere's lots more I want to talk about."
  },
  {
   "id": "S_0180:240",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "はい、どなたですか…？",
-  "en": ""
+  "en": "Hello, who is it...?"
  },
  {
   "id": "S_0180:242",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あの、!co11委員長!co15の代わりに\\nプリント持ってきたんだけど…",
-  "en": ""
+  "en": "Um, I've brought your handouts,\\nin place of !co11Class Rep!co15..."
  },
  {
   "id": "S_0180:244",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "あっ、!co11!おさむ!!co15？",
-  "en": ""
+  "en": "Oh, is that !co11!おさむ!!co15?"
  },
  {
   "id": "S_0180:246",
@@ -916,119 +916,119 @@
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ちょっと待っててね！",
-  "en": ""
+  "en": "Wait just a moment, okay?"
  },
  {
   "id": "S_0180:250",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "すげえな！　声だけで\\n!co11!おさむ!!co15ってわかったのかよ～？",
-  "en": ""
+  "en": "Wow! He could tell it was !co11!おさむ!!co15\\njust from the voice?"
  },
  {
   "id": "S_0180:252",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そうだな\\nあいつ、覚えててくれたんだな。",
-  "en": ""
+  "en": "Yeah.\\nHe remembered us, huh?"
  },
  {
   "id": "S_0180:254",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "あっ、みんなも一緒だったんだね！\\nわざわざ、ありがとう！",
-  "en": ""
+  "en": "Oh, everyone else is here, too!\\nThank you for coming all this way!"
  },
  {
   "id": "S_0180:256",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!たつや!!co15、体調はどう？",
-  "en": ""
+  "en": "!co11!たつや!!co15, how are you feeeling?"
  },
  {
   "id": "S_0180:258",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "うん、大丈夫だよ。",
-  "en": ""
+  "en": "I'm fine, thank you."
  },
  {
   "id": "S_0180:260",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "みんな、よかったら、あがって\\nいってよ。",
-  "en": ""
+  "en": "If you'd all like to,\\nplease come on in."
  },
  {
   "id": "S_0180:262",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いいの？",
-  "en": ""
+  "en": "Is it okay?"
  },
  {
   "id": "S_0180:264",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "うん、今日はお母さんがいなくて\\nずっと１人で退屈だったんだ。",
-  "en": ""
+  "en": "Yes. Mother is out today, and I was\\nbored being all by myself."
  },
  {
   "id": "S_0180:266",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "どうぞ、入って入って。",
-  "en": ""
+  "en": "Please, come in, come in."
  },
  {
   "id": "S_0180:268",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そんじゃあ、おじゃましまーす！",
-  "en": ""
+  "en": "All right, then! Pardon the intrusion!"
  },
  {
   "id": "S_0180:270",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!たつや!!co15\\n　今日は元気かな？）",
-  "en": ""
+  "en": "(I wonder if !co11!たつや!!co15\\nis feeling okay today.)"
  },
  {
   "id": "S_0180:272",
   "box": "say",
   "speaker": "？？？",
   "jp": "あははは！",
-  "en": ""
+  "en": "Ahahaha!"
  },
  {
   "id": "S_0180:274",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ…？　!wa030中から\\n笑い声が聞こえる…",
-  "en": ""
+  "en": "Huh...? !wa030I can hear\\nlaughing inside..."
  },
  {
   "id": "S_0180:276",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "はいっ！　どなたですか？",
-  "en": ""
+  "en": "Yes! Who is it?"
  },
  {
   "id": "S_0180:278",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あの、!co11!おさむ!!co15ですけど…",
-  "en": ""
+  "en": "Um, it's !co11!おさむ!!co15..."
  },
  {
   "id": "S_0180:280",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "あっ、!co11!おさむ!!co15？\\nカギ開いてるから、あがってあがって！",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15? The door's\\nunlocked, so come in, come in!"
  },
  {
   "id": "S_0180:282",
@@ -1043,21 +1043,21 @@
   "box": "say",
   "speaker": "!たつや!",
   "jp": "はい、どなたですか？",
-  "en": ""
+  "en": "Hello, who is it?"
  },
  {
   "id": "S_0180:286",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "こんにちは、!co11!おさむ!!co15ですけど。",
-  "en": ""
+  "en": "Hello, it's !co11!おさむ!!co15."
  },
  {
   "id": "S_0180:288",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "あ、!co11!おさむ!!co15？\\n入って入って！　みんなも来てるよ。",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15? Come in, come in!\\nThe others are here, too."
  },
  {
   "id": "S_0180:290",
@@ -1072,42 +1072,42 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（…なんか、!co11!たつや!!co15ちが\\n　集合場所になっちゃったな）",
-  "en": ""
+  "en": "(...!co11!たつや!!co15's house has sort of\\nturned into our meeting place.)"
  },
  {
   "id": "S_0180:294",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よう！　!co11!おさむ!!co15か。",
-  "en": ""
+  "en": "Hey! It's you, !co11!おさむ!!co15."
  },
  {
   "id": "S_0180:296",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!あつし!!co15。\\nボクも気になっちゃって。",
-  "en": ""
+  "en": "!co11!あつし!!co15.\\nI got worried about him, too."
  },
  {
   "id": "S_0180:298",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "だよな…\\nベランダにハンカチがないんだよ…。",
-  "en": ""
+  "en": "Yeah, figures...\\nThe handkerchief's not on the balcony..."
  },
  {
   "id": "S_0180:300",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あいつ、大丈夫かな…",
-  "en": ""
+  "en": "Hope he's all right..."
  },
  {
   "id": "S_0180:302",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ホントだ…!wa030\\n…!wa030…!wa030…",
-  "en": ""
+  "en": "You're right...!wa030\\n...!wa030...!wa030..."
  },
  {
   "id": "S_0180:304",
@@ -1151,56 +1151,56 @@
   "box": "say",
   "speaker": "!たつや!の母",
   "jp": "はい、どちらさまでしょう？",
-  "en": ""
+  "en": "Yes, who is it, please?"
  },
  {
   "id": "S_0180:312",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、あの…　ボク\\n!co11!たつや!!co15と同じクラスの…",
-  "en": ""
+  "en": "Oh, um... I'm...\\nI'm in !co11!たつや!!co15's class, and..."
  },
  {
   "id": "S_0180:314",
   "box": "say",
   "speaker": "!たつや!の母",
   "jp": "あ…　ひょっとして\\n!co11!おさむ!!co15かしら？",
-  "en": ""
+  "en": "Oh... Would you be\\n!co11!おさむ!!co15, by any chance?"
  },
  {
   "id": "S_0180:316",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "は、はい！　そうです。",
-  "en": ""
+  "en": "Y-yes! That's me."
  },
  {
   "id": "S_0180:318",
   "box": "say",
   "speaker": "!たつや!の母",
   "jp": "ごめんなさいね…　今日はあの子\\nちょっと具合が悪いのよ。",
-  "en": ""
+  "en": "I'm so sorry... He isn't\\nfeeling very well today."
  },
  {
   "id": "S_0180:320",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そうですか…",
-  "en": ""
+  "en": "O-oh, I see..."
  },
  {
   "id": "S_0180:322",
   "box": "say",
   "speaker": "!たつや!の母",
   "jp": "また…　遊びに来てちょうだいね。",
-  "en": ""
+  "en": "Please do... come and visit him again."
  },
  {
   "id": "S_0180:324",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "…はい、どなたですか？",
-  "en": ""
+  "en": "...Hello, who is it?"
  },
  {
   "id": "S_0180:326",
@@ -1215,20 +1215,20 @@
   "box": "say",
   "speaker": "!たつや!",
   "jp": "あ、!co11!おさむ!!co15？\\nカギあいてるから、入ってよ。",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15?\\nThe door's unlocked, so come on in."
  },
  {
   "id": "S_0180:330",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!たつや!!co15、今日は\\n具合悪いみたいだからやめとこう…",
-  "en": ""
+  "en": "!co11!たつや!!co15 doesn't seem to be feeling\\nwell today, so I'd better not..."
  },
  {
   "id": "S_0180:332",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ…　誰もいないや。",
-  "en": ""
+  "en": "Huh...? Nobody's here."
  }
 ]

@@ -753,7 +753,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "でも大丈夫！　猫ちゃんは\\nまゆたちが守ってあげるんだもん。",
-  "en": "But it's okay! 'Cause Mayu and her\\nfriend are gonna protect the kitty!"
+  "en": "But it's okay! 'Cause Mayu's gonna\\nprotect the kitty! We both are!"
  },
  {
   "id": "S_0070:186",
@@ -1287,7 +1287,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "実はねぇ、ぼく…\\nレーズンパンだけ！　…苦手なんだ～。",
-  "en": "The truth is, I... It's only raisin bread!\\n...I just don't like it."
+  "en": "The truth is... raisin bread's the one thing!\\n...The one thing I just can't eeeat."
  },
  {
   "id": "S_0070:338",
@@ -1629,7 +1629,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "でも…　猫ちゃんは\\nまゆたちが…",
-  "en": "But... Mayu and her friend are supposed to..."
+  "en": "But... we're the ones taking care of the kitty..."
  },
  {
   "id": "S_0070:434",
@@ -1917,7 +1917,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっか…　じゃあ、しかたないね。",
-  "en": "Oh... Then I guess it can't be helped."
+  "en": "Oh... Well, I guess there's\\nnothing you can do about that."
  },
  {
   "id": "S_0070:516",
@@ -3167,7 +3167,7 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "…あと、うわばきに\\n変なラクガキしてるんだって。",
-  "en": "...And he draws funny doodles\\non his school slippers, she said."
+  "en": "...And he draws funny doodles\\non his indoor shoes, she said."
  },
  {
   "id": "S_0070:848",

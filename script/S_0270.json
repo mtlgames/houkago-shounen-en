@@ -372,7 +372,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "!co11!おさむ!!co15、元気ないみたいだね？",
-  "en": ""
+  "en": "!co11!おさむ!!co15... You seem kind of down..."
  },
  {
   "id": "S_0270.ws:f72",
@@ -428,7 +428,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "そう…。ならいいんだけど。",
-  "en": ""
+  "en": "Oh... All right, then..."
  },
  {
   "id": "S_0270:100",
@@ -443,7 +443,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "わかってる。\\n気にしてないから。",
-  "en": ""
+  "en": "I know... I'm not worried."
  },
  {
   "id": "S_0270:104",
@@ -458,7 +458,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "分かった、ほっとく。",
-  "en": ""
+  "en": "Okay... I'll leave you alone."
  },
  {
   "id": "S_0270.ws:10be",
@@ -488,14 +488,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "このお地蔵さん、なんだか\\nやさしそうな顔してるなあ…",
-  "en": ""
+  "en": "This Jizo statue has such\\na kind face, somehow..."
  },
  {
   "id": "S_0270:114",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あっ、何か落ちてる。",
-  "en": ""
+  "en": "...Oh, there's something on the ground."
  },
  {
   "id": "S_0270:116",
@@ -510,41 +510,41 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ…　ピカピカだ。",
-  "en": ""
+  "en": "Heh heh heh... It's all shiny."
  },
  {
   "id": "S_0270:120",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ…？　お地蔵さん\\n今日はちょっと汚れてるなあ…",
-  "en": ""
+  "en": "Huh...? The Jizo statue's a little dirty today..."
  },
  {
   "id": "S_0270:122",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん！　これでよしっと。",
-  "en": ""
+  "en": "There! That should do it."
  },
  {
   "id": "S_0270:124",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "お地蔵さん、いつもピカピカだけど\\n誰かがキレイにしてあげてるのかな？",
-  "en": ""
+  "en": "The Jizo's always so shiny.\\nI wonder if somebody keeps it clean?"
  },
  {
   "id": "S_0270:126",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "このお地蔵さん、ずいぶん\\n古いみたいだけど…",
-  "en": ""
+  "en": "This Jizo statue looks really old..."
  },
  {
   "id": "S_0270:128",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いつから、ここにあるのかな？",
-  "en": ""
+  "en": "I wonder how long it's been here."
  }
 ]

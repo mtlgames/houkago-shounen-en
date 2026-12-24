@@ -1273,7 +1273,7 @@
   "box": "say",
   "speaker": "",
   "jp": "　　　　～牛乳早飲みのコツ～",
-  "en": "-- Milk Chugging Tips --"
+  "en": "                     Milk Chugging Tips"
  },
  {
   "id": "S_0050:348",
@@ -1968,7 +1968,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そうかなあ…",
-  "en": "I-I guess so..."
+  "en": "D-do you really think so...?"
  },
  {
   "id": "S_0050:514",
@@ -2067,7 +2067,7 @@
   "box": "say",
   "speaker": "",
   "jp": "　　～スクラッチくじについて～",
-  "en": "-- About Scratch Cards --"
+  "en": "                   About Scratch Cards"
  },
  {
   "id": "S_0050:542",
@@ -2556,7 +2556,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "あの!co12空き地!co15の裏に、ばあちゃんの\\n教え子だった子がいてねえ…",
-  "en": "Behind that !co12vacant lot!co15 lives a child\\nwho was once a pupil of mine..."
+  "en": "Behind that !co12vacant lot!co15\\nlives an old pupil of mine..."
  },
  {
   "id": "S_0050:680",
@@ -2741,7 +2741,7 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "!co11!おさむ!!co15、!co12裏山の山頂!co15へ\\n登ったことがあるだろう？",
-  "en": "!co11!おさむ!!co15, you've climbed to the\\n!co12top of the back hill!co15, haven't you?"
+  "en": "!co11!おさむ!!co15, you've climbed to the\\n!co12summit of the back hill!co15, haven't you?"
  },
  {
   "id": "S_0050:732",
@@ -3119,7 +3119,7 @@
   "box": "say",
   "speaker": "",
   "jp": "　　　　～!co13ガチャだま!co15について～",
-  "en": "-- About !co13Capsule Toys!co15 --"
+  "en": "                    About !co13Capsule Toys!co15"
  },
  {
   "id": "S_0050:838",
@@ -3215,7 +3215,7 @@
   "box": "say",
   "speaker": "",
   "jp": "　　～ピカデリーサーカスの遊び方～",
-  "en": "-- How to Play Piccadilly Circus --"
+  "en": "             How to Play Piccadilly Circus"
  },
  {
   "id": "S_0050:856",
@@ -3475,14 +3475,14 @@
   "box": "say",
   "speaker": "!おばあちゃん!",
   "jp": "残りのメダルは!数!枚だよ。\\nまた、遊びにおいでね。",
-  "en": "You've got !数! medals left.\\nCome and play again, now."
+  "en": "Medals you've got left: !数!.\\nCome and play again, now."
  },
  {
   "id": "S_0050:920",
   "box": "say",
   "speaker": "",
   "jp": "　　 　～宇宙旅行ゲームの遊び方～",
-  "en": "-- How to Play Space Trip --"
+  "en": "                  How to Play Space Trip"
  },
  {
   "id": "S_0050:922",

@@ -372,35 +372,35 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!よしお!!co15大丈夫？",
-  "en": ""
+  "en": "Are you okay, !co11!よしお!!co15?"
  },
  {
   "id": "S_0281:96",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ゼー……ゼー…",
-  "en": ""
+  "en": "Wheeze...... Wheeze..."
  },
  {
   "id": "S_0281:98",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "だい…じょうぶ……",
-  "en": ""
+  "en": "I'm... o... kay......"
  },
  {
   "id": "S_0281:100",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "みんな先に…行ってて…",
-  "en": ""
+  "en": "You guys... go on ahead..."
  },
  {
   "id": "S_0281:102",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "もう一息だから、上で待ってるぞ。",
-  "en": ""
+  "en": "It's just a bit more,\\nso we'll be waitin' at the top."
  },
  {
   "id": "S_0281:104",
@@ -415,14 +415,14 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…うん……",
-  "en": ""
+  "en": "...Okay......"
  },
  {
   "id": "S_0281:108",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ムリすんなよ。",
-  "en": ""
+  "en": "Don't push yourself."
  },
  {
   "id": "S_0281:110",
@@ -437,14 +437,14 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ちょっと休んだら…",
-  "en": ""
+  "en": "Once I've had... a little rest..."
  },
  {
   "id": "S_0281:114",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "すぐに行くから…",
-  "en": ""
+  "en": "I'll be... right there..."
  },
  {
   "id": "S_0281:116",
@@ -459,21 +459,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "じゃあ、先に行って待ってるからね。",
-  "en": ""
+  "en": "Okay, we'll go on ahead and wait for you."
  },
  {
   "id": "S_0281:120",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!よしお!!co15、もう少しだぞ！",
-  "en": ""
+  "en": "!co11!よしお!!co15, just a little more!"
  },
  {
   "id": "S_0281:122",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぜーぜー…　!wa015うん…ぜーぜー",
-  "en": ""
+  "en": "Wheeze, wheeze... !wa015Yeah... Wheeze, wheeze..."
  },
  {
   "id": "S_0281:124",
@@ -496,56 +496,56 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "たしかさぁ、去年の夏休み\\n!co11!あつし!!co15がおっこちたの",
-  "en": ""
+  "en": "Say, last summer vacation,\\nwhen !co11!あつし!!co15 fell in..."
  },
  {
   "id": "S_0281:130",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "この川だっけ？",
-  "en": ""
+  "en": "Was it this river?"
  },
  {
   "id": "S_0281:132",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…うん、そうそう…。\\nあんときはあせったよねぇ…。",
-  "en": ""
+  "en": "...Yeah, that's right...\\nThat sure gave us a scare..."
  },
  {
   "id": "S_0281:134",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あれはよぉ\\n!co11!よしお!!co15のせいだぜ？",
-  "en": ""
+  "en": "Hey, that was all !co11!よしお!!co15's fault, y'know!"
  },
  {
   "id": "S_0281:136",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そうだそうそう\\n!co11!よしお!!co15が落ちそうになって",
-  "en": ""
+  "en": "Oh yeah, that's right.\\n!co11!よしお!!co15 was about to fall in,"
  },
  {
   "id": "S_0281:138",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!あつし!!co15、助けようと\\nしたんだよな？",
-  "en": ""
+  "en": "and you tried to save him, right, !co11!あつし!!co15?"
  },
  {
   "id": "S_0281:140",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あれ、!co11!よしお!!co15は？",
-  "en": ""
+  "en": "...Huh? Where's !co11!よしお!!co15?"
  },
  {
   "id": "S_0281:142",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "はあ、はあ…",
-  "en": ""
+  "en": "Haah, haah..."
  },
  {
   "id": "S_0281:144",
@@ -560,63 +560,63 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "う、うん…　大丈夫…\\nみんな、先に行ってて…",
-  "en": ""
+  "en": "Y-yeah... I'm okay... You guys go on aheaaad..."
  },
  {
   "id": "S_0281:148",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ううん、今日はみんなで行こうよ。",
-  "en": ""
+  "en": "...No, let's all go together today."
  },
  {
   "id": "S_0281:150",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ああ、そうだな。",
-  "en": ""
+  "en": "Yeah, you said it."
  },
  {
   "id": "S_0281:152",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!よしお!!co15、がんばれ！",
-  "en": ""
+  "en": "Come on, !co11!よしお!!co15!"
  },
  {
   "id": "S_0281:154",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うん…　分かった…",
-  "en": ""
+  "en": "Okay... I will..."
  },
  {
   "id": "S_0281:156",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぜー…ぜー…　ふぅ…ふぅ…",
-  "en": ""
+  "en": "Wheeze... Wheeze... Phew... Phew..."
  },
  {
   "id": "S_0281:158",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!よしお!!co15、もう少しだぞ！",
-  "en": ""
+  "en": "Almost there, !co11!よしお!!co15!"
  },
  {
   "id": "S_0281:160",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぜーぜー…　うん…　ぜーぜー…",
-  "en": ""
+  "en": "Wheeze, wheeze... Yeah... Wheeze, wheeze..."
  },
  {
   "id": "S_0281:162",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!たつや!!co15も今\\nがんばってるぞ！",
-  "en": ""
+  "en": "!co11!たつや!!co15's fighting hard right now, too!"
  },
  {
   "id": "S_0281:164",
@@ -640,7 +640,7 @@
   "speaker": "!よしお!",
   "jp": "はぁ…はぁ…\\n!co11!たつや!!co15…　元気に…",
   "ptr": "4391",
-  "en": ""
+  "en": "Haah... Haah... !co11!たつや!!co15... Please get well..."
  },
  {
   "id": "S_0281.ws:10f0",
@@ -670,13 +670,13 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "この花、キレイだな～。",
-  "en": ""
+  "en": "What a pretty flower."
  },
  {
   "id": "S_0281:172",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "誰かにあげたらよろこぶかな？",
-  "en": ""
+  "en": "I wonder if somebody\\nwould like it as a present."
  }
 ]

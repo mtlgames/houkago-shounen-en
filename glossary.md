@@ -84,7 +84,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 恋するスパイ | Spy in Love | | their single | |
 | ブロマイド | star photo | | | bromide |
 | スーパーカー消しゴム | supercar eraser | | | |
-| スー消し | car eraser | | | |
+| スー消し | car eraser / Eraser Race / Eraser Sumo | | | |
 | スー消しすもう | Eraser Sumo | | | |
 | スー消しレース | Eraser Race | | | |
 | マシン | machine | | the car eraser you play with | |

@@ -372,126 +372,126 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あ～あ、今日も宿題やりたくねえなぁ…",
-  "en": ""
+  "en": "Maaan, I don't wanna do my\\nhomework today, either..."
  },
  {
   "id": "S_HEvent03:96",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!かずゆき!!co15って、宿題\\nやらないくせに",
-  "en": ""
+  "en": "!co11!かずゆき!!co15, you never do your homework,"
  },
  {
   "id": "S_HEvent03:98",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なぜかテストの点、いいよね？",
-  "en": ""
+  "en": "so why are your test scores so good?"
  },
  {
   "id": "S_HEvent03:100",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ああ、そりゃ～テストなんて",
-  "en": ""
+  "en": "Oh, tests? C'mon, ya just remember"
  },
  {
   "id": "S_HEvent03:102",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!井上先生!!co15の出しそうなところを\\nおぼえとけば楽勝だろ？",
-  "en": ""
+  "en": "the stuff !co11!井上先生!!co15's\\ngonna ask, and they're a cinch!"
  },
  {
   "id": "S_HEvent03:104",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そんなことより、毎日の宿題をやらずに\\nごまかす方が大変だぜ…",
-  "en": ""
+  "en": "Never mind that. Gettin' out of\\nhomework every day is the tough part..."
  },
  {
   "id": "S_HEvent03:106",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "頭が良いんだか、悪いんだか…",
-  "en": ""
+  "en": "I can't tell if you're smart or dumb..."
  },
  {
   "id": "S_HEvent03:108",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "「やったけど、わすれてきました！」!wa030\\n…よし、コレでいくか。",
-  "en": ""
+  "en": "\"I did it, but I left it at home!\"!wa030\\n...Okay, I'll go with that one."
  },
  {
   "id": "S_HEvent03:110",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "よう、!co11!おさむ!!co15。\\n聞いてくれよ。",
-  "en": ""
+  "en": "Yo, !co11!おさむ!!co15. Listen to this."
  },
  {
   "id": "S_HEvent03:112",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ、!co11!かずゆき!!co15。\\nどうしたの？",
-  "en": ""
+  "en": "Hi, !co11!かずゆき!!co15. What's up?"
  },
  {
   "id": "S_HEvent03:114",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "この前、算数のテストがあっただろ？",
-  "en": ""
+  "en": "We had that math test the other day, right?"
  },
  {
   "id": "S_HEvent03:116",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、あったね。",
-  "en": ""
+  "en": "Yeah, we did."
  },
  {
   "id": "S_HEvent03:118",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "んでオレ、早く終わったから\\nテストのうらにラクガキしてたらよ…",
-  "en": ""
+  "en": "So I finished early and I'm\\ndoodlin' on the back of it..."
  },
  {
   "id": "S_HEvent03:120",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!井上先生!!co15その絵に\\nはなマルくれたんだぜ～。",
-  "en": ""
+  "en": "And !co11!井上先生!!co15 gave my picture a gold star!"
  },
  {
   "id": "S_HEvent03:122",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あははは\\n!co11!井上先生!!co15って、おもしろいよね～。",
-  "en": ""
+  "en": "Ahahaha! !co11!井上先生!!co15's so funny."
  },
  {
   "id": "S_HEvent03:124",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…ま、さすがに\\n点数はくれなかったけどな。",
-  "en": ""
+  "en": "...'Course, she didn't give me any points for it."
  },
  {
   "id": "S_HEvent03:126",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そりゃそうだよ。",
-  "en": ""
+  "en": "Well, no, she wouldn't."
  },
  {
   "id": "S_HEvent03:128",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!井上先生!!co15って、わかってるよな～。",
-  "en": ""
+  "en": "!co11!井上先生!!co15 sure knows what's what."
  },
  {
   "id": "S_HEvent03:130",
@@ -506,63 +506,63 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "基地合宿んとき、花火\\n山ほど持ってくから楽しみにしてろよ！",
-  "en": ""
+  "en": "I'm bringin' a whole heap of fireworks\\nto the base sleepover, so get ready!"
  },
  {
   "id": "S_HEvent03:134",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～、子供だけで花火して\\n大丈夫かな～？",
-  "en": ""
+  "en": "Huh? Is it okay for just us\\nkids to play with fireworks?"
  },
  {
   "id": "S_HEvent03:136",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "おいおい子供みたいなこと\\n言うなよな～。",
-  "en": ""
+  "en": "C'mon, don't talk like such a kid."
  },
  {
   "id": "S_HEvent03:138",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "いざとなっても、すぐそばが\\n川なんだから、だ～いじょうぶだって！",
-  "en": ""
+  "en": "If worst comes to worst,\\nthe river's right there. It'll be fiiine!"
  },
  {
   "id": "S_HEvent03:140",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "い、いざとなるほど\\n花火持ってこないでね…",
-  "en": ""
+  "en": "P-please don't bring enough\\nfor it to come to that..."
  },
  {
   "id": "S_HEvent03:142",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "基地合宿、楽しみだな～。",
-  "en": ""
+  "en": "Can't wait for that base sleepover!"
  },
  {
   "id": "S_HEvent03:144",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "基地合宿のとき、こんにゃくは\\n絶対いるよな…　!wa030うん。",
-  "en": ""
+  "en": "For the base sleepover, we're\\ngonna need konnyaku jelly...!wa030 Yep."
  },
  {
   "id": "S_HEvent03:146",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "こんにゃく？　!wa030なんで？？",
-  "en": ""
+  "en": "Konnyaku? !wa030What for??"
  },
  {
   "id": "S_HEvent03:148",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "うひょひょっ～。!wa030もちろん!co11!よしお!!co15を\\nおどかすために決まってるじゃねえか。",
-  "en": ""
+  "en": "Nyuk nyuk nyuk!!wa030\\nTo give !co11!よしお!!co15 a good scare, what else?"
  },
  {
   "id": "S_HEvent03:150",
@@ -585,14 +585,14 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "よう、!co11!おさむ!!co15。\\n!co13牛乳キャップ!co15集めてるか？",
-  "en": ""
+  "en": "Yo, !co11!おさむ!!co15. Ya collectin' !co13milk caps!co15?"
  },
  {
   "id": "S_HEvent03:156",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへへ…　いろんなところに隠すの\\nけっこう苦労したんだぜ。",
-  "en": ""
+  "en": "Heh heh heh... Hidin' 'em all over\\nthe place was hard work, ya know."
  },
  {
   "id": "S_HEvent03:158",
@@ -607,7 +607,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "色んなとこに!co13牛乳キャップ!co15隠してるから\\n気になった所は調べてみてくれ。",
-  "en": ""
+  "en": "I've got !co13milk caps!co15 hidden all over,\\nso if a spot looks fishy, check it."
  },
  {
   "id": "S_HEvent03:162",
@@ -622,147 +622,147 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレが隠したキャップの他にも",
-  "en": ""
+  "en": "Besides the caps I hid,"
  },
  {
   "id": "S_HEvent03:166",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "学校のやつらが、めずらしいの\\n持ってるみたいだけど…",
-  "en": ""
+  "en": "seems like the kids at school\\nhave some rare ones, too..."
  },
  {
   "id": "S_HEvent03:168",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あいつらケチだから\\nタダじゃくれねぇんだよ！",
-  "en": ""
+  "en": "But they're so stingy, they\\nwon't give ya one for free!"
  },
  {
   "id": "S_HEvent03:170",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "まあ、すっごく仲良くなれば\\nくれるかもな…",
-  "en": ""
+  "en": "'Course, if ya get to be reeeal\\ngood pals, they just might..."
  },
  {
   "id": "S_HEvent03:172",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "仲良くなるには…\\n毎日話しかけることかなぁ…",
-  "en": ""
+  "en": "How do ya get to be pals...?\\nTalk to 'em every day, I guess..."
  },
  {
   "id": "S_HEvent03:174",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "めんどくせぇけど。",
-  "en": ""
+  "en": "What a pain, though."
  },
  {
   "id": "S_HEvent03:176",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…この前、!co13どかん!co15の中で\\n昼寝してたらよぉ",
-  "en": ""
+  "en": "...The other day I was takin'\\na nap in the !co13concrete pipe!co15,"
  },
  {
   "id": "S_HEvent03:178",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "いつの間にか夕方になってたんだよ…",
-  "en": ""
+  "en": "and before I knew it, it was evenin'..."
  },
  {
   "id": "S_HEvent03:180",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "居心地がいいのも、考えものだよなぁ。",
-  "en": ""
+  "en": "There's such a thing as too comfy, ya know?"
  },
  {
   "id": "S_HEvent03:182",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "どかんの中で寝ちゃうと\\n夕方になるから、気をつけろよ。",
-  "en": ""
+  "en": "Fall asleep in the pipe and it'll be evenin'\\nwhen ya wake up, so watch out."
  },
  {
   "id": "S_HEvent03:184",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なぁなぁ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Hey, hey, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent03:186",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co12神社!co15の手前に階段があるだろ？",
-  "en": ""
+  "en": "Ya know the steps right before the !co12shrine!co15?"
  },
  {
   "id": "S_HEvent03:188",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ああ、あのなっがい階段？",
-  "en": ""
+  "en": "Oh, those looong steps?"
  },
  {
   "id": "S_HEvent03:190",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレ、ついに、あそこの手すり\\n下まですべれるようになったんだぜ！",
-  "en": ""
+  "en": "I can finally slide down that\\nbanister all the way to the bottom!"
  },
  {
   "id": "S_HEvent03:192",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へー。\\nボクにもできるかな？",
-  "en": ""
+  "en": "Huh. I wonder if I could do it too."
  },
  {
   "id": "S_HEvent03:194",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あ、お前！\\nそんなあっさり言うなよ！",
-  "en": ""
+  "en": "Hey, you! Don't say it like it's nothin'!"
  },
  {
   "id": "S_HEvent03:196",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あれって、けっこうコツがいるんだぜ？",
-  "en": ""
+  "en": "There's a real knack to it, ya know!"
  },
  {
   "id": "S_HEvent03:198",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふーん。\\nじゃ、こんどやってみよっと。",
-  "en": ""
+  "en": "Hmm. Then I'll give it a try sometime."
  },
  {
   "id": "S_HEvent03:200",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "だから、そんなあっさり言うなって。",
-  "en": ""
+  "en": "I'm tellin' ya, don't say it like it's nothin'."
  },
  {
   "id": "S_HEvent03:202",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレだって、下まですべれるように\\nなるまで、何日もかかったんだぞ。",
-  "en": ""
+  "en": "It took even me days and days\\nto make it all the way down!"
  },
  {
   "id": "S_HEvent03:204",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ま、コツは…\\n毎日練習することかな。",
-  "en": ""
+  "en": "Well, the knack is...\\npracticin' every day, I guess."
  },
  {
   "id": "S_HEvent03:206",
@@ -777,35 +777,35 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "お前、!co13水切り!co15やったことあるか？",
-  "en": ""
+  "en": "Ya ever try !co13skipping stones!co15?"
  },
  {
   "id": "S_HEvent03:210",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co12河原!co15のくぼんだとこでやってみ？",
-  "en": ""
+  "en": "Try it at that dip in the\\n!co12riverbank!co15, why don'tcha?"
  },
  {
   "id": "S_HEvent03:212",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "水切りは、毎日やらないと\\nうまくならないぜ？",
-  "en": ""
+  "en": "Ya won't get any good at skipping\\nstones unless ya do it every day."
  },
  {
   "id": "S_HEvent03:214",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ、!co11!かずゆき!!co15。",
-  "en": ""
+  "en": "Hi, !co11!かずゆき!!co15."
  },
  {
   "id": "S_HEvent03:216",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あ、!co11!おさむ!!co15！　聞いてくれよ！",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15! Listen to this!"
  },
  {
   "id": "S_HEvent03:218",
@@ -820,63 +820,63 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "この前、!co12裏山!co15で\\nい～ぃもの見つけたんだけどよ～",
-  "en": ""
+  "en": "The other day I found somethin'\\nreeeal good on the !co12back hill!co15..."
  },
  {
   "id": "S_HEvent03:222",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "い～ぃもの？",
-  "en": ""
+  "en": "Something reeeal good?"
  },
  {
   "id": "S_HEvent03:224",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そそそ。",
-  "en": ""
+  "en": "Yep, yep, yep."
  },
  {
   "id": "S_HEvent03:226",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "もんのすげぇ、い～ぃものだったのによ",
-  "en": ""
+  "en": "It was somethin' reeeally, reeeally good, but..."
  },
  {
   "id": "S_HEvent03:228",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "もう１回、見に行ったら\\nもうなくなってやんの。",
-  "en": ""
+  "en": "I went back for another look,\\nand it was gone already."
  },
  {
   "id": "S_HEvent03:230",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ガッカリだぜ…",
-  "en": ""
+  "en": "What a letdown..."
  },
  {
   "id": "S_HEvent03:232",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ねえ、!co11!かずゆき!!co15\\nいいものって、なんだったの？",
-  "en": ""
+  "en": "...Hey, !co11!かずゆき!!co15, so what was this good thing?"
  },
  {
   "id": "S_HEvent03:234",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ねへへへ…　気になる？",
-  "en": ""
+  "en": "Neh heh heh... Curious, are we?"
  },
  {
   "id": "S_HEvent03:236",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そりゃ、まぁね。",
-  "en": ""
+  "en": "Well, sure I am."
  },
  {
   "id": "S_HEvent03:238",
@@ -891,14 +891,14 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "エッチな本だよ…",
-  "en": ""
+  "en": "A dirty magazine..."
  },
  {
   "id": "S_HEvent03:242",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "このスケベ！",
-  "en": ""
+  "en": "You naughty boy, you!"
  },
  {
   "id": "S_HEvent03:244",
@@ -913,343 +913,343 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ま、いいや。\\nまた見つけたら、教えてやるよ。",
-  "en": ""
+  "en": "Well, anyway.\\nIf I find another one, I'll let ya know."
  },
  {
   "id": "S_HEvent03:248",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "また見つけたら、教えてやるよ。",
-  "en": ""
+  "en": "If I find another one, I'll let ya know."
  },
  {
   "id": "S_HEvent03:250",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "はぁ～…",
-  "en": ""
+  "en": "Haaah..."
  },
  {
   "id": "S_HEvent03:252",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "どうしたの？\\nため息なんかついちゃって。",
-  "en": ""
+  "en": "What's wrong? That was a big sigh."
  },
  {
   "id": "S_HEvent03:254",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ああ、!co11!おさむ!!co15か。",
-  "en": ""
+  "en": "Oh, it's you, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent03:256",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "また、昨日も姉ちゃんたちに\\nテレビを取られちゃってよ～。",
-  "en": ""
+  "en": "My sisters went and hogged\\nthe TV on me again last night..."
  },
  {
   "id": "S_HEvent03:258",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "どうにも末っ子は不利だぜ…",
-  "en": ""
+  "en": "Bein' the youngest is a raw deal, I'm tellin' ya..."
  },
  {
   "id": "S_HEvent03:260",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "まぁまぁ、元気出しなよ。",
-  "en": ""
+  "en": "Now, now, cheer up."
  },
  {
   "id": "S_HEvent03:262",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "いいなぁ…　お前は、お兄ちゃんで。",
-  "en": ""
+  "en": "You're so lucky...\\nYou get to be the big brother."
  },
  {
   "id": "S_HEvent03:264",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレもいつか、姉ちゃんたちより\\nエラくなってやる。",
-  "en": ""
+  "en": "Someday I'm gonna be a\\nbigger shot than my sisters."
  },
  {
   "id": "S_HEvent03:266",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "見てろよ～、いつか１番エラくなって\\n見返してやる！",
-  "en": ""
+  "en": "Just you wait! I'll be the biggest\\nshot of all, and that'll show 'em!"
  },
  {
   "id": "S_HEvent03:268",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへへへ…\\nなぁなぁ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Heh heh heh heh... Hey, hey, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent03:270",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "「てぶくろ」の反対って、な～んだ？",
-  "en": ""
+  "en": "What's \"pals\" backwards?"
  },
  {
   "id": "S_HEvent03.ws:f6a",
   "box": "choice",
   "jp": "分からないや",
   "ptr": "5e04",
-  "en": ""
+  "en": "I don't know."
  },
  {
   "id": "S_HEvent03.ws:f78",
   "box": "choice",
   "jp": "「ろくぶて」でしょ",
   "ptr": "5e06",
-  "en": ""
+  "en": "It's \"slap,\" right?"
  },
  {
   "id": "S_HEvent03:272",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～？　分っかんないやぁ～。",
-  "en": ""
+  "en": "Huuuh? I don't knooow."
  },
  {
   "id": "S_HEvent03:274",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "え～！　なんでだよ？!wa030\\nて・!wa015ぶ・!wa015く・!wa015ろ　!wa015の反対だってば！",
-  "en": ""
+  "en": "Aw, why not!?!wa030 P-!wa015A-!wa015L-!wa015S, !wa015just turn it around!"
  },
  {
   "id": "S_HEvent03:276",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えぇ～？　くつした～？",
-  "en": ""
+  "en": "Ummm... \"Enemies\"?"
  },
  {
   "id": "S_HEvent03:278",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そうじゃなくって!wa030\\nて・!wa015ぶ・!wa015く・!wa015ろ　!wa015の反対だから…",
-  "en": ""
+  "en": "No, not like that!!wa030 P-!wa015A-!wa015L-!wa015S, !wa015backwards, is..."
  },
  {
   "id": "S_HEvent03:280",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ろ・!wa015く・!wa015ぶ・!wa015て　!wa015だろ！",
-  "en": ""
+  "en": "S-!wa015L-!wa015A-!wa015P! !wa015Get it?"
  },
  {
   "id": "S_HEvent03:282",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あははは、!co11!かずゆき!!co15\\n６回ぶっていいの？",
-  "en": ""
+  "en": "Ahahaha! !co11!かずゆき!!co15, you want me to\\nslap you? How about six times?"
  },
  {
   "id": "S_HEvent03:284",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あ！　しまった！",
-  "en": ""
+  "en": "Ack! Oh, no!"
  },
  {
   "id": "S_HEvent03:286",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "くっそ～～～～！\\nやられたぁ～～～！",
-  "en": ""
+  "en": "Daaarn iiit! Ya got meee!"
  },
  {
   "id": "S_HEvent03:288",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "「ろくぶて」でしょ？",
-  "en": ""
+  "en": "It's \"slap,\" right?"
  },
  {
   "id": "S_HEvent03:290",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへへ～！　ひっかかった～！",
-  "en": ""
+  "en": "Heh heh heh! Gotcha! Ya said it!"
  },
  {
   "id": "S_HEvent03:292",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "はい、６回～！",
-  "en": ""
+  "en": "Okay, here come six of 'em!"
  },
  {
   "id": "S_HEvent03:294",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "まあ、夏にやることでもないな。",
-  "en": ""
+  "en": "'Course, it's not really a game for summertime."
  },
  {
   "id": "S_HEvent03:296",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なぁ!co11!おさむ!!co15、知ってるか？",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15, did ya hear?"
  },
  {
   "id": "S_HEvent03:298",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "この前、下級生がガラス割ったとかで\\n!co11カミナリおやじ!co15につかまったらしいぜ…",
-  "en": ""
+  "en": "Some younger kid broke a window,\\nand !co11Old Man Thunder!co15 nabbed him..."
  },
  {
   "id": "S_HEvent03:300",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ええ～！？\\nそ、それで、どうなったの…？",
-  "en": ""
+  "en": "Whaaat!? S-so what happened to him...?"
  },
  {
   "id": "S_HEvent03:302",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "すげぇゲンコツ食らったみたいでさ\\nでっけぇタンコブ作ってたってよ…",
-  "en": ""
+  "en": "Took a real whopper of a knuckle to\\nthe head, and got a great big lump..."
  },
  {
   "id": "S_HEvent03:304",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ひえぇ～…",
-  "en": ""
+  "en": "Yiiikes..."
  },
  {
   "id": "S_HEvent03:306",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレたちは、ガラス割って\\nつかまらないように気をつけようぜ。",
-  "en": ""
+  "en": "When we break a window,\\nlet's be careful not to get caught."
  },
  {
   "id": "S_HEvent03:308",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ…　ガラスは割るんだ。",
-  "en": ""
+  "en": "Oh... So we ARE going to break one."
  },
  {
   "id": "S_HEvent03:310",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへへ…　こわいもの見たさ\\nってヤツよ。",
-  "en": ""
+  "en": "Heh heh heh... The scarier it is,\\nthe more ya wanna look, ya know?"
  },
  {
   "id": "S_HEvent03:312",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレたちは、ガラス割っても\\nつかまらないように気をつけようぜ。",
-  "en": ""
+  "en": "Even if we break a window,\\nlet's be careful not to get caught."
  },
  {
   "id": "S_HEvent03:314",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なぁ!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent03:316",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11カミナリおやじ!co15の家に入ったボールって\\nどうしてるんだろうな？",
-  "en": ""
+  "en": "What d'ya think !co11Old Man Thunder!co15 does\\nwith the balls that land in his yard?"
  },
  {
   "id": "S_HEvent03:318",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…\\n返してくれたことって、ないよねぇ？",
-  "en": ""
+  "en": "Hmm... He's never given one back, has he?"
  },
  {
   "id": "S_HEvent03:320",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "う～ん…、あのおやじ、オレたちが\\n取りにくるの待ってんのかな？",
-  "en": ""
+  "en": "Hmm... Ya think the old man's\\nwaitin' for us to come get 'em?"
  },
  {
   "id": "S_HEvent03:322",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なんのために？",
-  "en": ""
+  "en": "What for?"
  },
  {
   "id": "S_HEvent03:324",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…怒るために。",
-  "en": ""
+  "en": "...So he can yell at us."
  },
  {
   "id": "S_HEvent03:326",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "じゃあ、ぜったい取りになんか\\n行かない。",
-  "en": ""
+  "en": "Then I am never, ever going to get them."
  },
  {
   "id": "S_HEvent03:328",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…だな。",
-  "en": ""
+  "en": "...You said it."
  },
  {
   "id": "S_HEvent03:330",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "それでも、なぜか\\nあそこで遊んじゃうんだよなぁ…",
-  "en": ""
+  "en": "And we still end up playin' there. Go figure..."
  },
  {
   "id": "S_HEvent03:332",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あの猫の名前、早く決めないと\\n!co11!よしお!!co15が変な名前つけちゃうな…",
-  "en": ""
+  "en": "If we don't name that cat soon,\\n!co11!よしお!!co15's gonna call it somethin' weird..."
  },
  {
   "id": "S_HEvent03:334",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あの猫、オスかな？　メスかな？",
-  "en": ""
+  "en": "Ya think that cat's a boy? Or a girl?"
  },
  {
   "id": "S_HEvent03:336",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "メスだったら要注意だぜ？",
-  "en": ""
+  "en": "If it's a girl, ya better watch out!"
  },
  {
   "id": "S_HEvent03:338",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "とにかく女はコワイからな…",
-  "en": ""
+  "en": "Girls are scary, I'm tellin' ya..."
  },
  {
   "id": "S_HEvent03:340",
@@ -1264,7 +1264,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ…、やぁ…",
-  "en": ""
+  "en": "Oh... Hi..."
  },
  {
   "id": "S_HEvent03:344",
@@ -1286,7 +1286,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!よしお!!co15のマネ！!wa020\\n「おなかがすいたよぉ～～」",
-  "en": ""
+  "en": "My !co11!よしお!!co15 impression!!wa020 \"But I'm huuungryyy...\""
  },
  {
   "id": "S_HEvent03:350",
@@ -1301,84 +1301,84 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんだよ、!co11!おさむ!!co15。\\n元気だせよ～。",
-  "en": ""
+  "en": "C'mon, !co11!おさむ!!co15. Cheer uuup."
  },
  {
   "id": "S_HEvent03:354",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…、ありがとう。",
-  "en": ""
+  "en": "Yeah... Thanks."
  },
  {
   "id": "S_HEvent03:356",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "よくわかんないけど\\n落ち込んでるなんて",
-  "en": ""
+  "en": "I dunno what's goin' on,"
  },
  {
   "id": "S_HEvent03:358",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!おさむ!!co15らしくないぜ？",
-  "en": ""
+  "en": "but bein' all down isn't like ya, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent03:360",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんかお前、元気ないな。",
-  "en": ""
+  "en": "You look kinda down."
  },
  {
   "id": "S_HEvent03:362",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレでよかったら、相談のるぜ？",
-  "en": ""
+  "en": "Ya can talk to me about it, if I'll do."
  },
  {
   "id": "S_HEvent03:364",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…大丈夫だよ。",
-  "en": ""
+  "en": "...I'm all right."
  },
  {
   "id": "S_HEvent03:366",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "う～ん…　そうか～？",
-  "en": ""
+  "en": "Hmm... Ya sure about that?"
  },
  {
   "id": "S_HEvent03:368",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!おさむ!!co15最近、元気ないな。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, you've been kinda down lately."
  },
  {
   "id": "S_HEvent03:370",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…そうかな？",
-  "en": ""
+  "en": "...Have I?"
  },
  {
   "id": "S_HEvent03:372",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ああ、そんな下ばっかり向いてると\\n電柱にぶつかっちまうぞ？",
-  "en": ""
+  "en": "Yeah. Keep starin' at the ground\\nlike that, and you'll walk into a pole!"
  },
  {
   "id": "S_HEvent03:374",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "はは…、そうだね\\nありがとう!co11!かずゆき!!co15。",
-  "en": ""
+  "en": "Ha ha... You're right. Thanks, !co11!かずゆき!!co15."
  },
  {
   "id": "S_HEvent03:376",
@@ -1409,427 +1409,427 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…？\\nどうしたの？",
-  "en": ""
+  "en": "...? What's wrong?"
  },
  {
   "id": "S_HEvent03:384",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "いやぁ…、!co11!おさむ!!co15\\n本当に行っちゃうんだよな？",
-  "en": ""
+  "en": "Well, it's just... !co11!おさむ!!co15,\\nyou're really goin' away, huh?"
  },
  {
   "id": "S_HEvent03:386",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…、そうみたいだね…",
-  "en": ""
+  "en": "Yeah... It looks that way..."
  },
  {
   "id": "S_HEvent03:388",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "はぁ～、実はアレは\\n夢だったんじゃないかと思ったけど…",
-  "en": ""
+  "en": "Haaah... I was thinkin' maybe\\nthat was all just a dream..."
  },
  {
   "id": "S_HEvent03:390",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…ほんとうかぁ。",
-  "en": ""
+  "en": "...So it's for real, huh."
  },
  {
   "id": "S_HEvent03:392",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "もしかしたら、まだ今も夢の中かも\\nしれないよ？",
-  "en": ""
+  "en": "Maybe we're still in the dream right now."
  },
  {
   "id": "S_HEvent03:394",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへへへ、だったら\\nはやく起きなきゃな。",
-  "en": ""
+  "en": "Heh heh heh heh, then I better wake up quick."
  },
  {
   "id": "S_HEvent03:396",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "はははは、ほんとうだね。",
-  "en": ""
+  "en": "Ha ha ha ha, you sure should."
  },
  {
   "id": "S_HEvent03:398",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "全部、夢だったらなぁ…",
-  "en": ""
+  "en": "If only it was all a dream..."
  },
  {
   "id": "S_HEvent03:400",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "引っ越しって言っても、永遠に\\n会えなくなるわけじゃないしな。",
-  "en": ""
+  "en": "So you're movin'. It's not like\\nwe'll never see each other again."
  },
  {
   "id": "S_HEvent03:402",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "元気だしていこうぜ！",
-  "en": ""
+  "en": "C'mon, let's cheer up!"
  },
  {
   "id": "S_HEvent03:404",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "引っ越したって、どうせ同じ\\n日本にいるんだ…",
-  "en": ""
+  "en": "Even if ya move, you'll still\\nbe in the same old Japan..."
  },
  {
   "id": "S_HEvent03:406",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "電話もあるし、電車もある。",
-  "en": ""
+  "en": "We've got telephones, and we've got trains."
  },
  {
   "id": "S_HEvent03:408",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そう考えたら、別にさみしくない！!wa060\\n…よな？　!wa030たぶん。",
-  "en": ""
+  "en": "Look at it that way, and it's not\\nsad at all!!wa060 ...Right? !wa030Probably."
  },
  {
   "id": "S_HEvent03:410",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ふと、思ったんだけど…",
-  "en": ""
+  "en": "Somethin' just hit me..."
  },
  {
   "id": "S_HEvent03:412",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…ここを通る電車って\\nいつも、同じ方向に走ってるよな？",
-  "en": ""
+  "en": "...The trains here always run in\\nthe same direction, don't they?"
  },
  {
   "id": "S_HEvent03:414",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんでだろう…",
-  "en": ""
+  "en": "I wonder why..."
  },
  {
   "id": "S_HEvent03:416",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ここの畑、何を作ってるんだろうな…？",
-  "en": ""
+  "en": "What d'ya think they're growin' in this field...?"
  },
  {
   "id": "S_HEvent03:418",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…　なんだろね？",
-  "en": ""
+  "en": "Hmm... I wonder."
  },
  {
   "id": "S_HEvent03:420",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "スイカとかだったら\\nこっそり、もらってくんだけどな～。",
-  "en": ""
+  "en": "If it was watermelons or somethin',\\nI'd sneak in and help myself."
  },
  {
   "id": "S_HEvent03:422",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～？　見つかったら怒られるよ？",
-  "en": ""
+  "en": "Huh? They'd be mad if they caught you!"
  },
  {
   "id": "S_HEvent03:424",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ねへへへ…\\nそのスリルが、いいんじゃないか。",
-  "en": ""
+  "en": "Neh heh heh... That's the whole thrill of it!"
  },
  {
   "id": "S_HEvent03:426",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!おさむ!!co15が行っちまう前に\\n実ができたらいいのになぁ。",
-  "en": ""
+  "en": "Hope there's somethin' ripe\\nbefore you're gone, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent03:428",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "いやぁ～。\\nまいった、まいった！",
-  "en": ""
+  "en": "Oh, brother. What a mess, what a mess!"
  },
  {
   "id": "S_HEvent03:430",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やぁ、!co11!かずゆき!!co15\\nどうしたの？",
-  "en": ""
+  "en": "Hi, !co11!かずゆき!!co15. What's wrong?"
  },
  {
   "id": "S_HEvent03:432",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "昨日、ねり消しをポケットに入れたまま\\n洗濯カゴに入れちまってよぉ…",
-  "en": ""
+  "en": "Yesterday I tossed my pants in the\\nwash with a putty eraser in the pocket..."
  },
  {
   "id": "S_HEvent03:434",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "母ちゃんが、そのまま洗濯しちゃって\\nえらいことになってたんだ。",
-  "en": ""
+  "en": "Mom washed 'em just like that,\\nand boy, was it a disaster."
  },
  {
   "id": "S_HEvent03:436",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "んで、母ちゃん、すんげ～怒ってたから\\n逃げてきたんだ。",
-  "en": ""
+  "en": "She was so stinkin' mad,\\nI hadda make a run for it."
  },
  {
   "id": "S_HEvent03:438",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あははは、まったく、!co11!かずゆき!!co15は\\nしょうがないなぁ。",
-  "en": ""
+  "en": "Ahahaha. Honestly, !co11!かずゆき!!co15, you're hopeless."
  },
  {
   "id": "S_HEvent03:440",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "確かめずに洗うほうだって\\n悪いよな？",
-  "en": ""
+  "en": "It's her fault too for not checkin' first, right?"
  },
  {
   "id": "S_HEvent03:442",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "もう夕方か～…",
-  "en": ""
+  "en": "Evenin' already, huh..."
  },
  {
   "id": "S_HEvent03:444",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "１日が終わるのって早すぎるよなぁ。",
-  "en": ""
+  "en": "The day's always over way too soon."
  },
  {
   "id": "S_HEvent03:446",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!かずゆき!!co15、まだ\\n帰らなくていいの？",
-  "en": ""
+  "en": "!co11!かずゆき!!co15, don't you have to go home yet?"
  },
  {
   "id": "S_HEvent03:448",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "おぅ、!co11!おさむ!!co15か。",
-  "en": ""
+  "en": "Oh, hey, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent03:450",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんか今日、上の姉ちゃんの機嫌が\\n悪くてよ…",
-  "en": ""
+  "en": "My oldest sister's in some\\nkinda bad mood today..."
  },
  {
   "id": "S_HEvent03:452",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "おっかないから、もうちょっと\\n外にいるよ。",
-  "en": ""
+  "en": "She's scary, so I'm stayin' out a little longer."
  },
  {
   "id": "S_HEvent03:454",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ～ん…　どうしたんだろうね？",
-  "en": ""
+  "en": "Hmm... I wonder what's the matter."
  },
  {
   "id": "S_HEvent03:456",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "さぁな～。",
-  "en": ""
+  "en": "Beats me."
  },
  {
   "id": "S_HEvent03:458",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ほんっと、女はよく分かんねぇよ。",
-  "en": ""
+  "en": "I just don't get girls, I swear."
  },
  {
   "id": "S_HEvent03:460",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "はやく、機嫌なおらねぇかな～…",
-  "en": ""
+  "en": "Hope she gets over it soon..."
  },
  {
   "id": "S_HEvent03:462",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "いや～…　!co11!おさむ!!co15！",
-  "en": ""
+  "en": "Maaan... !co11!おさむ!!co15!"
  },
  {
   "id": "S_HEvent03:464",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "やっぱ、!co11カワブチ隊長!co15って\\nカッコイイよな～。",
-  "en": ""
+  "en": "!co11Captain Kawabuchi!co15 is just so darn cool!"
  },
  {
   "id": "S_HEvent03:466",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あぁ。「秘境探検隊」の話？",
-  "en": ""
+  "en": "Oh, you mean on \"Lost World Expedition\"?"
  },
  {
   "id": "S_HEvent03:468",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そうそう！特に見所は\\n!co11カワブチ隊長!co15だよな！",
-  "en": ""
+  "en": "Yeah, yeah! And the best part\\nof all is !co11Captain Kawabuchi!co15!"
  },
  {
   "id": "S_HEvent03:470",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "何と言っても、あのリーダーシップ！",
-  "en": ""
+  "en": "I mean, talk about leadership!"
  },
  {
   "id": "S_HEvent03:472",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "くぅ～～～～～！\\nオレも、あんな隊長になりたいぜぇ…",
-  "en": ""
+  "en": "Oooooh! I wanna be a captain like that too..."
  },
  {
   "id": "S_HEvent03:474",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ？　!co11!かずゆき!!co15の夢は\\n社長じゃなかったっけ？",
-  "en": ""
+  "en": "Huh? !co11!かずゆき!!co15, wasn't your dream\\nto be a company president?"
  },
  {
   "id": "S_HEvent03:476",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そうなんだよな～。\\nでも隊長も捨てがたい…",
-  "en": ""
+  "en": "Yeah, that's the thing.\\nBut I can't pass up captain, either..."
  },
  {
   "id": "S_HEvent03:478",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "社長になるべきか\\n隊長になるべきか…",
-  "en": ""
+  "en": "To be a president, or to be a captain..."
  },
  {
   "id": "S_HEvent03:480",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なぁ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent03:482",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "今までの「秘境探検隊」で\\n１番良かったのって言ったら",
-  "en": ""
+  "en": "The best \"Lost World Expedition\" ever"
  },
  {
   "id": "S_HEvent03:484",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "やっぱ「アマゾン探検」の回だよな！",
-  "en": ""
+  "en": "has gotta be the Amazon\\nexpedition one, right?"
  },
  {
   "id": "S_HEvent03:486",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えぇ～？\\nあの、ヘビがいっぱい出てきたやつ？",
-  "en": ""
+  "en": "Huuuh? You mean the one with all the snakes?"
  },
  {
   "id": "S_HEvent03:488",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "気持ち悪かったよ～。",
-  "en": ""
+  "en": "That was so gross."
  },
  {
   "id": "S_HEvent03:490",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なに言ってんだ!co11!おさむ!!co15！",
-  "en": ""
+  "en": "What're ya talkin' about, !co11!おさむ!!co15!?"
  },
  {
   "id": "S_HEvent03:492",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "隊員の首にからまったヘビを\\n素手でつかんで投げ捨てたところなんか",
-  "en": ""
+  "en": "How he grabbed the snake on that\\nguy's neck barehanded and hurled it..."
  },
  {
   "id": "S_HEvent03:494",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "サイコーじゃないか！",
-  "en": ""
+  "en": "That was the greatest!"
  },
  {
   "id": "S_HEvent03:496",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "素手だぞ！　!wa020スデ！！",
-  "en": ""
+  "en": "Barehanded! !wa020BARE! HANDED!!"
  },
  {
   "id": "S_HEvent03:498",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～、やっぱり気持ち悪いよ～。",
-  "en": ""
+  "en": "Ew, it's still gross."
  },
  {
   "id": "S_HEvent03:500",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "はぁ～…、あのカッコよさが\\nわからないとは…",
-  "en": ""
+  "en": "Haaah... To think ya can't\\nsee how cool that is..."
  },
  {
   "id": "S_HEvent03:502",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!おさむ!!co15も、まだまだだなぁ…",
-  "en": ""
+  "en": "!co11!おさむ!!co15, you've still got a lot to learn..."
  },
  {
   "id": "S_HEvent03:504",
@@ -1852,7 +1852,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!かずゆき!!co15、どうしたの？",
-  "en": ""
+  "en": "!co11!かずゆき!!co15, what's wrong?"
  },
  {
   "id": "S_HEvent03:510",
@@ -1867,7 +1867,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "「秘境探検隊」って、!co11カワブチ隊長!co15が\\nいつも先頭だよな？",
-  "en": ""
+  "en": "On \"Lost World Expedition,\" !co11Captain\\nKawabuchi!co15's always in the lead, right?"
  },
  {
   "id": "S_HEvent03:514",
@@ -1882,175 +1882,175 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "でも、この前、人類が始めて入る\\n洞くつ探検の回でさ",
-  "en": ""
+  "en": "Well, in the one where they're the\\nfirst humans ever in this cave,"
  },
  {
   "id": "S_HEvent03:518",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "隊長が入ってくる場面が\\nあったんだけど…",
-  "en": ""
+  "en": "there was a part where ya\\nsee the captain comin' in..."
  },
  {
   "id": "S_HEvent03:520",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "アレって、隊長より先にカメラの人が\\n洞窟に入ってる…ってことか？",
-  "en": ""
+  "en": "So doesn't that mean...\\nthe cameraman got in the cave before him?"
  },
  {
   "id": "S_HEvent03:522",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、あれ？\\n…そうなるのかな？",
-  "en": ""
+  "en": "H-huh? ...I guess it does?"
  },
  {
   "id": "S_HEvent03:524",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "な？　変だろ？",
-  "en": ""
+  "en": "See? Weird, huh?"
  },
  {
   "id": "S_HEvent03:526",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "う～ん…、どうなってんだ？",
-  "en": ""
+  "en": "Hmm... What's the deal with that?"
  },
  {
   "id": "S_HEvent03:528",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "先のことなんて\\n気にしてもしょうがないし。",
-  "en": ""
+  "en": "No use worryin' about what's down the road."
  },
  {
   "id": "S_HEvent03:530",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "いままで通り楽しくやろうぜ！",
-  "en": ""
+  "en": "Let's have fun, same as ever!"
  },
  {
   "id": "S_HEvent03:532",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!おさむ!!co15、なんか\\nやっときたいイタズラとかねぇか？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, got any pranks ya wanna pull?"
  },
  {
   "id": "S_HEvent03:534",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "お前、もうすぐ引っ越しちまうから\\n今のうちに色々やっとこうぜ！",
-  "en": ""
+  "en": "You're movin' pretty soon, so let's\\ndo all kinds of stuff while we can!"
  },
  {
   "id": "S_HEvent03:536",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "フ!wa010フ!wa010フン!wa020フ～ン♪",
-  "en": ""
+  "en": "Hm-!wa010hm-!wa010hmm, !wa020hmmm♪"
  },
  {
   "id": "S_HEvent03:538",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ？　!co11!かずゆき!!co15\\nそれってシュガーレスの歌じゃない？",
-  "en": ""
+  "en": "Huh? !co11!かずゆき!!co15, isn't that a Sugarless song?"
  },
  {
   "id": "S_HEvent03:540",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ん？　!wa020なにが？",
-  "en": ""
+  "en": "Hm? !wa020What is?"
  },
  {
   "id": "S_HEvent03:542",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いや、さっき鼻歌で…",
-  "en": ""
+  "en": "I mean, you were just humming..."
  },
  {
   "id": "S_HEvent03:544",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "え？\\nあ、オレ、歌ってた？",
-  "en": ""
+  "en": "Huh? Oh, was I singin'?"
  },
  {
   "id": "S_HEvent03:546",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、ごきげんで。",
-  "en": ""
+  "en": "Yeah, and in a really good mood."
  },
  {
   "id": "S_HEvent03:548",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "いや～、ははは。\\n最近、よく耳にするからさ",
-  "en": ""
+  "en": "Aw, man, ha ha ha.\\nI keep hearin' it all over lately, see,"
  },
  {
   "id": "S_HEvent03:550",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんか、おぼえちゃって…",
-  "en": ""
+  "en": "and I guess it kinda stuck..."
  },
  {
   "id": "S_HEvent03:552",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "これって、けっこうイイ歌だよな…\\nははは…",
-  "en": ""
+  "en": "It's a pretty good song, y'know... Ha ha ha..."
  },
  {
   "id": "S_HEvent03:554",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "シュガーレスの歌って\\nけっこうイイよな…　!wa020ははは…",
-  "en": ""
+  "en": "Sugarless songs are pretty\\ngood, y'know... !wa020Ha ha ha..."
  },
  {
   "id": "S_HEvent03:556",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なぁ!co11!おさむ!!co15…",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent03:558",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "シュガーレスの歌って\\n聞けば聞くほど良く感じるよなぁ…",
-  "en": ""
+  "en": "The more ya listen to Sugarless\\nsongs, the better they get..."
  },
  {
   "id": "S_HEvent03:560",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "はぁ…",
-  "en": ""
+  "en": "Haaah..."
  },
  {
   "id": "S_HEvent03:562",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!おさむ!!co15…\\nもう、ほんとうに行っちゃうんだな…",
-  "en": ""
+  "en": "!co11!おさむ!!co15... You're really goin'\\naway now, aren't ya..."
  },
  {
   "id": "S_HEvent03:564",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…　ホントに、あとちょっとに\\nなっちゃった…",
-  "en": ""
+  "en": "Yeah... There's really just a little time left now..."
  },
  {
   "id": "S_HEvent03:566",
@@ -2065,21 +2065,21 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!井上先生!!co15が\\nみんなの前で言ったときからよ…",
-  "en": ""
+  "en": "Ever since !co11!井上先生!!co15 said\\nit in front of everybody..."
  },
  {
   "id": "S_HEvent03:570",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ああ、もうどうしようもないんだ…\\nて、思ってよ…",
-  "en": ""
+  "en": "I've been thinkin', like, \"Oh,\\nso there's nothin' we can do now...\""
  },
  {
   "id": "S_HEvent03:572",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんか…　!wa030すごく胸が痛ぇんだ…",
-  "en": ""
+  "en": "And it's like... !wa030my chest really hurts..."
  },
  {
   "id": "S_HEvent03:574",
@@ -2094,7 +2094,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あ～ぁ、全部「うそでした～」!wa030\\nってことにならねえかなぁ～…",
-  "en": ""
+  "en": "Aaah, if only it'd all turn out to be\\none big \"Just kiddiiing!\"!wa030 y'know...?"
  },
  {
   "id": "S_HEvent03:578",
@@ -2109,21 +2109,21 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へっへっへっへ…\\nなぁ!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Heh heh heh heh... Hey, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent03:582",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレ、しめっぽいのとか苦手だからよ\\n最後にバイバイとか、ナシな？",
-  "en": ""
+  "en": "I'm no good at weepy stuff,\\nso no bye-byes at the end, 'kay?"
  },
  {
   "id": "S_HEvent03:584",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "どうせ、またいつか会うんだから\\n元気よくわかれようぜ。",
-  "en": ""
+  "en": "We're gonna meet again someday\\nanyhow, so let's split up smilin'."
  },
  {
   "id": "S_HEvent03:586",
@@ -2162,105 +2162,105 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんか…",
-  "en": ""
+  "en": "Y'know..."
  },
  {
   "id": "S_HEvent03:596",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "セミが、うるさくなってきたな。",
-  "en": ""
+  "en": "The cicadas are gettin' pretty noisy."
  },
  {
   "id": "S_HEvent03:598",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、もうすぐ夏休みだもんね。",
-  "en": ""
+  "en": "Yeah, it's almost summer vacation."
  },
  {
   "id": "S_HEvent03:600",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレ、楽しみじゃない夏休みって\\nはじめてだ。",
-  "en": ""
+  "en": "First time I ever had a summer\\nvacation I'm not lookin' forward to."
  },
  {
   "id": "S_HEvent03:602",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、ボクも…",
-  "en": ""
+  "en": "Yeah, me too..."
  },
  {
   "id": "S_HEvent03:604",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "まったく、へんな感じだぜ…",
-  "en": ""
+  "en": "Feels weird, I'm tellin' ya..."
  },
  {
   "id": "S_HEvent03:606",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ほんとうだね…",
-  "en": ""
+  "en": "It really does..."
  },
  {
   "id": "S_HEvent03:608",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレ、こんなに楽しみじゃない\\n夏休みって、はじめてだ。",
-  "en": ""
+  "en": "I've never looked forward to\\na summer vacation this little."
  },
  {
   "id": "S_HEvent03:610",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "にへへへ…",
-  "en": ""
+  "en": "Nee hee hee..."
  },
  {
   "id": "S_HEvent03:612",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "どうしたの!co11!かずゆき!!co15。\\nニヤニヤしちゃって。",
-  "en": ""
+  "en": "What is it, !co11!かずゆき!!co15? You're grinning all over."
  },
  {
   "id": "S_HEvent03:614",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへ…、ちょっとな\\nこの前の海のことを思い出してたんだ。",
-  "en": ""
+  "en": "Heh heh... I was just thinkin'\\nabout our trip to the sea."
  },
  {
   "id": "S_HEvent03:616",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あぁ。あれ、楽しかったね～。",
-  "en": ""
+  "en": "Oh, yeah. That was fun, wasn't it?"
  },
  {
   "id": "S_HEvent03:618",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そうそう、帰りなんか\\nみんな、もうボロボロでさ",
-  "en": ""
+  "en": "Yeah, yeah. And on the way back,\\nwe were all total wrecks."
  },
  {
   "id": "S_HEvent03:620",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "家についたら、家族みんなに怒られて…",
-  "en": ""
+  "en": "Then I get home, and my\\nwhole family's yellin' at me..."
  },
  {
   "id": "S_HEvent03:622",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへへ…　でも、それも合わせて\\nおもしろかったよな。",
-  "en": ""
+  "en": "Heh heh heh...\\nBut even countin' that, it was a blast."
  },
  {
   "id": "S_HEvent03:624",
@@ -2275,14 +2275,14 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "また、いつか行こうぜ。\\nぜったいのヤクソクだからな！",
-  "en": ""
+  "en": "Let's go again someday.\\nThat's a promise, no backin' out!"
  },
  {
   "id": "S_HEvent03:628",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ぷふふ…　!co11!おさむ!!co15聞いてくれよ。",
-  "en": ""
+  "en": "Pfft heh heh... !co11!おさむ!!co15, listen to this."
  },
  {
   "id": "S_HEvent03:630",
@@ -2297,210 +2297,210 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "海に行ったとき、帰りが遅くなって\\n家で怒られたっつたろ？",
-  "en": ""
+  "en": "I told ya I caught it at home for\\ngettin' back late from the sea, right?"
  },
  {
   "id": "S_HEvent03:634",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あんとき、姉ちゃんたちも調子にのって\\n一緒に説教しだしたのはいいけど…",
-  "en": ""
+  "en": "So my sisters get all cocky and start\\nlecturin' me too, which is fine, but..."
  },
  {
   "id": "S_HEvent03:636",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あいつら、母ちゃんの説教が長すぎて\\n途中から寝そうになってて",
-  "en": ""
+  "en": "Mom's lecture's so long, halfway\\nthrough they're about to nod off,"
  },
  {
   "id": "S_HEvent03:638",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "フラフラしながら説教してたのが\\nおもしろくってよ～。!wa030ぷふふ…",
-  "en": ""
+  "en": "and they're lecturin' me all wobbly!\\nIt was a riot!!wa030 Pfft heh heh..."
  },
  {
   "id": "S_HEvent03:640",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "母ちゃんの説教なんか\\n途中から分からなくなっちまったぜ。",
-  "en": ""
+  "en": "About halfway in, I lost track of\\nwhat Mom was even lecturin' about."
  },
  {
   "id": "S_HEvent03:642",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!かずゆき!!co15って…　こりないなぁ。",
-  "en": ""
+  "en": "!co11!かずゆき!!co15, you... never learn, do you?"
  },
  {
   "id": "S_HEvent03:644",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "うぷぷ…　!wa030あのときの\\n姉ちゃんの顔ったら…",
-  "en": ""
+  "en": "Pfft heh heh... !wa030Ya shoulda seen\\nthe look on my sister's face..."
  },
  {
   "id": "S_HEvent03:646",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なぁ!co11!おさむ!!co15。\\n海に行った日さぁ。",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15. About the\\nday we went to the sea."
  },
  {
   "id": "S_HEvent03:648",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!よしお!!co15\\n帰ってすぐ寝ちゃったから",
-  "en": ""
+  "en": "!co11!よしお!!co15 said he went right\\nto sleep when he got home,"
  },
  {
   "id": "S_HEvent03:650",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "怒られなかったって言ってたよな？",
-  "en": ""
+  "en": "so he never got yelled at, right?"
  },
  {
   "id": "S_HEvent03:652",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、言ってたね。",
-  "en": ""
+  "en": "Yeah, he did say that."
  },
  {
   "id": "S_HEvent03:654",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "じゃあ…　!co11!よしお!!co15、あの日\\nなんにも食べずに寝ちゃったのかな？",
-  "en": ""
+  "en": "So... ya think !co11!よしお!!co15 went to bed\\nthat day without eatin' anything?"
  },
  {
   "id": "S_HEvent03:656",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～、あの!co11!よしお!!co15が？",
-  "en": ""
+  "en": "Huuuh? !co11!よしお!!co15, of all people?"
  },
  {
   "id": "S_HEvent03:658",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あの、!co11!よしお!!co15に限って…なぁ？",
-  "en": ""
+  "en": "Not !co11!よしお!!co15. No way... Right?"
  },
  {
   "id": "S_HEvent03:660",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…\\nよっぽど疲れていたか～…",
-  "en": ""
+  "en": "Hmm... Either he was really, really tired..."
  },
  {
   "id": "S_HEvent03:662",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "寝ながら食べちゃったとか。",
-  "en": ""
+  "en": "or he ate in his sleep."
  },
  {
   "id": "S_HEvent03:664",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "お！　たぶんそれだ！\\nあいつなら、やりそうだ。",
-  "en": ""
+  "en": "Oh! I bet that's it! He'd do it, too."
  },
  {
   "id": "S_HEvent03:666",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あはははは。\\nたしかに！",
-  "en": ""
+  "en": "Ahahahaha. He sure would!"
  },
  {
   "id": "S_HEvent03:668",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "寝ながらメシか…\\n!co11!よしお!!co15ならできそうだよな！",
-  "en": ""
+  "en": "Eatin' in his sleep, huh...\\nIf anybody can do it, !co11!よしお!!co15 can!"
  },
  {
   "id": "S_HEvent03:670",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!たつや!!co15って、絵が\\nうまいらしいな…",
-  "en": ""
+  "en": "I hear !co11!たつや!!co15's real good at drawin'..."
  },
  {
   "id": "S_HEvent03:672",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "今度、オレの似顔絵でも\\n描いてもらおうかな？",
-  "en": ""
+  "en": "Maybe I'll have him do a\\nportrait of me sometime."
  },
  {
   "id": "S_HEvent03:674",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "似顔絵なんて、どうするの？",
-  "en": ""
+  "en": "What would you do with a portrait?"
  },
  {
   "id": "S_HEvent03:676",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "おいおい、なに言ってんだよ。",
-  "en": ""
+  "en": "C'mon, what're ya sayin'?"
  },
  {
   "id": "S_HEvent03:678",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "将来、社長になったときに\\n部屋にかざるに決まってるじゃないか！",
-  "en": ""
+  "en": "I'm gonna hang it in my office when\\nI'm a company president, 'course!"
  },
  {
   "id": "S_HEvent03:680",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ…、そうだね。\\n社長になったときに　…ね。!wa030ははは…",
-  "en": ""
+  "en": "Oh... Right. When you're a company\\npresident... Sure.!wa030 Ha ha ha..."
  },
  {
   "id": "S_HEvent03:682",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "う～ん、だとしたら\\n早く頼んどかないとな…",
-  "en": ""
+  "en": "Hmm, in that case, I better ask him quick..."
  },
  {
   "id": "S_HEvent03:684",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレ、たぶんすぐ社長になっちゃうし…",
-  "en": ""
+  "en": "'Cause I'm prob'ly gonna\\nbe president in no time..."
  },
  {
   "id": "S_HEvent03:686",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!たつや!!co15って、いいヤツだよな。",
-  "en": ""
+  "en": "!co11!たつや!!co15's a real good guy, isn't he?"
  },
  {
   "id": "S_HEvent03:688",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あ、!co11!おさむ!!co15。聞いてくれよ～。",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15. Listen to this."
  },
  {
   "id": "S_HEvent03:690",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんでか知らないけど、うちの姉ちゃん\\n!co12基地!co15のこと知ってるんだよな～…",
-  "en": ""
+  "en": "I dunno how, but my sister\\nknows about the !co12base!co15..."
  },
  {
   "id": "S_HEvent03:692",
@@ -2515,105 +2515,105 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ああ…",
-  "en": ""
+  "en": "Yeah..."
  },
  {
   "id": "S_HEvent03:696",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…ま、母ちゃんにはだまってて\\nくれてるみたいだけどな～。",
-  "en": ""
+  "en": "...Well, looks like she's keepin'\\nquiet about it to Mom, at least."
  },
  {
   "id": "S_HEvent03:698",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あ、!co11!おさむ!!co15～。",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent03:700",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…この前、どかんの中で\\n昼寝してたんだけどよ。",
-  "en": ""
+  "en": "...So the other day I was takin'\\na nap in the concrete pipe,"
  },
  {
   "id": "S_HEvent03:702",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "起きたら、いきなり目の前に\\nノラ犬がいたんだよ～！",
-  "en": ""
+  "en": "and I wake up, and there's a\\nstray dog right in my face!"
  },
  {
   "id": "S_HEvent03:704",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレが大声出したら\\nどっか行っちまったけどな～…",
-  "en": ""
+  "en": "I let out a yell, and he ran\\noff someplace, but still..."
  },
  {
   "id": "S_HEvent03:706",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ここの川も、ザリガニ釣れそうだよな…",
-  "en": ""
+  "en": "Bet ya could catch crayfish in this river, too..."
  },
  {
   "id": "S_HEvent03:708",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なあ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent03:710",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…この辺って、なんか\\nでかい家ばっかりだよな～。",
-  "en": ""
+  "en": "...It's nothin' but big houses around here, huh."
  },
  {
   "id": "S_HEvent03:712",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレも、いつか社長になって\\nでかい家に住んでやるぜ～！",
-  "en": ""
+  "en": "Someday I'm gonna be a company\\npresident and live in a big house too!"
  },
  {
   "id": "S_HEvent03:714",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "でかいって、どのくらい…？",
-  "en": ""
+  "en": "Big? How big...?"
  },
  {
   "id": "S_HEvent03:716",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "う～ん、そうだな…　学校くらいかな？",
-  "en": ""
+  "en": "Hmm, lemme see...\\n'Bout as big as the school, maybe?"
  },
  {
   "id": "S_HEvent03:718",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～！　でかすぎだよ～。",
-  "en": ""
+  "en": "Whaaat!? That's way too big!"
  },
  {
   "id": "S_HEvent03:720",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "今日は、そろそろ帰ろうかな～…",
-  "en": ""
+  "en": "Maybe I'll head home soon..."
  },
  {
   "id": "S_HEvent03:722",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんか、ハラへってきたな～…",
-  "en": ""
+  "en": "I'm kinda gettin' hungry..."
  },
  {
   "id": "S_HEvent03:724",
@@ -2628,35 +2628,35 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんか、ションベンしたくなってきた…",
-  "en": ""
+  "en": "I kinda gotta take a leak..."
  },
  {
   "id": "S_HEvent03:728",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あ～あ、今日も宿題やんねえと。",
-  "en": ""
+  "en": "Maaan, I've gotta do homework again today."
  },
  {
   "id": "S_HEvent03:730",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "うちの姉ちゃんたち、宿題を\\n教えてくれるのはうれしいんだけど",
-  "en": ""
+  "en": "I'm glad my sisters help me\\nwith my homework and all,"
  },
  {
   "id": "S_HEvent03:732",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "すげえ、厳しいんだよな～。",
-  "en": ""
+  "en": "but they're strict as heck."
  },
  {
   "id": "S_HEvent03:734",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "もうちょっと、やさしく\\n教えてくれたらいいのによ～。",
-  "en": ""
+  "en": "Wish they'd be a little nicer about it..."
  },
  {
   "id": "S_HEvent03:736",
@@ -2671,21 +2671,21 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "アメンボって、なんで\\n水の上に浮いてるか、知ってるか？",
-  "en": ""
+  "en": "Ya know how come water\\nstriders can float on the water?"
  },
  {
   "id": "S_HEvent03:740",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え…　知らないけど、なんで？",
-  "en": ""
+  "en": "Huh...? No, I don't. How come?"
  },
  {
   "id": "S_HEvent03:742",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ふふふ、それはな～。",
-  "en": ""
+  "en": "Heh heh heh, well, ya see..."
  },
  {
   "id": "S_HEvent03:744",
@@ -2700,14 +2700,14 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…あれ、なんでだっけ？",
-  "en": ""
+  "en": "...Huh, how come was it, again?"
  },
  {
   "id": "S_HEvent03:748",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "クソ～！　せっかく!co11!だいすけ!!co15に\\n教えてもらったのにな～…",
-  "en": ""
+  "en": "Aw, nuts! And after !co11!だいすけ!!co15\\nwent and told me all about it..."
  },
  {
   "id": "S_HEvent03:750",
@@ -2730,21 +2730,21 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "お前、社会の教科書に\\nラクガキしたことあるだろ？",
-  "en": ""
+  "en": "You've doodled in your social\\nstudies book before, right?"
  },
  {
   "id": "S_HEvent03:756",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…オレ、えらい人の顔に\\nラクガキしすぎちゃってよ～。",
-  "en": ""
+  "en": "...Well, I doodled on the\\ngreat men's faces so much,"
  },
  {
   "id": "S_HEvent03:758",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "どんな顔だったか\\nもう覚えてないんだよな～。",
-  "en": ""
+  "en": "I can't remember what\\nthey looked like anymore."
  },
  {
   "id": "S_HEvent03:760",
@@ -2767,42 +2767,42 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "さっき、うちの団地に\\nバキュームカーが来てたんだけど",
-  "en": ""
+  "en": "The septic truck was just\\nat our apartment complex,"
  },
  {
   "id": "S_HEvent03:766",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ホースのフタに、オレがなくしたボール\\n使ってたんだぜ～！",
-  "en": ""
+  "en": "and they were usin' a ball\\nI lost to plug the hose!"
  },
  {
   "id": "S_HEvent03:768",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～！　ホントに～！？",
-  "en": ""
+  "en": "What!? No waaay!?"
  },
  {
   "id": "S_HEvent03:770",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ああ！　だって、オレの名前が\\n書いてあったからな。",
-  "en": ""
+  "en": "Yeah! I mean, it had my\\nname on it and everything."
  },
  {
   "id": "S_HEvent03:772",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "よかったね～、見つかって。",
-  "en": ""
+  "en": "I'm glad you found it."
  },
  {
   "id": "S_HEvent03:774",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "よくねえよ～！",
-  "en": ""
+  "en": "I'm not!"
  },
  {
   "id": "S_HEvent03:776",
@@ -2825,21 +2825,21 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…お前、リコーダー吹ける？",
-  "en": ""
+  "en": "...Can ya play the recorder?"
  },
  {
   "id": "S_HEvent03:782",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレ、リコーダーって\\nな～んか、うまく吹けねえんだよな。",
-  "en": ""
+  "en": "I just can't seem to play\\nthe recorder right, y'know."
  },
  {
   "id": "S_HEvent03:784",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "チャルメラなら、得意なんだけどな～。",
-  "en": ""
+  "en": "Now, the ramen man's horn, that I'm good at."
  },
  {
   "id": "S_HEvent03:786",
@@ -2854,35 +2854,35 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "学校のプールがある日って\\n最初から、海パンはいとくよな？",
-  "en": ""
+  "en": "When there's pool at school, ya put\\nyour swim trunks on at home, right?"
  },
  {
   "id": "S_HEvent03:790",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレ、１回だけパンツ持ってくの\\n忘れたことあってよ～…",
-  "en": ""
+  "en": "One time I forgot to bring my underpants..."
  },
  {
   "id": "S_HEvent03:792",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ホントに～？　それで、どうしたの？",
-  "en": ""
+  "en": "Really? So what did you do?"
  },
  {
   "id": "S_HEvent03:794",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "もちろん、パンツなしで\\n１日すごしてたぜ～！",
-  "en": ""
+  "en": "Went the whole day without 'em, 'course!"
  },
  {
   "id": "S_HEvent03:796",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～！",
-  "en": ""
+  "en": "Whaaat!?"
  },
  {
   "id": "S_HEvent03:798",
@@ -2897,34 +2897,34 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ずっと前から気になってたんだけどよ…",
-  "en": ""
+  "en": "Here's somethin' I've\\nwondered about for ages..."
  },
  {
   "id": "S_HEvent03:802",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ぎょうちゅう検査って\\nなんのためにやってるんだろうな？",
-  "en": ""
+  "en": "What d'ya think they do\\nthose pinworm tests for?"
  },
  {
   "id": "S_HEvent03:804",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "さ、さあ…？",
-  "en": ""
+  "en": "Y-you got me..."
  },
  {
   "id": "S_HEvent03:806",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あれやってるところは、ぜったい\\n誰にも見られたくないよな～。",
-  "en": ""
+  "en": "I'd never, ever want anybody\\nto see me doin' that, though."
  },
  {
   "id": "S_HEvent03:808",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あははは、そうだね～。",
-  "en": ""
+  "en": "Ahahaha, me neither."
  }
 ]

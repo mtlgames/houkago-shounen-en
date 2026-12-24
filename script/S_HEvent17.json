@@ -372,28 +372,28 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "よっ、!co11!おさむ!!co15！",
-  "en": ""
+  "en": "Yo, !co11!おさむ!!co15!"
  },
  {
   "id": "S_HEvent17:96",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ、!co11!せつこ!!co15！",
-  "en": ""
+  "en": "Hi, !co11!せつこ!!co15!"
  },
  {
   "id": "S_HEvent17:98",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "こんなとこで何してんの？",
-  "en": ""
+  "en": "Whatcha doing in a place like this?"
  },
  {
   "id": "S_HEvent17:100",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あ！　また、あいつらと悪いことでも\\nしてるんじゃないでしょうね？",
-  "en": ""
+  "en": "Hey! You're not up to no good\\nwith those guys again, are ya?"
  },
  {
   "id": "S_HEvent17:102",
@@ -408,14 +408,14 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あはは！\\nジョーダン、ジョーダン！",
-  "en": ""
+  "en": "Ahaha! Just kidding, just kidding!"
  },
  {
   "id": "S_HEvent17:106",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ま、何かおもしろいことするなら\\nあたしもまぜてよね！",
-  "en": ""
+  "en": "Well, if you're gonna do\\nsomething fun, count me in!"
  },
  {
   "id": "S_HEvent17:108",
@@ -430,224 +430,224 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!せつこ!!co15って、な～んか\\n　男っぽいんだよなあ…）",
-  "en": ""
+  "en": "(!co11!せつこ!!co15's kinda like one of the boys...)"
  },
  {
   "id": "S_HEvent17:112",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ま、何か面白いことするなら\\nあたしもまぜてよね！",
-  "en": ""
+  "en": "Well, if you're gonna do\\nsomething fun, count me in!"
  },
  {
   "id": "S_HEvent17:114",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…!co11あられ屋のおばあちゃん!co15\\n今日は起きてるかな？",
-  "en": ""
+  "en": "...Think the !co11Arareya granny!co15's awake today?"
  },
  {
   "id": "S_HEvent17:116",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ときどき寝てることあるんだよね～",
-  "en": ""
+  "en": "Sometimes she's fast asleep, y'know."
  },
  {
   "id": "S_HEvent17:118",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうそう、おかし持っていっても\\n気づかなさそうだよね。",
-  "en": ""
+  "en": "Yeah, you could walk off with some\\ncandy and she'd probably never notice."
  },
  {
   "id": "S_HEvent17:120",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "む！　!co11!おさむ!!co15！\\nそれはダメだぞ、ぜったい！！",
-  "en": ""
+  "en": "Hey! !co11!おさむ!!co15! Don't you dare! Not ever!!"
  },
  {
   "id": "S_HEvent17:122",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "わ、分かってるよ。\\nたとえばだよ、たとえば。",
-  "en": ""
+  "en": "I-I know that. I just meant, like, for example."
  },
  {
   "id": "S_HEvent17:124",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "うん！　ならよし！",
-  "en": ""
+  "en": "Yep! That's all right, then!"
  },
  {
   "id": "S_HEvent17:126",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ひとさまに迷惑をかけちゃダメだ！",
-  "en": ""
+  "en": "You can't go making trouble for other folks!"
  },
  {
   "id": "S_HEvent17:128",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "よっ、!co11!おさむ!!co15！\\nもうすぐ夏休みだな！",
-  "en": ""
+  "en": "Yo, !co11!おさむ!!co15! It's almost summer vacation!"
  },
  {
   "id": "S_HEvent17:130",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、そうだね！\\nすんごい楽しみだよ。",
-  "en": ""
+  "en": "Yeah, it sure is! I can't wait!"
  },
  {
   "id": "S_HEvent17:132",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "うん！　で、夏休みといえば\\nラジオ体操！",
-  "en": ""
+  "en": "Yep! And summer vacation\\nmeans radio exercises!"
  },
  {
   "id": "S_HEvent17:134",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あたし、今まで５年間\\n１回も休んだことないんだぜぃ！",
-  "en": ""
+  "en": "Five years so far, and I\\nhaven't missed a single day!"
  },
  {
   "id": "S_HEvent17:136",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えぇ～！　１回も？",
-  "en": ""
+  "en": "Whaaat!? Not even one?"
  },
  {
   "id": "S_HEvent17:138",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "そ！　だから今年で小学校６年間\\nカイキンショウねらってるの！",
-  "en": ""
+  "en": "Yep! So this year I'm going for the\\nperfect attendance prize, all six years!"
  },
  {
   "id": "S_HEvent17:140",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…すごいなぁ～。",
-  "en": ""
+  "en": "...Wow, that's amazing."
  },
  {
   "id": "S_HEvent17:142",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ま、どうせもらえるのは\\nノートとかなんだけどね。",
-  "en": ""
+  "en": "'Course, all you get is a\\nnotebook or something."
  },
  {
   "id": "S_HEvent17:144",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "記録は、自分とのたたかいなのだ！\\n…なんてね。",
-  "en": ""
+  "en": "A record is a battle against yourself!\\n...Or so they say."
  },
  {
   "id": "S_HEvent17:146",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "よっ、!co11!おさむ!!co15！\\n!co11!たけし!!co15見なかった？",
-  "en": ""
+  "en": "Yo, !co11!おさむ!!co15! Seen !co11!たけし!!co15 around?"
  },
  {
   "id": "S_HEvent17:148",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!たけし!!co15？\\n見たような、見なかったような～…",
-  "en": ""
+  "en": "!co11!たけし!!co15? Maybe I have, maybe I haven't..."
  },
  {
   "id": "S_HEvent17:150",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!たけし!!co15になんか用なの？",
-  "en": ""
+  "en": "Do you need !co11!たけし!!co15 for something?"
  },
  {
   "id": "S_HEvent17:152",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ううん別に、ヒマだから\\nあいつでもからかおうと思って…",
-  "en": ""
+  "en": "Nah, I'm just bored.\\nFigured I'd go tease him or something..."
  },
  {
   "id": "S_HEvent17:154",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あいつ、す～ぐムキになるから\\nおもしろいんだ～。",
-  "en": ""
+  "en": "He gets worked up in nooo time, so it's a riot!"
  },
  {
   "id": "S_HEvent17:156",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!せつこ!!co15にかかれば\\n　!co11!たけし!!co15もかたなしだな…）",
-  "en": ""
+  "en": "(Even !co11!たけし!!co15 is no match for !co11!せつこ!!co15, huh...)"
  },
  {
   "id": "S_HEvent17:158",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あ～、ヒマだな～。",
-  "en": ""
+  "en": "Aaah, I'm so bored!"
  },
  {
   "id": "S_HEvent17:160",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "最近!co11!あつし!!co15のヤツ…",
-  "en": ""
+  "en": "That !co11!あつし!!co15, lately..."
  },
  {
   "id": "S_HEvent17:162",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "やたらがんばってるけど\\n試合かなんかあるのかな？",
-  "en": ""
+  "en": "He's working like crazy.\\nHas he got a game coming up or something?"
  },
  {
   "id": "S_HEvent17:164",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!かずゆき!!co15って\\nいいヤツなんだけど",
-  "en": ""
+  "en": "!co11!かずゆき!!co15's a good guy and all, but..."
  },
  {
   "id": "S_HEvent17:166",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "毎回ひとこと多いよねぇ～。",
-  "en": ""
+  "en": "he always has to say one thing too many."
  },
  {
   "id": "S_HEvent17:168",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ときどき、ぶっ飛ばして\\nやりたくなるんだよなぁ…",
-  "en": ""
+  "en": "Sometimes I just wanna send him flying..."
  },
  {
   "id": "S_HEvent17:170",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…うちの父ちゃんって\\n新聞持ってトイレに入るから",
-  "en": ""
+  "en": "...My old man takes the\\nnewspaper into the toilet with him,"
  },
  {
   "id": "S_HEvent17:172",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "いっつもトイレが長いんだよね…\\n朝とか困っちゃうよ…",
-  "en": ""
+  "en": "so he's always in there forever...\\nIt's a real pain in the mornings..."
  },
  {
   "id": "S_HEvent17:174",
@@ -662,70 +662,70 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…やぁ、!co11!せつこ!!co15。",
-  "en": ""
+  "en": "...Hi, !co11!せつこ!!co15."
  },
  {
   "id": "S_HEvent17:178",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ん？　どうした？\\n元気ないなぁ…",
-  "en": ""
+  "en": "Hm? What's up? You've got no pep today..."
  },
  {
   "id": "S_HEvent17:180",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "気合入れろ、気合！",
-  "en": ""
+  "en": "Put some muscle in it! C'mon!"
  },
  {
   "id": "S_HEvent17:182",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うっ…",
-  "en": ""
+  "en": "Oof..."
  },
  {
   "id": "S_HEvent17:184",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ありゃ？　つよくやりすぎた？",
-  "en": ""
+  "en": "Whoops! Did I hit ya too hard?"
  },
  {
   "id": "S_HEvent17:186",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ゴメン…　!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Sorry... !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent17:188",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ホントに元気ないなぁ…",
-  "en": ""
+  "en": "You really are down, huh..."
  },
  {
   "id": "S_HEvent17:190",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…暗い顔なんて、似合ってないぞ？",
-  "en": ""
+  "en": "...A gloomy face doesn't suit ya, y'know?"
  },
  {
   "id": "S_HEvent17:192",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "なぁ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent17:194",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!井上先生!!co15って、何才だと思う？",
-  "en": ""
+  "en": "How old d'ya think !co11!井上先生!!co15 is?"
  },
  {
   "id": "S_HEvent17:196",
@@ -740,28 +740,28 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "それがさ、２４才だって言うんだけど",
-  "en": ""
+  "en": "Get this, she says she's 24, but..."
  },
  {
   "id": "S_HEvent17:200",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "たしか、去年も同じだったような\\n気がするんだよね…",
-  "en": ""
+  "en": "I'm pretty sure she was the\\nsame age last year, too..."
  },
  {
   "id": "S_HEvent17:202",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ、不思議だね…",
-  "en": ""
+  "en": "Th-that's a mystery, all right..."
  },
  {
   "id": "S_HEvent17:204",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ひみつにされると、ますます\\n知りたくなる…",
-  "en": ""
+  "en": "When somebody keeps it a secret,\\nI wanna know even more..."
  },
  {
   "id": "S_HEvent17:206",
@@ -784,7 +784,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ん、元気になったみたいだな。",
-  "en": ""
+  "en": "Hm, looks like you've got your pep back."
  },
  {
   "id": "S_HEvent17:212",
@@ -799,35 +799,35 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "うんうん、!co11!おさむ!!co15は\\nそうでなくっちゃ！",
-  "en": ""
+  "en": "Yep, yep, that's the !co11!おさむ!!co15 I know!"
  },
  {
   "id": "S_HEvent17:216",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "元気なのが、いちばん！",
-  "en": ""
+  "en": "Nothing beats being full of pep!"
  },
  {
   "id": "S_HEvent17:218",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "何があったか知らないけど。\\n元気がいちばんだね！",
-  "en": ""
+  "en": "Dunno what was up with ya,\\nbut nothing beats being full of pep!"
  },
  {
   "id": "S_HEvent17:220",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!はるみ!!co15って、男子に\\n人気あるみたいだけど…",
-  "en": ""
+  "en": "Seems like !co11!はるみ!!co15's popular with the boys..."
  },
  {
   "id": "S_HEvent17:222",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あんな子が、お姉ちゃんだったら\\nうれしいものなのかな…",
-  "en": ""
+  "en": "I wonder if you'd be happy to have\\na girl like that for a big sister..."
  },
  {
   "id": "S_HEvent17:224",
@@ -842,42 +842,42 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あ～あ、早く夏休みにならないかなあ…",
-  "en": ""
+  "en": "Aaah, I wish summer vacation\\nwould hurry up and get here..."
  },
  {
   "id": "S_HEvent17:228",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ねえ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent17:230",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "運動会、なんの競技が好き？",
-  "en": ""
+  "en": "What's your favorite event on sports day?"
  },
  {
   "id": "S_HEvent17.ws:100c",
   "box": "choice",
   "jp": "つな引き",
   "ptr": "5244",
-  "en": ""
+  "en": "Tug-of-war"
  },
  {
   "id": "S_HEvent17.ws:1016",
   "box": "choice",
   "jp": "騎馬戦",
   "ptr": "5246",
-  "en": ""
+  "en": "Cavalry battle"
  },
  {
   "id": "S_HEvent17.ws:101e",
   "box": "choice",
   "jp": "フォークダンス",
   "ptr": "5248",
-  "en": ""
+  "en": "Folk dance"
  },
  {
   "id": "S_HEvent17.ws:1150",
@@ -893,189 +893,189 @@
   "speaker": "!おさむ!",
   "jp": "え…　運動会？　う～ん…",
   "ptr": "3752",
-  "en": ""
+  "en": "Huh...? Sports day? Umm..."
  },
  {
   "id": "S_HEvent17:232",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "つな引きかなあ…",
-  "en": ""
+  "en": "Tug-of-war, I guess..."
  },
  {
   "id": "S_HEvent17:234",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "えっ！　!co11!おさむ!!co15も？\\nあたしと同じだね～！",
-  "en": ""
+  "en": "What!? You too, !co11!おさむ!!co15? Same as me!"
  },
  {
   "id": "S_HEvent17:236",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "みんなで協力してがんばるとこが\\n楽しいんだよね。",
-  "en": ""
+  "en": "Everybody pulling together and\\ngiving it their all, that's the fun of it!"
  },
  {
   "id": "S_HEvent17:238",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "騎馬戦かなあ…",
-  "en": ""
+  "en": "The cavalry battle, I guess..."
  },
  {
   "id": "S_HEvent17:240",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "おっ、さっすが男子～！",
-  "en": ""
+  "en": "Ooh, there's a boy for ya!"
  },
  {
   "id": "S_HEvent17:242",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…女子は騎馬戦やらないから、実は\\nちょっとうらやましいんだよね～。",
-  "en": ""
+  "en": "...Girls don't get to do the cavalry battle.\\nI'm kinda jealous, to be honest."
  },
  {
   "id": "S_HEvent17:244",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ～、そっかぁ…",
-  "en": ""
+  "en": "Ohh, that's right..."
  },
  {
   "id": "S_HEvent17:246",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "フォークダンスかなあ…",
-  "en": ""
+  "en": "The folk dance, I guess..."
  },
  {
   "id": "S_HEvent17:248",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "えっ…　ダンスぅ～？\\n!co11!みよ!!co15と同じこと言ってる～。",
-  "en": ""
+  "en": "Huh...? Daaancing? You sound just like !co11!みよ!!co15!"
  },
  {
   "id": "S_HEvent17:250",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あたしは、つな引きとかリレーとか\\n競争するほうが好きだな…",
-  "en": ""
+  "en": "Me, I like the ones where you compete,\\nlike tug-of-war and the relay..."
  },
  {
   "id": "S_HEvent17:252",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…ああ、なんでそんなこと聞くかって？",
-  "en": ""
+  "en": "...Oh, why am I asking?"
  },
  {
   "id": "S_HEvent17:254",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "この前、女だけでしゃべってたら\\nそんな話になって…",
-  "en": ""
+  "en": "Us girls were talking the\\nother day, and it came up..."
  },
  {
   "id": "S_HEvent17:256",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "なんか、あたしだけ話が\\n合わなくてさ…",
-  "en": ""
+  "en": "And I was kinda the odd one out..."
  },
  {
   "id": "S_HEvent17:258",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "もしかして、運動会の楽しみ方\\nまちがってるのかな？　と思ってさ。",
-  "en": ""
+  "en": "So I got to thinking, maybe I'm\\nenjoying sports day all wrong?"
  },
  {
   "id": "S_HEvent17:260",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!せつこ!!co15は\\n　ほかの女子とちがうからなぁ…）",
-  "en": ""
+  "en": "(Well, !co11!せつこ!!co15's not like the other girls...)"
  },
  {
   "id": "S_HEvent17:262",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "まあ、こまかいことは気にせず\\n楽しんだほうがいいよな！",
-  "en": ""
+  "en": "Ah, who cares about the little stuff!\\nJust have fun, right!?"
  },
  {
   "id": "S_HEvent17:264",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あたし…　５年生のころから\\n急に背がのびはじめたんだけどさぁ…",
-  "en": ""
+  "en": "I... started shooting up all of a\\nsudden, back in fifth grade..."
  },
  {
   "id": "S_HEvent17:266",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "カワイイ服は似合わなくなるし\\n男子どもにはからかわれるし…",
-  "en": ""
+  "en": "Cute clothes don't suit me anymore,\\nthe boys all make fun of me..."
  },
  {
   "id": "S_HEvent17:268",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "いいとこなんか無いなぁ…",
-  "en": ""
+  "en": "There's nothing good about it..."
  },
  {
   "id": "S_HEvent17:270",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "くっそ～、!co11!あつし!!co15のヤロ～…",
-  "en": ""
+  "en": "Grrr, that darn !co11!あつし!!co15..."
  },
  {
   "id": "S_HEvent17:272",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!せつこ!!co15、どうしたの？",
-  "en": ""
+  "en": "!co11!せつこ!!co15, what's wrong?"
  },
  {
   "id": "S_HEvent17:274",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!あつし!!co15とスーパーボールで\\n野球してたら…",
-  "en": ""
+  "en": "I was playing baseball with !co11!あつし!!co15,\\nwith super balls, and..."
  },
  {
   "id": "S_HEvent17:276",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あいつ、あたしのスーパーボール\\n思いっきり打ちやがって…",
-  "en": ""
+  "en": "he went and whacked my\\nsuper ball as hard as he could..."
  },
  {
   "id": "S_HEvent17:278",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "おかげで、いちばん大きいのが\\nなくなっちゃったんだよ～…",
-  "en": ""
+  "en": "So now my very biggest\\none is gone for good..."
  },
  {
   "id": "S_HEvent17:280",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ～…、ざんねんだったね…",
-  "en": ""
+  "en": "Ohh... That's too bad..."
  },
  {
   "id": "S_HEvent17:282",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "こんどは、あいつのスーパーボールで\\nあたしが打ってやる！",
-  "en": ""
+  "en": "Next time we're using HIS\\nsuper ball, and I'm batting!"
  },
  {
   "id": "S_HEvent17:284",
@@ -1090,84 +1090,84 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "よ！　!co11!おさむ!!co15！",
-  "en": ""
+  "en": "Yo! !co11!おさむ!!co15!"
  },
  {
   "id": "S_HEvent17:288",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…う。",
-  "en": ""
+  "en": "...Oof."
  },
  {
   "id": "S_HEvent17:290",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ありゃ、ごめん…\\nつよくやりすぎた…",
-  "en": ""
+  "en": "Whoops, sorry... Hit ya too hard..."
  },
  {
   "id": "S_HEvent17:292",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…べ、別に用はないよ？",
-  "en": ""
+  "en": "...I-I don't want anything, okay?"
  },
  {
   "id": "S_HEvent17:294",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "今日は、あついなぁ…",
-  "en": ""
+  "en": "It's a hot one today..."
  },
  {
   "id": "S_HEvent17:296",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "花って…\\nいいわよね。",
-  "en": ""
+  "en": "Flowers... are so lovely, aren't they?"
  },
  {
   "id": "S_HEvent17:298",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　どうしたの急に！？",
-  "en": ""
+  "en": "Huh? Where did that come from!?"
  },
  {
   "id": "S_HEvent17:300",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "……やっぱ、似合わない？",
-  "en": ""
+  "en": "......Doesn't suit me, huh?"
  },
  {
   "id": "S_HEvent17:302",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、いや…",
-  "en": ""
+  "en": "Oh, no, I..."
  },
  {
   "id": "S_HEvent17:304",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "はぁ～…、いいよいいよ\\nちょっと言ってみただけだから…",
-  "en": ""
+  "en": "Sigh... It's fine, it's fine.\\nI just felt like saying it..."
  },
  {
   "id": "S_HEvent17:306",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あたしも、もっと女らしかったらって\\nときどき思うわけよ。",
-  "en": ""
+  "en": "Sometimes even I wish I was\\na little more ladylike, y'know."
  },
  {
   "id": "S_HEvent17:308",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ううぅ～ん…",
-  "en": ""
+  "en": "Nnngh..."
  },
  {
   "id": "S_HEvent17:310",
@@ -1182,56 +1182,56 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あぁ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent17:314",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あたし、いままでスカートはいたこと\\nなかったんだけどさ…",
-  "en": ""
+  "en": "Y'know, I've never worn a skirt in my life, but..."
  },
  {
   "id": "S_HEvent17:316",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "来年から、中学行くでしょ？\\n制服がスカートなのよね…",
-  "en": ""
+  "en": "we start junior high next year, right?\\nAnd the uniform's a skirt..."
  },
  {
   "id": "S_HEvent17:318",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっか…　!co11!せつこ!!co15がスカートか…\\n想像つかないなぁ。",
-  "en": ""
+  "en": "Oh yeah... !co11!せつこ!!co15 in a skirt...\\nI can't even picture it."
  },
  {
   "id": "S_HEvent17:320",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "でしょ！？",
-  "en": ""
+  "en": "I know, right!?"
  },
  {
   "id": "S_HEvent17:322",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あぁ～…、今から考えるだけで\\nハズカシ～～～！",
-  "en": ""
+  "en": "Aaagh... Just thinking about\\nit is sooo embarrassing!"
  },
  {
   "id": "S_HEvent17:324",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "う～ん、やっぱジャージかな？",
-  "en": ""
+  "en": "Hmm, maybe I'll just stick with gym clothes?"
  },
  {
   "id": "S_HEvent17:326",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あ、!co11!おさむ!!co15。聞いて聞いて！",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15! Listen, listen!"
  },
  {
   "id": "S_HEvent17:328",
@@ -1246,245 +1246,245 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "うちの父ちゃんったら、すごいんだよ！",
-  "en": ""
+  "en": "My old man is something else!"
  },
  {
   "id": "S_HEvent17:332",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "母ちゃんにプロポーズするとき\\n町内放送で言ったんだってさ～！",
-  "en": ""
+  "en": "When he proposed to Ma,\\nhe did it over the town loudspeakers!"
  },
  {
   "id": "S_HEvent17:334",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "よくやるよね～！　あの顔で！",
-  "en": ""
+  "en": "Can you believe the nerve!?\\nWith that mug of his!"
  },
  {
   "id": "S_HEvent17:336",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "す、すごいね～…",
-  "en": ""
+  "en": "Th-that's something, all right..."
  },
  {
   "id": "S_HEvent17:338",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あ～、でもね～…\\nなんか、そういうのって…",
-  "en": ""
+  "en": "Ahh, but y'know... that kinda thing is..."
  },
  {
   "id": "S_HEvent17:340",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "いいよね！",
-  "en": ""
+  "en": "pretty great!"
  },
  {
   "id": "S_HEvent17:342",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そう？\\nボクは、はずかしいなぁ…",
-  "en": ""
+  "en": "R-really? I'd be too embarrassed..."
  },
  {
   "id": "S_HEvent17:344",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ふふふ…　女の子は\\nそういうの、ちょっと憧れるのよ。",
-  "en": ""
+  "en": "Hee hee hee... Us girls kinda\\ndream about stuff like that."
  },
  {
   "id": "S_HEvent17:346",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!せつこ!!co15が、女の子かぁ…）",
-  "en": ""
+  "en": "(!co11!せつこ!!co15... one of \"us girls,\" huh...)"
  },
  {
   "id": "S_HEvent17:348",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "プロポーズは、やっぱり\\n熱意がこもってないとね！",
-  "en": ""
+  "en": "If you're gonna propose,\\nyou've gotta put your heart into it!"
  },
  {
   "id": "S_HEvent17:350",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あ、!co11!おさむ!!co15…",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent17:352",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "なんだよ～\\nなんで転校しちゃうんだよ～…",
-  "en": ""
+  "en": "Aw, come on... Why do ya have\\nto go and change schools...?"
  },
  {
   "id": "S_HEvent17:354",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん…\\nしかたないんだ…",
-  "en": ""
+  "en": "Y-yeah... I can't help it..."
  },
  {
   "id": "S_HEvent17:356",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "それにしたって…\\nもうちょっと早く言えよな～…",
-  "en": ""
+  "en": "Even so... You could've told us a little sooner..."
  },
  {
   "id": "S_HEvent17:358",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ご、ごめん。\\nなかなか言い出せなくて…",
-  "en": ""
+  "en": "S-sorry. I just couldn't bring myself to say it..."
  },
  {
   "id": "S_HEvent17:360",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "はぁ…、しかたないなら…\\nしかたないか…",
-  "en": ""
+  "en": "Sigh... If it can't be helped...\\nit can't be helped, I guess..."
  },
  {
   "id": "S_HEvent17:362",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あと少ししかいないのか…",
-  "en": ""
+  "en": "You're only here a little while longer, huh..."
  },
  {
   "id": "S_HEvent17:364",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "引っ越し…",
-  "en": ""
+  "en": "Moving away..."
  },
  {
   "id": "S_HEvent17:366",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "１学期が終わったらって…\\nホントにすぐだね…",
-  "en": ""
+  "en": "When first term ends...\\nThat really is soon, huh..."
  },
  {
   "id": "S_HEvent17:368",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "イヒヒ…　母ちゃんの腹\\nすごくでっかいんだよ…",
-  "en": ""
+  "en": "Hee hee hee... Ma's belly is huuuge now..."
  },
  {
   "id": "S_HEvent17:370",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あの中に、弟か妹がいるんだよな…",
-  "en": ""
+  "en": "There's a little brother or sister in there..."
  },
  {
   "id": "S_HEvent17:372",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あ～！　早く、出てこないかな～～！",
-  "en": ""
+  "en": "Aaah! Hurry up and come out already!"
  },
  {
   "id": "S_HEvent17:374",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "うぅ…　弟かな…　妹かな…\\nはやく会いたい！",
-  "en": ""
+  "en": "Ooh... A brother...?\\nA sister...? I wanna meet 'em!"
  },
  {
   "id": "S_HEvent17:376",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ときどき、母ちゃんの腹が動くんだよ…",
-  "en": ""
+  "en": "Sometimes, Ma's belly moves..."
  },
  {
   "id": "S_HEvent17:378",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ちょっと怖いけど…\\nなんか、すごくうれしいんだ…",
-  "en": ""
+  "en": "It's a little scary, but...\\nit makes me so happy, too..."
  },
  {
   "id": "S_HEvent17:380",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "うふふふ…　赤ちゃんの手って…\\nちっさいんだなぁ…",
-  "en": ""
+  "en": "Hee hee hee... Babies' hands are...\\nso teeny-tiny..."
  },
  {
   "id": "S_HEvent17:382",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あたしの指を、ギュってにぎって…\\nそれがまた…　カワイイんだ…",
-  "en": ""
+  "en": "It squeezes my finger real tight...\\nAnd that's just... so cute..."
  },
  {
   "id": "S_HEvent17:384",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あの子、たぶん\\n世界一カワイイんじゃないかな…",
-  "en": ""
+  "en": "I think that baby's probably\\nthe cutest in the whole world..."
  },
  {
   "id": "S_HEvent17:386",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…赤ちゃん見たときのお母さんがさ…",
-  "en": ""
+  "en": "...When my mom saw the baby..."
  },
  {
   "id": "S_HEvent17:388",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "すっごい、幸せそうな顔してたんだ…",
-  "en": ""
+  "en": "she had the happiest look on her face..."
  },
  {
   "id": "S_HEvent17:390",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "へへ…　あたしを産んでくれたときにも\\nあんなだったのかな…",
-  "en": ""
+  "en": "Heh heh... I wonder if she looked\\nlike that when she had me, too..."
  },
  {
   "id": "S_HEvent17:392",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "へへ…　母さんって…　すごいよね。",
-  "en": ""
+  "en": "Heh heh... Moms are... really something, huh?"
  },
  {
   "id": "S_HEvent17:394",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ふぅ…　おなかすいたな～。",
-  "en": ""
+  "en": "Phew... I'm starving."
  },
  {
   "id": "S_HEvent17:396",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…そろそろ帰ろっかな。",
-  "en": ""
+  "en": "...Guess I'll head home soon."
  },
  {
   "id": "S_HEvent17:398",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co12下駄箱!co15って、な～んかくさいよね…",
-  "en": ""
+  "en": "The !co12shoe lockers!co15 kinda stink, huh...?"
  },
  {
   "id": "S_HEvent17:400",
@@ -1499,42 +1499,42 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co12廊下!co15は走っちゃダメなの分かってるけど\\nそんなの、ムリだよね～？",
-  "en": ""
+  "en": "I know you're not supposed to run in the\\n!co12hallway!co15, but c'mon, who can do that?"
  },
  {
   "id": "S_HEvent17:404",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "急いでたら、走っちゃうもん。",
-  "en": ""
+  "en": "When you're in a hurry, you just run!"
  },
  {
   "id": "S_HEvent17:406",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "駅前でよく!co11!ひでき!!co15に会うけど…",
-  "en": ""
+  "en": "I keep bumping into !co11!ひでき!!co15\\noutside the station..."
  },
  {
   "id": "S_HEvent17:408",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あいつ、１人でどこか\\n出かけてるのかな…？",
-  "en": ""
+  "en": "Is he going off somewhere all by himself...?"
  },
  {
   "id": "S_HEvent17:410",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "このケンケンパ、誰が描いたんだろ…？",
-  "en": ""
+  "en": "Who drew this hopscotch, anyway...?"
  },
  {
   "id": "S_HEvent17:412",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "カンタンすぎじゃない？",
-  "en": ""
+  "en": "Isn't it way too easy?"
  },
  {
   "id": "S_HEvent17:414",
@@ -1549,21 +1549,21 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "昨日、チャルメラのラーメン屋\\nこの辺に来てなかった？",
-  "en": ""
+  "en": "Wasn't the ramen man around\\nhere yesterday, tooting his horn?"
  },
  {
   "id": "S_HEvent17:418",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ラーメン、食べたかったな～。",
-  "en": ""
+  "en": "Man, I wanted some ramen!"
  },
  {
   "id": "S_HEvent17:420",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!たけし!!co15のやつ、いつか\\nぶっとばしてやるんだから…",
-  "en": ""
+  "en": "That !co11!たけし!!co15! One of these days,\\nI'm gonna clobber him..."
  },
  {
   "id": "S_HEvent17:422",
@@ -1578,7 +1578,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あのチビメガネ…　許さないんだから！",
-  "en": ""
+  "en": "That four-eyed shrimp...\\nI'm not letting him off the hook!"
  },
  {
   "id": "S_HEvent17:426",
@@ -1601,14 +1601,14 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "今日、なんだか暑くない…？",
-  "en": ""
+  "en": "Isn't it kinda hot today...?"
  },
  {
   "id": "S_HEvent17:432",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "水あびでも、しようかな…",
-  "en": ""
+  "en": "Maybe I'll go splash around in some water..."
  },
  {
   "id": "S_HEvent17:434",
@@ -1623,14 +1623,14 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あんたのとこの妹って、元気だよね～。",
-  "en": ""
+  "en": "That little sister of yours is full of pep, huh?"
  },
  {
   "id": "S_HEvent17:438",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ホント、こっちまで元気になるよ。",
-  "en": ""
+  "en": "She gets me all pepped up, too!"
  },
  {
   "id": "S_HEvent17:440",
@@ -1653,21 +1653,21 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "さっき、!co11!まこと!!co15のやつ\\n!co13ナゾのクラスメート!co15がどうとかって",
-  "en": ""
+  "en": "Just now, !co11!まこと!!co15 was going on\\nabout some !co13Mystery Classmate!co15,"
  },
  {
   "id": "S_HEvent17:446",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ブツブツ言ってたみたいだけど…",
-  "en": ""
+  "en": "muttering away to herself..."
  },
  {
   "id": "S_HEvent17:448",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "なんのことだろ？",
-  "en": ""
+  "en": "What d'ya think that's about?"
  },
  {
   "id": "S_HEvent17:450",
@@ -1682,62 +1682,62 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "おにぎりの中身、何が好き？",
-  "en": ""
+  "en": "What do you like inside your rice balls?"
  },
  {
   "id": "S_HEvent17:454",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…あたしは、やっぱり\\n梅ぼしがいちばん好きだな～。",
-  "en": ""
+  "en": "...For me, it's gotta be pickled plum.\\nThat's the best!"
  },
  {
   "id": "S_HEvent17:456",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "この前、母ちゃんがカゼひいて\\n父ちゃんが作ってくれたんだけどさ",
-  "en": ""
+  "en": "The other day Ma had a cold,\\nso my old man made 'em for me."
  },
  {
   "id": "S_HEvent17:458",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ぜ～んぶ、梅ぼしだったんだよ。",
-  "en": ""
+  "en": "Every siiingle one was pickled plum!"
  },
  {
   "id": "S_HEvent17:460",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "さすが父ちゃん、あたしの好み\\n分かってるよね～。",
-  "en": ""
+  "en": "That's my old man! He sure knows what I like!"
  },
  {
   "id": "S_HEvent17:462",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ねえ、!co11!おさむ!!co15～。",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent17:464",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "授業参観のときって、なんでみんな\\nおめかししてくるんだろうね～？",
-  "en": ""
+  "en": "How come all the parents get\\ndressed up for class visiting day?"
  },
  {
   "id": "S_HEvent17:466",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "うちの母ちゃんなんてさ\\nいつも、だらしないのに",
-  "en": ""
+  "en": "Take my ma. She's always such a slob at home,"
  },
  {
   "id": "S_HEvent17:468",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "お化粧なんかしちゃって、変じゃない？",
-  "en": ""
+  "en": "but there she is with makeup on!\\nIsn't that weird?"
  }
 ]

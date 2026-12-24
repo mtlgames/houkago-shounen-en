@@ -1145,7 +1145,7 @@
   "id": "ovl1:020bffa8",
   "jp": "工作が得意で@ハカセのような@クラスメート。@ガリベン。",
   "ptr": "020bedf8",
-  "en": "A classmate who's@good at making things,@like a little professor.@A total grind."
+  "en": "A classmate who's@good at making things,@like a little professor.@A total bookworm."
  },
  {
   "id": "ovl1:020bffe0",
@@ -1199,7 +1199,7 @@
   "id": "ovl1:020c01a0",
   "jp": "cまゆみcが学校で@拾った指輪。@ジャンケンで@勝ち取った。",
   "ptr": "020bf33c",
-  "en": "{Mayumi's} ring,@found at school. I@won it at rock,@paper, scissors."
+  "en": "{Mayumi found} this@ring at school. I@won it at rock,@paper, scissors."
  },
  {
   "id": "ovl1:020c01d8",
@@ -1679,7 +1679,7 @@
   "id": "ovl1:020c172c",
   "jp": "工作が得意で@ハカセのような@クラスメート。@ガリベン。@がんばり屋だけど@少し変わり者。",
   "ptr": "020bedfc",
-  "en": "A classmate who's@good at making things,@like a little professor.@A total grind. A hard@worker, but a bit of an@oddball."
+  "en": "A classmate who's@good at making things,@like a little professor.@A total bookworm. A@hard worker, but a bit@of an oddball."
  },
  {
   "id": "ovl1:020c1784",
@@ -1739,7 +1739,7 @@
   "id": "ovl1:020c1ae4",
   "jp": "工作が得意で@ハカセのような@クラスメート。@ガリベン。@がんばり屋だけど@少し変わり者。@推理小説が好き。",
   "ptr": "020bee00",
-  "en": "A classmate who's@good at making things,@like a little professor.@A total grind. A hard@worker, but a bit of an@oddball. Likes mystery@novels."
+  "en": "A classmate who's@good at making things,@like a little professor.@A total bookworm. A@hard worker, but a bit@of an oddball. Likes@mystery novels."
  },
  {
   "id": "ovl1:020c1b4c",
@@ -1913,7 +1913,7 @@
   "id": "ovl1:020c2924",
   "jp": "工作が得意で@ハカセのような@クラスメート。@ガリベン。@がんばり屋だけど@少し変わり者。@推理小説が好き。@c*06cと@一緒にいることが@多いみたい。",
   "ptr": "020bee04",
-  "en": "A classmate who's@good at making things,@like a little professor.@A total grind. A hard@worker, but a bit of an@oddball. Likes mystery@novels. Often with@c*06c, it seems."
+  "en": "A classmate who's@good at making things,@like a little professor.@A total bookworm. A@hard worker, but a bit@of an oddball. Likes@mystery novels. Often@with c*06c, it seems."
  },
  {
   "id": "ovl1:020c29b4",
@@ -1943,7 +1943,7 @@
   "id": "ovl1:020c2bfc",
   "jp": "一緒にひみつ基地@を作った仲間。@いつもみんなを@笑わせてくれるけ@ど、ふざけすぎて@先生やc委員長cに@よく注意される。@うわばきに変な@ラクガキしてる。",
   "ptr": "020bedc8",
-  "en": "We built the secret@base together. Always@makes everybody laugh,@but he clowns around@too much, so our@teacher and the {Class@Rep} often scold him.@Has weird doodles on@his school slippers."
+  "en": "We built the secret@base together. Always@makes everybody laugh,@but he clowns around@too much, so our@teacher and the {Class@Rep} often scold him.@Has weird doodles on@his indoor shoes."
  },
  {
   "id": "ovl1:020c2c90",

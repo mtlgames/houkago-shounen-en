@@ -372,70 +372,70 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（でもいったい、なんで\\n　!co11!かおる!!co15）",
-  "en": ""
+  "en": "(But !co11!かおる!!co15, of all people?\\nWhy would they...)"
  },
  {
   "id": "S_0260_e01:96",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（呼んだんだろ…？）",
-  "en": ""
+  "en": "(...go and invite her?)"
  },
  {
   "id": "S_0260_e01:98",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（あちゃぁ…　!co11!はるみ!!co15と\\n　２人きりになっちゃたよ…）",
-  "en": ""
+  "en": "(Oh, boy... Now I'm all\\nalone with !co11!はるみ!!co15...)"
  },
  {
   "id": "S_0260_e01:100",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（い、!co11委員長!co15と２人かぁ\\n　…ちょっと緊張するなぁ…）",
-  "en": ""
+  "en": "(J-just me and the !co11Class Rep!co15,\\nhuh? ...I'm kinda nervous...)"
  },
  {
   "id": "S_0260_e01:102",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!まこと!!co15と２人きりか…\\n　う～ん、なに話たらいいかなぁ…）",
-  "en": ""
+  "en": "(Just me and !co11!まこと!!co15...\\nHmm, what should I talk about...?)"
  },
  {
   "id": "S_0260_e01:104",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（あはっ、!co11!せつこ!!co15と\\n　２人っきりか。）",
-  "en": ""
+  "en": "(Haha, so it's just me and !co11!せつこ!!co15.)"
  },
  {
   "id": "S_0260_e01:106",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（こんなのはじめてだな…。）",
-  "en": ""
+  "en": "(This is a first...)"
  },
  {
   "id": "S_0260_e01:108",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（ふあぁ～、!co11!みよ!!co15と\\n　２人っきりかぁ。）",
-  "en": ""
+  "en": "(Whoa, it's just me and\\n!co11!みよ!!co15, all by ourselves.)"
  },
  {
   "id": "S_0260_e01:110",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（う～ん、何話したらいいかなぁ…）",
-  "en": ""
+  "en": "(Hmm, what should I talk about...?)"
  },
  {
   "id": "S_0260_e01:112",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あ、来た来た。\\n待ってたんだよ。",
-  "en": ""
+  "en": "Oh, there you are.\\nWe've been waaaiting for you."
  },
  {
   "id": "S_0260_e01:114",
@@ -450,63 +450,63 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "実はさ…　今日は\\nクラスの女子を１人招待したんだ。",
-  "en": ""
+  "en": "Thing is... we went and invited\\none of the girls from class today."
  },
  {
   "id": "S_0260_e01:118",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "招待って…　ここに？\\nなんで？",
-  "en": ""
+  "en": "Invited her... here? How come?"
  },
  {
   "id": "S_0260_e01:120",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "まあ、いいじゃないか。\\nそんな事より、ちょっと遅いな…",
-  "en": ""
+  "en": "Aw, who cares?\\nMore important, she's kinda late..."
  },
  {
   "id": "S_0260_e01:122",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ここが分からないんじゃないかな？",
-  "en": ""
+  "en": "Maybe she can't fiiind the place?"
  },
  {
   "id": "S_0260_e01:124",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ああ、きっとそうだよ。",
-  "en": ""
+  "en": "Yeah, I betcha that's it."
  },
  {
   "id": "S_0260_e01:126",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "しょうがねぇな…\\nちょっと探してくるから",
-  "en": ""
+  "en": "Man, what a pain... We'll go look for her,"
  },
  {
   "id": "S_0260_e01:128",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!おさむ!!co15はここで\\n待っててくれよ。",
-  "en": ""
+  "en": "so you wait right here, !co11!おさむ!!co15."
  },
  {
   "id": "S_0260_e01:130",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え…？\\nあ、うん…いいよ…",
-  "en": ""
+  "en": "Huh...? Oh, um... okay..."
  },
  {
   "id": "S_0260_e01:132",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "んじゃ、いってくらぁ。",
-  "en": ""
+  "en": "All right, we're off!"
  },
  {
   "id": "S_0260_e01.ws:fb8",
@@ -529,294 +529,294 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "こんちわ～･･･\\nあれ、!co11!おさむ!!co15だけ？",
-  "en": ""
+  "en": "Hiya... Hey, is it just you, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0260_e01:136",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "他のみんなは？",
-  "en": ""
+  "en": "Where's everybody else?"
  },
  {
   "id": "S_0260_e01:138",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、!co11!かおる!!co15！",
-  "en": ""
+  "en": "Oh, !co11!かおる!!co15!"
  },
  {
   "id": "S_0260_e01:140",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "なによ、もう～。\\n!co11!かずゆき!!co15のやつ",
-  "en": ""
+  "en": "Oh, come ooon! That !co11!かずゆき!!co15!"
  },
  {
   "id": "S_0260_e01:142",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "あたし、おやつ持ってこいって\\n言っといて！",
-  "en": ""
+  "en": "He's the one who told me to bring snacks!"
  },
  {
   "id": "S_0260_e01:144",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～と…\\nみんな、!co11!かおる!!co15探しに",
-  "en": ""
+  "en": "Um... They all went out to\\nlook for you, !co11!かおる!!co15,"
  },
  {
   "id": "S_0260_e01:146",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "出かけたから…\\nすぐ帰ってくると…思うよ？",
-  "en": ""
+  "en": "so... they'll be back soon... I think?"
  },
  {
   "id": "S_0260_e01:148",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "やだ、そうなの？\\nじゃあ、まあ、いっか。",
-  "en": ""
+  "en": "Shoot, really? Well, okay, whatever."
  },
  {
   "id": "S_0260_e01:150",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "待ってる間に\\n２人で先に食べちゃおう。",
-  "en": ""
+  "en": "Let's you and me dig in while we wait."
  },
  {
   "id": "S_0260_e01:152",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ふ～ん…　ここが!co12ひみつ基地!co15か～。\\nけっこう本格的じゃぁーん。",
-  "en": ""
+  "en": "Hmmm... So this is the !co12secret base!co15.\\nHey, it's the real deal!"
  },
  {
   "id": "S_0260_e01:154",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ふ～ん…　すごいすごーい。",
-  "en": ""
+  "en": "Hmmm... Neat! Really neat!"
  },
  {
   "id": "S_0260_e01:156",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うふふ、ホントは４人だけの\\nひみつなんだよ。",
-  "en": ""
+  "en": "Hee hee, it's actually a secret\\njust for the four of us."
  },
  {
   "id": "S_0260_e01:158",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "えっ、じゃあ\\nあたしに教えちゃていいの？",
-  "en": ""
+  "en": "What? Then is it okay to let me in on it?"
  },
  {
   "id": "S_0260_e01:160",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、!co11!かおる!!co15は\\nきっと特別なんじゃない？",
-  "en": ""
+  "en": "Hmm, I guess you must be special, !co11!かおる!!co15."
  },
  {
   "id": "S_0260_e01:162",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ホント～？\\nやだ、それってうれしいかも～！",
-  "en": ""
+  "en": "Reeeally? Gosh, that kinda makes me happy!"
  },
  {
   "id": "S_0260_e01:164",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ほんじゃ、クラスのみんなには\\nヒミツってことだね。",
-  "en": ""
+  "en": "So it's a secret from\\neverybody else in class, huh?"
  },
  {
   "id": "S_0260_e01:166",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん。\\nもっちろん、そう頼むよ。",
-  "en": ""
+  "en": "Yeah. You've got to keep it, okay?"
  },
  {
   "id": "S_0260_e01:168",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "あ～…でもな～～\\nあたし、おしゃべりだから",
-  "en": ""
+  "en": "Mmm... but you know,\\nI'm such a blabbermouth..."
  },
  {
   "id": "S_0260_e01:170",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "うっかり、誰かにしゃべっちゃったら\\nごめんね！",
-  "en": ""
+  "en": "If I let it slip to somebody by\\naccident, sorry in advance!"
  },
  {
   "id": "S_0260_e01:172",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ～～、ダメだよダメダメ。",
-  "en": ""
+  "en": "Aaah, no! No, no, no!"
  },
  {
   "id": "S_0260_e01:174",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "う～ん、カンベンしてよ～。",
-  "en": ""
+  "en": "Aw, gimme a break!"
  },
  {
   "id": "S_0260_e01:176",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "きっと、みんなも怒るって。",
-  "en": ""
+  "en": "The guys would be mad too, you know."
  },
  {
   "id": "S_0260_e01:178",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "うう…　分かった分かった！\\nぜったい誰にも言いません！",
-  "en": ""
+  "en": "Urgh... Okay, okay! I won't tell a soul, I swear!"
  },
  {
   "id": "S_0260_e01:180",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あははは！",
-  "en": ""
+  "en": "Ahahaha!"
  },
  {
   "id": "S_0260_e01:182",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "でもさ～、いいよね？",
-  "en": ""
+  "en": "But hey, it's nice, isn't it?"
  },
  {
   "id": "S_0260_e01:184",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "そのくらい、この!co12基地!co15のこと\\n大事にしてるんだね。",
-  "en": ""
+  "en": "I mean, that's how much\\nthis !co12base!co15 means to you guys."
  },
  {
   "id": "S_0260_e01:186",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そりゃぁそうさ。\\nみんなで、苦労して作ったんだから。",
-  "en": ""
+  "en": "Well, sure it does.\\nWe all worked really hard to build it."
  },
  {
   "id": "S_0260_e01:188",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "いいよね…。なんか…\\n男子って、いいよね…",
-  "en": ""
+  "en": "Must be nice... You boys...\\nYou've really got it good..."
  },
  {
   "id": "S_0260_e01:190",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　………そうかな？",
-  "en": ""
+  "en": "Huh? ......You think so?"
  },
  {
   "id": "S_0260_e01:192",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "いいよ～。あたしも\\n男に生まれたかったな～。",
-  "en": ""
+  "en": "You sure do! I wish I'd been born a boy too..."
  },
  {
   "id": "S_0260_e01:194",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そう？　なんで？",
-  "en": ""
+  "en": "Really? How come?"
  },
  {
   "id": "S_0260_e01:196",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "だって、男子のほうが\\n力も強いし速く走れるし…",
-  "en": ""
+  "en": "'Cause boys are stronger,\\nand they can run faster..."
  },
  {
   "id": "S_0260_e01:198",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ぜったい、楽しいと思う！",
-  "en": ""
+  "en": "I just know it'd be more fun!"
  },
  {
   "id": "S_0260_e01:200",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ははは、…!co11!かおる!!co15\\n男子より足、速いじゃないか。",
-  "en": ""
+  "en": "Hahaha, ...!co11!かおる!!co15,\\nyou already run faster than the boys."
  },
  {
   "id": "S_0260_e01:202",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "それに、女子だって\\n楽しそうに見えるけどなあ。",
-  "en": ""
+  "en": "Besides, being a girl looks like fun to me, too."
  },
  {
   "id": "S_0260_e01:204",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "…もしかして、!co11!おさむ!!co15は\\n女の子に生まれたかったとか？",
-  "en": ""
+  "en": "...Don't tell me you wish you'd\\nbeen born a girl, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0260_e01:206",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、そんな事はないけど…",
-  "en": ""
+  "en": "Um, no, I wouldn't say that..."
  },
  {
   "id": "S_0260_e01:208",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "!co11!おさむ!!co15が女の子だったら\\nどんな感じだろうね。",
-  "en": ""
+  "en": "I wonder what you'd be like as a girl, !co11!おさむ!!co15."
  },
  {
   "id": "S_0260_e01:210",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、それはどうかなぁ。",
-  "en": ""
+  "en": "I-I don't know about that..."
  },
  {
   "id": "S_0260_e01:212",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "げっ、!co11!おさむ!!co15のスカート姿\\n想像しちゃった！",
-  "en": ""
+  "en": "Yikes, I just pictured !co11!おさむ!!co15 in a skirt!"
  },
  {
   "id": "S_0260_e01:214",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "や、やめてよ！",
-  "en": ""
+  "en": "C-cut it out!"
  },
  {
   "id": "S_0260_e01:216",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "あはははは！",
-  "en": ""
+  "en": "Ahahahaha!"
  },
  {
   "id": "S_0260_e01:218",
@@ -831,308 +831,308 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ちょっと！ \\nなによ～、わざわざ呼びだしといて～。",
-  "en": ""
+  "en": "Hey! What's the big idea,\\ncalling me all the way out here?"
  },
  {
   "id": "S_0260_e01:222",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "どこ行ってたの～？ ",
-  "en": ""
+  "en": "Where have you guys beeen?"
  },
  {
   "id": "S_0260_e01:224",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ええ？　だってさぁ。\\nお前が、道に迷ったのかと思って。",
-  "en": ""
+  "en": "Huh? Well, y'know.\\nWe figured you got lost on the way."
  },
  {
   "id": "S_0260_e01:226",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ああ、探しに行ってやったんだぜ？",
-  "en": ""
+  "en": "Yeah, we went out lookin' for ya!"
  },
  {
   "id": "S_0260_e01:228",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "うふっ。いいとこあるじゃん。\\nあ、でも。",
-  "en": ""
+  "en": "Hee hee. Aw, you guys\\ncan be all right. Oh, but..."
  },
  {
   "id": "S_0260_e01:230",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "せっかく持ってきてやったお菓子\\n!co11!おさむ!!co15と一緒に",
-  "en": ""
+  "en": "Those snacks I went and\\nbrought for you? !co11!おさむ!!co15 and I"
  },
  {
   "id": "S_0260_e01:232",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "食べちゃったよ。",
-  "en": ""
+  "en": "already ate 'em all."
  },
  {
   "id": "S_0260_e01:234",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ええ～？\\nずるーい！",
-  "en": ""
+  "en": "Whaaat? No faaair!"
  },
  {
   "id": "S_0260_e01:236",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへっ、まぁいいや。\\nそんじゃ、記念写真撮るかな。",
-  "en": ""
+  "en": "Heheh, no biggie. Okay,\\ntime for a souvenir photo!"
  },
  {
   "id": "S_0260_e01:238",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え…　写真？",
-  "en": ""
+  "en": "Huh...? A photo?"
  },
  {
   "id": "S_0260_e01:240",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "なんの記念よ？",
-  "en": ""
+  "en": "A souvenir of what?"
  },
  {
   "id": "S_0260_e01:242",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オトコオンナが!co12ひみつ基地!co15に\\nやってきた！",
-  "en": ""
+  "en": "Of the day the tomboy\\ninvaded our !co12secret base!co15!"
  },
  {
   "id": "S_0260_e01:244",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "なんじゃそりゃぁ？ ",
-  "en": ""
+  "en": "What the heck is that!?"
  },
  {
   "id": "S_0260_e01:246",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "２人とも、ほら並んで。",
-  "en": ""
+  "en": "C'mon, you two, line up."
  },
  {
   "id": "S_0260_e01:248",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？あ、うん…",
-  "en": ""
+  "en": "Huh? Oh, okay..."
  },
  {
   "id": "S_0260_e01:250",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "おじゃましまぁ～す…\\nあ、!co11!おさむ!!co15…",
-  "en": ""
+  "en": "Hello, may I come in...? Oh, !co11!おさむ!!co15..."
  },
  {
   "id": "S_0260_e01:252",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、!co11!はるみ!!co15？",
-  "en": ""
+  "en": "Oh, !co11!はるみ!!co15?"
  },
  {
   "id": "S_0260_e01:254",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "あの、私…　おやつ持ってきてって\\n!co11!かずゆき!!co15に頼まれたんだけど…",
-  "en": ""
+  "en": "Um... !co11!かずゆき!!co15 asked me to\\nbring over some snacks..."
  },
  {
   "id": "S_0260_e01:256",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "いないの？",
-  "en": ""
+  "en": "Isn't he here?"
  },
  {
   "id": "S_0260_e01:258",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、いや。\\n女の子を招待したって",
-  "en": ""
+  "en": "Oh, um. They said they'd invited a girl,"
  },
  {
   "id": "S_0260_e01:260",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!はるみ!!co15のことか。\\nすぐに戻ってくると思うよ。",
-  "en": ""
+  "en": "so it was you, !co11!はるみ!!co15.\\nI think they'll be right back."
  },
  {
   "id": "S_0260_e01:262",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "どうぞ、上がってよ！",
-  "en": ""
+  "en": "Please, come on in!"
  },
  {
   "id": "S_0260_e01:264",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "うふっ。\\n…じゃあ、おじゃましま～す。",
-  "en": ""
+  "en": "Hee hee. ...All right, then. Pardon me!"
  },
  {
   "id": "S_0260_e01:266",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "うふふ、なんだか楽しそうなとこね。",
-  "en": ""
+  "en": "Hee hee, what a fun-looking place."
  },
  {
   "id": "S_0260_e01:268",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ここが、!co11!おさむ!!co15たちの\\n!co12ひみつ基地!co15なのね？",
-  "en": ""
+  "en": "So this is your !co12secret base!co15, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0260_e01:270",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、４人で作ったんだ。",
-  "en": ""
+  "en": "Yeah, the four of us built it."
  },
  {
   "id": "S_0260_e01:272",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "うふふ、男の子って\\nこういうの好きね～。",
-  "en": ""
+  "en": "Hee hee, boys really do love\\nthis sort of thing, don't they?"
  },
  {
   "id": "S_0260_e01:274",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへっ、あと、探検とかね！",
-  "en": ""
+  "en": "Heheh, that, and exploring!"
  },
  {
   "id": "S_0260_e01:276",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "みんな、毎週「秘境探検隊」\\n見てるし！",
-  "en": ""
+  "en": "We all watch \"Lost World\\nExpedition\" every week!"
  },
  {
   "id": "S_0260_e01:278",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "あ、それって、この間\\n!co11!井上先生!!co15が言ってた…？",
-  "en": ""
+  "en": "Oh, is that what !co11!井上先生!!co15\\nwas talking about the other day...?"
  },
  {
   "id": "S_0260_e01:280",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうそう、!co11カワブチ隊長!co15って人が\\n色んな所に探検しに行くんだよ。",
-  "en": ""
+  "en": "Yeah, that's it! This man, !co11Captain\\nKawabuchi!co15, goes exploring all over."
  },
  {
   "id": "S_0260_e01:282",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!はるみ!!co15は\\n見たことないの？",
-  "en": ""
+  "en": "You've never seen it, !co11!はるみ!!co15?"
  },
  {
   "id": "S_0260_e01:284",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ふふふ、私は見てないなあ。",
-  "en": ""
+  "en": "Hee hee, no, I'm afraid I haven't."
  },
  {
   "id": "S_0260_e01:286",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "…うちは、お父さん以外\\nみんな女だし。",
-  "en": ""
+  "en": "...Except for my father,\\nwe're all girls at my house."
  },
  {
   "id": "S_0260_e01:288",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっか～\\nおもしろいよ～？",
-  "en": ""
+  "en": "Oh, right... It's really good, you know."
  },
  {
   "id": "S_0260_e01:290",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "うふふ…",
-  "en": ""
+  "en": "Hee hee..."
  },
  {
   "id": "S_0260_e01:292",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "うちにも\\n兄弟がいればいいのになぁ。",
-  "en": ""
+  "en": "I do wish I had a brother, too."
  },
  {
   "id": "S_0260_e01:294",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ええ、そう？",
-  "en": ""
+  "en": "Huh, really?"
  },
  {
   "id": "S_0260_e01:296",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "うん、男の子がいたら\\nきっと、にぎやかだもん。",
-  "en": ""
+  "en": "Yes. With a boy around,\\nI'm sure it would be so lively."
  },
  {
   "id": "S_0260_e01:298",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そうかなあ。",
-  "en": ""
+  "en": "I-I don't know about that..."
  },
  {
   "id": "S_0260_e01:300",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ふふふ、こういうのって\\n無いものねだり、とか言うんだよね。",
-  "en": ""
+  "en": "Hee hee, I suppose this is what they\\ncall wanting what you can't have."
  },
  {
   "id": "S_0260_e01:302",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、そうそう。\\nとなりのしばふは…",
-  "en": ""
+  "en": "Oh, right, right. The grass is always..."
  },
  {
   "id": "S_0260_e01:304",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ？　なんだっけ？",
-  "en": ""
+  "en": "Huh? How did the rest of it go?"
  },
  {
   "id": "S_0260_e01:306",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "やだ、!co11!おさむ!!co15ったら。\\nうふふふふふ…",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15, honestly! Hee hee hee hee..."
  },
  {
   "id": "S_0260_e01:308",
@@ -1147,28 +1147,28 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "あ、そうだ。\\n…ねえ、!co11!おさむ!!co15？",
-  "en": ""
+  "en": "Oh, that's right. ...Say, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0260_e01:312",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ？\\nな、なに？",
-  "en": ""
+  "en": "Huh? Wh-what?"
  },
  {
   "id": "S_0260_e01:314",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "あ、あのさ～…",
-  "en": ""
+  "en": "Um, you see..."
  },
  {
   "id": "S_0260_e01:316",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "!co11!おさむ!!co15、さ～…",
-  "en": ""
+  "en": "!co11!おさむ!!co15, I..."
  },
  {
   "id": "S_0260_e01:318",
@@ -1183,70 +1183,70 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（い、いったい、なんだろう？）",
-  "en": ""
+  "en": "(Wh-what in the world could it be?)"
  },
  {
   "id": "S_0260_e01:322",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "よっ、ごりょうにん！",
-  "en": ""
+  "en": "Well, well, if it ain't the happy couple!"
  },
  {
   "id": "S_0260_e01:324",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "こんちまた、よろしく\\nやっとりまんがなぁ？",
-  "en": ""
+  "en": "Gettin' along mighty fine\\nthis fine day, are we now?"
  },
  {
   "id": "S_0260_e01:326",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "憎いよ、こんちくしょうめ！",
-  "en": ""
+  "en": "Oh, you lucky so-and-so, curse your hide!"
  },
  {
   "id": "S_0260_e01:328",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あっ…、な、なんだよ。\\nおそいじゃないか！",
-  "en": ""
+  "en": "Oh...! H-hey, you guys.\\nYou sure took your time!"
  },
  {
   "id": "S_0260_e01:330",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "どこまで行ってたの！？",
-  "en": ""
+  "en": "How far did you go!?"
  },
  {
   "id": "S_0260_e01:332",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "おじゃましてまぁす。\\nいいところね。",
-  "en": ""
+  "en": "Hello, I let myself in. What a nice place this is."
  },
  {
   "id": "S_0260_e01:334",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "今日はトクベツに!co11!はるみ!!co15だけ\\nお招きしたんだぜ。",
-  "en": ""
+  "en": "Today's a special invitation,\\njust for you, !co11!はるみ!!co15!"
  },
  {
   "id": "S_0260_e01:336",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そういうこと！",
-  "en": ""
+  "en": "That's right!"
  },
  {
   "id": "S_0260_e01:338",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よし、せっかくだから\\n記念写真撮ろうぜ！",
-  "en": ""
+  "en": "All right, while we're at it,\\nlet's take a souvenir photo!"
  },
  {
   "id": "S_0260_e01:340",
@@ -1261,28 +1261,28 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "記念って…？",
-  "en": ""
+  "en": "A souvenir of what...?"
  },
  {
   "id": "S_0260_e01:344",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "だからぁ～",
-  "en": ""
+  "en": "Well, duuuh!"
  },
  {
   "id": "S_0260_e01:346",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!はるみ!ちゃん!co15がやって来た！\\n記念だよ。",
-  "en": ""
+  "en": "Of the day !co11!はるみ!-chan!co15 came to visit!"
  },
  {
   "id": "S_0260_e01:348",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ほら２人とも、並んで並んで。",
-  "en": ""
+  "en": "C'mon, you two, side by side, side by side."
  },
  {
   "id": "S_0260_e01:350",
@@ -1297,224 +1297,224 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "え～と…　ここかしら？\\n…あら、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Let's see... Is this the place? ...Oh, !co11!おさむ!!co15."
  },
  {
   "id": "S_0260_e01:354",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、!co11委員長!co15！",
-  "en": ""
+  "en": "Oh, it's the !co11Class Rep!co15!"
  },
  {
   "id": "S_0260_e01:356",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "あれ…　他のみんなは？",
-  "en": ""
+  "en": "Hm...? Where are the others?"
  },
  {
   "id": "S_0260_e01:358",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "!co11!かずゆき!!co15に頼まれて\\nおやつ持ってきたんだけど…",
-  "en": ""
+  "en": "!co11!かずゆき!!co15 asked me to bring\\nsome snacks, so here I am..."
  },
  {
   "id": "S_0260_e01:360",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "何かお祝いでも、するの？",
-  "en": ""
+  "en": "Are you celebrating something?"
  },
  {
   "id": "S_0260_e01:362",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　…どうだろう…",
-  "en": ""
+  "en": "Huh? ...I'm not really sure..."
  },
  {
   "id": "S_0260_e01:364",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "すぐに戻ってくると思うから\\nとりあえず、どうぞどうぞ。",
-  "en": ""
+  "en": "I think they'll be back soon,\\nso please, come on in for now."
  },
  {
   "id": "S_0260_e01:366",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "う～ん、そうね…",
-  "en": ""
+  "en": "Hmm, let me think..."
  },
  {
   "id": "S_0260_e01:368",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "別に予定も無いし\\nちょっと待たせてもらうわね。",
-  "en": ""
+  "en": "I don't have any other plans,\\nso I will wait here for a bit."
  },
  {
   "id": "S_0260_e01:370",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "最近言ってた、基地って\\nこれの事だったのね。",
-  "en": ""
+  "en": "So this is the base you boys\\nhave been talking about lately."
  },
  {
   "id": "S_0260_e01:372",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、４人だけのひみつ基地なんだ。",
-  "en": ""
+  "en": "Yeah, it's a secret base just for the four of us."
  },
  {
   "id": "S_0260_e01:374",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ひみつなのに\\n私、入っちゃっていいの？",
-  "en": ""
+  "en": "If it's a secret, is it all right\\nfor me to be in here?"
  },
  {
   "id": "S_0260_e01:376",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？\\n!co11委員長!co15は特別なんじゃないかな。",
-  "en": ""
+  "en": "Huh? I guess you're special, !co11Class Rep!co15."
  },
  {
   "id": "S_0260_e01:378",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "あら、どういう意味？",
-  "en": ""
+  "en": "Oh? And what does that mean?"
  },
  {
   "id": "S_0260_e01:380",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、いや。\\nべつに、深い意味はないけど…",
-  "en": ""
+  "en": "Oh, um, no. I didn't mean anything by it..."
  },
  {
   "id": "S_0260_e01:382",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、ほら、ここに呼んだって事は\\n仲間って事じゃないかな？",
-  "en": ""
+  "en": "I mean, look, if they invited you here,\\nyou must be one of us, right?"
  },
  {
   "id": "S_0260_e01:384",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あははは…",
-  "en": ""
+  "en": "Ahahaha..."
  },
  {
   "id": "S_0260_e01:386",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "え～、仲間～～？",
-  "en": ""
+  "en": "What? One of youuu?"
  },
  {
   "id": "S_0260_e01:388",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "いやよ。それじゃあ\\n!co11!おさむ!!co15たちが悪いことしても",
-  "en": ""
+  "en": "No, thank you. Then even when you and\\nyour friends misbehave, !co11!おさむ!!co15,"
  },
  {
   "id": "S_0260_e01:390",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "注意できなくなっちゃうじゃない。",
-  "en": ""
+  "en": "I wouldn't be able to scold you for it."
  },
  {
   "id": "S_0260_e01:392",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、それいいね。",
-  "en": ""
+  "en": "Oh, I like the sound of that."
  },
  {
   "id": "S_0260_e01:394",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ふふふ…私が注意しないと\\nすぐメチャクチャになるじゃない。",
-  "en": ""
+  "en": "Hehehe... Without me to scold you,\\neverything falls apart in no time."
  },
  {
   "id": "S_0260_e01:396",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あはは…",
-  "en": ""
+  "en": "Ahaha..."
  },
  {
   "id": "S_0260_e01:398",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…でも、!co11委員長!co15って\\nホントにすごいよね～。",
-  "en": ""
+  "en": "...But you know, !co11Class Rep!co15,\\nyou really are amazing."
  },
  {
   "id": "S_0260_e01:400",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "え？　何が？",
-  "en": ""
+  "en": "Hm? What do you mean?"
  },
  {
   "id": "S_0260_e01:402",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "だってさ～、まじめだし\\n宿題だって、忘れたことないでしょ？",
-  "en": ""
+  "en": "Well, you're so serious, and you've\\nnever forgotten your homework, right?"
  },
  {
   "id": "S_0260_e01:404",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いつも、すごいな～って\\n思ってるよ。",
-  "en": ""
+  "en": "I always think, wow, she's amazing."
  },
  {
   "id": "S_0260_e01:406",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "そんなことないわよ。\\n私…宿題忘れたことあるわよ？",
-  "en": ""
+  "en": "That isn't true. I...\\nI have forgotten my homework, you know."
  },
  {
   "id": "S_0260_e01:408",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ホントに！？",
-  "en": ""
+  "en": "Really!?"
  },
  {
   "id": "S_0260_e01:410",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "うん、習字の宿題。",
-  "en": ""
+  "en": "Yes. My calligraphy homework."
  },
  {
   "id": "S_0260_e01:412",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "家でちゃんと書いたんだけどね",
-  "en": ""
+  "en": "I did write it out properly at home,"
  },
  {
   "id": "S_0260_e01:414",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "まちがって、なんにも書いてない半紙を\\n持っていっちゃったの。",
-  "en": ""
+  "en": "but I took a blank sheet of\\npaper to school by mistake."
  },
  {
   "id": "S_0260_e01:416",
@@ -1529,14 +1529,14 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ランドセル開けたら\\n半紙が真っ白なんだもん。",
-  "en": ""
+  "en": "I opened my school bag,\\nand the paper was pure white!"
  },
  {
   "id": "S_0260_e01:420",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "書いた字が消えちゃったと思って\\nビックリしちゃった。",
-  "en": ""
+  "en": "I thought my writing had vanished.\\nIt gave me such a shock."
  },
  {
   "id": "S_0260_e01:422",
@@ -1551,91 +1551,91 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11委員長!co15って、意外と\\nそそっかしいんだね～。",
-  "en": ""
+  "en": "You're more scatterbrained\\nthan I thought, !co11Class Rep!co15."
  },
  {
   "id": "S_0260_e01:426",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ふふふ、じつはそうなのよねぇ。",
-  "en": ""
+  "en": "Hehehe, to tell you the truth, I am."
  },
  {
   "id": "S_0260_e01:428",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "だからね、いっつも\\n色んなところにメモしてるのよ？",
-  "en": ""
+  "en": "That's why I'm always writing\\nmyself notes all over the place."
  },
  {
   "id": "S_0260_e01:430",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "今日だって、!co11!かずゆき!!co15に\\nおやつ持ってきてって言われて",
-  "en": ""
+  "en": "Even today, when !co11!かずゆき!!co15\\nasked me to bring snacks,"
  },
  {
   "id": "S_0260_e01:432",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "忘れないように、手のひらに\\n書いておいたんだよ。",
-  "en": ""
+  "en": "I wrote it on the palm of my\\nhand so I wouldn't forget."
  },
  {
   "id": "S_0260_e01:434",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へぇ～、そうだったんだ～。",
-  "en": ""
+  "en": "Wow, I had no idea."
  },
  {
   "id": "S_0260_e01:436",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "よっ、ごりょうにん！\\nなかなかお似合いですぜ！",
-  "en": ""
+  "en": "Well, well, the happy couple!\\nA fine match ye make, too!"
  },
  {
   "id": "S_0260_e01:438",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、みんな。\\nおかえり～。",
-  "en": ""
+  "en": "Oh, hey, guys. Welcome back."
  },
  {
   "id": "S_0260_e01:440",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ちょっと、!co11!かずゆき!!co15！\\n人、呼んどいて遅刻？",
-  "en": ""
+  "en": "Excuse me, !co11!かずゆき!!co15! You invite a\\nperson over and then you're tardy?"
  },
  {
   "id": "S_0260_e01:442",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "おいおい、!co11委員長!co15。\\n放課後にまで遅刻なんていうなよ。",
-  "en": ""
+  "en": "Whoa, whoa, !co11Class Rep!co15. School's out!\\nDon't gimme that \"tardy\" stuff."
  },
  {
   "id": "S_0260_e01:444",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "あ、いけない。\\nついクセが出ちゃった！",
-  "en": ""
+  "en": "Oh, dear. It just slipped out, from habit!"
  },
  {
   "id": "S_0260_e01:446",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うふふ、!co11委員長!co15ってね～\\nわりとお茶目なんだよ～。",
-  "en": ""
+  "en": "Hee hee, the !co11Class Rep!co15 is actually\\nkind of a goof, you know."
  },
  {
   "id": "S_0260_e01:448",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "やだ、!co11!おさむ!!co15\\nヘンなこと言わないでよ。",
-  "en": ""
+  "en": "Honestly, !co11!おさむ!!co15!\\nDon't say such strange things."
  },
  {
   "id": "S_0260_e01:450",
@@ -1650,7 +1650,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よし、そんじゃ、記念写真といこうぜ。",
-  "en": ""
+  "en": "All right, let's get to the souvenir photo!"
  },
  {
   "id": "S_0260_e01:454",
@@ -1665,28 +1665,28 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "記念って…　なんの？",
-  "en": ""
+  "en": "A souvenir... of what?"
  },
  {
   "id": "S_0260_e01:458",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "もっちろん、!co11委員長!co15さま\\n我らの!co12ひみつ基地!co15にようこそ記念だよ！",
-  "en": ""
+  "en": "Why, of welcoming Her Honor the\\n!co11Class Rep!co15 to our !co12secret base!co15, 'course!"
  },
  {
   "id": "S_0260_e01:460",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "なにそれ？",
-  "en": ""
+  "en": "What on earth is that?"
  },
  {
   "id": "S_0260_e01:462",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "いいからいいから。\\nほら、２人とも並んで。",
-  "en": ""
+  "en": "Never mind that. C'mon, line up, you two."
  },
  {
   "id": "S_0260_e01:464",
@@ -1701,168 +1701,168 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "あら、!co11!おさむ!!co15…\\n!co12ひみつ基地!co15って、ここでいいの？",
-  "en": ""
+  "en": "Why, !co11!おさむ!!co15... Is this the !co12secret base!co15?"
  },
  {
   "id": "S_0260_e01:468",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、!co11!まこと!!co15か。",
-  "en": ""
+  "en": "Oh, it's you, !co11!まこと!!co15."
  },
  {
   "id": "S_0260_e01:470",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうだよ。\\nここが!co12基地!co15だよ。",
-  "en": ""
+  "en": "That's right. This is the !co12base!co15."
  },
  {
   "id": "S_0260_e01:472",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ふ～ん…、他のみんなは？",
-  "en": ""
+  "en": "Hmm... And the others?"
  },
  {
   "id": "S_0260_e01:474",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "私、おやつ持ってきてって\\n!co11!かずゆき!!co15に頼まれたんだけど…",
-  "en": ""
+  "en": "!co11!かずゆき!!co15 asked me to bring some snacks..."
  },
  {
   "id": "S_0260_e01:476",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、ああ…\\n!co11!まこと!!co15が道に",
-  "en": ""
+  "en": "Oh, um... !co11!まこと!!co15, they thought"
  },
  {
   "id": "S_0260_e01:478",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "迷ったかなぁ…って。\\nすぐ帰ってくると思うよ。",
-  "en": ""
+  "en": "maybe you got lost...\\nI think they'll be right back."
  },
  {
   "id": "S_0260_e01:480",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "そうなんだ…\\nそれじゃ、これ渡してくれる？",
-  "en": ""
+  "en": "I see... Then would you give them this for me?"
  },
  {
   "id": "S_0260_e01:482",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ…まあまあ…",
-  "en": ""
+  "en": "Oh... Wait, wait..."
  },
  {
   "id": "S_0260_e01:484",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "すぐ帰ってくるから\\n中で待っててよ。",
-  "en": ""
+  "en": "They'll be back soon, so wait for them inside."
  },
  {
   "id": "S_0260_e01:486",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…そうね。",
-  "en": ""
+  "en": "...Very well."
  },
  {
   "id": "S_0260_e01:488",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "わざわざ呼び出されたんだし\\n文句のひとつも言わなきゃね。",
-  "en": ""
+  "en": "They did summon me all this way.\\nI must lodge at least one complaint."
  },
  {
   "id": "S_0260_e01:490",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふ…　!co12ひみつ基地!co15って言うから\\nどんなところかと思ったけど",
-  "en": ""
+  "en": "Kufufu... I did wonder what sort\\nof place a \"!co12secret base!co15\" might be..."
  },
  {
   "id": "S_0260_e01:492",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "けっこういいじゃない…",
-  "en": ""
+  "en": "It is rather nice..."
  },
  {
   "id": "S_0260_e01:494",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "でしょう？\\nここなら、読書もしやすいかも？",
-  "en": ""
+  "en": "Isn't it? Maybe it'd be a\\ngood place for reading, too?"
  },
  {
   "id": "S_0260_e01:496",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "う～ん、静かなのはいいけど\\nちょっと暗いかな？",
-  "en": ""
+  "en": "Hmm. The quiet is nice,\\nbut perhaps it is a little dark."
  },
  {
   "id": "S_0260_e01:498",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "でも、ミステリー小説のネタを\\n考えるには最高かもねぇ…",
-  "en": ""
+  "en": "Though for dreaming up a\\nmystery novel, it may be ideal..."
  },
  {
   "id": "S_0260_e01:500",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ…、そう…",
-  "en": ""
+  "en": "Oh... Right..."
  },
  {
   "id": "S_0260_e01:502",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!まこと!!co15こういうとき\\n　ちょっと怖いんだよなぁ…）",
-  "en": ""
+  "en": "(!co11!まこと!!co15 gets a little\\nscary at times like this...)"
  },
  {
   "id": "S_0260_e01:504",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…でもさ～!co12ひみつ基地!co15って言うからには\\nひみつなんじゃないの？",
-  "en": ""
+  "en": "...But if it is called a !co12secret\\nbase!co15, is it not a secret?"
  },
  {
   "id": "S_0260_e01:506",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "私、来ちゃってるけどいいの？",
-  "en": ""
+  "en": "And yet here I am. Is that all right?"
  },
  {
   "id": "S_0260_e01:508",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、ホントは４人だけの\\nひみつなんだけどね",
-  "en": ""
+  "en": "Yeah, it's really supposed to be\\na secret for just the four of us."
  },
  {
   "id": "S_0260_e01:510",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ふむ…\\n４人の少年のひみつねぇ…",
-  "en": ""
+  "en": "Hmm... The secret of the four boys..."
  },
  {
   "id": "S_0260_e01:512",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふ\\n小説のネタに使えそうだわ…",
-  "en": ""
+  "en": "Kufufu. I could use that in a novel..."
  },
  {
   "id": "S_0260_e01:514",
@@ -1877,77 +1877,77 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "小説…いまは\\nどんなの書いてるの？",
-  "en": ""
+  "en": "Your novel... What kind of\\nstory are you writing now?"
  },
  {
   "id": "S_0260_e01:518",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "それは…くふふふふ…",
-  "en": ""
+  "en": "That is... kufufufu..."
  },
  {
   "id": "S_0260_e01:520",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ひみつ。",
-  "en": ""
+  "en": "A secret."
  },
  {
   "id": "S_0260_e01:522",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "はははは…やっぱり。",
-  "en": ""
+  "en": "Hahahaha... I figured."
  },
  {
   "id": "S_0260_e01:524",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "そのうち見せてあげるから\\n書き終わるまで待っててよ。",
-  "en": ""
+  "en": "I will show it to you one day.\\nWait until I finish writing it."
  },
  {
   "id": "S_0260_e01:526",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん。\\n楽しみだな。",
-  "en": ""
+  "en": "O-okay. I can't wait to read it."
  },
  {
   "id": "S_0260_e01:528",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふふ\\nなかなかの自信作なのよ。",
-  "en": ""
+  "en": "Kufufufu. I am quite proud of this one."
  },
  {
   "id": "S_0260_e01:530",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へえ～。",
-  "en": ""
+  "en": "Wow!"
  },
  {
   "id": "S_0260_e01:532",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "今回のは\\nいろんなネタ集めて書いてるから",
-  "en": ""
+  "en": "This time I am gathering\\nall sorts of material for it,"
  },
  {
   "id": "S_0260_e01:534",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "時間がかかるけど\\n２学期には、完成すると思うわ。",
-  "en": ""
+  "en": "so it is slow work. But it should\\nbe done by the second term."
  },
  {
   "id": "S_0260_e01:536",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっか…２学期かぁ…",
-  "en": ""
+  "en": "Oh... The second term, huh...?"
  },
  {
   "id": "S_0260_e01:538",
@@ -1961,42 +1961,42 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "どうしたの？",
-  "en": ""
+  "en": "What is the matter?"
  },
  {
   "id": "S_0260_e01:542",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ…いや、べつに！",
-  "en": ""
+  "en": "Oh... No, it's nothing!"
  },
  {
   "id": "S_0260_e01:544",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あははは！\\n楽しみだなあ！",
-  "en": ""
+  "en": "Ahahaha! I can't wait to read it!"
  },
  {
   "id": "S_0260_e01:546",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "なんか変なの…、ま、いいわ。",
-  "en": ""
+  "en": "How peculiar... Well, never mind."
  },
  {
   "id": "S_0260_e01:548",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "!co11!おさむ!!co15達が調べてくれた\\nネタも盛り込んでるから",
-  "en": ""
+  "en": "The material you boys looked into\\nfor me is in there too, !co11!おさむ!!co15,"
  },
  {
   "id": "S_0260_e01:550",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "期待しててよね。",
-  "en": ""
+  "en": "so do look forward to it."
  },
  {
   "id": "S_0260_e01:552",
@@ -2011,21 +2011,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "で、その小説のタイトル\\nは決まってるの？",
-  "en": ""
+  "en": "So, have you decided on a title for the novel?"
  },
  {
   "id": "S_0260_e01:556",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふふふ…\\nそれはもちろん…",
-  "en": ""
+  "en": "Kufufufufu... But of course. It is..."
  },
  {
   "id": "S_0260_e01:558",
   "box": "say",
   "speaker": "２人",
   "jp": "ひ・み・つ！",
-  "en": ""
+  "en": "A se-cret!"
  },
  {
   "id": "S_0260_e01:560",
@@ -2039,119 +2039,119 @@
   "box": "say",
   "speaker": "２人",
   "jp": "あははははは。",
-  "en": ""
+  "en": "Ahahahahaha."
  },
  {
   "id": "S_0260_e01:564",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "よよ、いい感じでやんすよ、ご両人！",
-  "en": ""
+  "en": "My, my, ain't this cozy, ye happy couple!"
  },
  {
   "id": "S_0260_e01:566",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、みんな遅いよ！",
-  "en": ""
+  "en": "Oh, you guys are late!"
  },
  {
   "id": "S_0260_e01:568",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ちょっと…ひと呼んどいて\\nどこ行ってたのよ。",
-  "en": ""
+  "en": "Really... You invite a person over,\\nand then where do you go?"
  },
  {
   "id": "S_0260_e01:570",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "悪いけど、あなたたちの!co12ひみつ基地!co15\\nとやらのぞかしてもらったわよ。",
-  "en": ""
+  "en": "Forgive me, but I have had a peek at\\nthis so-called !co12secret base!co15 of yours."
  },
  {
   "id": "S_0260_e01:572",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへっ、いいさ。\\n小説のネタにでもしてくれよ。",
-  "en": ""
+  "en": "Heheh, no problem.\\nGo on and stick it in your novel!"
  },
  {
   "id": "S_0260_e01:574",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よし、そんじゃ。\\n記念写真でも撮るか。",
-  "en": ""
+  "en": "All right, then. Let's take a\\nsouvenir photo or something."
  },
  {
   "id": "S_0260_e01:576",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "写真？",
-  "en": ""
+  "en": "A photo?"
  },
  {
   "id": "S_0260_e01:578",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そうそう。未来の大作家が\\n我らの!co12ひみつ基地!co15訪問！　ってな。",
-  "en": ""
+  "en": "Yep, yep. \"Great Author of the\\nFuture Visits Our !co12Secret Base!co15!\""
  },
  {
   "id": "S_0260_e01:580",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "あら…、お上手ねぇ、!co11!かずゆき!!co15。",
-  "en": ""
+  "en": "My... What a flatterer you are, !co11!かずゆき!!co15."
  },
  {
   "id": "S_0260_e01:582",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "でも、写真とるのはいいけど\\n変なものが写っても気にしないでね？",
-  "en": ""
+  "en": "You may take a photo. But if something\\nstrange shows up in it, pay it no mind."
  },
  {
   "id": "S_0260_e01:584",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "変なもの？",
-  "en": ""
+  "en": "Something straaange?"
  },
  {
   "id": "S_0260_e01:586",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "変なものって何だよ？\\n!co11!おさむ!!co15の顔か？",
-  "en": ""
+  "en": "Whaddaya mean, somethin' strange?\\nYou mean !co11!おさむ!!co15's face?"
  },
  {
   "id": "S_0260_e01:588",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ちょっと、どういう意味！？",
-  "en": ""
+  "en": "...Hey, what's that supposed to mean!?"
  },
  {
   "id": "S_0260_e01:590",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "私が写真に写ると\\nたまに、あるのよ…",
-  "en": ""
+  "en": "When I am in a photo...\\nnow and then, it happens..."
  },
  {
   "id": "S_0260_e01:592",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "何言ってるかわかんねぇや！",
-  "en": ""
+  "en": "I've got no clue what you're talking about!"
  },
  {
   "id": "S_0260_e01:594",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "まあ、いいから\\n２人とも、ほら並んで並んで！",
-  "en": ""
+  "en": "Anyway, forget it. C'mon,\\nyou two, line up, line up!"
  },
  {
   "id": "S_0260_e01:596",
@@ -2166,224 +2166,224 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "オッス～！\\nあれ、!co11!おさむ!!co15だけ？",
-  "en": ""
+  "en": "Yo! Huh, just you here, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0260_e01:600",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、!co11!せつこ!!co15",
-  "en": ""
+  "en": "Oh, !co11!せつこ!!co15."
  },
  {
   "id": "S_0260_e01:602",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あれぇ～、!co11!かずゆき!!co15に\\n頼まれたんだけどな。",
-  "en": ""
+  "en": "Huh, that's funny. !co11!かずゆき!!co15 asked me to come."
  },
  {
   "id": "S_0260_e01:604",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "おやつ持ってきてくれって。\\nいない？",
-  "en": ""
+  "en": "Said to bring some snacks. He's not here?"
  },
  {
   "id": "S_0260_e01:606",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、今すぐ戻ると思うよ。\\n待ってなよ。",
-  "en": ""
+  "en": "Oh, I think he'll be back any minute.\\nWhy don't you wait?"
  },
  {
   "id": "S_0260_e01:608",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "おっしゃぁ。\\nそんじゃ、えんりょ無く。",
-  "en": ""
+  "en": "All righty! Then don't mind if I do!"
  },
  {
   "id": "S_0260_e01:610",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いらっしゃーい。",
-  "en": ""
+  "en": "Welcome!"
  },
  {
   "id": "S_0260_e01:612",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "おやつ、２人で食べちゃおうか？",
-  "en": ""
+  "en": "Whaddaya say we polish\\noff the snacks, just us two?"
  },
  {
   "id": "S_0260_e01:614",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん。はは、そうだね。",
-  "en": ""
+  "en": "Y-yeah. Haha, good idea."
  },
  {
   "id": "S_0260_e01:616",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "それにしてもさぁ\\nここっていいじゃん。",
-  "en": ""
+  "en": "Y'know, this is a heck of a place ya got here!"
  },
  {
   "id": "S_0260_e01:618",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "いいよ、!co12ひみつ基地!co15ってぇ。\\n知らなかったなぁ。",
-  "en": ""
+  "en": "A !co12secret base!co15, that's just great!\\nAnd I never knew a thing!"
  },
  {
   "id": "S_0260_e01:620",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふふふ、４人だけのひみつだからね。",
-  "en": ""
+  "en": "Hee hee, that's 'cause it's a\\nsecret for just the four of us."
  },
  {
   "id": "S_0260_e01:622",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "いいなあ、あたしも仲間に\\n入りたいよ～。",
-  "en": ""
+  "en": "Lucky! I wanna join your gang, too!"
  },
  {
   "id": "S_0260_e01:624",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "じゃあ、今日から仲間に入る？",
-  "en": ""
+  "en": "Then do you want to join, starting today?"
  },
  {
   "id": "S_0260_e01:626",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "えっ、いいの？\\nやった、入りたい！",
-  "en": ""
+  "en": "What, can I? Hot dog! Count me in!"
  },
  {
   "id": "S_0260_e01:628",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!せつこ!!co15なら、大歓迎だよ。",
-  "en": ""
+  "en": "You're more than welcome here, !co11!せつこ!!co15."
  },
  {
   "id": "S_0260_e01:630",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "おお、やったね。サンキュ！",
-  "en": ""
+  "en": "Whoa, all right! Thanks a bunch!"
  },
  {
   "id": "S_0260_e01:632",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（いてててて…）",
-  "en": ""
+  "en": "(Ow, ow, ow, ow...)"
  },
  {
   "id": "S_0260_e01:634",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ふつうさぁ、こういうのって\\n女はダメ！　とか言われるじゃん。",
-  "en": ""
+  "en": "Usually with stuff like this,\\nthey go \"No girls allowed!\", right?"
  },
  {
   "id": "S_0260_e01:636",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（いてて、女の力じゃないでしょう…）",
-  "en": ""
+  "en": "(Ow, ow, no girl is that strong...)"
  },
  {
   "id": "S_0260_e01:638",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ん？何か言った？",
-  "en": ""
+  "en": "Hm? You say somethin'?"
  },
  {
   "id": "S_0260_e01:640",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いや！べつに…",
-  "en": ""
+  "en": "No! Nothing..."
  },
  {
   "id": "S_0260_e01:642",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co12ひみつ基地!co15っていいよね？\\n…弟も連れてきたら喜ぶかな？",
-  "en": ""
+  "en": "Ain't !co12secret bases!co15 great?\\n...Think my little brother'd like it here?"
  },
  {
   "id": "S_0260_e01:644",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!せつこ!!co15の弟…？\\nまだ産まれたばっかりだよね。",
-  "en": ""
+  "en": "Your brother, !co11!せつこ!!co15...?\\nBut he was only just born."
  },
  {
   "id": "S_0260_e01:646",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ばっかだなぁ。\\nもう少し大きくなったらの話だよ。",
-  "en": ""
+  "en": "Ya big dummy!\\nI mean when he gets a bit bigger."
  },
  {
   "id": "S_0260_e01:648",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そうだよね。\\n…でも、!co11!せつこ!!co15が",
-  "en": ""
+  "en": "R-right, of course. ...But, !co11!せつこ!!co15, if you"
  },
  {
   "id": "S_0260_e01:650",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "赤ちゃん抱っこしてきたら\\nみんな、ビックリすると思うよ～",
-  "en": ""
+  "en": "came in with a baby in your arms,\\neverybody'd be so surprised!"
  },
  {
   "id": "S_0260_e01:652",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "そう？\\nあたし、お姉ちゃんに見えるかな？",
-  "en": ""
+  "en": "Ya think? Would I look like a big sister?"
  },
  {
   "id": "S_0260_e01:654",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "どうだろ？\\nお兄ちゃんに見えるかも？",
-  "en": ""
+  "en": "I don't know.\\nMaybe you'd look like a big brother?"
  },
  {
   "id": "S_0260_e01:656",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "言ったわね！",
-  "en": ""
+  "en": "Oh, now you've done it!"
  },
  {
   "id": "S_0260_e01:658",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あたしが女らしいとこ\\n見せてやるわい！",
-  "en": ""
+  "en": "I'll show ya just how ladylike I can be!"
  },
  {
   "id": "S_0260_e01:660",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あはははは\\n見たい見たい！",
-  "en": ""
+  "en": "Ahahahaha! I want to see that! Show me!"
  },
  {
   "id": "S_0260_e01:662",
@@ -2398,42 +2398,42 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ちょっと、あんたたち。\\n人を呼んどいて、どこ行ってたのよ",
-  "en": ""
+  "en": "Hey, you guys! Ya call a person over,\\nand then where do ya go?"
  },
  {
   "id": "S_0260_e01:666",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あんまり遅いから\\nもう、おやつ食べちゃったわよ！",
-  "en": ""
+  "en": "You took so darn long,\\nwe already ate up all the snacks!"
  },
  {
   "id": "S_0260_e01:668",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ああ、食べちゃったの～？",
-  "en": ""
+  "en": "Awww, you ate them aaall?"
  },
  {
   "id": "S_0260_e01:670",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "お前が道に迷ってんじゃねーかと\\n思ってな。探してたんだぜ。",
-  "en": ""
+  "en": "We figured you might've got lost,\\nso we were out looking for you."
  },
  {
   "id": "S_0260_e01:672",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そうともよ。",
-  "en": ""
+  "en": "Darn right we were."
  },
  {
   "id": "S_0260_e01:674",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ま、いいや。\\nそんじゃ記念撮影といきますかね。",
-  "en": ""
+  "en": "Ah, who cares. So, shall we\\nproceed to the souvenir photo?"
  },
  {
   "id": "S_0260_e01:676",
@@ -2448,28 +2448,28 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "記念って、なんのよ？",
-  "en": ""
+  "en": "A souvenir? What of?"
  },
  {
   "id": "S_0260_e01:680",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ほら、ここにゲスト呼んだの\\nはじめてだからな。",
-  "en": ""
+  "en": "Well, it's the first time we've\\never had a guest here."
  },
  {
   "id": "S_0260_e01:682",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そうそう。\\nまあ、いいから。",
-  "en": ""
+  "en": "Yep, yep. Anyhow, never you mind."
  },
  {
   "id": "S_0260_e01:684",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "２人とも、ほら並んで。",
-  "en": ""
+  "en": "C'mon, line up, you two."
  },
  {
   "id": "S_0260_e01:686",
@@ -2484,70 +2484,70 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "はろ～！　みんな、遊びに来たよ～。\\n…あれ、!co11!おさむ!!co15だけ？",
-  "en": ""
+  "en": "Hellooo! I came to play, everybody!\\n...Huh? Just you, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0260_e01:690",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、!co11!みよ!!co15。",
-  "en": ""
+  "en": "Oh, !co11!みよ!!co15."
  },
  {
   "id": "S_0260_e01:692",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あたし、おやつ持ってきてって\\n!co11!かずゆき!!co15に",
-  "en": ""
+  "en": "So, like, !co11!かずゆき!!co15 asked me"
  },
  {
   "id": "S_0260_e01:694",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "頼まれたんだけど～…\\n他のみんなは？",
-  "en": ""
+  "en": "to bring some snacks over...\\nWhere's everybody else?"
  },
  {
   "id": "S_0260_e01:696",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ…　たっ、たぶん…\\nすぐに戻ってくると思うよ。",
-  "en": ""
+  "en": "Oh... P-probably... I think they'll be right back."
  },
  {
   "id": "S_0260_e01:698",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "とりあえず、どうぞ。",
-  "en": ""
+  "en": "Come on in for now."
  },
  {
   "id": "S_0260_e01:700",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あんがと。\\nおっじゃましま～す。",
-  "en": ""
+  "en": "Thankies! Knock, knock, coming iiin!"
  },
  {
   "id": "S_0260_e01:702",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "へぇ～、これが!co12ひみつ基地!co15ね～\\nなんだか、スパイのアジトみたいだね。",
-  "en": ""
+  "en": "Oooh, so this is the !co12secret base!co15!\\nIt's just like a spy hideout!"
  },
  {
   "id": "S_0260_e01:704",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あははは、スパイか～。\\nカッコイイね！",
-  "en": ""
+  "en": "Ahahaha, spies, huh? That's so cool!"
  },
  {
   "id": "S_0260_e01:706",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あ！そうだ！　スパイと言えば\\n「シュガーレス」の新曲、知ってる？",
-  "en": ""
+  "en": "Oh! That's right! Speaking of spies,\\ndo you know Sugarless's new song?"
  },
  {
   "id": "S_0260_e01:708",
@@ -2562,119 +2562,119 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "「恋するスパイ」っていうんだよ。\\n",
-  "en": ""
+  "en": "It's called \"Spy in Love\"!"
  },
  {
   "id": "S_0260_e01:712",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ～ん…\\nなんか変わった名前だね。",
-  "en": ""
+  "en": "Huh... That's kind of a funny name."
  },
  {
   "id": "S_0260_e01:714",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あたしね～、歌も振りつけも\\nカンペキに覚えたんだ～。",
-  "en": ""
+  "en": "And guess what? I've got the\\nsong and the dance down perfect!"
  },
  {
   "id": "S_0260_e01:716",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へぇ～\\n新曲なのに、もう覚えたの？",
-  "en": ""
+  "en": "Wow, it's a new song and\\nyou've learned it already?"
  },
  {
   "id": "S_0260_e01:718",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "もっちろんよ～。\\nアイドルへの道に向かって",
-  "en": ""
+  "en": "But of course! On the road to being an idol,"
  },
  {
   "id": "S_0260_e01:720",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ＧＯＧＯＧＯ！\\nだもんね。",
-  "en": ""
+  "en": "it's GO, GO, GO! Right?"
  },
  {
   "id": "S_0260_e01:722",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっかそっか…。\\n!co11!みよ!!co15",
-  "en": ""
+  "en": "Right, right... !co11!みよ!!co15,"
  },
  {
   "id": "S_0260_e01:724",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "アイドルになるのが夢だったもんね。",
-  "en": ""
+  "en": "it's your dream to be an idol, isn't it?"
  },
  {
   "id": "S_0260_e01:726",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "アイドルになったら\\nコンサートに招待してあげるから",
-  "en": ""
+  "en": "When I'm an idol, I'll invite you to my concert,"
  },
  {
   "id": "S_0260_e01:728",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "来てね！",
-  "en": ""
+  "en": "so you've gotta come!"
  },
  {
   "id": "S_0260_e01:730",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ラジャー！\\n楽しみにしてるよ。",
-  "en": ""
+  "en": "Roger! I'll be looking forward to it."
  },
  {
   "id": "S_0260_e01:732",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ボクも、!co13!夢!!co15に\\nなれるかな～…？",
-  "en": ""
+  "en": "...I wonder if I can get my\\ndream, too... !co13!夢!!co15...?"
  },
  {
   "id": "S_0260_e01:734",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "えっ、!co11!おさむ!!co15\\n!co13!夢!!co15になりたいの？",
-  "en": ""
+  "en": "Ooh, !co11!おさむ!!co15, is that what\\nyou wanna be? !co13!夢!!co15?"
  },
  {
   "id": "S_0260_e01:736",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…、そうなんだ、実は。",
-  "en": ""
+  "en": "Yeah... It is, actually."
  },
  {
   "id": "S_0260_e01:738",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ふ～ん、なんか\\n!co11!おさむ!!co15って感じだね。",
-  "en": ""
+  "en": "Hmmm! Y'know, that's sooo you, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0260_e01:740",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "がんばれば、きっとなれると思うよ！",
-  "en": ""
+  "en": "If you try your best, I just know you'll make it!"
  },
  {
   "id": "S_0260_e01:742",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そうかな？　ありがとう。",
-  "en": ""
+  "en": "Y-you think so? Thanks."
  },
  {
   "id": "S_0260_e01:744",
@@ -2689,21 +2689,21 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ジャンジャジャ～ン！",
-  "en": ""
+  "en": "Ta-da-da-daaa!"
  },
  {
   "id": "S_0260_e01:748",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あれま、!co11!みよ!!co15\\n来てたのね？",
-  "en": ""
+  "en": "Oh, my, !co11!みよ!!co15, you're heeere?"
  },
  {
   "id": "S_0260_e01:750",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "よっしゃぁ、さっそく記念写真\\n撮ろうぜ。",
-  "en": ""
+  "en": "Awright, let's snap that\\nsouvenir photo right now!"
  },
  {
   "id": "S_0260_e01:752",
@@ -2718,42 +2718,42 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ほら、未来のアイドルスター\\n我ら４人の!co12ひみつ基地!co15を訪ねる！",
-  "en": ""
+  "en": "Picture it! \"Idol Star of the Future Visits\\nthe Four of Us at Our !co12Secret Base!co15!\""
  },
  {
   "id": "S_0260_e01:756",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ええ～～、やだやだ。\\n写真撮るの～？",
-  "en": ""
+  "en": "Whaaat? No way, no way!\\nYou're taking a photo?"
  },
  {
   "id": "S_0260_e01:758",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ほんじゃ、ぜったい\\n可愛く撮ってよねぇ～。",
-  "en": ""
+  "en": "Then you've just gotta make\\nme look super cute, okaaay?"
  },
  {
   "id": "S_0260_e01:760",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "変な写真だと、後で事務所の人に\\n怒られちゃうから。",
-  "en": ""
+  "en": "If it's a weird one, my agency's\\ngonna be mad at me later!"
  },
  {
   "id": "S_0260_e01:762",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "事務所？\\nちょっと、そいつはまだ先の話だろ？",
-  "en": ""
+  "en": "Agency? Hey, hold on,\\nthat's still a ways off, ain't it?"
  },
  {
   "id": "S_0260_e01:764",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "さぁ、そんじゃ２人とも\\nもっと寄れよ。",
-  "en": ""
+  "en": "All right, you two, squeeze in closer."
  },
  {
   "id": "S_0260_e01:766",
@@ -2768,6 +2768,6 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "じゃあ、いくよ～。\\nはい、チーズ！",
-  "en": ""
+  "en": "Okaaay, here we go! Say cheese!"
  }
 ]

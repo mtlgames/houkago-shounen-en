@@ -372,35 +372,35 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ…？!wa060\\nもしかして行き止まり…？",
-  "en": ""
+  "en": "Huh...?!wa060 Is this a dead end...?"
  },
  {
   "id": "S_0312:96",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…みたいだな。",
-  "en": ""
+  "en": "...Looks like it."
  },
  {
   "id": "S_0312:98",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんだ…　!wa015意外と短かったな。",
-  "en": ""
+  "en": "Aw, man... !wa015That was shorter than I figured."
  },
  {
   "id": "S_0312:100",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ふぅ～～、やれやれ。\\nこれで帰れるね？",
-  "en": ""
+  "en": "Pheeew, thank goodness.\\nSo now we can go home, right?"
  },
  {
   "id": "S_0312:102",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あわわわ…あれ、何！？",
-  "en": ""
+  "en": "Eep... H-hey, what's thaaat!?"
  },
  {
   "id": "S_0312:104",
@@ -415,56 +415,56 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co13ブリキのロボット!co15だ…",
-  "en": ""
+  "en": "It's a !co13tin robot!co15..."
  },
  {
   "id": "S_0312:108",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ずいぶん古いな。",
-  "en": ""
+  "en": "It's pretty old."
  },
  {
   "id": "S_0312:110",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…なんで、こんな所に\\n置いてあるんだろ？",
-  "en": ""
+  "en": "...I wonder what it's doing in a place like this."
  },
  {
   "id": "S_0312:112",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "う～ん、そうだよなぁ…。",
-  "en": ""
+  "en": "Hmm, good question..."
  },
  {
   "id": "S_0312:114",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "もしかしたら…",
-  "en": ""
+  "en": "Maybe..."
  },
  {
   "id": "S_0312:116",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "誰かが、ここに来た証拠に\\n置いてったんじゃないか？",
-  "en": ""
+  "en": "Maybe somebody left it as\\nproof they'd made it here?"
  },
  {
   "id": "S_0312:118",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうだね…　きっとずっとまえに\\n誰かがここで、きもだめししたんだ…",
-  "en": ""
+  "en": "Yeah... I bet a long time ago,\\nsomebody did a test of courage here..."
  },
  {
   "id": "S_0312:120",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "今の、ボクらみたいに…",
-  "en": ""
+  "en": "Just like us right now..."
  },
  {
   "id": "S_0312:122",
@@ -478,112 +478,112 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…じゃあ、俺たちも\\n何か置いていこうか？",
-  "en": ""
+  "en": "...Then why don't we leave\\nsomething here, too?"
  },
  {
   "id": "S_0312:126",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、いいね！",
-  "en": ""
+  "en": "Yeah, good idea!"
  },
  {
   "id": "S_0312:128",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "賛成賛成！",
-  "en": ""
+  "en": "I'm for it, I'm for it!"
  },
  {
   "id": "S_0312:130",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "賛成するから、早く帰ろう？",
-  "en": ""
+  "en": "I'm for it too, so can we go home soooon?"
  },
  {
   "id": "S_0312:132",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "みんな、何か持ってる？",
-  "en": ""
+  "en": "Does everybody have something?"
  },
  {
   "id": "S_0312:134",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼく、ラムネー！",
-  "en": ""
+  "en": "I've got ramune candy!"
  },
  {
   "id": "S_0312:136",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "バーカ。\\nそんなもん、すぐに溶けちゃうだろ。",
-  "en": ""
+  "en": "You dope. That stuff'll melt away in no time."
  },
  {
   "id": "S_0312:138",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そ、そっか…",
-  "en": ""
+  "en": "O-oh, right..."
  },
  {
   "id": "S_0312:140",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボク、!co13スー消し!co15持ってる。",
-  "en": ""
+  "en": "I've got a !co13car eraser!co15."
  },
  {
   "id": "S_0312:142",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あっ、俺も！",
-  "en": ""
+  "en": "Hey, me too!"
  },
  {
   "id": "S_0312:144",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへっ、オレなんて、２つも\\n持ってるぜ。",
-  "en": ""
+  "en": "Heheh, me, I've got two of 'em!"
  },
  {
   "id": "S_0312:146",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "困ったなぁ、ぼく…　ラムネだけだ。",
-  "en": ""
+  "en": "Oh, nooo... All I've got is ramune candy."
  },
  {
   "id": "S_0312:148",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "しょうがねえな～。\\nオレの１つやるよ。",
-  "en": ""
+  "en": "Sheesh, you're hopeless.\\nHere, have one of mine."
  },
  {
   "id": "S_0312:150",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あっ、これ…！　!wa015この前、勝負して\\n!co11!かずゆき!!co15に取られたやつ！",
-  "en": ""
+  "en": "Hey, this is...! !wa015This is the one you\\nwon off me the other day, !co11!かずゆき!!co15!"
  },
  {
   "id": "S_0312:152",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あれ？　そうだっけか。",
-  "en": ""
+  "en": "Huh? Is that right?"
  },
  {
   "id": "S_0312:154",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "まあいいや、これで\\nみんな１つずつだな。",
-  "en": ""
+  "en": "Ah, who cares? Now we've got one each."
  },
  {
   "id": "S_0312:156",
@@ -598,7 +598,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "この!co13スー消し!co15が、俺たち４人が\\nここに来た証拠だ。",
-  "en": ""
+  "en": "These !co13car erasers!co15 are proof\\nthat the four of us were here."
  },
  {
   "id": "S_0312:160",
@@ -629,49 +629,49 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "みんな…\\n…また何年かしてここに来たときさぁ",
-  "en": ""
+  "en": "Guys... ...When we come\\nback here years from now,"
  },
  {
   "id": "S_0312:168",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "今と同じように４台が\\nならんでると…いいね…",
-  "en": ""
+  "en": "it'd be nice if the four cars...\\nwere still lined up like this..."
  },
  {
   "id": "S_0312:170",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ああ…",
-  "en": ""
+  "en": "Yeah..."
  },
  {
   "id": "S_0312:172",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ぜったい、また来ようぜ。",
-  "en": ""
+  "en": "We're comin' back here, no matter what."
  },
  {
   "id": "S_0312:174",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ううう、来たくないけど…\\nでも、ぼくも確かめに来る。",
-  "en": ""
+  "en": "Ohhh, I don't wanna, but...\\nbut I'll come and check, too."
  },
  {
   "id": "S_0312:176",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼくたち４人と同じように\\n…この!co13スー消し!co15も、４台、ずっと",
-  "en": ""
+  "en": "'Cause I want these four !co13car erasers!co15 to always"
  },
  {
   "id": "S_0312:178",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "一緒でいて欲しいから。",
-  "en": ""
+  "en": "be together, just like the four of us."
  },
  {
   "id": "S_0312:180",
@@ -685,28 +685,28 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!よしお!!co15、いいこと言うじゃないか。",
-  "en": ""
+  "en": "Well said, !co11!よしお!!co15."
  },
  {
   "id": "S_0312:184",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "最後の最後にな！",
-  "en": ""
+  "en": "Took ya till the very end, though!"
  },
  {
   "id": "S_0312:186",
   "box": "say",
   "speaker": "４人",
   "jp": "ははははは…。",
-  "en": ""
+  "en": "Ha ha ha ha ha..."
  },
  {
   "id": "S_0312:188",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（きっとまた、４人でここに\\n　来ようね…）",
-  "en": ""
+  "en": "(I just know we'll come back\\nhere someday, all four of us...)"
  },
  {
   "id": "S_0312:190",
@@ -721,7 +721,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "よし、そろそろ帰るか。",
-  "en": ""
+  "en": "Okay, time we headed home."
  },
  {
   "id": "S_0312:194",
@@ -736,42 +736,42 @@
   "box": "narration",
   "jp": "…はじめは、少し怖かったけど",
   "ptr": "39d8",
-  "en": ""
+  "en": "...At first, I was a little scared"
  },
  {
   "id": "S_0312.ws:102c",
   "box": "narration",
   "jp": "みんなと一緒にいれば、なんでもできる",
   "ptr": "39e7",
-  "en": ""
+  "en": "But as long as we were together,\\nwe could do anything"
  },
  {
   "id": "S_0312.ws:1052",
   "box": "narration",
   "jp": "なんとなく、そんな気がした",
   "ptr": "39f6",
-  "en": ""
+  "en": "Somehow, that was how it felt"
  },
  {
   "id": "S_0312.ws:106e",
   "box": "narration",
   "jp": "…そう、いつだって僕たちは\\nどこへ行くにも一緒だった",
   "ptr": "3a05",
-  "en": ""
+  "en": "...Yes, wherever we went,\\nwe always went there together"
  },
  {
   "id": "S_0312.ws:10a2",
   "box": "narration",
   "jp": "かけがえのない、少年時代",
   "ptr": "3a14",
-  "en": ""
+  "en": "Those irreplaceable days of boyhood"
  },
  {
   "id": "S_0312.ws:10bc",
   "box": "narration",
   "jp": "彼らに出会えたことは、僕にとって\\n何よりの宝物だと思っている",
   "ptr": "3a23",
-  "en": ""
+  "en": "That I got to meet them is,\\nto me, the greatest treasure of all"
  },
  {
   "id": "S_0312.ws:1122",
@@ -801,13 +801,13 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "このブリキのロボット\\nお父さんのだったんだ…",
-  "en": ""
+  "en": "So this tin robot... was Dad's all along..."
  },
  {
   "id": "S_0312:202",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "このブリキのロボット…\\n誰が置いたんだろう？",
-  "en": ""
+  "en": "This tin robot... I wonder who put it here?"
  }
 ]

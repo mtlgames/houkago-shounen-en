@@ -662,7 +662,7 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "そうねえ…　笑った顔なんて\\n若い頃のお父さんに似てるわよね。",
-  "en": "Let's see... When he smiles, he looks\\nlike your dad when he was young."
+  "en": "He is, isn't he? When he smiles,\\nhe looks like your dad when he was young."
  },
  {
   "id": "S_0020_e01:178",
@@ -1662,7 +1662,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "銀玉鉄砲で、西部劇ごっこ\\nなんてのもやってたなあ。",
-  "en": "And we'd play cowboys\\nwith our silver-pellet guns."
+  "en": "And we'd play cowboys with our pellet guns."
  },
  {
   "id": "S_0020_e01:460",
@@ -2553,7 +2553,7 @@
   "box": "say",
   "speaker": "!お母さん!",
   "jp": "ちょっと…、お父さんもたまには\\n準備、手伝ってくださいな…",
-  "en": "You know... Dad could help set\\nthe table once in a while, too..."
+  "en": "Now, Dad... You could help get\\nthings ready once in a while, too..."
  },
  {
   "id": "S_0020_e01:710",

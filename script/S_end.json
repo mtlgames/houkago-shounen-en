@@ -372,7 +372,7 @@
   "box": "say",
   "jp": "おーい！　!co11!おさむ!!co15ー！！",
   "ptr": "3d21",
-  "en": ""
+  "en": "Heeey! !co11!おさむ!!co15!!"
  },
  {
   "id": "S_end.ws:1138",
@@ -388,7 +388,7 @@
   "speaker": "!あつし!",
   "jp": "!co11!おさむ!!co15ー！",
   "ptr": "3e9e",
-  "en": ""
+  "en": "!co11!おさむ!!co15!"
  },
  {
   "id": "S_end.ws:115a",
@@ -404,7 +404,7 @@
   "speaker": "!かずゆき!",
   "jp": "見えるかーっ！",
   "ptr": "3ed0",
-  "en": ""
+  "en": "Can ya see uuus!?"
  },
  {
   "id": "S_end.ws:1176",
@@ -420,7 +420,7 @@
   "speaker": "!よしお!",
   "jp": "こっち、こっちー！",
   "ptr": "3f02",
-  "en": ""
+  "en": "Over here, over heeere!"
  },
  {
   "id": "S_end.ws:1194",
@@ -452,7 +452,7 @@
   "speaker": "!たつや!",
   "jp": "またねーっ！！",
   "ptr": "3f47",
-  "en": ""
+  "en": "See you agaaain!!"
  },
  {
   "id": "S_end.ws:11e2",
@@ -468,7 +468,7 @@
   "speaker": "!おさむ!",
   "jp": "あっ、!co11!たつや!!co15…！\\n来てくれたんだ…",
   "ptr": "3f65",
-  "en": ""
+  "en": "Ah, !co11!たつや!!co15...! You came to see me off..."
  },
  {
   "id": "S_end.ws:121a",
@@ -484,7 +484,7 @@
   "speaker": "!おさむ!",
   "jp": "あ！\\n…みんな！！",
   "ptr": "3f7c",
-  "en": ""
+  "en": "Ah! ...Everyone!!"
  },
  {
   "id": "S_end.ws:1236",
@@ -500,7 +500,7 @@
   "speaker": "３人",
   "jp": "!co11!おさむ!!co15ーーーーー！\\nまたなーーーーーー！！",
   "ptr": "3f98",
-  "en": ""
+  "en": "!co11!おさむ!!co15!!! See you agaaaaain!!"
  },
  {
   "id": "S_end.ws:1272",
@@ -516,7 +516,7 @@
   "speaker": "!おさむ!",
   "jp": "みんな……",
   "ptr": "3fad",
-  "en": ""
+  "en": "Guys......"
  },
  {
   "id": "S_end.ws:1288",
@@ -532,126 +532,126 @@
   "speaker": "!おさむ!",
   "jp": "みんな…！　!wa090またねーっ！！",
   "ptr": "400a",
-  "en": ""
+  "en": "Guys...! !wa090See you agaaain!!"
  },
  {
   "id": "S_end.ws:12b4",
   "box": "narration",
   "jp": "…あの頃、描いていた夢とは\\n少しちがうかもしれないけど",
   "ptr": "405d",
-  "en": ""
+  "en": "...Perhaps it is a little different\\nfrom the dreams we had back then"
  },
  {
   "id": "S_end.ws:12ea",
   "box": "narration",
   "jp": "みんな、それぞれ\\n自分なりの道を歩んでいる",
   "ptr": "406c",
-  "en": ""
+  "en": "But each of us is walking our own path"
  },
  {
   "id": "S_end.ws:1314",
   "box": "narration",
   "jp": "人一倍、負けず嫌いで\\n正義感の強かった、!あつし!…",
   "ptr": "407b",
-  "en": ""
+  "en": "!あつし!, who hated losing the most,\\nand had such a strong sense of justice..."
  },
  {
   "id": "S_end.ws:1346",
   "box": "narration",
   "jp": "彼は、昭和町で消防士をしている",
   "ptr": "408a",
-  "en": ""
+  "en": "He is a firefighter in Showa-cho"
  },
  {
   "id": "S_end.ws:1366",
   "box": "narration",
   "jp": "どんなときでも、僕らを\\n楽しませてくれた、!かずゆき!",
   "ptr": "4099",
-  "en": ""
+  "en": "!かずゆき!, who kept us all\\nlaughing, no matter what"
  },
  {
   "id": "S_end.ws:139a",
   "box": "narration",
   "jp": "会社に勤めていると聞いたけど",
   "ptr": "40a8",
-  "en": ""
+  "en": "I heard that he works for a company"
  },
  {
   "id": "S_end.ws:13b8",
   "box": "narration",
   "jp": "いつか社長になってやる！　と\\nみんなに言っているらしい",
   "ptr": "40b7",
-  "en": ""
+  "en": "It seems he tells everyone,\\n\"One day I'm gonna be president!\""
  },
  {
   "id": "S_end.ws:13ee",
   "box": "narration",
   "jp": "誰よりもやさしくて\\n思いやりのある、!よしお!は",
   "ptr": "40c6",
-  "en": ""
+  "en": "!よしお!, kinder and\\nmore caring than anyone"
  },
  {
   "id": "S_end.ws:141c",
   "box": "narration",
   "jp": "夢をかなえるため、落語家を\\n目指して修業中だという",
   "ptr": "40d5",
-  "en": ""
+  "en": "is in training to be a rakugo storyteller,\\nto make his dream come true"
  },
  {
   "id": "S_end.ws:144e",
   "box": "narration",
   "jp": "…僕は、生まれ育った昭和町から\\n遠く離れた町に転校してしまったけれど",
   "ptr": "40fe",
-  "en": ""
+  "en": "...I changed schools, to a town far from\\nShowa-cho, where I was born and raised"
  },
  {
   "id": "S_end.ws:1492",
   "box": "narration",
   "jp": "「おてんと参り」のおかげもあってか…",
   "ptr": "410d",
-  "en": ""
+  "en": "But perhaps thanks in part\\nto the \"Sun Pilgrimage\"..."
  },
  {
   "id": "S_end.ws:14b8",
   "box": "narration",
   "jp": "大人になったいまでも\\nみんなとは連絡を取り合っている",
   "ptr": "411c",
-  "en": ""
+  "en": "Even now that we are grown up,\\nwe all keep in touch"
  },
  {
   "id": "S_end.ws:14ec",
   "box": "narration",
   "jp": "…僕はもうすぐ、彼らに会いに行く",
   "ptr": "412e",
-  "en": ""
+  "en": "...Soon, I will go to see them"
  },
  {
   "id": "S_end.ws:150e",
   "box": "narration",
   "jp": "今度、昭和町で行う同窓会の連絡を\\n仲間たちからもらったとき",
   "ptr": "413d",
-  "en": ""
+  "en": "When my friends sent me word\\nof a class reunion in Showa-cho"
  },
  {
   "id": "S_end.ws:1548",
   "box": "narration",
   "jp": "僕の心は、しだいに子供の頃へ\\n戻ったような気がした",
   "ptr": "414c",
-  "en": ""
+  "en": "I felt my heart slowly going\\nback to when I was a child"
  },
  {
   "id": "S_end.ws:157a",
   "box": "narration",
   "jp": "…かけがえのない少年時代を振り返ると\\nそこには、いつも仲間たちがいて",
   "ptr": "415b",
-  "en": ""
+  "en": "...When I look back on those irreplaceable\\ndays of boyhood, my friends are always there"
  },
  {
   "id": "S_end.ws:15be",
   "box": "narration",
   "jp": "無邪気に笑って、僕の名を呼んでいる…",
   "ptr": "416a",
-  "en": ""
+  "en": "Laughing without a care,\\nand calling my name..."
  },
  {
   "id": "S_end.ws:15e4",
@@ -665,14 +665,14 @@
   "box": "narration",
   "jp": "ひみつ基地に行こうぜ！",
   "ptr": "418e",
-  "en": ""
+  "en": "Let's go to the secret base!"
  },
  {
   "id": "S_end.ws:1608",
   "box": "narration",
   "jp": "僕たちが作ったひみつ基地は\\nいまでもまだ、残っているだろうか…",
   "ptr": "419d",
-  "en": ""
+  "en": "The secret base we built...\\nI wonder if it is still there, even now..."
  },
  {
   "id": "S_end.ws:1646",
@@ -703,112 +703,112 @@
   "box": "narration",
   "jp": "…そして、!かおる!は\\nとなり町にある保育園で",
   "ptr": "4320",
-  "en": ""
+  "en": "...And !かおる!, at a nursery\\nschool in the next town over"
  },
  {
   "id": "S_end.ws:1710",
   "box": "narration",
   "jp": "保母さんになったと聞いた",
   "ptr": "432f",
-  "en": ""
+  "en": "became a nursery teacher, I heard"
  },
  {
   "id": "S_end.ws:172a",
   "box": "narration",
   "jp": "…そして、!はるみ!は\\n地元の会社に就職して",
   "ptr": "4341",
-  "en": ""
+  "en": "...And !はるみ! found\\na job at a local company"
  },
  {
   "id": "S_end.ws:1754",
   "box": "narration",
   "jp": "いまでも昭和町に住んでいるらしい",
   "ptr": "4350",
-  "en": ""
+  "en": "It seems she still lives in Showa-cho"
  },
  {
   "id": "S_end.ws:1776",
   "box": "narration",
   "jp": "…そして、委員長は",
   "ptr": "4361",
-  "en": ""
+  "en": "...And Class Rep"
  },
  {
   "id": "S_end.ws:178a",
   "box": "narration",
   "jp": "いまは大きな出版社に勤めて\\n忙しい日々を送っているらしい",
   "ptr": "4370",
-  "en": ""
+  "en": "now works for a big publisher,\\nand her days are busy ones, it seems"
  },
  {
   "id": "S_end.ws:17c2",
   "box": "narration",
   "jp": "…そして、!まこと!は",
   "ptr": "4381",
-  "en": ""
+  "en": "...And !まこと!"
  },
  {
   "id": "S_end.ws:17d8",
   "box": "narration",
   "jp": "いまでも、夢を追いながら\\n翻訳家の仕事をしているらしい",
   "ptr": "4390",
-  "en": ""
+  "en": "still chases her dream, it seems,\\nwhile working as a translator"
  },
  {
   "id": "S_end.ws:180e",
   "box": "narration",
   "jp": "…!せつこ!は、小学校の先生",
   "ptr": "43a1",
-  "en": ""
+  "en": "...!せつこ!\\nis an elementary school teacher"
  },
  {
   "id": "S_end.ws:182a",
   "box": "narration",
   "jp": "彼女のことだから、きっと子供たちにも\\n頼られているのだろう",
   "ptr": "43b0",
-  "en": ""
+  "en": "Knowing her, I am sure the\\nchildren rely on her, too"
  },
  {
   "id": "S_end.ws:1864",
   "box": "narration",
   "jp": "…そして、!みよ!は\\n劇団員として活躍しているらしい",
   "ptr": "43c1",
-  "en": ""
+  "en": "...And !みよ!, it seems, is doing\\nwell as a member of a theater troupe"
  },
  {
   "id": "S_end.ws:1896",
   "box": "narration",
   "jp": "いつか主役になれるように\\nがんばっていると聞いた",
   "ptr": "43d0",
-  "en": ""
+  "en": "I heard she is working hard\\nto play the lead someday"
  },
  {
   "id": "S_end.ws:18c6",
   "box": "narration",
   "jp": "彼女とは、転校してからしばらく\\n文通していたけれど…",
   "ptr": "43e5",
-  "en": ""
+  "en": "For a while after I changed schools,\\nshe and I were pen pals..."
  },
  {
   "id": "S_end.ws:18fa",
   "box": "narration",
   "jp": "お互い中学へあがり、そのうち\\n部活が忙しくなったりして",
   "ptr": "43f4",
-  "en": ""
+  "en": "We both went on to junior high,\\nand in time our clubs kept us busy"
  },
  {
   "id": "S_end.ws:1930",
   "box": "narration",
   "jp": "受験の頃には、いつのまにか\\nやらなくなってしまった",
   "ptr": "4403",
-  "en": ""
+  "en": "By the time of our entrance exams,\\nthe letters had stopped before we knew it"
  },
  {
   "id": "S_end.ws:1962",
   "box": "narration",
   "jp": "…僕はもうすぐ、彼女に会いに行く",
   "ptr": "4418",
-  "en": ""
+  "en": "...Soon, I will go to see her"
  },
  {
   "id": "S_end.ws:1984",
@@ -823,161 +823,161 @@
   "box": "narration",
   "jp": "僕の心は、あの頃の気持ちに\\n戻ったような気がした",
   "ptr": "4436",
-  "en": ""
+  "en": "I felt my heart going back to\\nthe way it felt in those days"
  },
  {
   "id": "S_end.ws:19ee",
   "box": "narration",
   "jp": "小さな恋心…",
   "ptr": "4445",
-  "en": ""
+  "en": "A small, young love..."
  },
  {
   "id": "S_end.ws:19fc",
   "box": "narration",
   "jp": "いまでは懐かしい、恋心",
   "ptr": "445a",
-  "en": ""
+  "en": "A love that is now a fond memory"
  },
  {
   "id": "S_end.ws:1a14",
   "box": "narration",
   "jp": "胸を弾ませていたあの頃のように",
   "ptr": "446f",
-  "en": ""
+  "en": "Just like those days,\\nwhen my heart would dance"
  },
  {
   "id": "S_end.ws:1a34",
   "box": "narration",
   "jp": "…僕は、生まれ育った昭和町から\\n遠く離れた町に転校したあと",
   "ptr": "4493",
-  "en": ""
+  "en": "...After I changed schools, to a town far from\\nShowa-cho, where I was born and raised"
  },
  {
   "id": "S_end.ws:1a6e",
   "box": "narration",
   "jp": "大人になったいまでも、ときどき\\n昭和町のことを思い出している。",
   "ptr": "44a2",
-  "en": ""
+  "en": "Even now that I am grown up,\\nI sometimes think of Showa-cho"
  },
  {
   "id": "S_end.ws:1aac",
   "box": "narration",
   "jp": "僕が就職して親元を離れてからも\\n!まゆみ!とは、連絡を取り合い",
   "ptr": "44b1",
-  "en": ""
+  "en": "Even after I found a job and left home,\\n!まゆみ! and I kept in touch"
  },
  {
   "id": "S_end.ws:1ae8",
   "box": "narration",
   "jp": "昭和町で過ごした日々の\\n思い出話に花を咲かせている",
   "ptr": "44c0",
-  "en": ""
+  "en": "We love to talk over our memories\\nof the days we spent in Showa-cho"
  },
  {
   "id": "S_end.ws:1b1a",
   "box": "narration",
   "jp": "最近、!まゆみ!の就職をきっかけに\\n父さんは転勤を希望し",
   "ptr": "44cf",
-  "en": ""
+  "en": "Recently, when !まゆみ! found\\na job, Dad asked for a transfer"
  },
  {
   "id": "S_end.ws:1b50",
   "box": "narration",
   "jp": "母さんと２人で、再び\\n昭和町に移り住むことになった",
   "ptr": "44de",
-  "en": ""
+  "en": "And he and Mom, just the two of\\nthem, moved back to Showa-cho"
  },
  {
   "id": "S_end.ws:1b82",
   "box": "narration",
   "jp": "かけがえのない、少年時代…",
   "ptr": "451c",
-  "en": ""
+  "en": "Those irreplaceable days of boyhood..."
  },
  {
   "id": "S_end.ws:1b9e",
   "box": "narration",
   "jp": "家族がいて、仲間がいて…",
   "ptr": "452b",
-  "en": ""
+  "en": "I had my family, I had my friends..."
  },
  {
   "id": "S_end.ws:1bb8",
   "box": "narration",
   "jp": "あたりまえのように\\n幸せな毎日を過ごした、昭和町",
   "ptr": "453a",
-  "en": ""
+  "en": "Showa-cho, where I spent each\\nhappy day as if it were only natural"
  },
  {
   "id": "S_end.ws:1be8",
   "box": "narration",
   "jp": "…きっと、父さんたちも",
   "ptr": "4549",
-  "en": ""
+  "en": "...I am sure that Dad and Mom, too"
  },
  {
   "id": "S_end.ws:1c00",
   "box": "narration",
   "jp": "昭和町で過ごした日々が\\n恋しかったのかもしれない",
   "ptr": "4558",
-  "en": ""
+  "en": "may have been missing the\\ndays they spent in Showa-cho"
  },
  {
   "id": "S_end.ws:1c30",
   "box": "narration",
   "jp": "毎日、忙しく働く僕のもとに\\n送られてきた１枚の絵葉書…",
   "ptr": "459c",
-  "en": ""
+  "en": "To me, busy at work day after day,\\nthere came a single picture postcard..."
  },
  {
   "id": "S_end.ws:1c66",
   "box": "narration",
   "jp": "…父さんが撮ったという\\n昭和町の写真に、添えられた一言",
   "ptr": "45ab",
-  "en": ""
+  "en": "...A photo of Showa-cho that Dad\\nhad taken, and with it, a few words"
  },
  {
   "id": "S_end.ws:1c9c",
   "box": "narration",
   "jp": "やわらかい文字で書かれた\\n母さんのやさしい一言が",
   "ptr": "45ba",
-  "en": ""
+  "en": "Mom's kind words, written in her soft hand"
  },
  {
   "id": "S_end.ws:1ccc",
   "box": "narration",
   "jp": "僕の心を、ふるさとへ誘う",
   "ptr": "45c9",
-  "en": ""
+  "en": "call my heart back to my hometown"
  },
  {
   "id": "S_end.ws:1ce6",
   "box": "narration",
   "jp": "やさしさに包まれていた、あの町へ…",
   "ptr": "45de",
-  "en": ""
+  "en": "To that town, where I was\\nwrapped in kindness..."
  },
  {
   "id": "S_end.ws:1d0a",
   "box": "narration",
   "jp": "いまも変わらず残る、あの風景へ…",
   "ptr": "45ed",
-  "en": ""
+  "en": "To that scenery, which remains\\nunchanged even now..."
  },
  {
   "id": "S_end.ws:1d2c",
   "box": "narration",
   "jp": "…懐かしいあの日々へ",
   "ptr": "45fc",
-  "en": ""
+  "en": "...To those days I miss so dearly"
  },
  {
   "id": "S_end.ws:1d42",
   "box": "narration",
   "jp": "……今度、昭和町に帰ってみよう…",
   "ptr": "4611",
-  "en": ""
+  "en": "......I think I will go back\\nto Showa-cho soon..."
  },
  {
   "id": "S_end.ws:1d64",
@@ -1000,76 +1000,76 @@
   "box": "narration",
   "jp": "…そして、!たつや!は\\n「おてんと参り」のおかげなのか",
   "ptr": "468b",
-  "en": ""
+  "en": "...And !たつや!, perhaps\\nthanks to the \"Sun Pilgrimage\""
  },
  {
   "id": "S_end.ws:1e10",
   "box": "narration",
   "jp": "…あれから、学校にも\\n通えるくらい体調も良くなり",
   "ptr": "469a",
-  "en": ""
+  "en": "...grew well enough after that to go to school"
  },
  {
   "id": "S_end.ws:1e40",
   "box": "narration",
   "jp": "みんなもビックリするほど\\n元気になったそうだ",
   "ptr": "46a9",
-  "en": ""
+  "en": "He became so healthy that\\neveryone was amazed, I heard"
  },
  {
   "id": "S_end.ws:1e6c",
   "box": "narration",
   "jp": "…いまではイラストレーターの\\n仕事をしている!たつや!から",
   "ptr": "46be",
-  "en": ""
+  "en": "...!たつや! now works as\\nan illustrator, and from him"
  },
  {
   "id": "S_end.ws:1ea4",
   "box": "narration",
   "jp": "僕のもとに送られてきた\\n生まれた町の、風景画…",
   "ptr": "46cd",
-  "en": ""
+  "en": "there came to me a landscape\\nof the town where I was born..."
  },
  {
   "id": "S_end.ws:1ed2",
   "box": "narration",
   "jp": "それは、僕らの中にいつまでも\\n色あせず残る、記憶でもあった",
   "ptr": "46dc",
-  "en": ""
+  "en": "It was also a memory that lives on\\nin us forever, its colors never fading"
  },
  {
   "id": "S_end.ws:1f0c",
   "box": "narration",
   "jp": "今度、昭和町で同窓会が\\n行われると聞いたとき",
   "ptr": "46eb",
-  "en": ""
+  "en": "When I heard that there would\\nbe a class reunion in Showa-cho"
  },
  {
   "id": "S_end.ws:1f38",
   "box": "narration",
   "jp": "僕の心は、おのずと子供の頃の\\n懐かしい記憶を呼び覚ましていた",
   "ptr": "46fa",
-  "en": ""
+  "en": "my heart, all by itself, awakened\\nfond memories of my childhood"
  },
  {
   "id": "S_end.ws:1f74",
   "box": "narration",
   "jp": "…あの頃、僕たち５人が見た夕日は",
   "ptr": "470f",
-  "en": ""
+  "en": "...The sunset that the\\nfive of us saw back then"
  },
  {
   "id": "S_end.ws:1f96",
   "box": "narration",
   "jp": "きっといまでも、あの頃と変わらず\\n美しく輝いているだろう…",
   "ptr": "471e",
-  "en": ""
+  "en": "must be shining even now,\\nas beautiful as it was in those days..."
  },
  {
   "id": "S_end:94",
   "box": "say",
   "speaker": "",
   "jp": "友だちメモ画面でクラスメートの名前が\\n変更できるようになりました！",
-  "en": ""
+  "en": "You can now change your classmates'\\nnames on the Friend Notes screen!"
  }
 ]

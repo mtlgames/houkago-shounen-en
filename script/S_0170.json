@@ -372,49 +372,49 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "この辺だな…",
-  "en": ""
+  "en": "It oughta be right around here..."
  },
  {
   "id": "S_0170:96",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "なんか、新しい家ばっかりだね。\\n…どんな子が住んでるんだろ…。",
-  "en": ""
+  "en": "All the houses look so neeew.\\n...I wonder what kind of kid lives here..."
  },
  {
   "id": "S_0170:98",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "とにかく、行ってみようぜ。",
-  "en": ""
+  "en": "Anyway, let's go find out."
  },
  {
   "id": "S_0170:100",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "お、ここだ\\nみんな、こっちこっち。",
-  "en": ""
+  "en": "Hey, here it is!\\nOver here, you guys!"
  },
  {
   "id": "S_0170:102",
   "box": "say",
   "speaker": "家の人",
   "jp": "はーい、どちらさまですか？",
-  "en": ""
+  "en": "Yes? Who is it, please?"
  },
  {
   "id": "S_0170:104",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ？　わっ！　!co11!かずゆき!!co15…！\\nちょっと待ってよ！！",
-  "en": ""
+  "en": "Huh? Whoa! !co11!かずゆき!!co15...!\\nWait for me!!"
  },
  {
   "id": "S_0170:106",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あ、!co11!おさむ!!co15。\\nちょうどいいところに来た。",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15.\\nYou're just the man I need."
  },
  {
   "id": "S_0170:108",
@@ -429,21 +429,21 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ちょっと、このインターフォン\\n押してみてくれよ。",
-  "en": ""
+  "en": "Do me a favor and\\npush this intercom button, wouldja?"
  },
  {
   "id": "S_0170:112",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　なんで…",
-  "en": ""
+  "en": "Huh? How come...?"
  },
  {
   "id": "S_0170:114",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "まあ、いいからいいから。",
-  "en": ""
+  "en": "Aw, never you mind, just do it."
  },
  {
   "id": "S_0170:116",
@@ -466,21 +466,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、黄色いハンカチ！",
-  "en": ""
+  "en": "Oh, the yellow handkerchief!"
  },
  {
   "id": "S_0170:122",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!たつや!!co15、ちゃんと\\n飾っててくれてるんだ…",
-  "en": ""
+  "en": "!co11!たつや!!co15 really is\\nhanging it out for us..."
  },
  {
   "id": "S_0170:124",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…今日は、体調がいいってことだな。",
-  "en": ""
+  "en": "...So that means he's feeling well today."
  },
  {
   "id": "S_0170:126",
@@ -519,84 +519,84 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あれ、!co11委員長!co15？",
-  "en": ""
+  "en": "...Huh? !co11Class Rep!co15?"
  },
  {
   "id": "S_0170:136",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "こんなところで、何やってんの？",
-  "en": ""
+  "en": "What are you doing out heeere?"
  },
  {
   "id": "S_0170:138",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "……！　!wa030み、みんな…",
-  "en": ""
+  "en": "......! !wa030Y-you boys..."
  },
  {
   "id": "S_0170:140",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "!co11!たつや!!co15が…！!wa060\\n……!co11!たつや!!co15が…",
-  "en": ""
+  "en": "!co11!たつや!!co15...!!!wa060\\n......!co11!たつや!!co15 is..."
  },
  {
   "id": "S_0170:142",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "さっき…　!wa030お母さんと…!wa060\\nああ…　!wa030ど、どうしよう…",
-  "en": ""
+  "en": "Just now... !wa030With his mother...!wa060\\nOh... !wa030Wh-what do I do...?"
  },
  {
   "id": "S_0170:144",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!たつや!!co15がどうしたの！？\\n具合でも悪いの？",
-  "en": ""
+  "en": "What happened to !co11!たつや!!co15!?\\nIs he feeling sick?"
  },
  {
   "id": "S_0170:146",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11委員長!co15、しっかりしろよ！",
-  "en": ""
+  "en": "!co11Class Rep!co15, get a hold of yourself!"
  },
  {
   "id": "S_0170:148",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "…ご、ごめん。",
-  "en": ""
+  "en": "...S-sorry."
  },
  {
   "id": "S_0170:150",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "さっき、!co11!たつや!!co15の具合が\\n急に悪くなって…",
-  "en": ""
+  "en": "Just now, !co11!たつや!!co15\\nsuddenly took a turn for the worse..."
  },
  {
   "id": "S_0170:152",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "救急車で運ばれていったの！",
-  "en": ""
+  "en": "...and an ambulance took him away!"
  },
  {
   "id": "S_0170:154",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "な、なんだって！",
-  "en": ""
+  "en": "Wh-what!?"
  },
  {
   "id": "S_0170:156",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ウ、ウソだろ…",
-  "en": ""
+  "en": "Y-you gotta be kidding..."
  },
  {
   "id": "S_0170:158",
@@ -610,35 +610,35 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なあ、俺たちにできること\\n何かないのかよ…！",
-  "en": ""
+  "en": "Hey, there's gotta be something...\\nSomething we can do...!"
  },
  {
   "id": "S_0170:162",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "な、何かって…？",
-  "en": ""
+  "en": "S-something like what...?"
  },
  {
   "id": "S_0170:164",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なんだっていいんだよ！\\nこのまま何もしないでいいのか…？",
-  "en": ""
+  "en": "Anything! I don't care what!\\nAre we just gonna stand here...?"
  },
  {
   "id": "S_0170:166",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺たち\\n!co11!たつや!!co15の友だちじゃん！",
-  "en": ""
+  "en": "We're !co11!たつや!!co15's\\nfriends, aren't we!?"
  },
  {
   "id": "S_0170:168",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なのに、…なのに\\nなにもできねーなんて！",
-  "en": ""
+  "en": "So how come... How come\\nthere's nothing we can do!?"
  },
  {
   "id": "S_0170:170",
@@ -653,42 +653,42 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オ、オレだってさぁ\\nできるなら何かしてやりたいけどさぁ…",
-  "en": ""
+  "en": "L-look, I'd do something for him too,\\nif there was anything I could do..."
  },
  {
   "id": "S_0170:174",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "クソ…、クソ！",
-  "en": ""
+  "en": "Damn it... Damn it!"
  },
  {
   "id": "S_0170:176",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（ああ、ボクたち、祈るぐらいしか\\n　できないんだろうか…）",
-  "en": ""
+  "en": "(Oh... Is praying really\\nthe only thing we can do...?)"
  },
  {
   "id": "S_0170:178",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボクたち、祈るぐらいしか\\nできないのかな？",
-  "en": ""
+  "en": "Is praying the only\\nthing we can do?"
  },
  {
   "id": "S_0170:180",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "祈る？",
-  "en": ""
+  "en": "Praying?"
  },
  {
   "id": "S_0170:182",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…そうだ！\\n「おてんと参り」！",
-  "en": ""
+  "en": "...I've got it!\\nThe Sun Pilgrimage!"
  },
  {
   "id": "S_0170:184",
@@ -703,49 +703,49 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…何言ってんだよ、!co11!よしお!!co15。",
-  "en": ""
+  "en": "...What're you talking about, !co11!よしお!!co15?"
  },
  {
   "id": "S_0170:188",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "「おてんと参り」なんて\\n１００回じゃないと意味ないんだぞ。",
-  "en": ""
+  "en": "The Sun Pilgrimage doesn't mean\\na thing unless you do it 100 times."
  },
  {
   "id": "S_0170:190",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "いまから行ってどうするんだよ…",
-  "en": ""
+  "en": "What good's it gonna do\\nto start going now...?"
  },
  {
   "id": "S_0170:192",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "で、でも…　!wa030みんなの分\\nぜんぶ足しちゃダメかな…？",
-  "en": ""
+  "en": "B-but... !wa030Couldn't we add up\\neverybody's times together...?"
  },
  {
   "id": "S_0170:194",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え…　!wa030どういうこと？",
-  "en": ""
+  "en": "Huh...? !wa030What do you mean?"
  },
  {
   "id": "S_0170:196",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "みんなの分、足して１００回になったら",
-  "en": ""
+  "en": "If all of ours together\\nadd up to 100..."
  },
  {
   "id": "S_0170:198",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "１つだけ、願いごとが\\nかなうんじゃないかと思って…",
-  "en": ""
+  "en": "...I thought maybe it'd make\\njust one wish come true..."
  },
  {
   "id": "S_0170:200",
@@ -760,14 +760,14 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そうだな！　ありだよあり！\\nだってオレたち、４人だぜ？",
-  "en": ""
+  "en": "Hey, yeah! It's allowed, all right!\\nI mean, there's four of us, y'know?"
  },
  {
   "id": "S_0170:204",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "４人合わせれば　…なんだって\\nできるなって話したじゃねーか",
-  "en": ""
+  "en": "Didn't we say it before? Put the four\\nof us together, and we can do anything!"
  },
  {
   "id": "S_0170:206",
@@ -782,49 +782,49 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうか。そうだね！",
-  "en": ""
+  "en": "Yeah. Yeah, you're right!"
  },
  {
   "id": "S_0170:210",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なるほど…　いいアイデアだな！",
-  "en": ""
+  "en": "I get it... That's a great idea!"
  },
  {
   "id": "S_0170:212",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!よしお!!co15、たまには\\nいいこと言うじゃねえか！",
-  "en": ""
+  "en": "!co11!よしお!!co15, once in a while\\nyou say something good, y'know that?"
  },
  {
   "id": "S_0170:214",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "えへへへ～",
-  "en": ""
+  "en": "Hehehe..."
  },
  {
   "id": "S_0170:216",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺、!数!回だけど…　!wa030みんなは？",
-  "en": ""
+  "en": "I'm at !数!... !wa030How about you guys?"
  },
  {
   "id": "S_0170:218",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼく、!数!回！",
-  "en": ""
+  "en": "I'm at !数!!"
  },
  {
   "id": "S_0170:220",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレは!数!回。",
-  "en": ""
+  "en": "!数! for me."
  },
  {
   "id": "S_0170:222",
@@ -839,112 +839,112 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボクは、!おまいり!回！",
-  "en": ""
+  "en": "I'm at !おまいり!!"
  },
  {
   "id": "S_0170:226",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ちょっと待てよ。\\nってことは、え～と…",
-  "en": ""
+  "en": "Hang on.\\nSo that makes, uhhh..."
  },
  {
   "id": "S_0170:228",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "９６回だよ！",
-  "en": ""
+  "en": "It's 96!"
  },
  {
   "id": "S_0170:230",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…じゃあ、残り４回だな！\\nちょうどいいじゃねえか。",
-  "en": ""
+  "en": "...Then there's 4 left to go!\\nHey, that's just perfect!"
  },
  {
   "id": "S_0170:232",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "４人で行けば、１００回になるぞ！",
-  "en": ""
+  "en": "If the four of us go, that makes 100!"
  },
  {
   "id": "S_0170:234",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん！！",
-  "en": ""
+  "en": "Yeah!!"
  },
  {
   "id": "S_0170:236",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おっしゃ！\\n「おてんと参り」に行くぞ！",
-  "en": ""
+  "en": "All right!\\nWe're going on the Sun Pilgrimage!"
  },
  {
   "id": "S_0170:238",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、!co11!たつや!!co15が\\n元気になるように！",
-  "en": ""
+  "en": "Yeah, so that\\n!co11!たつや!!co15 gets better!"
  },
  {
   "id": "S_0170:240",
   "box": "say",
   "speaker": "みんな",
   "jp": "おー！",
-  "en": ""
+  "en": "Yeah!"
  },
  {
   "id": "S_0170:242",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ちょ、ちょっと待ってよ！\\nみんな、どこに行くの…！？",
-  "en": ""
+  "en": "W-wait a minute!\\nWhere are you all going...!?"
  },
  {
   "id": "S_0170:244",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co12千願神社!co15だよ！",
-  "en": ""
+  "en": "To !co12Sengan Shrine!co15!"
  },
  {
   "id": "S_0170:246",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "えっ、!co12神社!co15に行ってどうするの…！？\\n「おてんと参り」って…？",
-  "en": ""
+  "en": "What? What good is the !co12shrine!co15...!?\\nWhat's this \"Sun Pilgrimage\"...?"
  },
  {
   "id": "S_0170:248",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ご、ごめん！　急いでるから！",
-  "en": ""
+  "en": "S-sorry! We're in a hurry!"
  },
  {
   "id": "S_0170:250",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "えっ、ちょっと…！",
-  "en": ""
+  "en": "What? Hey, wait...!"
  },
  {
   "id": "S_0170:252",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "もう…",
-  "en": ""
+  "en": "Honestly..."
  },
  {
   "id": "S_0170:254",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!おさむ!!co15、どこ行くんだよ？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, where're you going?"
  },
  {
   "id": "S_0170.ws:1326",
@@ -982,14 +982,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やめといたほうがよさそうだな…",
-  "en": ""
+  "en": "I think I'd better not do that..."
  },
  {
   "id": "S_0170:264",
   "box": "say",
   "speaker": "家の人",
   "jp": "…はい、どちらさまですか？",
-  "en": ""
+  "en": "...Yes? Who is it, please?"
  },
  {
   "id": "S_0170:266",
@@ -1003,7 +1003,7 @@
   "box": "say",
   "speaker": "家の人",
   "jp": "…あの、どちらさまでしょう？",
-  "en": ""
+  "en": "...Excuse me, who is there, please?"
  },
  {
   "id": "S_0170:270",
@@ -1018,7 +1018,7 @@
   "box": "say",
   "speaker": "家の人",
   "jp": "…はい。",
-  "en": ""
+  "en": "...Yes?"
  },
  {
   "id": "S_0170:274",
@@ -1033,7 +1033,7 @@
   "box": "say",
   "speaker": "家の人",
   "jp": "…コラ！　いいかげんにしなさい！！",
-  "en": ""
+  "en": "...HEY! That is quite enough of that!!"
  },
  {
   "id": "S_0170:278",

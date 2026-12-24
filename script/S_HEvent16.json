@@ -380,7 +380,7 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "こんなとこで会うなんて、奇遇ね。",
-  "en": ""
+  "en": "To meet you in a place like this...\\nWhat a coincidence."
  },
  {
   "id": "S_HEvent16:98",
@@ -395,14 +395,14 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふふ…　もしかしたら\\nこれは運命なのかもしれないわね。",
-  "en": ""
+  "en": "Kufufufu... Or perhaps\\nthis is what they call fate."
  },
  {
   "id": "S_HEvent16:102",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え…　!wa030え～っと…",
-  "en": ""
+  "en": "Huh...?!wa030 Um..."
  },
  {
   "id": "S_HEvent16:104",
@@ -425,21 +425,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!まこと!!co15って、未だに\\n　よく分かんない子だなあ…）",
-  "en": ""
+  "en": "(I still can't figure !co11!まこと!!co15 out at all...)"
  },
  {
   "id": "S_HEvent16:110",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふ…　この世の出来事は\\n全て運命で決まっているのよ…",
-  "en": ""
+  "en": "Kufufu... Everything that happens\\nin this world is decided by fate..."
  },
  {
   "id": "S_HEvent16:112",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "……ブツブツ",
-  "en": ""
+  "en": "...Mutter, mutter."
  },
  {
   "id": "S_HEvent16:114",
@@ -462,42 +462,42 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!まこと!!co15、何してんの？",
-  "en": ""
+  "en": "!co11!まこと!!co15, what are you doing?"
  },
  {
   "id": "S_HEvent16:120",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふふ…\\nポエムをつくってたのよ。",
-  "en": ""
+  "en": "Kufufufu... I was composing a poem."
  },
  {
   "id": "S_HEvent16:122",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ぽ、ぽえむ？",
-  "en": ""
+  "en": "A p-poem?"
  },
  {
   "id": "S_HEvent16:124",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "そ。!co11!おさむ!!co15も\\n一緒にどう？",
-  "en": ""
+  "en": "Yes. Would you care to join me, !co11!おさむ!!co15?"
  },
  {
   "id": "S_HEvent16:126",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　い、いや…\\nボクはいいよ…",
-  "en": ""
+  "en": "Huh? N-no... I'm fine, thanks..."
  },
  {
   "id": "S_HEvent16:128",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "あらそう？\\nざんねんね。",
-  "en": ""
+  "en": "Oh, no? What a pity."
  },
  {
   "id": "S_HEvent16:130",
@@ -512,7 +512,7 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "次は、どんな本を読もうかしら…",
-  "en": ""
+  "en": "Now, which book shall I read next...?"
  },
  {
   "id": "S_HEvent16:134",
@@ -527,14 +527,14 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "!co11!ひでき!!co15ってハンサムで\\n勉強もスポーツもできるけど…",
-  "en": ""
+  "en": "!co11!ひでき!!co15 is handsome, and he excels\\nat both studies and sports, but..."
  },
  {
   "id": "S_HEvent16:138",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "汚いのよね…　!wa060字が。",
-  "en": ""
+  "en": "he is an utter mess...!wa060 His handwriting, that is."
  },
  {
   "id": "S_HEvent16:140",
@@ -549,7 +549,7 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふ…　!wa030字って性格が出るらしいけど\\n…どうなのかしらね。",
-  "en": ""
+  "en": "Kufufu...!wa030 They say handwriting\\nreveals one's character... I wonder."
  },
  {
   "id": "S_HEvent16:144",
@@ -564,14 +564,14 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ちなみに、私はけっこう\\nキレイなほうよ。",
-  "en": ""
+  "en": "Mine, incidentally, is rather beautiful."
  },
  {
   "id": "S_HEvent16:148",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふ…、!co11!おさむ!!co15。\\nあんた、ついてるわよ…",
-  "en": ""
+  "en": "Kufufu... !co11!おさむ!!co15.\\nYou really have something, you know..."
  },
  {
   "id": "S_HEvent16:150",
@@ -586,21 +586,21 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ほっぺに…　!wa060ごはんツブ。",
-  "en": ""
+  "en": "On your cheek...!wa060 A grain of rice."
  },
  {
   "id": "S_HEvent16:154",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えぇっ！？",
-  "en": ""
+  "en": "Whaaat!?"
  },
  {
   "id": "S_HEvent16:156",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふふ、!wa030子どもみたい。",
-  "en": ""
+  "en": "Kufufufu.!wa030 What a child you are."
  },
  {
   "id": "S_HEvent16:158",
@@ -623,63 +623,63 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!まこと!!co15…？\\nこんな時間に何やってるの？",
-  "en": ""
+  "en": "!co11!まこと!!co15...?\\nWhat are you doing out at this hour?"
  },
  {
   "id": "S_HEvent16:164",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "あら、!co11!おさむ!!co15。\\nちょっと、星の観察をしてたのよ。",
-  "en": ""
+  "en": "Why, !co11!おさむ!!co15.\\nI was merely observing the stars."
  },
  {
   "id": "S_HEvent16:166",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふーん…　星ねえ。",
-  "en": ""
+  "en": "Huh... The stars."
  },
  {
   "id": "S_HEvent16:168",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふふ…　!co11!おさむ!!co15。\\n子どもは寝る時間よ？",
-  "en": ""
+  "en": "Kufufufu... !co11!おさむ!!co15.\\nIsn't it past a child's bedtime?"
  },
  {
   "id": "S_HEvent16:170",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ねえ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Tell me, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent16:172",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "夜はいつも、どんな姿勢で寝てる？",
-  "en": ""
+  "en": "In what position do you sleep at night?"
  },
  {
   "id": "S_HEvent16.ws:1010",
   "box": "choice",
   "jp": "あお向け",
   "ptr": "4fb8",
-  "en": ""
+  "en": "On my back"
  },
  {
   "id": "S_HEvent16.ws:101a",
   "box": "choice",
   "jp": "うつぶせ",
   "ptr": "4fba",
-  "en": ""
+  "en": "On my stomach"
  },
  {
   "id": "S_HEvent16.ws:1024",
   "box": "choice",
   "jp": "横向き",
   "ptr": "4fbc",
-  "en": ""
+  "en": "On my side"
  },
  {
   "id": "S_HEvent16.ws:1140",
@@ -695,35 +695,35 @@
   "speaker": "!おさむ!",
   "jp": "え、寝るとき？　う～ん…",
   "ptr": "34eb",
-  "en": ""
+  "en": "Huh, when I sleep? Umm..."
  },
  {
   "id": "S_HEvent16:174",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あおむけかな。",
-  "en": ""
+  "en": "On my back, I guess."
  },
  {
   "id": "S_HEvent16:176",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "そう…",
-  "en": ""
+  "en": "I see..."
  },
  {
   "id": "S_HEvent16:178",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "あおむけで寝る人は、頼まれると\\nことわれない性格の人なんですって。",
-  "en": ""
+  "en": "They say those who sleep on their\\nbacks are unable to refuse a request."
  },
  {
   "id": "S_HEvent16:180",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ふふ、!co11!おさむ!!co15らしいわね。",
-  "en": ""
+  "en": "Hee hee. How very like you, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent16:182",
@@ -738,28 +738,28 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うつぶせかなあ。",
-  "en": ""
+  "en": "On my stomach, I guess."
  },
  {
   "id": "S_HEvent16:186",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "あら、!co11!おさむ!!co15も？",
-  "en": ""
+  "en": "Oh? You too, !co11!おさむ!!co15?"
  },
  {
   "id": "S_HEvent16:188",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "うつぶせで寝る人は、すばらしい\\nアイデアの持ち主なんですって。",
-  "en": ""
+  "en": "They say those who sleep on their\\nstomachs are blessed with brilliant ideas."
  },
  {
   "id": "S_HEvent16:190",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "!co11!おさむ!!co15と一緒なんて\\nちょっと意外だわ。",
-  "en": ""
+  "en": "That you and I should be alike,\\n!co11!おさむ!!co15... How unexpected."
  },
  {
   "id": "S_HEvent16:192",
@@ -774,77 +774,77 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "横向きかな。",
-  "en": ""
+  "en": "On my side, I guess."
  },
  {
   "id": "S_HEvent16:196",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ふふ、やっぱりね。",
-  "en": ""
+  "en": "Hee hee. Just as I thought."
  },
  {
   "id": "S_HEvent16:198",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "横向きで寝る人は、マイペースで\\n変わり者なんですって。",
-  "en": ""
+  "en": "They say those who sleep on their sides\\ngo at their own pace, and are a bit odd."
  },
  {
   "id": "S_HEvent16:200",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "どう？　当たってる？",
-  "en": ""
+  "en": "Well? Does it fit?"
  },
  {
   "id": "S_HEvent16:202",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん…、よく分かんないや。",
-  "en": ""
+  "en": "Hmm... I'm not really sure."
  },
  {
   "id": "S_HEvent16:204",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふふ…　まずまずの結果ね。",
-  "en": ""
+  "en": "Kufufufu... A passable result."
  },
  {
   "id": "S_HEvent16:206",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "マンガ本って\\nそんなにおもしろいかしら？",
-  "en": ""
+  "en": "Are comic books really all that interesting?"
  },
  {
   "id": "S_HEvent16:208",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "私、そういう子どもっぽいのは\\nどうしても好きになれないのよね…",
-  "en": ""
+  "en": "I simply cannot bring myself\\nto like such childish things..."
  },
  {
   "id": "S_HEvent16:210",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ねえ!co11!おさむ!!co15…",
-  "en": ""
+  "en": "Tell me, !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent16:212",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ときどき男子と女子で\\nケンカになるけど…",
-  "en": ""
+  "en": "Now and then, the boys and the\\ngirls have their quarrels, but..."
  },
  {
   "id": "S_HEvent16:214",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "同じ人間どうしで争うなんて…\\nバカなことよね…",
-  "en": ""
+  "en": "for human beings to fight one\\nanother... What foolishness..."
  },
  {
   "id": "S_HEvent16:216",
@@ -859,14 +859,14 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふ…\\nちゃんと分かってるのかしら？",
-  "en": ""
+  "en": "Kufufu... Do you truly understand, I wonder?"
  },
  {
   "id": "S_HEvent16:220",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "同じ人間どうしで争うなんて…",
-  "en": ""
+  "en": "For human beings to fight one another..."
  },
  {
   "id": "S_HEvent16:222",
@@ -881,7 +881,7 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "あいかわらず、ヒマそうね。",
-  "en": ""
+  "en": "You have nothing better to do, as usual."
  },
  {
   "id": "S_HEvent16:226",
@@ -896,112 +896,112 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…あんた、ちょっと元気ないけど\\n風邪でもひいたの？",
-  "en": ""
+  "en": "...You seem a little listless.\\nHave you caught a cold?"
  },
  {
   "id": "S_HEvent16:230",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いや…　そういうわけじゃないんだ…",
-  "en": ""
+  "en": "No... It's not that..."
  },
  {
   "id": "S_HEvent16:232",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ふ～ん…\\n調子わるいなら寝てたほうがいいわよ…",
-  "en": ""
+  "en": "Hmm... If you are unwell,\\nyou ought to be in bed..."
  },
  {
   "id": "S_HEvent16:234",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "調子わるいなら寝てたほうがいいわよ…",
-  "en": ""
+  "en": "If you are unwell, you ought to be in bed..."
  },
  {
   "id": "S_HEvent16:236",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "!co11!おさむ!!co15、あんた\\nちょっと暗いわよ？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, aren't you being a little gloomy?"
  },
  {
   "id": "S_HEvent16:238",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!まこと!!co15に\\n　言われちゃおしまいだな…）",
-  "en": ""
+  "en": "(When !co11!まこと!!co15 says that\\nto you, you know it's bad...)"
  },
  {
   "id": "S_HEvent16:240",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "なんか、いつも通りに戻ったみたいね…",
-  "en": ""
+  "en": "You seem to have gone\\nback to your usual self..."
  },
  {
   "id": "S_HEvent16:242",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "暗い!co11!おさむ!!co15も\\nちょっと良かったんだけど…",
-  "en": ""
+  "en": "I was growing rather fond of\\nthe gloomy !co11!おさむ!!co15, too..."
  },
  {
   "id": "S_HEvent16:244",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "まあ、元気なのがいちばんね。",
-  "en": ""
+  "en": "Oh, well. Cheerful is best, I suppose."
  },
  {
   "id": "S_HEvent16:246",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん…ありがとう…",
-  "en": ""
+  "en": "Y-yeah... Thanks..."
  },
  {
   "id": "S_HEvent16:248",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "小説家になるのって…\\nどうやったらいいのかしらね？",
-  "en": ""
+  "en": "How does one go about\\nbecoming a novelist, I wonder?"
  },
  {
   "id": "S_HEvent16:250",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "授業では、それっぽいこと\\n教えてくれないし…",
-  "en": ""
+  "en": "They teach us nothing of the sort in class..."
  },
  {
   "id": "S_HEvent16:252",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "とりあえず、本をたくさん\\n読んでみてるけど…　いいのかしら？",
-  "en": ""
+  "en": "For now, I am reading as many\\nbooks as I can... Is that the way?"
  },
  {
   "id": "S_HEvent16:254",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ふ!wa010ふ!wa010ふ～ん♪!wa030\\nんふ!wa010ふ!wa010ふ～ん♪",
-  "en": ""
+  "en": "Hm-!wa010hm-!wa010hmmm♪!wa030 Mm-!wa010hm-!wa010hmmm♪"
  },
  {
   "id": "S_HEvent16:256",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（この曲って…　もしかして\\n　シュガーレスの？）",
-  "en": ""
+  "en": "(Is that song... by Sugarless, maybe?)"
  },
  {
   "id": "S_HEvent16:258",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ふふ!wa010ふん!wa010ふ～ん♪!wa030\\nふ…！",
-  "en": ""
+  "en": "Hm-!wa010hmm-!wa010hmmm♪!wa030 Hm...!"
  },
  {
   "id": "S_HEvent16:260",
@@ -1015,91 +1015,91 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…いつからそこにいたの？",
-  "en": ""
+  "en": "...How long have you been there?"
  },
  {
   "id": "S_HEvent16:264",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっと…　ついさっきだよ。",
-  "en": ""
+  "en": "Um... I only just got here."
  },
  {
   "id": "S_HEvent16:266",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "……何か聞いた？",
-  "en": ""
+  "en": "......Did you hear anything?"
  },
  {
   "id": "S_HEvent16:268",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　さ、さぁ～…　なんにも～？",
-  "en": ""
+  "en": "Huh? W-weeell... Not a thing?"
  },
  {
   "id": "S_HEvent16:270",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…まぁいいわ。\\n次からは、ちゃんと声かけてよね。",
-  "en": ""
+  "en": "...Very well. In future, kindly announce yourself."
  },
  {
   "id": "S_HEvent16:272",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん。わかった。",
-  "en": ""
+  "en": "Y-yeah. Okay."
  },
  {
   "id": "S_HEvent16:274",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!まこと!!co15も\\n　アイドルの歌とか歌うんだな…）",
-  "en": ""
+  "en": "(So even !co11!まこと!!co15\\nsings idol songs and stuff...)"
  },
  {
   "id": "S_HEvent16:276",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "次からは、ちゃんと声かけてよね。",
-  "en": ""
+  "en": "In future, kindly announce yourself."
  },
  {
   "id": "S_HEvent16:278",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ、!co11!まこと!!co15。\\n何してんの？",
-  "en": ""
+  "en": "Hi, !co11!まこと!!co15. What are you doing?"
  },
  {
   "id": "S_HEvent16:280",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "別に…\\nちょっと調べ物よ…",
-  "en": ""
+  "en": "Nothing much... Just a little research..."
  },
  {
   "id": "S_HEvent16:282",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "あら、まだいたの？\\nジャマだから話しかけないでね。",
-  "en": ""
+  "en": "Oh, are you still here? You are in\\nmy way, so please don't talk to me."
  },
  {
   "id": "S_HEvent16:284",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "うぅ～ん…",
-  "en": ""
+  "en": "Mmm..."
  },
  {
   "id": "S_HEvent16:286",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "普段あたりまえに見えてたことも\\n見方を変えると不思議ねぇ…",
-  "en": ""
+  "en": "Even what always seemed ordinary\\nturns mysterious from another angle..."
  },
  {
   "id": "S_HEvent16:288",
@@ -1114,77 +1114,77 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…？\\nなんの話し？",
-  "en": ""
+  "en": "...? What are you talking about?"
  },
  {
   "id": "S_HEvent16:292",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "常識にとらわれちゃいけないって話よ。",
-  "en": ""
+  "en": "That one must not be a\\nprisoner of common sense."
  },
  {
   "id": "S_HEvent16:294",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "あんたには、ちょっと\\nむずかしいかしら？　くふふふ…",
-  "en": ""
+  "en": "Is that a little too difficult for you,\\nperhaps? Kufufufu..."
  },
  {
   "id": "S_HEvent16:296",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!まこと!!co15って\\n　わけが分からないなぁ…）",
-  "en": ""
+  "en": "(!co11!まこと!!co15 makes no sense at all...)"
  },
  {
   "id": "S_HEvent16:298",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "この町にも、不思議な話って\\nけっこうあるのね…",
-  "en": ""
+  "en": "This town has its share\\nof mysterious tales, too..."
  },
  {
   "id": "S_HEvent16:300",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "１つの不思議な話の奥には\\nさらに不思議な話があって…",
-  "en": ""
+  "en": "Behind one mysterious tale lies\\nanother, still more mysterious..."
  },
  {
   "id": "S_HEvent16:302",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "そのまた奥には、さらなる不思議が…",
-  "en": ""
+  "en": "And behind that one, a deeper mystery yet..."
  },
  {
   "id": "S_HEvent16:304",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふ…　私、これで一生楽しめそうな\\n気がしてきたわ。",
-  "en": ""
+  "en": "Kufufu... I begin to feel that this\\ncould amuse me for a lifetime."
  },
  {
   "id": "S_HEvent16:306",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あれ、!co11!まこと!!co15…？",
-  "en": ""
+  "en": "Huh? !co11!まこと!!co15...?"
  },
  {
   "id": "S_HEvent16:308",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…ねえ、!co11!おさむ!!co15。知ってた？",
-  "en": ""
+  "en": "...Tell me, !co11!おさむ!!co15. Did you know?"
  },
  {
   "id": "S_HEvent16:310",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "いま、私たちが見ているあの星は\\n何年も前の光なのよ。",
-  "en": ""
+  "en": "That star we are looking at now...\\nIts light is many years old."
  },
  {
   "id": "S_HEvent16:312",
@@ -1199,77 +1199,77 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ええ…　いちばん遠くにある星は\\n何億年も前のものなんですって。",
-  "en": ""
+  "en": "Yes... And from the farthest stars, they\\nsay it is hundreds of millions of years old."
  },
  {
   "id": "S_HEvent16:316",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "不思議よね…",
-  "en": ""
+  "en": "How mysterious..."
  },
  {
   "id": "S_HEvent16:318",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふふ…　ホラホラ\\n子どもは寝る時間よ？",
-  "en": ""
+  "en": "Kufufufu... Come now.\\nIsn't it past a child's bedtime?"
  },
  {
   "id": "S_HEvent16:320",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "あんたが転校ね…",
-  "en": ""
+  "en": "So you are changing schools..."
  },
  {
   "id": "S_HEvent16:322",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "別に…　!wa030私はなんともないわよ…",
-  "en": ""
+  "en": "It's nothing...!wa030 It makes no difference to me..."
  },
  {
   "id": "S_HEvent16:324",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "どうせ、いつかはみんなと\\n離ればなれになるんだから…",
-  "en": ""
+  "en": "We must all go our separate\\nways someday, in any case..."
  },
  {
   "id": "S_HEvent16:326",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "私は…　!wa030別に悲しくなんかないわよ…",
-  "en": ""
+  "en": "I am...!wa030 not the least bit sad, you know..."
  },
  {
   "id": "S_HEvent16:328",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "もう、すぐに行っちゃうのよね…？",
-  "en": ""
+  "en": "You'll be gone very soon now... won't you?"
  },
  {
   "id": "S_HEvent16:330",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "別にいいけど…\\nもっとはやく教えてほしかったわ…",
-  "en": ""
+  "en": "Not that I mind...\\nBut I wish you had told me sooner..."
  },
  {
   "id": "S_HEvent16:332",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "夕日って…　ロマンチックよね…",
-  "en": ""
+  "en": "The setting sun... How romantic it is..."
  },
  {
   "id": "S_HEvent16:334",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "そろそろ帰ろうかしら…",
-  "en": ""
+  "en": "Perhaps I shall go home soon..."
  },
  {
   "id": "S_HEvent16:336",
@@ -1332,14 +1332,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…!co11!まこと!!co15\\nおかし買いに来たの？",
-  "en": ""
+  "en": "...!co11!まこと!!co15, did you\\ncome to buy some candy?"
  },
  {
   "id": "S_HEvent16:352",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ふふふ、やっぱりそう言うと思ったわ。",
-  "en": ""
+  "en": "Hee hee hee. I knew you would say that."
  },
  {
   "id": "S_HEvent16:354",
@@ -1354,35 +1354,35 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…私、ここのおばあちゃんと\\nお話しに来ただけよ。",
-  "en": ""
+  "en": "...I only came to have a\\ntalk with the old lady here."
  },
  {
   "id": "S_HEvent16:358",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え…　おばあちゃんと？",
-  "en": ""
+  "en": "Huh...? With Granny?"
  },
  {
   "id": "S_HEvent16:360",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ええ、おばあちゃんって物知りだから\\n色々と参考になるでしょ？",
-  "en": ""
+  "en": "Yes. Old ladies know so many things.\\nIt is all useful reference, you see."
  },
  {
   "id": "S_HEvent16:362",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ～ん、参考ねえ…",
-  "en": ""
+  "en": "Huh... Reference, you say..."
  },
  {
   "id": "S_HEvent16:364",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ここの!co12神社!co15、何かネタに使えそうな…",
-  "en": ""
+  "en": "This !co12shrine!co15... There must be\\nsome material here I could use..."
  },
  {
   "id": "S_HEvent16:366",
@@ -1397,14 +1397,14 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…あら、!co11!おさむ!!co15じゃない。",
-  "en": ""
+  "en": "...Why, if it isn't !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent16:370",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "!co11!おさむ!!co15も、読書？",
-  "en": ""
+  "en": "Are you here to read too, !co11!おさむ!!co15?"
  },
  {
   "id": "S_HEvent16:372",
@@ -1419,35 +1419,35 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…そんなわけないか。",
-  "en": ""
+  "en": "...No, of course not."
  },
  {
   "id": "S_HEvent16:376",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "な、なんのこと？",
-  "en": ""
+  "en": "Wh-what do you mean?"
  },
  {
   "id": "S_HEvent16:378",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…ブランコに座ってると\\n落ち着いて読書ができるのよ。",
-  "en": ""
+  "en": "...Sitting on a swing,\\none can read in perfect peace."
  },
  {
   "id": "S_HEvent16:380",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "だから、!co11!おさむ!!co15も\\nそうなのかと思ったんだけど…",
-  "en": ""
+  "en": "So I thought perhaps it was\\nthe same for you, !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent16:382",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ねえ…？",
-  "en": ""
+  "en": "Well...?"
  },
  {
   "id": "S_HEvent16:384",
@@ -1462,14 +1462,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（もう…　何が言いたいんだよ…）",
-  "en": ""
+  "en": "(Come on... What are you trying to say...?)"
  },
  {
   "id": "S_HEvent16:388",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "!co12下駄箱!co15って、いいネタが作れそうよね…",
-  "en": ""
+  "en": "A !co12shoe locker!co15 could make\\nfor some fine material..."
  },
  {
   "id": "S_HEvent16:390",
@@ -1484,7 +1484,7 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ああ…　なんて果てしない空…",
-  "en": ""
+  "en": "Ahh... What an endless sky..."
  },
  {
   "id": "S_HEvent16:394",
@@ -1499,21 +1499,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（ひとりごとかな…）",
-  "en": ""
+  "en": "(Is she talking to herself...?)"
  },
  {
   "id": "S_HEvent16:398",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "「恋するスパイ」か…",
-  "en": ""
+  "en": "\"Spy in Love,\" hmm..."
  },
  {
   "id": "S_HEvent16:400",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ふふふ、おもしろいタイトル…\\n楽しみだわ。",
-  "en": ""
+  "en": "Hee hee hee. An intriguing title...\\nI look forward to it."
  },
  {
   "id": "S_HEvent16:402",
@@ -1544,21 +1544,21 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…夏休みって、どうして毎年\\nラジオ体そうやるのかしら？",
-  "en": ""
+  "en": "...Why must there be radio exercises\\nevery single summer vacation?"
  },
  {
   "id": "S_HEvent16:410",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "さあ…？",
-  "en": ""
+  "en": "Beats me..."
  },
  {
   "id": "S_HEvent16:412",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "な～んか、めんどくさいのよね…",
-  "en": ""
+  "en": "It is all such a bother..."
  },
  {
   "id": "S_HEvent16:414",
@@ -1573,21 +1573,21 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ロケットエンピツ、持ってる？",
-  "en": ""
+  "en": "Do you own a rocket pencil?"
  },
  {
   "id": "S_HEvent16:418",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "私、あんまり興味ないのよね…",
-  "en": ""
+  "en": "They hold little interest for me..."
  },
  {
   "id": "S_HEvent16:420",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…だって、万年筆のほうが\\n本格的じゃない？",
-  "en": ""
+  "en": "...After all, isn't a fountain\\npen far more the real thing?"
  },
  {
   "id": "S_HEvent16:422",
@@ -1610,20 +1610,20 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…なんで、シャープペンシルは\\n学校で使っちゃダメなのかしら？",
-  "en": ""
+  "en": "...Why are we forbidden to use\\nmechanical pencils at school?"
  },
  {
   "id": "S_HEvent16:428",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "さ、さあ…　なんでだろうね？",
-  "en": ""
+  "en": "G-good question... I wonder why."
  },
  {
   "id": "S_HEvent16:430",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "なっとくいかないわよね…",
-  "en": ""
+  "en": "I find it hard to accept..."
  }
 ]

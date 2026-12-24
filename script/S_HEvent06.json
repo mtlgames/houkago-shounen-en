@@ -372,7 +372,7 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "わっ…！",
-  "en": ""
+  "en": "Wah...!"
  },
  {
   "id": "S_HEvent06:96",
@@ -395,56 +395,56 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "あっ！　ご、ごめんね！",
-  "en": ""
+  "en": "Oh! S-sorry!"
  },
  {
   "id": "S_HEvent06:102",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "あ、えっと…　急に話しかけられたから\\nビックリしちゃって…",
-  "en": ""
+  "en": "Oh, um... You just started talking\\nall of a sudden, so I got startled..."
  },
  {
   "id": "S_HEvent06:104",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…ごめん。",
-  "en": ""
+  "en": "...Sorry."
  },
  {
   "id": "S_HEvent06:106",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いや、別にあやまらなくても…",
-  "en": ""
+  "en": "No, you don't have to apologize..."
  },
  {
   "id": "S_HEvent06:108",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（う～ん…　!co11!だいすけ!!co15って\\n　なんか気が弱いなぁ…）",
-  "en": ""
+  "en": "(Hmm... !co11!だいすけ!!co15's kind of\\na timid guy, isn't he...?)"
  },
  {
   "id": "S_HEvent06:110",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "次からは、ビックリしないように\\nがんばるね！",
-  "en": ""
+  "en": "I-I'll try my best not to get startled next time!"
  },
  {
   "id": "S_HEvent06:112",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "うぅ～ん…",
-  "en": ""
+  "en": "Ummm..."
  },
  {
   "id": "S_HEvent06:114",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!だいすけ!!co15、どうしたの？",
-  "en": ""
+  "en": "What's the matter, !co11!だいすけ!!co15?"
  },
  {
   "id": "S_HEvent06:116",
@@ -459,161 +459,161 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "あの…\\n学校で飼ってる金魚…",
-  "en": ""
+  "en": "Um... You know the goldfish\\nwe have at school...?"
  },
  {
   "id": "S_HEvent06:120",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "かわいいから、ぼくの家で\\n飼いたいんだけど…",
-  "en": ""
+  "en": "They're so cute, I'd like to\\nkeep them at my house, but..."
  },
  {
   "id": "S_HEvent06:122",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ぼくの家、猫がいるしなぁ…",
-  "en": ""
+  "en": "But we've got a cat, so..."
  },
  {
   "id": "S_HEvent06:124",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へぇ、!co11!だいすけ!!co15んちって\\n猫飼ってるんだ。",
-  "en": ""
+  "en": "Oh, I didn't know you had\\na cat at home, !co11!だいすけ!!co15."
  },
  {
   "id": "S_HEvent06:126",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "うん、今まで犬や鳥も飼ってたんだよ。",
-  "en": ""
+  "en": "Y-yeah, and we've had\\ndogs and birds before too."
  },
  {
   "id": "S_HEvent06:128",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "世話がたいへんだから\\nいっぺんには飼えないけど…",
-  "en": ""
+  "en": "They're a lot of work, so we\\ncan't have them all at once..."
  },
  {
   "id": "S_HEvent06:130",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "いつかは、動物をいっぱい\\n飼いたいんだ～。",
-  "en": ""
+  "en": "But someday, I want to have\\nlots and lots of animals..."
  },
  {
   "id": "S_HEvent06:132",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へぇ…　がんばってね。",
-  "en": ""
+  "en": "Wow... Good luck with that."
  },
  {
   "id": "S_HEvent06:134",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "どうぶつって、目がすごく\\nキレイだよね…",
-  "en": ""
+  "en": "Animals have such pretty eyes, don't they...?"
  },
  {
   "id": "S_HEvent06:136",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "はぁ…　おなかすいたなぁ…",
-  "en": ""
+  "en": "Sigh... I'm hungry..."
  },
  {
   "id": "S_HEvent06:138",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "やっぱり、ちゃんと給食\\n食べればよかった…",
-  "en": ""
+  "en": "I should've eaten all my school lunch..."
  },
  {
   "id": "S_HEvent06:140",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!だいすけ!!co15…\\n好き嫌いは、なくしたほうがいいよ…",
-  "en": ""
+  "en": "!co11!だいすけ!!co15... You really should stop\\nbeing so picky about food..."
  },
  {
   "id": "S_HEvent06:142",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…!co11!おさむ!!co15、黒板に\\nラクガキしちゃダメだよ？",
-  "en": ""
+  "en": "...!co11!おさむ!!co15, you mustn't draw\\non the blackboard, okay...?"
  },
  {
   "id": "S_HEvent06:144",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!ちかこ!!co15に怒られちゃうよ。",
-  "en": ""
+  "en": "!co11!ちかこ!!co15 will get mad at you..."
  },
  {
   "id": "S_HEvent06:146",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "はぁ…\\nどうしてテストなんかあるんだろ…",
-  "en": ""
+  "en": "Sigh... Why do there have to be tests...?"
  },
  {
   "id": "S_HEvent06:148",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "運動や勉強が得意な人は\\nテストも楽しいのかなぁ…",
-  "en": ""
+  "en": "I wonder if tests are fun for people\\nwho are good at sports and studying..."
  },
  {
   "id": "S_HEvent06:150",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ねえ、!co11!おさむ!!co15。知ってた？",
-  "en": ""
+  "en": "Um, !co11!おさむ!!co15? Did you know...?"
  },
  {
   "id": "S_HEvent06:152",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "アリをふむと、雨が降るんだって。",
-  "en": ""
+  "en": "They say it rains if you step on an ant..."
  },
  {
   "id": "S_HEvent06:154",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～、ホントに？",
-  "en": ""
+  "en": "What? Really?"
  },
  {
   "id": "S_HEvent06:156",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…じゃあ、!co11!だいすけ!!co15\\nちょっとふんでみてよ。",
-  "en": ""
+  "en": "...Then go step on one, !co11!だいすけ!!co15, and we'll see."
  },
  {
   "id": "S_HEvent06:158",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "えっ…！？　や、やだよ…",
-  "en": ""
+  "en": "Huh...!? N-no, I don't want to..."
  },
  {
   "id": "S_HEvent06:160",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "アリ、ふんじゃだめだよ…？",
-  "en": ""
+  "en": "You mustn't step on the ants, okay...?"
  },
  {
   "id": "S_HEvent06:162",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "はぁ…",
-  "en": ""
+  "en": "Sigh..."
  },
  {
   "id": "S_HEvent06:164",
@@ -636,21 +636,21 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "この前の体育で、!co13さかあがり!co15が\\nできなかったから",
-  "en": ""
+  "en": "I couldn't do a !co13back hip circle!co15\\nin gym the other day, so..."
  },
  {
   "id": "S_HEvent06:170",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ちょっと練習してみたんだけど\\nちゃんとできなくて…",
-  "en": ""
+  "en": "I tried practicing a little,\\nbut I just can't get it right..."
  },
  {
   "id": "S_HEvent06:172",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "やっぱり、毎日練習しないとうまく\\nならないね…",
-  "en": ""
+  "en": "I guess you don't get better\\nunless you practice every day..."
  },
  {
   "id": "S_HEvent06:174",
@@ -673,147 +673,147 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "水そうの水、そろそろ\\n交換したほうがいいかな…？",
-  "en": ""
+  "en": "Do you think it's time to change\\nthe water in the fish tank...?"
  },
  {
   "id": "S_HEvent06:180",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　!wa030う～ん、どうだろ…",
-  "en": ""
+  "en": "Huh? !wa030Hmm, I don't know..."
  },
  {
   "id": "S_HEvent06:182",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "水って、いつも\\n!co11!だいすけ!!co15が変えてるの？",
-  "en": ""
+  "en": "Are you the one who always\\nchanges the water, !co11!だいすけ!!co15?"
  },
  {
   "id": "S_HEvent06:184",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "うん、そうだよ。",
-  "en": ""
+  "en": "Y-yeah, I am."
  },
  {
   "id": "S_HEvent06:186",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "すごいなぁ…",
-  "en": ""
+  "en": "That's really something..."
  },
  {
   "id": "S_HEvent06:188",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "だって、キレイな水じゃないと\\n金魚たちがかわいそうだから…",
-  "en": ""
+  "en": "But if the water isn't clean,\\nI'd feel sorry for the goldfish..."
  },
  {
   "id": "S_HEvent06:190",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "まだ、変えなくてもよさそうかな…？",
-  "en": ""
+  "en": "Maybe it doesn't need changing just yet...?"
  },
  {
   "id": "S_HEvent06:192",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "この前、!co12裏山!co15でリスを見たけど…\\nちっちゃくて、かわいかったなぁ…",
-  "en": ""
+  "en": "I saw a squirrel on the !co12back hill!co15...\\nIt was so tiny and cute..."
  },
  {
   "id": "S_HEvent06:194",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "学校で飼えないかなぁ…",
-  "en": ""
+  "en": "I wish we could keep one at school..."
  },
  {
   "id": "S_HEvent06:196",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "あ、ねえねえ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Oh, um, hey, !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent06:198",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "となり町の学校って\\nウサギ飼ってるんだって。",
-  "en": ""
+  "en": "I heard the school in the\\nnext town keeps rabbits..."
  },
  {
   "id": "S_HEvent06:200",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "いいよね～…",
-  "en": ""
+  "en": "They're so lucky..."
  },
  {
   "id": "S_HEvent06:202",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ウサギかぁ～…\\nちょっと飼ってみたいかもね。",
-  "en": ""
+  "en": "Rabbits, huh...?\\nI might kind of like to have one."
  },
  {
   "id": "S_HEvent06:204",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "だよね！",
-  "en": ""
+  "en": "I know, right!?"
  },
  {
   "id": "S_HEvent06:206",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "はぁ～…　うちの学校でも\\n飼わないかなぁ…",
-  "en": ""
+  "en": "Sigh... I wish our school would get some too..."
  },
  {
   "id": "S_HEvent06:208",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "はぁ～…　うちの学校でも\\nウサギ飼わないかなぁ…",
-  "en": ""
+  "en": "Sigh... I wish our school\\nwould get some rabbits too..."
  },
  {
   "id": "S_HEvent06:210",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!たけし!!co15…　足ケガしたみたいだけど\\n大丈夫かなぁ…",
-  "en": ""
+  "en": "!co11!たけし!!co15... It looks like he hurt his leg.\\nI hope he's okay..."
  },
  {
   "id": "S_HEvent06:212",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!たけし!!co15…　いつも無茶するから\\nいつか大怪我しないか、心配だなぁ…",
-  "en": ""
+  "en": "!co11!たけし!!co15's always so reckless...\\nI'm scared he'll get badly hurt someday..."
  },
  {
   "id": "S_HEvent06:214",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "はぁ…　!wa030どうして給食に納豆なんか\\n出るんだろう…",
-  "en": ""
+  "en": "Sigh... !wa030Why do they have to\\nserve natto for school lunch...?"
  },
  {
   "id": "S_HEvent06:216",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "全部、ぼくが\\n好きな献立だったらいいのに…",
-  "en": ""
+  "en": "I wish the whole menu was just things I like..."
  },
  {
   "id": "S_HEvent06:218",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "はぁ…　!wa030どうして給食に八宝菜なんか\\n出るんだろう…",
-  "en": ""
+  "en": "Sigh... !wa030Why do they have to serve\\nchop suey for school lunch...?"
  },
  {
   "id": "S_HEvent06:220",
@@ -828,7 +828,7 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "はぁ…　!wa030どうして給食に\\nレーズンパンなんか出るんだろう…",
-  "en": ""
+  "en": "Sigh... !wa030Why do they have to serve\\nraisin bread for school lunch...?"
  },
  {
   "id": "S_HEvent06:224",
@@ -843,28 +843,28 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!おさむ!!co15…　どうしたの？\\n具合わるいの？",
-  "en": ""
+  "en": "!co11!おさむ!!co15...? What's wrong?\\nDo you feel sick...?"
  },
  {
   "id": "S_HEvent06:228",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…なんでもないよ。",
-  "en": ""
+  "en": "...It's nothing."
  },
  {
   "id": "S_HEvent06:230",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "そ、そう…\\nならいいんだけど…",
-  "en": ""
+  "en": "O-oh... Well, if you're sure..."
  },
  {
   "id": "S_HEvent06:232",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!おさむ!!co15…\\nなんか、元気ないね…　大丈夫？",
-  "en": ""
+  "en": "!co11!おさむ!!co15... You seem kind\\nof down... Are you okay?"
  },
  {
   "id": "S_HEvent06:234",
@@ -879,70 +879,70 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "セミが、たくさん鳴きはじめたね…",
-  "en": ""
+  "en": "The cicadas have all started singing..."
  },
  {
   "id": "S_HEvent06:238",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…　もうすぐ夏なんだね…",
-  "en": ""
+  "en": "Yeah... It's almost summer, huh...?"
  },
  {
   "id": "S_HEvent06:240",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "もうすぐ夏だね…",
-  "en": ""
+  "en": "It's almost summer..."
  },
  {
   "id": "S_HEvent06:242",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "セミって、すぐ死んじゃうから\\nちょっと悲しいよね…",
-  "en": ""
+  "en": "Cicadas die so soon... It's a little sad, isn't it...?"
  },
  {
   "id": "S_HEvent06:244",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ねえ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Um, !co11!おさむ!!co15?"
  },
  {
   "id": "S_HEvent06:246",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!ちかこ!!co15って、すごいよね。",
-  "en": ""
+  "en": "!co11!ちかこ!!co15's really amazing, isn't she?"
  },
  {
   "id": "S_HEvent06:248",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ん？　委員長だから？",
-  "en": ""
+  "en": "Hm? Because she's Class Rep?"
  },
  {
   "id": "S_HEvent06:250",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "うん、それもあるけど…",
-  "en": ""
+  "en": "Y-yeah, that too, but..."
  },
  {
   "id": "S_HEvent06:252",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "勉強もできるし…　言いたいことも\\nハッキリ言えるし…",
-  "en": ""
+  "en": "She's good at studying...\\nand she can say just what she thinks..."
  },
  {
   "id": "S_HEvent06:254",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ぼくも、!co11!ちかこ!!co15みたいに\\nなれたらなぁ…",
-  "en": ""
+  "en": "If only I could be like !co11!ちかこ!!co15 too..."
  },
  {
   "id": "S_HEvent06:256",
@@ -957,35 +957,35 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!だいすけ!!co15には!co11!だいすけ!!co15の\\nいいところがあるよ。",
-  "en": ""
+  "en": "You've got your own good points,\\n!co11!だいすけ!!co15. You're !co11!だいすけ!!co15."
  },
  {
   "id": "S_HEvent06:260",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ふふ…　ありがと…",
-  "en": ""
+  "en": "Heh heh... Thanks..."
  },
  {
   "id": "S_HEvent06:262",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "でも、昔っから、!co11!ちかこ!!co15には\\n頼りっきりだから…",
-  "en": ""
+  "en": "But I've always leaned on !co11!ちかこ!!co15 for\\neverything, ever since we were little..."
  },
  {
   "id": "S_HEvent06:264",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "もっと、しっかりしなくちゃ！!wa060\\n…っておもうんだ。",
-  "en": ""
+  "en": "So I've got to be stronger!!wa060\\n...That's what I think, anyway."
  },
  {
   "id": "S_HEvent06:266",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ぼくも、!co11!ちかこ!!co15みたいに\\nなりたいなぁ…",
-  "en": ""
+  "en": "I want to be like !co11!ちかこ!!co15 too..."
  },
  {
   "id": "S_HEvent06:268",
@@ -1000,28 +1000,28 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…!co11!井上先生!!co15って、いつも\\n好き嫌いしちゃダメって言うけど",
-  "en": ""
+  "en": "...!co11!井上先生!!co15 always tells us\\nnot to be picky about food, but..."
  },
  {
   "id": "S_HEvent06:272",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "先生は好き嫌い、ないのかな？",
-  "en": ""
+  "en": "Isn't there anything she doesn't like...?"
  },
  {
   "id": "S_HEvent06:274",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、聞いたことないなあ…",
-  "en": ""
+  "en": "Hmm, I've never heard of anything..."
  },
  {
   "id": "S_HEvent06:276",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "やっぱり大人になったら\\n好き嫌いなんて、なくなるのかな…",
-  "en": ""
+  "en": "Maybe when you grow up,\\nyou just stop being picky..."
  },
  {
   "id": "S_HEvent06:278",
@@ -1044,70 +1044,70 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "夏になったら、!co12あぜ道!co15にカエルが\\nいっぱい出てきて、にぎやかだよね～。",
-  "en": ""
+  "en": "In summer, lots of frogs come out\\non the !co12paddy path!co15. It gets so lively..."
  },
  {
   "id": "S_HEvent06:284",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "とくに、アマガエルはカワイイから\\n大好きなんだ。",
-  "en": ""
+  "en": "Tree frogs are so cute. I love them the most..."
  },
  {
   "id": "S_HEvent06:286",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "このあたりの用水路って\\nでっかいマッカチンがいるんだってね…",
-  "en": ""
+  "en": "They say there's a huge red crayfish\\nin the ditches around here..."
  },
  {
   "id": "S_HEvent06:288",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "あ、!co11!おさむ!!co15…\\n!co12廊下!co15は走っちゃダメだよ",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15...\\nYou mustn't run in the !co12hallway!co15..."
  },
  {
   "id": "S_HEvent06:290",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "って、先生が言ってたよ…",
-  "en": ""
+  "en": "Um, that's what Sensei said..."
  },
  {
   "id": "S_HEvent06:292",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "よかった、元気になったみたいだね。",
-  "en": ""
+  "en": "I'm so glad. You look like you're feeling better."
  },
  {
   "id": "S_HEvent06:294",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!おさむ!!co15、最近\\n元気なかったから、心配しちゃったよ…",
-  "en": ""
+  "en": "You've been so down lately, !co11!おさむ!!co15.\\nI was worried about you..."
  },
  {
   "id": "S_HEvent06:296",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん…　!co11!だいすけ!!co15にまで\\n心配かけてたなんて…　ごめんね。",
-  "en": ""
+  "en": "Y-yeah... I even made you\\nworry, !co11!だいすけ!!co15... I'm sorry."
  },
  {
   "id": "S_HEvent06:298",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "えへへ…　よくわかんないけど",
-  "en": ""
+  "en": "Hehe... I don't really know what it was, but..."
  },
  {
   "id": "S_HEvent06:300",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!おさむ!!co15が\\n元気になってよかった。",
-  "en": ""
+  "en": "I'm glad you're feeling better, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent06:302",
@@ -1130,238 +1130,238 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!おさむ!!co15って、!co12裏山!co15を\\n自転車で下りたことってある？",
-  "en": ""
+  "en": "Have you ever ridden a bike\\ndown the !co12back hill!co15, !co11!おさむ!!co15?"
  },
  {
   "id": "S_HEvent06:308",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ、あの!co12山道!co15を？　!wa060…自転車で？",
-  "en": ""
+  "en": "What, down that !co12hill path!co15? !wa060...On a bike?"
  },
  {
   "id": "S_HEvent06:310",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そんな危ないことしないよ～。",
-  "en": ""
+  "en": "I'd never do anything that dangerous!"
  },
  {
   "id": "S_HEvent06:312",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "そ、そうだよねぇ。!wa060\\n普通やらないよね…",
-  "en": ""
+  "en": "Y-yeah, of course not.\\n!wa060Normal people wouldn't, right...?"
  },
  {
   "id": "S_HEvent06:314",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ねえ、もしかして\\n!co11!だいすけ!!co15やったことあるの？",
-  "en": ""
+  "en": "...Hey, don't tell me you've done it, !co11!だいすけ!!co15?"
  },
  {
   "id": "S_HEvent06:316",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "うん…　昔\\n!co11!たけし!!co15に誘われて…",
-  "en": ""
+  "en": "Y-yeah... A long time ago,\\n!co11!たけし!!co15 asked me to..."
  },
  {
   "id": "S_HEvent06:318",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!たけし!!co15って、昔から\\nそんなことしてたのか…",
-  "en": ""
+  "en": "So !co11!たけし!!co15's been doing stuff\\nlike that since way back..."
  },
  {
   "id": "S_HEvent06:320",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ぼくは、やめようって言ったんだけど…",
-  "en": ""
+  "en": "I told him we shouldn't, but..."
  },
  {
   "id": "S_HEvent06:322",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!たけし!!co15、どうしても\\nやるって聞かないから",
-  "en": ""
+  "en": "!co11!たけし!!co15 said he was doing it no\\nmatter what, and wouldn't listen..."
  },
  {
   "id": "S_HEvent06:324",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "しかたなく、ぼくも…",
-  "en": ""
+  "en": "So I had to do it too..."
  },
  {
   "id": "S_HEvent06:326",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…こわかったぁ。",
-  "en": ""
+  "en": "...It was so scary..."
  },
  {
   "id": "S_HEvent06:328",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "もう～、!co11!たけし!!co15なんか\\n勝手にさせとけばいいのに。",
-  "en": ""
+  "en": "Aw, man. You should just let\\n!co11!たけし!!co15 do whatever he wants."
  },
  {
   "id": "S_HEvent06:330",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "う、うん…、でも友だちだから…",
-  "en": ""
+  "en": "Y-yeah... But he's my friend..."
  },
  {
   "id": "S_HEvent06:332",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!たけし!!co15は、大事な友だちだからね…",
-  "en": ""
+  "en": "!co11!たけし!!co15's a really important friend to me..."
  },
  {
   "id": "S_HEvent06:334",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ふぅ…",
-  "en": ""
+  "en": "Sigh..."
  },
  {
   "id": "S_HEvent06:336",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!たけし!!co15って、いつから\\nあんな乱暴になったんだろ…",
-  "en": ""
+  "en": "I wonder when !co11!たけし!!co15\\ngot to be so rough..."
  },
  {
   "id": "S_HEvent06:338",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "小さい頃は、いつもぼくを\\nかばってくれてカッコよかったのに…",
-  "en": ""
+  "en": "When we were little, he always\\nstood up for me. He was so cool..."
  },
  {
   "id": "S_HEvent06:340",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "う～ん…",
-  "en": ""
+  "en": "Ummm..."
  },
  {
   "id": "S_HEvent06:342",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!ちかこ!!co15って、昔はすごい\\n泣き虫だったと思うけど…",
-  "en": ""
+  "en": "I'm pretty sure !co11!ちかこ!!co15\\nused to be a huge crybaby..."
  },
  {
   "id": "S_HEvent06:344",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "いつから、あんなに\\n気が強くなったんだろう…",
-  "en": ""
+  "en": "I wonder when she got to be so tough..."
  },
  {
   "id": "S_HEvent06:346",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "あ…、!co11!おさむ!!co15…",
-  "en": ""
+  "en": "Oh... !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent06:348",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…さみしくなっちゃうね…",
-  "en": ""
+  "en": "...It's going to be lonely..."
  },
  {
   "id": "S_HEvent06:350",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!おさむ!!co15が、遠くに\\n行っちゃうなんて…",
-  "en": ""
+  "en": "You're going somewhere\\nfar away, !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent06:352",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "急に言われても、信じられないよ…",
-  "en": ""
+  "en": "It's so sudden... I just can't believe it..."
  },
  {
   "id": "S_HEvent06:354",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "あ…　!co11!おさむ!!co15…",
-  "en": ""
+  "en": "Oh... !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent06:356",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!おさむ!!co15が\\nいなくなっちゃうなんて…",
-  "en": ""
+  "en": "I can't believe you won't be\\nhere anymore, !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent06:358",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ぼく…　!wa060ぼく…",
-  "en": ""
+  "en": "I... !wa060I..."
  },
  {
   "id": "S_HEvent06:360",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!だいすけ!!co15、元気だしてよ。",
-  "en": ""
+  "en": "Come on, !co11!だいすけ!!co15, cheer up."
  },
  {
   "id": "S_HEvent06:362",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ごめんね…　!wa060なんだか、ぼくが\\nなぐさめてもらっちゃった…",
-  "en": ""
+  "en": "S-sorry... !wa060Now you're the one comforting me..."
  },
  {
   "id": "S_HEvent06:364",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!おさむ!!co15…\\n元気でね…",
-  "en": ""
+  "en": "!co11!おさむ!!co15... Take care, okay...?"
  },
  {
   "id": "S_HEvent06:366",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…今日は、もう帰らなくちゃ。",
-  "en": ""
+  "en": "...I have to go home now."
  },
  {
   "id": "S_HEvent06:368",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…!co11!おさむ!!co15、黒板に\\nラクガキしちゃダメだよ。",
-  "en": ""
+  "en": "...!co11!おさむ!!co15, you mustn't\\ndraw on the blackboard..."
  },
  {
   "id": "S_HEvent06:370",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "先生に怒られちゃうよ。",
-  "en": ""
+  "en": "Sensei will get mad at you..."
  },
  {
   "id": "S_HEvent06:372",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "あれ？　!co11!おさむ!!co15\\nまだ帰ってなかったんだ。",
-  "en": ""
+  "en": "Huh? !co11!おさむ!!co15,\\nyou haven't gone home yet...?"
  },
  {
   "id": "S_HEvent06:374",
@@ -1375,14 +1375,14 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co12廊下!co15は走っちゃダメって\\n先生が言ってたと思うよ…",
-  "en": ""
+  "en": "Um, I think Sensei said\\nnot to run in the !co12hallway!co15..."
  },
  {
   "id": "S_HEvent06:378",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!だいすけ!!co15、何やってるの？",
-  "en": ""
+  "en": "What are you doing, !co11!だいすけ!!co15?"
  },
  {
   "id": "S_HEvent06:380",
@@ -1397,14 +1397,14 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "石けりしてたんだけどね\\nどっかいっちゃんたんだ。",
-  "en": ""
+  "en": "I was playing kick-the-stone,\\nbut my stone went off somewhere..."
  },
  {
   "id": "S_HEvent06:384",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "もしかしたら、ここに\\n落ちちゃったのかなあ…",
-  "en": ""
+  "en": "Maybe it fell down in here..."
  },
  {
   "id": "S_HEvent06:386",
@@ -1427,35 +1427,35 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!かずゆき!!co15って、ザリガニ釣り\\n好きなのかな？",
-  "en": ""
+  "en": "Do you think !co11!かずゆき!!co15 likes catching crayfish?"
  },
  {
   "id": "S_HEvent06:392",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co12元町通り!co15でやってるみたいだけど…",
-  "en": ""
+  "en": "It looks like he does it over\\non !co12Motomachi Street!co15..."
  },
  {
   "id": "S_HEvent06:394",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "マッカチン、釣れるといいよね～。",
-  "en": ""
+  "en": "I hope he catches a huge red one..."
  },
  {
   "id": "S_HEvent06:396",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "なんだか、おなかすいてきちゃった…",
-  "en": ""
+  "en": "I'm starting to get hungry..."
  },
  {
   "id": "S_HEvent06:398",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…やっぱり、ちゃんと給食\\n食べなかったからかなあ…",
-  "en": ""
+  "en": "...I guess it's because I didn't\\neat all my school lunch..."
  },
  {
   "id": "S_HEvent06:400",
@@ -1470,21 +1470,21 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "体育の授業、好き？",
-  "en": ""
+  "en": "Do you like gym class?"
  },
  {
   "id": "S_HEvent06:404",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…ぼく、嫌いじゃないんだけど",
-  "en": ""
+  "en": "...I don't hate it or anything, but..."
  },
  {
   "id": "S_HEvent06:406",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co13さかあがり!co15が苦手だから…\\n鉄棒のときは、ちょっとやだな。",
-  "en": ""
+  "en": "I'm bad at !co13back hip circles!co15...\\nso I don't like it much when we do the bars."
  },
  {
   "id": "S_HEvent06:408",
@@ -1499,70 +1499,70 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "サカナって、どうして水の中でも\\n息ができるのかなあ？",
-  "en": ""
+  "en": "How come fish can breathe even\\nthough they're underwater...?"
  },
  {
   "id": "S_HEvent06:412",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そういえば…　なんでだっけ？\\n理科で習ったような…",
-  "en": ""
+  "en": "Now that you mention it... Why was that?\\nI think we had it in science..."
  },
  {
   "id": "S_HEvent06:414",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ねえ、!co11!おさむ!!co15。知ってる？",
-  "en": ""
+  "en": "Um, !co11!おさむ!!co15? Did you know...?"
  },
  {
   "id": "S_HEvent06:416",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!ひでき!!co15ちって、すっごく\\n大きな犬を飼ってるんだよ。",
-  "en": ""
+  "en": "They have a really, really big\\ndog at !co11!ひでき!!co15's house."
  },
  {
   "id": "S_HEvent06:418",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "カッコイイよね～。",
-  "en": ""
+  "en": "It's so cool..."
  },
  {
   "id": "S_HEvent06:420",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "あ、!co11!おさむ!!co15。聞いてよ～。",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15. Um, listen to this..."
  },
  {
   "id": "S_HEvent06:422",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ゾウがふんでも壊れない筆箱って\\nあるでしょ？",
-  "en": ""
+  "en": "You know that pencil case that won't\\nbreak even if an elephant steps on it?"
  },
  {
   "id": "S_HEvent06:424",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!たけし!!co15がね、ホントかどうか\\n実験してやるって言って…",
-  "en": ""
+  "en": "!co11!たけし!!co15 said he'd do an\\nexperiment to see if it's true..."
  },
  {
   "id": "S_HEvent06:426",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ジャンプしてふんだのに\\nホントに壊れなかったんだよ～。",
-  "en": ""
+  "en": "He jumped and landed right on it,\\nand it really didn't break..."
  },
  {
   "id": "S_HEvent06:428",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "すごいよね～。",
-  "en": ""
+  "en": "Isn't that amazing...?"
  },
  {
   "id": "S_HEvent06:430",
@@ -1577,21 +1577,21 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "この前、ヨーヨーチャンピオンが\\nテレビに出てたの、見た？",
-  "en": ""
+  "en": "Did you see the yo-yo\\nchampion on TV the other day?"
  },
  {
   "id": "S_HEvent06:434",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "あの人、となり町に住んでるらしいよ。",
-  "en": ""
+  "en": "I heard he lives in the next town..."
  },
  {
   "id": "S_HEvent06:436",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…有名人が近くに住んでるなんて\\nなんだか、すごいよね。",
-  "en": ""
+  "en": "...Somebody famous living so close by...\\nIt's kind of amazing, isn't it?"
  },
  {
   "id": "S_HEvent06:438",
@@ -1606,14 +1606,14 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…晩ごはんのおかずが\\n給食と同じだったことってない？",
-  "en": ""
+  "en": "...Do you ever get the same thing for\\ndinner that we had for school lunch?"
  },
  {
   "id": "S_HEvent06:442",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "うち、たまにあるんだ…",
-  "en": ""
+  "en": "It happens at my house sometimes..."
  },
  {
   "id": "S_HEvent06:444",
@@ -1636,34 +1636,34 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "アメンボって、なんだか\\nカッコイイと思わない？",
-  "en": ""
+  "en": "Don't you think water\\nstriders are kind of cool...?"
  },
  {
   "id": "S_HEvent06:450",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ア、アメンボが…？",
-  "en": ""
+  "en": "W-water striders...?"
  },
  {
   "id": "S_HEvent06:452",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "うん、だって水の上を\\nスイスイ歩けるんだよ～。",
-  "en": ""
+  "en": "Y-yeah, I mean, they can glide\\naround right on top of the water..."
  },
  {
   "id": "S_HEvent06:454",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "忍者みたいでしょ？",
-  "en": ""
+  "en": "They're like ninjas, aren't they?"
  },
  {
   "id": "S_HEvent06:456",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なるほど…　忍者かあ。",
-  "en": ""
+  "en": "I see... Ninjas, huh?"
  }
 ]

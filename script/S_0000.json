@@ -25,7 +25,7 @@
   "box": "say",
   "speaker": "",
   "jp": "みんなと前より\\nなかよくなった気がする。",
-  "en": "I feel like everyone and\\nI are closer than before."
+  "en": "I feel like everyone and I are\\nbetter friends than before."
  },
  {
   "id": "S_0000:10",
@@ -39,7 +39,7 @@
   "box": "say",
   "speaker": "",
   "jp": "!co11!あつし!!co15と前より\\nなかよくなった気がする。",
-  "en": "I feel like !co11!あつし!!co15 and\\nI are closer than before."
+  "en": "I feel like !co11!あつし!!co15 and I\\nare better friends than before."
  },
  {
   "id": "S_0000:14",
@@ -53,7 +53,7 @@
   "box": "say",
   "speaker": "",
   "jp": "!co11!かずゆき!!co15と前より\\nなかよくなった気がする。",
-  "en": "I feel like !co11!かずゆき!!co15 and\\nI are closer than before."
+  "en": "I feel like !co11!かずゆき!!co15 and I are\\nbetter friends than before."
  },
  {
   "id": "S_0000:18",
@@ -67,7 +67,7 @@
   "box": "say",
   "speaker": "",
   "jp": "!co11!よしお!!co15と前より\\nなかよくなった気がする。",
-  "en": "I feel like !co11!よしお!!co15 and\\nI are closer than before."
+  "en": "I feel like !co11!よしお!!co15 and I\\nare better friends than before."
  },
  {
   "id": "S_0000:22",
@@ -81,7 +81,7 @@
   "box": "say",
   "speaker": "",
   "jp": "!co11!ひでき!!co15と前より\\nなかよくなった気がする。",
-  "en": "I feel like !co11!ひでき!!co15 and\\nI are closer than before."
+  "en": "I feel like !co11!ひでき!!co15 and I are\\nbetter friends than before."
  },
  {
   "id": "S_0000:26",
@@ -95,7 +95,7 @@
   "box": "say",
   "speaker": "",
   "jp": "!co11!だいすけ!!co15と前より\\nなかよくなった気がする。",
-  "en": "I feel like !co11!だいすけ!!co15 and\\nI are closer than before."
+  "en": "I feel like !co11!だいすけ!!co15 and I\\nare better friends than before."
  },
  {
   "id": "S_0000:30",
@@ -109,7 +109,7 @@
   "box": "say",
   "speaker": "",
   "jp": "!co11!たけし!!co15と前より\\nなかよくなった気がする。",
-  "en": "I feel like !co11!たけし!!co15 and\\nI are closer than before."
+  "en": "I feel like !co11!たけし!!co15 and I\\nare better friends than before."
  },
  {
   "id": "S_0000:34",
@@ -123,7 +123,7 @@
   "box": "say",
   "speaker": "",
   "jp": "!co11!ともひろ!!co15と前より\\nなかよくなった気がする。",
-  "en": "I feel like !co11!ともひろ!!co15\\nand I are closer than before."
+  "en": "I feel like !co11!ともひろ!!co15 and I\\nare better friends than before."
  },
  {
   "id": "S_0000:38",
@@ -298,7 +298,7 @@
   "box": "say",
   "speaker": "",
   "jp": "　　　　～空きビンについて～",
-  "en": "-- About Empty Bottles --"
+  "en": "                   About Empty Bottles"
  },
  {
   "id": "S_0000:88",
@@ -593,14 +593,14 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…もしかして、猫ちゃんの飼い主\\n見つからなかったの？",
-  "en": "...Did you not find anybody to take the kitty?"
+  "en": "...So you couldn't find anybody\\nto take the kitty, huh?"
  },
  {
   "id": "S_0000:172",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…",
-  "en": "No..."
+  "en": "Yeah..."
  },
  {
   "id": "S_0000:174",

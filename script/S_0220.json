@@ -372,112 +372,112 @@
   "box": "say",
   "speaker": "エラーメッセージ",
   "jp": "汎用イベントが存在しません",
-  "en": ""
+  "en": "The generic event does not exist."
  },
  {
   "id": "S_0220:96",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "!co11!おさむ!!co15…\\n先生の言葉、覚えてる？",
-  "en": ""
+  "en": "!co11!おさむ!!co15...\\nDo you remember what Sensei said?"
  },
  {
   "id": "S_0220:98",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "!co11!おさむ!!co15は、いつまでも\\nクラスの仲間です…　って。",
-  "en": ""
+  "en": "\"!co11!おさむ!!co15 will always be one of our class...\""
  },
  {
   "id": "S_0220:100",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "…卒業は、一緒にできないけど",
-  "en": ""
+  "en": "...We can't graduate together,"
  },
  {
   "id": "S_0220:102",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "!co11!おさむ!!co15は、ずっと\\n私たちのクラスメートだからね。",
-  "en": ""
+  "en": "but you will be our classmate\\nforever, !co11!おさむ!!co15."
  },
  {
   "id": "S_0220:104",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "………!co11委員長!co15、ありがとう。",
-  "en": ""
+  "en": ".........Thank you, !co11Class Rep!co15."
  },
  {
   "id": "S_0220:106",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!おさむ!!co15、ぼくたちのこと\\n忘れないでね。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, d-don't forget about us, okay...?"
  },
  {
   "id": "S_0220:108",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…うん、もちろんだよ。",
-  "en": ""
+  "en": "...I won't. Of course I won't."
  },
  {
   "id": "S_0220:110",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "おい、!co11!おさむ!!co15。\\n忘れるなよ。",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15. Don't you forget us."
  },
  {
   "id": "S_0220:112",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "新しい学校で、いじめられたら…\\nぜったい知らせてこいよ。",
-  "en": ""
+  "en": "If anybody picks on ya at your new school...\\nyou let me know, got it?"
  },
  {
   "id": "S_0220:114",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "オレがぶっ飛ばしてやるからな！",
-  "en": ""
+  "en": "I'll knock their block off for ya!"
  },
  {
   "id": "S_0220:116",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ありがとう!co11!たけし!!co15\\nそんときは…たのむね…",
-  "en": ""
+  "en": "...Thanks, !co11!たけし!!co15. If that happens...\\nI'm counting on you..."
  },
  {
   "id": "S_0220:118",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "けっ、わかったなら\\nさっさと行けよ！",
-  "en": ""
+  "en": "Tch, if ya got that, then get goin' already!"
  },
  {
   "id": "S_0220:120",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…元気でな。",
-  "en": ""
+  "en": "...Take care of yourself."
  },
  {
   "id": "S_0220:122",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼく、!co11!おさむ!!co15のこと\\nどう論理的に考えても",
-  "en": ""
+  "en": "However logically I consider\\nthe matter, !co11!おさむ!!co15,"
  },
  {
   "id": "S_0220:124",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "忘れられません…",
-  "en": ""
+  "en": "I cannot forget you..."
  },
  {
   "id": "S_0220:126",
@@ -492,21 +492,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボクも、みんなのこと\\nずっと忘れないよ…",
-  "en": ""
+  "en": "I'll never forget any of you either..."
  },
  {
   "id": "S_0220:130",
   "box": "say",
   "speaker": "!いく!",
   "jp": "!co11!おさむ!!co15、元気でね…",
-  "en": ""
+  "en": "!co11!おさむ!!co15... Take care..."
  },
  {
   "id": "S_0220:132",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…うん、!co11!いく!!co15もね。",
-  "en": ""
+  "en": "...Yeah. You too, !co11!いく!!co15."
  },
  {
   "id": "S_0220.ws:1230",
@@ -522,7 +522,7 @@
   "speaker": "!ひでき!",
   "jp": "!co11!おさむ!!co15ー！　元気でなー！",
   "ptr": "3842",
-  "en": ""
+  "en": "!co11!おさむ!!co15! Keep well!"
  },
  {
   "id": "S_0220.ws:1260",
@@ -538,7 +538,7 @@
   "speaker": "!だいすけ!",
   "jp": "!co11!おさむ!!co15…\\nバイバーーーイ！！",
   "ptr": "385a",
-  "en": ""
+  "en": "!co11!おさむ!!co15... Bye-byyye!!"
  },
  {
   "id": "S_0220.ws:1294",
@@ -554,7 +554,7 @@
   "speaker": "!たけし!",
   "jp": "ちっくしょー！\\n行くんじゃねぇよ、バッカ野郎ーー！",
   "ptr": "3872",
-  "en": ""
+  "en": "Dang it all! Don't go, ya big dummyyy!"
  },
  {
   "id": "S_0220.ws:12d0",
@@ -570,7 +570,7 @@
   "speaker": "!ともひろ!",
   "jp": "はぁはぁ…\\n!co11!おさむ!!co15、いつか、また！",
   "ptr": "3889",
-  "en": ""
+  "en": "Haah, haah... !co11!おさむ!!co15,\\nwe shall meet again someday!"
  },
  {
   "id": "S_0220.ws:130a",
@@ -586,7 +586,7 @@
   "speaker": "!いく!",
   "jp": "!co11!おさむ!!co15！\\n…元気で！",
   "ptr": "38a0",
-  "en": ""
+  "en": "!co11!おさむ!!co15! ...Take care!"
  },
  {
   "id": "S_0220.ws:1332",
@@ -602,7 +602,7 @@
   "speaker": "!まこと!",
   "jp": "別れに…永遠はない。\\nまた…会おうね！",
   "ptr": "38b7",
-  "en": ""
+  "en": "No parting... is forever. We shall meet... again!"
  },
  {
   "id": "S_0220.ws:1362",
@@ -618,7 +618,7 @@
   "speaker": "!せつこ!",
   "jp": "さみしくなったら\\nすぐに戻ってこいよなー！",
   "ptr": "38ce",
-  "en": ""
+  "en": "If ya get lonely, you come right back, ya hear!?"
  },
  {
   "id": "S_0220.ws:1396",
@@ -634,7 +634,7 @@
   "speaker": "!みよ!",
   "jp": "元気でね～～～！\\n次は、テレビで会おうねぇ～～！",
   "ptr": "38e5",
-  "en": ""
+  "en": "Take caaare! Next time, let's meet on TVVV!"
  },
  {
   "id": "S_0220.ws:13ce",
@@ -650,7 +650,7 @@
   "speaker": "!ちかこ!",
   "jp": "!co11!おさむ!!co15っ…　!wa015元気でねー！！",
   "ptr": "3df1",
-  "en": ""
+  "en": "!co11!おさむ!!co15...! !wa015Take care of yourself!!"
  },
  {
   "id": "S_0220.ws:1406",
@@ -666,7 +666,7 @@
   "speaker": "!おさむ!",
   "jp": "みんなも…　!wa015みんなも元気でねー！！",
   "ptr": "3ed5",
-  "en": ""
+  "en": "You too... !wa015All of you, take care too!!"
  },
  {
   "id": "S_0220.ws:143a",
@@ -682,7 +682,7 @@
   "speaker": "!かおる!",
   "jp": "!co11!おさむ!!co15、約束\\nおぼえてるよね？",
   "ptr": "3eec",
-  "en": ""
+  "en": "!co11!おさむ!!co15, you remember our promise, right?"
  },
  {
   "id": "S_0220.ws:146e",
@@ -698,7 +698,7 @@
   "speaker": "!おさむ!",
   "jp": "もちろん、手紙、出すからね。",
   "ptr": "3f01",
-  "en": ""
+  "en": "Of course! I'll write to you!"
  },
  {
   "id": "S_0220.ws:1496",
@@ -714,7 +714,7 @@
   "speaker": "!かおる!",
   "jp": "あたし、返事出すからー！！",
   "ptr": "3f15",
-  "en": ""
+  "en": "And I'll write you back!!"
  },
  {
   "id": "S_0220.ws:14bc",
@@ -730,7 +730,7 @@
   "speaker": "!おさむ!",
   "jp": "うん…！",
   "ptr": "3f2a",
-  "en": ""
+  "en": "Okay...!"
  },
  {
   "id": "S_0220.ws:14d0",
@@ -746,7 +746,7 @@
   "speaker": "!かおる!",
   "jp": "約束だよー！！",
   "ptr": "3f3e",
-  "en": ""
+  "en": "That's a promise!!"
  },
  {
   "id": "S_0220.ws:14ea",
@@ -762,7 +762,7 @@
   "speaker": "!おさむ!",
   "jp": "…うん！　ぜったい…！！",
   "ptr": "3f53",
-  "en": ""
+  "en": "...Yeah! A promise...!!"
  },
  {
   "id": "S_0220.ws:150e",
@@ -778,7 +778,7 @@
   "speaker": "!かおる!",
   "jp": "…あたし、待ってるからー！！",
   "ptr": "3f67",
-  "en": ""
+  "en": "...I'll be waiting!!"
  },
  {
   "id": "S_0220.ws:1536",
@@ -794,7 +794,7 @@
   "speaker": "!かおる!",
   "jp": "うん。\\nぜったいだよ！",
   "ptr": "3f7c",
-  "en": ""
+  "en": "Yeah. For sure!"
  },
  {
   "id": "S_0220.ws:1556",
@@ -810,7 +810,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、ぜったい。\\n返事くれるんだよね？",
   "ptr": "3f91",
-  "en": ""
+  "en": "Yeah, for sure. And you'll write me back, right?"
  },
  {
   "id": "S_0220.ws:1586",
@@ -826,7 +826,7 @@
   "speaker": "!かおる!",
   "jp": "もっちろん！",
   "ptr": "3fa5",
-  "en": ""
+  "en": "You bet!"
  },
  {
   "id": "S_0220.ws:159e",
@@ -842,7 +842,7 @@
   "speaker": "!おさむ!",
   "jp": "で、…返事ださなかったら…。",
   "ptr": "3fba",
-  "en": ""
+  "en": "And... if I don't write back..."
  },
  {
   "id": "S_0220.ws:15c6",
@@ -858,7 +858,7 @@
   "speaker": "!かおる!",
   "jp": "うん、ぶっとばす！",
   "ptr": "3fce",
-  "en": ""
+  "en": "Yep, I'll clobber you!"
  },
  {
   "id": "S_0220.ws:15e4",
@@ -874,7 +874,7 @@
   "speaker": "２人",
   "jp": "あはははは…！",
   "ptr": "3fe3",
-  "en": ""
+  "en": "Ahahahaha...!"
  },
  {
   "id": "S_0220.ws:15fa",
@@ -890,7 +890,7 @@
   "speaker": "!おさむ!",
   "jp": "!co11!かおる!!co15、…ありがと。",
   "ptr": "3ff7",
-  "en": ""
+  "en": "!co11!かおる!!co15... Thanks."
  },
  {
   "id": "S_0220.ws:1626",
@@ -922,7 +922,7 @@
   "speaker": "!おさむ!",
   "jp": "ボクたち、…ずっと…友だちだよね？",
   "ptr": "4020",
-  "en": ""
+  "en": "We'll... always be friends, right?"
  },
  {
   "id": "S_0220.ws:1676",
@@ -938,7 +938,7 @@
   "speaker": "!かおる!",
   "jp": "バ、…バカ。\\n当たり前じゃん、…そんなこと。",
   "ptr": "4034",
-  "en": ""
+  "en": "D... Dummy. Of course we will...\\nWhat a thing to ask."
  },
  {
   "id": "S_0220.ws:16ac",
@@ -954,7 +954,7 @@
   "speaker": "!かおる!",
   "jp": "うう…、!co11!おさむ!!co15の…バカ！",
   "ptr": "4049",
-  "en": ""
+  "en": "Uuu... !co11!おさむ!!co15, you... dummy!"
  },
  {
   "id": "S_0220.ws:16dc",
@@ -970,7 +970,7 @@
   "speaker": "!おさむ!",
   "jp": "バイバイ！",
   "ptr": "4094",
-  "en": ""
+  "en": "Bye-bye!"
  },
  {
   "id": "S_0220.ws:16f2",
@@ -986,7 +986,7 @@
   "speaker": "!かおる!",
   "jp": "バカァー！\\n!co11!おさむ!!co15ってば",
   "ptr": "40a8",
-  "en": ""
+  "en": "You dummyyy! Honestly, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0220.ws:1720",
@@ -1002,7 +1002,7 @@
   "speaker": "!かおる!",
   "jp": "オトコオンナのあたしを…\\n泣かすんじゃないよっての！",
   "ptr": "40bd",
-  "en": ""
+  "en": "Don't you go making a tomboy like me... cry!"
  },
  {
   "id": "S_0220.ws:175e",
@@ -1018,7 +1018,7 @@
   "speaker": "!おさむ!",
   "jp": "さよなら…。",
   "ptr": "40d2",
-  "en": ""
+  "en": "Goodbye..."
  },
  {
   "id": "S_0220.ws:1776",
@@ -1034,7 +1034,7 @@
   "speaker": "!かおる!",
   "jp": "元気でねー！\\n!co11!おさむ!!co15の…バァーカ…！",
   "ptr": "40e6",
-  "en": ""
+  "en": "Take care! !co11!おさむ!!co15, you... big dummyyy...!"
  },
  {
   "id": "S_0220.ws:17b0",
@@ -1050,7 +1050,7 @@
   "speaker": "!おさむ!",
   "jp": "!co11!はるみ!!co15…\\n来てくれて、ありがとう…！",
   "ptr": "40fe",
-  "en": ""
+  "en": "!co11!はるみ!!co15... Thank you for coming...!"
  },
  {
   "id": "S_0220.ws:17ea",
@@ -1082,7 +1082,7 @@
   "speaker": "!おさむ!",
   "jp": "また、会おうね…！",
   "ptr": "415d",
-  "en": ""
+  "en": "Let's meet again...!"
  },
  {
   "id": "S_0220.ws:182a",
@@ -1098,7 +1098,7 @@
   "speaker": "!はるみ!",
   "jp": "うん…！",
   "ptr": "4171",
-  "en": ""
+  "en": "Yes...!"
  },
  {
   "id": "S_0220.ws:183e",
@@ -1114,7 +1114,7 @@
   "speaker": "!おさむ!",
   "jp": "ぜったい、ぜったい…\\nまた会おうね！",
   "ptr": "4186",
-  "en": ""
+  "en": "No matter what, no matter what...\\nlet's meet again!"
  },
  {
   "id": "S_0220.ws:186c",
@@ -1130,7 +1130,7 @@
   "speaker": "!はるみ!",
   "jp": "待ってる！　!co11!おさむ!!co15！",
   "ptr": "419a",
-  "en": ""
+  "en": "I'll be waiting! !co11!おさむ!!co15!"
  },
  {
   "id": "S_0220.ws:1898",
@@ -1146,7 +1146,7 @@
   "speaker": "!はるみ!",
   "jp": "私、…ずーっとずっと\\n…待ってるからー！！",
   "ptr": "41af",
-  "en": ""
+  "en": "I'll... always, always... be waiting for you!!"
  },
  {
   "id": "S_0220.ws:18cc",
@@ -1162,7 +1162,7 @@
   "speaker": "!ちかこ!",
   "jp": "!co11!おさむ!!co15っ…",
   "ptr": "41c7",
-  "en": ""
+  "en": "!co11!おさむ!!co15...!"
  },
  {
   "id": "S_0220.ws:18ee",
@@ -1178,7 +1178,7 @@
   "speaker": "!ちかこ!",
   "jp": "わ、私…！　!co11!おさむ!!co15のこと\\nずっと、忘れないから…！！",
   "ptr": "4212",
-  "en": ""
+  "en": "I... I'll...! I'll never, ever\\nforget you, !co11!おさむ!!co15...!!"
  },
  {
   "id": "S_0220.ws:1938",
@@ -1194,7 +1194,7 @@
   "speaker": "!おさむ!",
   "jp": "…うん、ボクも…！",
   "ptr": "4263",
-  "en": ""
+  "en": "...Yeah, me too...!"
  },
  {
   "id": "S_0220.ws:1956",
@@ -1210,7 +1210,7 @@
   "speaker": "!おさむ!",
   "jp": "ボクも、!co11委員長!co15のこと\\nずっと忘れないよ…！！",
   "ptr": "42b3",
-  "en": ""
+  "en": "I'll never, ever forget you either, !co11Class Rep!co15...!!"
  },
  {
   "id": "S_0220.ws:1996",
@@ -1226,7 +1226,7 @@
   "speaker": "!ちかこ!",
   "jp": "!co11!おさむ!!co15っ…　元気でねー！！",
   "ptr": "4303",
-  "en": ""
+  "en": "!co11!おさむ!!co15...! Take care of yourself!!"
  },
  {
   "id": "S_0220.ws:19c8",
@@ -1242,7 +1242,7 @@
   "speaker": "!おさむ!",
   "jp": "うん…　!wa015!co11委員長!co15も元気でねー！！",
   "ptr": "4318",
-  "en": ""
+  "en": "Yeah... !wa015You take care too, !co11Class Rep!co15!!"
  },
  {
   "id": "S_0220.ws:1a02",
@@ -1283,7 +1283,7 @@
   "box": "say",
   "speaker": "？？？",
   "jp": "!co11!おさむ!!co15ー！！",
-  "en": ""
+  "en": "!co11!おさむ!!co15!!"
  },
  {
   "id": "S_0220:136",
@@ -1298,7 +1298,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "はぁ、はぁ…　間に合った…",
-  "en": ""
+  "en": "Haah, haah... I made it..."
  },
  {
   "id": "S_0220:140",
@@ -1312,28 +1312,28 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "!co11!おさむ!!co15…。\\nへへ、ごめん…",
-  "en": ""
+  "en": "!co11!おさむ!!co15... Heh heh, sorry..."
  },
  {
   "id": "S_0220:144",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "遅くなっちゃった…",
-  "en": ""
+  "en": "I'm late..."
  },
  {
   "id": "S_0220:146",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ああ、よかったよかった。\\n!co11!かおる!!co15、遅いから",
-  "en": ""
+  "en": "Oh, thank goodness.\\nYou were so late, !co11!かおる!!co15,"
  },
  {
   "id": "S_0220:148",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "どうしちゃったのかなぁって\\n思ってたとこ。",
-  "en": ""
+  "en": "I was just wondering what had become of you."
  },
  {
   "id": "S_0220:150",
@@ -1348,56 +1348,56 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "!co11!おさむ!!co15、これ…",
-  "en": ""
+  "en": "!co11!おさむ!!co15, this is..."
  },
  {
   "id": "S_0220:154",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "みんなの!co13よせがき!co15…",
-  "en": ""
+  "en": "It's the !co13message board!co15 from everybody..."
  },
  {
   "id": "S_0220:156",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "これさぁ、あたしが最後まで\\n持ってたもんだから。",
-  "en": ""
+  "en": "See, I was the last one who had it, so..."
  },
  {
   "id": "S_0220:158",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ…",
-  "en": ""
+  "en": "Oh..."
  },
  {
   "id": "S_0220:160",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "先生の分もあるんだ。",
-  "en": ""
+  "en": "There's a message from Sensei on it, too."
  },
  {
   "id": "S_0220:162",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ありがとう…",
-  "en": ""
+  "en": "Thank you..."
  },
  {
   "id": "S_0220:164",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "それ、あたしがぜったい最後に\\n書きたいって言ってね…",
-  "en": ""
+  "en": "I told them I just had to be\\nthe last one to write on it..."
  },
  {
   "id": "S_0220:166",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ほら、言いたいこと\\nいっぱいあってさぁ…",
-  "en": ""
+  "en": "You know, I had so much I wanted to say..."
  },
  {
   "id": "S_0220:168",
@@ -1412,21 +1412,21 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "今まで、かかっちゃったんだよ。",
-  "en": ""
+  "en": "It took me right up till now."
  },
  {
   "id": "S_0220:172",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ありがと…。\\n…みんな、ホントにありがとう。",
-  "en": ""
+  "en": "Thanks... ...Thank you, everybody. Really."
  },
  {
   "id": "S_0220:174",
   "box": "say",
   "speaker": "？？？",
   "jp": "ま、待って…！",
-  "en": ""
+  "en": "W-wait...!"
  },
  {
   "id": "S_0220:176",
@@ -1441,14 +1441,14 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "はぁ、はぁ…　!co11!おさむ!!co15…！",
-  "en": ""
+  "en": "Haah, haah... !co11!おさむ!!co15...!"
  },
  {
   "id": "S_0220:180",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "よかった、間に合って…",
-  "en": ""
+  "en": "Thank goodness, I'm in time..."
  },
  {
   "id": "S_0220:182",
@@ -1462,7 +1462,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "来てくれたんだ…",
-  "en": ""
+  "en": "You came..."
  },
  {
   "id": "S_0220:186",
@@ -1477,105 +1477,105 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "わ、私…　!co11!おさむ!!co15と",
-  "en": ""
+  "en": "I... I thought, !co11!おさむ!!co15,"
  },
  {
   "id": "S_0220:190",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "会えなくなるのはつらいから…",
-  "en": ""
+  "en": "not seeing you anymore would hurt so much..."
  },
  {
   "id": "S_0220:192",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "お別れするのは、さみしいから…",
-  "en": ""
+  "en": "Saying goodbye would be so sad..."
  },
  {
   "id": "S_0220:194",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ホントは今日\\n来ないつもりだったけど…",
-  "en": ""
+  "en": "Really, I wasn't going to come today, but..."
  },
  {
   "id": "S_0220:196",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "…でも、やっぱり",
-  "en": ""
+  "en": "...But in the end..."
  },
  {
   "id": "S_0220:198",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ちゃんと、お別れしなくちゃって\\n…思って。",
-  "en": ""
+  "en": "I thought... I have to say\\ngoodbye to you properly."
  },
  {
   "id": "S_0220:200",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "……うん、ボクも、もう一度\\n!co11!はるみ!!co15に会って…",
-  "en": ""
+  "en": "......Yeah. I wanted to see you\\none more time too, !co11!はるみ!!co15..."
  },
  {
   "id": "S_0220:202",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ちゃんとあやまりたくて…",
-  "en": ""
+  "en": "I wanted to say sorry properly..."
  },
  {
   "id": "S_0220:204",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "引っ越しのこと、だまっててゴメン！",
-  "en": ""
+  "en": "I'm sorry I never told you I was moving!"
  },
  {
   "id": "S_0220:206",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…でも、ボクほんとに\\n!co11!はるみ!!co15のこと…",
-  "en": ""
+  "en": "...But, !co11!はるみ!!co15, I really never..."
  },
  {
   "id": "S_0220:208",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "友だちじゃないなんて、思ってなくて…\\nただ…言えなくって…",
-  "en": ""
+  "en": "I never thought you weren't my friend...\\nI just... couldn't say it..."
  },
  {
   "id": "S_0220:210",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "私こそゴメンなさい！",
-  "en": ""
+  "en": "I'm the one who should be sorry!"
  },
  {
   "id": "S_0220:212",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "つらいのは!co11!おさむ!!co15なのに…",
-  "en": ""
+  "en": "You're the one who's hurting, !co11!おさむ!!co15..."
  },
  {
   "id": "S_0220:214",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "!co11!おさむ!!co15の気持ちも考えないで\\nどこでも行っちゃえなんて…",
-  "en": ""
+  "en": "I yelled \"Go wherever you want!\"\\nwith no thought for you, !co11!おさむ!!co15..."
  },
  {
   "id": "S_0220:216",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ばかなこと言っちゃって…",
-  "en": ""
+  "en": "It was such a stupid thing to say..."
  },
  {
   "id": "S_0220:218",
@@ -1589,56 +1589,56 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ねぇ、!co11!おさむ!!co15…",
-  "en": ""
+  "en": "Um, !co11!おさむ!!co15..."
  },
  {
   "id": "S_0220:222",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "また、会えるよね？",
-  "en": ""
+  "en": "We'll see each other again, won't we?"
  },
  {
   "id": "S_0220:224",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ずっと…ずっと友だちでいられるよね？",
-  "en": ""
+  "en": "We can always... always be friends, can't we?"
  },
  {
   "id": "S_0220:226",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、もちろん…！",
-  "en": ""
+  "en": "Yeah, of course...!"
  },
  {
   "id": "S_0220:228",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボクたち…\\nずっとずっと友だちでいようね！！",
-  "en": ""
+  "en": "Let's always... always, always be friends!!"
  },
  {
   "id": "S_0220:230",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "みんな…　!wa030見送り、ありがとう。",
-  "en": ""
+  "en": "Everybody... !wa030Thanks for coming to see me off."
  },
  {
   "id": "S_0220:232",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボク、みんなのこと\\nぜったい…",
-  "en": ""
+  "en": "I'll never..."
  },
  {
   "id": "S_0220:234",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ぜったい忘れないから。",
-  "en": ""
+  "en": "I'll never, ever forget you all."
  },
  {
   "id": "S_0220:236",
@@ -1660,35 +1660,35 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "小説…　!wa060今度!co11!おさむ!!co15が\\n帰ってきたときには",
-  "en": ""
+  "en": "My novel... !wa060The next time you\\ncome home, !co11!おさむ!!co15..."
  },
  {
   "id": "S_0220:242",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…そのときには、完成させておくから…",
-  "en": ""
+  "en": "...I shall have it finished for you by then..."
  },
  {
   "id": "S_0220:244",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…\\n楽しみにしてる…",
-  "en": ""
+  "en": "Yeah... I'm looking forward to it..."
  },
  {
   "id": "S_0220:246",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!おさむ!!co15…先生も言ってたけど\\n!co11!おさむ!!co15は、ずっと",
-  "en": ""
+  "en": "!co11!おさむ!!co15... Sensei said it too,\\nbut you're always gonna be, !co11!おさむ!!co15,"
  },
  {
   "id": "S_0220:248",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あたしたちの仲間だから！",
-  "en": ""
+  "en": "one of our gang!"
  },
  {
   "id": "S_0220:250",
@@ -1703,28 +1703,28 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "もう～、何よ\\nしんみりしちゃって！",
-  "en": ""
+  "en": "Aw, c'mon, what's with all the gloom!"
  },
  {
   "id": "S_0220:254",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…!co11!おさむ!!co15、どうしたの？",
-  "en": ""
+  "en": "...!co11!おさむ!!co15, what's the matter?"
  },
  {
   "id": "S_0220:256",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "い、いや…　また\\nたたかれるかなあと思って…",
-  "en": ""
+  "en": "N-nothing... I just thought you\\nwere going to whack me again..."
  },
  {
   "id": "S_0220:258",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "え～　なにそれ～\\nあたし、そんなにいつも叩いてたっけ？",
-  "en": ""
+  "en": "Huh? What's that?\\nDo I really whack ya all the time?"
  },
  {
   "id": "S_0220:260",
@@ -1739,35 +1739,35 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ん～、でも、そうね…\\nな～んか、!co11!おさむ!!co15って",
-  "en": ""
+  "en": "Hmm, but y'know, yeah...\\nSomethin' about you, !co11!おさむ!!co15..."
  },
  {
   "id": "S_0220:264",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "たたきやすいんだよね～。",
-  "en": ""
+  "en": "You're just so darn whackable!"
  },
  {
   "id": "S_0220:266",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "笑って許してくれるし。",
-  "en": ""
+  "en": "And you always laugh and let me off."
  },
  {
   "id": "S_0220:268",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そう…",
-  "en": ""
+  "en": "I-I do...?"
  },
  {
   "id": "S_0220:270",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あたし、!co11!おさむ!!co15の笑顔\\nけっこう好きだよ。",
-  "en": ""
+  "en": "I kinda like that smile of yours, !co11!おさむ!!co15."
  },
  {
   "id": "S_0220:272",
@@ -1782,7 +1782,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "だから、今日も\\n笑顔でお別れしたかったんだ。",
-  "en": ""
+  "en": "So that's why I wanted us to say\\ngoodbye with a smile today, too."
  },
  {
   "id": "S_0220:276",
@@ -1797,49 +1797,49 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "そりゃ、さみしいけど…\\n二度と会えなくなるわけじゃないし。",
-  "en": ""
+  "en": "Sure, I'm gonna miss ya...\\nBut it's not like we'll never meet again."
  },
  {
   "id": "S_0220:280",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ねっ？",
-  "en": ""
+  "en": "Right?"
  },
  {
   "id": "S_0220:282",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…うん、そうだね。\\nまた会えるよ。",
-  "en": ""
+  "en": "...Yeah, you're right. We'll meet again."
  },
  {
   "id": "S_0220:284",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "そう！\\nそれでこそ!co11!おさむ!!co15だ！",
-  "en": ""
+  "en": "Yeah! That's the !co11!おさむ!!co15 I know!"
  },
  {
   "id": "S_0220:286",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…ねえ、!co11!おさむ!!co15。\\n新しいおうちって、どんな所？",
-  "en": ""
+  "en": "...Hey, !co11!おさむ!!co15.\\nWhat's your new home like?"
  },
  {
   "id": "S_0220:288",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　えーとね…\\n海が近くて、あたたかい所だって。",
-  "en": ""
+  "en": "Huh? Um, let's see...\\nThey say it's warm there, and near the sea."
  },
  {
   "id": "S_0220:290",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ふ～ん、そっかあ…\\nきっと、すっごくいいとこだね。",
-  "en": ""
+  "en": "Ooh, I see... I bet it's a super-duper nice place."
  },
  {
   "id": "S_0220:292",
@@ -1854,63 +1854,63 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…あたし、夏休みになったら\\n遊びに行ってもいい？",
-  "en": ""
+  "en": "...When summer vacation comes,\\ncan I come and visit you?"
  },
  {
   "id": "S_0220:296",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え…？　!wa015もちろんだよ。",
-  "en": ""
+  "en": "Huh...? !wa015Of course you can."
  },
  {
   "id": "S_0220:298",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "そしたら、海にも一緒に行けるよね？",
-  "en": ""
+  "en": "Then we can go to the\\nsea together too, right?"
  },
  {
   "id": "S_0220:300",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "花火したり、スイカ割りしたり…",
-  "en": ""
+  "en": "And do fireworks, and split watermelons..."
  },
  {
   "id": "S_0220:302",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!co11!おさむ!!co15と一緒だったら!wa030\\n…うう…　!wa030きっと、楽しいよね…。",
-  "en": ""
+  "en": "If I'm with you, !co11!おさむ!!co15...!wa030\\nUuu... !wa030I bet it'll be so much fun..."
  },
  {
   "id": "S_0220:304",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "みよちゃん…。\\n待ってるよ。",
-  "en": ""
+  "en": "Miyo-chan... I'll be waiting for you."
  },
  {
   "id": "S_0220:306",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "きっと…来てよね？",
-  "en": ""
+  "en": "You really will... come, won't you?"
  },
  {
   "id": "S_0220:308",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "うん…。",
-  "en": ""
+  "en": "Uh-huh..."
  },
  {
   "id": "S_0220:310",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ふふふ、じゃあ約束ね！",
-  "en": ""
+  "en": "Hee hee hee, then it's a promise!"
  },
  {
   "id": "S_0220:312",
@@ -1925,7 +1925,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "あの…　!co11!おさむ!!co15、これ。",
-  "en": ""
+  "en": "Um... !co11!おさむ!!co15, this is for you."
  },
  {
   "id": "S_0220:316",
@@ -1940,7 +1940,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "みんなの!co13よせがき!co15…",
-  "en": ""
+  "en": "It's the !co13message board!co15 from everyone..."
  },
  {
   "id": "S_0220:320",
@@ -1955,7 +1955,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "先生の分もあるから。",
-  "en": ""
+  "en": "There's a message from Sensei on it as well."
  },
  {
   "id": "S_0220:324",
@@ -1970,7 +1970,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…みんな、ホントにありがとう。",
-  "en": ""
+  "en": "...Thank you, everybody. Really."
  },
  {
   "id": "S_0220:328",
@@ -1985,14 +1985,14 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "!co11!おさむ!!co15、よかったな。",
-  "en": ""
+  "en": "Isn't that nice, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0220:332",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "………\\nそろそろ出発だぞ。",
-  "en": ""
+  "en": "......... It's just about time to go, son."
  },
  {
   "id": "S_0220:334",
@@ -2007,14 +2007,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!あつし!!co15たち…\\n　本当に来なかったな…）",
-  "en": ""
+  "en": "(!co11!あつし!!co15 and the others...\\nThey really didn't come...)"
  },
  {
   "id": "S_0220:338",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!はるみ!!co15…\\n　結局会えなかったな…）",
-  "en": ""
+  "en": "(!co11!はるみ!!co15...\\nI never got to see you after all...)"
  },
  {
   "id": "S_0220.ws:1b4a",

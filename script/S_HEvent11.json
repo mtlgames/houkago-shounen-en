@@ -380,84 +380,84 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お母さんは、危ないから\\n行っちゃダメって言うけど…",
-  "en": ""
+  "en": "Mom says it's dangerous and\\nwe're not allowed to go, but..."
  },
  {
   "id": "S_HEvent11:98",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "!co12裏山!co15って、何があるの？",
-  "en": ""
+  "en": "What's on the !co12back hill!co15?"
  },
  {
   "id": "S_HEvent11:100",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…もしかして、怪獣が出るとか？",
-  "en": ""
+  "en": "...Is it, like, monsters?"
  },
  {
   "id": "S_HEvent11:102",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "出ないよ、そんなの…",
-  "en": ""
+  "en": "There's nothing like that there..."
  },
  {
   "id": "S_HEvent11:104",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "う～ん…　じゃあ\\n!co12裏山!co15には何があるんだろ…？",
-  "en": ""
+  "en": "Hmmm... Then what IS on the !co12back hill!co15...?"
  },
  {
   "id": "S_HEvent11:106",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あ、お兄ちゃん！",
-  "en": ""
+  "en": "Oh, Onii-chan!"
  },
  {
   "id": "S_HEvent11:108",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ニオイ消しゴムは食べちゃダメだよ！",
-  "en": ""
+  "en": "You're not allowed to eat scented erasers!"
  },
  {
   "id": "S_HEvent11:110",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "な、なんだよ急に。\\nそんなの食べないよ…",
-  "en": ""
+  "en": "Wh-where did that come from?\\nI don't eat those..."
  },
  {
   "id": "S_HEvent11:112",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "食べても、すっごくマズイからね！\\nいいニオイするくせに！",
-  "en": ""
+  "en": "They taste super yucky, you know!\\nEven though they smell so good!"
  },
  {
   "id": "S_HEvent11:114",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（食べようとしたのか…）",
-  "en": ""
+  "en": "(So you tried to eat one...)"
  },
  {
   "id": "S_HEvent11:116",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "食べられないのに\\nあんなニオイつけちゃダメだよね！",
-  "en": ""
+  "en": "They shouldn't make them smell\\nlike that if you can't eat them!"
  },
  {
   "id": "S_HEvent11:118",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "こんどは、!co11!のりこ!!co15と\\n何して遊ぼうかな～♪",
-  "en": ""
+  "en": "What should Mayu and\\n!co11!のりこ!!co15 play next time? ♪"
  },
  {
   "id": "S_HEvent11:120",
@@ -512,7 +512,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ワ!wa010レ!wa010ワ!wa010レ!wa010ハ、!wa010ウ!wa010チュ!wa010ウ!wa010ジ!wa010ン!wa010ダ!wa010～～～",
-  "en": ""
+  "en": "WE !wa010ARE !wa010A!wa010LI!wa010ENS !wa010FROM !wa010OUT!wa010ER !wa010SPA!wa010A!wa010A!wa010ACE"
  },
  {
   "id": "S_HEvent11:134",
@@ -527,7 +527,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ム!wa010ダ!wa010ナ!wa010テ!wa010イ!wa010コ!wa010ウ!wa010ハ、!wa010ヤ!wa010メ!wa010ロ!wa010～～",
-  "en": ""
+  "en": "STOP !wa010YOUR !wa010USE!wa010LESS !wa010RE!wa010SIS!wa010TA!wa010A!wa010A!wa010A!wa010A!wa010ANCE"
  },
  {
   "id": "S_HEvent11:138",
@@ -542,35 +542,35 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "時計の横に飾ってあるのって何？",
-  "en": ""
+  "en": "What's that thing on the\\nwall next to the clock?"
  },
  {
   "id": "S_HEvent11:142",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ん？　あれはペナントっていうんだ。",
-  "en": ""
+  "en": "Hm? That's called a pennant."
  },
  {
   "id": "S_HEvent11:144",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あれ、なんか意味あるの？",
-  "en": ""
+  "en": "What's it for?"
  },
  {
   "id": "S_HEvent11.ws:f74",
   "box": "choice",
   "jp": "旅行の思い出だよ",
   "ptr": "4fae",
-  "en": ""
+  "en": "It's a souvenir from a trip"
  },
  {
   "id": "S_HEvent11.ws:f86",
   "box": "choice",
   "jp": "集めてるんだよ",
   "ptr": "4fb0",
-  "en": ""
+  "en": "I'm collecting them"
  },
  {
   "id": "S_HEvent11.ws:1286",
@@ -586,56 +586,56 @@
   "speaker": "!おさむ!",
   "jp": "う、う～ん…　そう言われると…",
   "ptr": "3514",
-  "en": ""
+  "en": "U-umm... Well, when you put it that way..."
  },
  {
   "id": "S_HEvent11:146",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…旅行の思い出だよ。",
-  "en": ""
+  "en": "...It's a souvenir from a trip."
  },
  {
   "id": "S_HEvent11:148",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ふ～ん…",
-  "en": ""
+  "en": "Hmmm..."
  },
  {
   "id": "S_HEvent11:150",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "どんな思い出があるの～？",
-  "en": ""
+  "en": "So what do you remember about the trip?"
  },
  {
   "id": "S_HEvent11:152",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え、え～っと…\\nなんだったかなぁ～…",
-  "en": ""
+  "en": "U-ummm... What was it again...?"
  },
  {
   "id": "S_HEvent11:154",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ま、まあ…　なんだっていいだろ。",
-  "en": ""
+  "en": "A-anyway... What does it matter?"
  },
  {
   "id": "S_HEvent11:156",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…たいした思い出もないんじゃ\\nあんまり意味なさそうだねぇ～。",
-  "en": ""
+  "en": "...If you can't even remember,\\nit's not much of a souvenir, is it?"
  },
  {
   "id": "S_HEvent11:158",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…集めてるんだよ。",
-  "en": ""
+  "en": "...I'm collecting them."
  },
  {
   "id": "S_HEvent11:160",
@@ -650,70 +650,70 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "集めたら、何かいいことあるの？",
-  "en": ""
+  "en": "Do you get something\\ngood if you collect them?"
  },
  {
   "id": "S_HEvent11:164",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うるさいなあ…　いいだろ別に。",
-  "en": ""
+  "en": "O-oh, be quiet... It's none of your business."
  },
  {
   "id": "S_HEvent11:166",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ふ～ん…\\nあんまり意味なさそうだねぇ…",
-  "en": ""
+  "en": "Hmmm... Sounds kinda pointless..."
  },
  {
   "id": "S_HEvent11:168",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あんまり意味なさそうだねぇ…",
-  "en": ""
+  "en": "Sounds kinda pointless..."
  },
  {
   "id": "S_HEvent11:170",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃんのクラスの先生って\\n美人だよね～。",
-  "en": ""
+  "en": "Your class's teacher is so pretty, Onii-chan."
  },
  {
   "id": "S_HEvent11:172",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そうかな…？",
-  "en": ""
+  "en": "Y-you think so...?"
  },
  {
   "id": "S_HEvent11:174",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…うちのクラスなんて\\nおじいちゃん先生なんだよ～。",
-  "en": ""
+  "en": "...Mayu's class just has an old grandpa teacher."
  },
  {
   "id": "S_HEvent11:176",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "交換してくれたらいいのにな～。",
-  "en": ""
+  "en": "I wish they'd let us trade."
  },
  {
   "id": "S_HEvent11:178",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、それはムリだと思うぞ…",
-  "en": ""
+  "en": "I-I don't think that's gonna happen..."
  },
  {
   "id": "S_HEvent11:180",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "まゆも、美人の先生がいいな～。",
-  "en": ""
+  "en": "Mayu wants a pretty teacher, too."
  },
  {
   "id": "S_HEvent11:182",
@@ -728,14 +728,14 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "!co11!あつし!!co15って、もしかして\\n!co11!はるみ!!co15のことが",
-  "en": ""
+  "en": "You know !co11!あつし!!co15 and\\n!co11!はるみ!!co15? Does he, like..."
  },
  {
   "id": "S_HEvent11:186",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "好きなの？",
-  "en": ""
+  "en": "...have a crush on her?"
  },
  {
   "id": "S_HEvent11:188",
@@ -750,28 +750,28 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "な、なんでそんなこと聞くんだよ…",
-  "en": ""
+  "en": "Wh-why would you ask that...?"
  },
  {
   "id": "S_HEvent11:192",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "えぇ～と…　!wa060オンナノカン？",
-  "en": ""
+  "en": "Ummm... !wa060Woman's in-too-ishun?"
  },
  {
   "id": "S_HEvent11:194",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（意味、分かってんのかなぁ…）",
-  "en": ""
+  "en": "(I wonder if she even\\nknows what that means...)"
  },
  {
   "id": "S_HEvent11:196",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "!co11!あつし!!co15って\\nメンクイよね～。",
-  "en": ""
+  "en": "!co11!あつし!!co15 sure likes 'em pretty, huh?"
  },
  {
   "id": "S_HEvent11:198",
@@ -786,112 +786,112 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ねぇねぇ！\\nうちにパンとか置いてなかったっけ？",
-  "en": ""
+  "en": "Hey, hey! Don't we have some\\nbread or something in the house?"
  },
  {
   "id": "S_HEvent11:202",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　!co11!まゆみ!!co15\\nもうおなかすいたのか？",
-  "en": ""
+  "en": "Huh? !co11!まゆみ!!co15, are you hungry already?"
  },
  {
   "id": "S_HEvent11:204",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え～と…　!wa030おなかはすいてないけど…!wa030\\nパンが、あったらいいな～…って。",
-  "en": ""
+  "en": "Ummm... !wa030I'm not hungry, but...!wa030\\nIt'd be nice... if we had some bread."
  },
  {
   "id": "S_HEvent11:206",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ん～？\\n変なやつだなぁ…",
-  "en": ""
+  "en": "Hmm? You're acting weird..."
  },
  {
   "id": "S_HEvent11:208",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "まぁ、いいじゃない！\\nオトメゴコロはフクザツなの！",
-  "en": ""
+  "en": "Oh, never mind!\\nA maiden's heart is com-pli-cated!"
  },
  {
   "id": "S_HEvent11:210",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "な、なんだそれ？",
-  "en": ""
+  "en": "Wh-what's that supposed to mean?"
  },
  {
   "id": "S_HEvent11:212",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うふふ…",
-  "en": ""
+  "en": "Hee hee..."
  },
  {
   "id": "S_HEvent11:214",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "どうしたんだ？　１人で笑って…\\n気持ち悪いなぁ。",
-  "en": ""
+  "en": "What's with you? Laughing all by yourself...\\nYou're creeping me out."
  },
  {
   "id": "S_HEvent11:216",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ふふ…、あのね、お兄ちゃん。",
-  "en": ""
+  "en": "Hee hee... You know what, Onii-chan?"
  },
  {
   "id": "S_HEvent11:218",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "猫ちゃんがね、まゆの指をね\\nやさしくかんでくるの。",
-  "en": ""
+  "en": "The kitty nibbles on Mayu's\\nfinger, really, really softly."
  },
  {
   "id": "S_HEvent11:220",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ちょっと痛いけど、すごく\\nくすぐったくて…　カワイイの！",
-  "en": ""
+  "en": "It hurts a teeny bit, but it's\\nsooo tickly... It's so CUTE!"
  },
  {
   "id": "S_HEvent11:222",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ、ふ～ん…\\nよかったなぁ。",
-  "en": ""
+  "en": "O-oh, yeah...? That's nice."
  },
  {
   "id": "S_HEvent11:224",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うふふ…　まゆのこと\\nお母さんと思ってるのかなぁ…",
-  "en": ""
+  "en": "Hee hee... Maybe the kitty\\nthinks Mayu's its mommy..."
  },
  {
   "id": "S_HEvent11:226",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "はぁ～…　あの子猫の声って\\nなんてカワイイんだろ～…",
-  "en": ""
+  "en": "Haaah... How can that\\nkitty's meow be so cuuute...?"
  },
  {
   "id": "S_HEvent11:228",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "カセットに録音しとこうかな…",
-  "en": ""
+  "en": "Maybe I'll record it on a tape..."
  },
  {
   "id": "S_HEvent11:230",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（…重症だなぁ）",
-  "en": ""
+  "en": "(...She's got it bad.)"
  },
  {
   "id": "S_HEvent11:232",
@@ -906,301 +906,301 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お父さんもお母さんもキライだもん…",
-  "en": ""
+  "en": "Mayu hates Dad, and Mom, too..."
  },
  {
   "id": "S_HEvent11:236",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "どうしよう…",
-  "en": ""
+  "en": "What do I do...?"
  },
  {
   "id": "S_HEvent11:238",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "このままじゃ、!co11!のりこ!!co15と\\n遊べなくなっちゃうよぅ…",
-  "en": ""
+  "en": "If this keeps up, Mayu can't\\nplay with !co11!のりこ!!co15 anymore..."
  },
  {
   "id": "S_HEvent11:240",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…引っ越しなんて、ぜったい\\nしないもん…",
-  "en": ""
+  "en": "...Mayu's not gonna move away. Not ever..."
  },
  {
   "id": "S_HEvent11:242",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "引っ越しても、!co11!のりこ!!co15とは\\nず～～～っと友だちだもん！",
-  "en": ""
+  "en": "Even if we move, !co11!のりこ!!co15 and\\nMayu are gonna be friends foreeever!"
  },
  {
   "id": "S_HEvent11:244",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "まゆ、引っ越したら!co11!のりこ!!co15に\\nい～～～っぱい手紙書くんだ～。",
-  "en": ""
+  "en": "When we move, Mayu's gonna write\\n!co11!のりこ!!co15 looots and lots of letters!"
  },
  {
   "id": "S_HEvent11:246",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "ねえ、!co11!まゆみ!!co15。",
-  "en": ""
+  "en": "Hey, !co11!まゆみ!!co15?"
  },
  {
   "id": "S_HEvent11:248",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "せんぷうきの前で、あ～ってやると\\n声がブルブルするでしょ？",
-  "en": ""
+  "en": "If you go \"aaah\" in front of a fan,\\nyour voice goes all wobbly, right?"
  },
  {
   "id": "S_HEvent11:250",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "なんでかな？",
-  "en": ""
+  "en": "I wonder why?"
  },
  {
   "id": "S_HEvent11:252",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あはは、まゆもやったことあるよ。",
-  "en": ""
+  "en": "Ahaha, Mayu's done that, too!"
  },
  {
   "id": "S_HEvent11:254",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…きっと、せんぷうきの中に\\nブルブル星人がいるんじゃない？",
-  "en": ""
+  "en": "...I bet there's a Wobble-Wobble\\nAlien inside the fan!"
  },
  {
   "id": "S_HEvent11:256",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "え～？　ブルブル星人？\\n何それ～。",
-  "en": ""
+  "en": "Whaaat? A Wobble-Wobble Alien?\\nWhat's thaaat?"
  },
  {
   "id": "S_HEvent11:258",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "!co11!まゆみ!!co15ったら、おかしいの。",
-  "en": ""
+  "en": "You're so funny, !co11!まゆみ!!co15."
  },
  {
   "id": "S_HEvent11:260",
   "box": "say",
   "speaker": "２人",
   "jp": "あははははは！",
-  "en": ""
+  "en": "Ahahahahaha!"
  },
  {
   "id": "S_HEvent11:262",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（う～ん、この話には入れないなぁ…）",
-  "en": ""
+  "en": "(Hmm, there's no way I\\ncan join in on this one...)"
  },
  {
   "id": "S_HEvent11:264",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ブルブル星人は、わるものかも…\\n気をつけなきゃね。",
-  "en": ""
+  "en": "The Wobble-Wobble Alien might be\\na bad guy... We'd better watch out!"
  },
  {
   "id": "S_HEvent11:266",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "あはは、そうだね～。",
-  "en": ""
+  "en": "Ahaha, yeah!"
  },
  {
   "id": "S_HEvent11:268",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ、２人で何やってるの？",
-  "en": ""
+  "en": "Hi, you two. What are you up to?"
  },
  {
   "id": "S_HEvent11:270",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "あ、!co11!まゆみ!!co15のお兄ちゃん\\nこんにちは。",
-  "en": ""
+  "en": "Oh, !co11!まゆみ!!co15's big brother. Hello."
  },
  {
   "id": "S_HEvent11:272",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、こんにちは。",
-  "en": ""
+  "en": "Yeah, hello."
  },
  {
   "id": "S_HEvent11:274",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "も～！　お兄ちゃん、あっち行ってよ。\\nいま、だいじな話してるんだから。",
-  "en": ""
+  "en": "Geez! Go away, Onii-chan!\\nWe're having a very important talk!"
  },
  {
   "id": "S_HEvent11:276",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "だいじな話って？",
-  "en": ""
+  "en": "An important talk?"
  },
  {
   "id": "S_HEvent11:278",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "あの…　プリンとゼリーって\\nどっちがおいしいのかな？　って…",
-  "en": ""
+  "en": "Um... We were wondering which\\nis yummier, pudding or jelly..."
  },
  {
   "id": "S_HEvent11:280",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ～ん…　で、どっちなの？",
-  "en": ""
+  "en": "Hmm... So, which is it?"
  },
  {
   "id": "S_HEvent11:282",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "まゆはプリン！",
-  "en": ""
+  "en": "Mayu says pudding!"
  },
  {
   "id": "S_HEvent11:284",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "あたしもプリン。",
-  "en": ""
+  "en": "I like pudding, too."
  },
  {
   "id": "S_HEvent11:286",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "………じゃ、プリンでいいじゃないか。",
-  "en": ""
+  "en": ".........Then why not just say it's pudding?"
  },
  {
   "id": "S_HEvent11:288",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え～、でもゼリーもおいしいよ～？",
-  "en": ""
+  "en": "Awww, but jelly's yummy, tooo!"
  },
  {
   "id": "S_HEvent11:290",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "うん、すてがたいよね…",
-  "en": ""
+  "en": "Mm-hm, it's hard to choose..."
  },
  {
   "id": "S_HEvent11:292",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（ダメだ…話についていけない…）",
-  "en": ""
+  "en": "(It's no good... I can't keep up with this...)"
  },
  {
   "id": "S_HEvent11:294",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "プリンの黄色いとこと黒いとこは\\nどっちが、おいしいかなぁ…？",
-  "en": ""
+  "en": "Which part of the pudding is yummier?\\nThe yellow part or the dark part...?"
  },
  {
   "id": "S_HEvent11:296",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ん～…　どっちだろ…？",
-  "en": ""
+  "en": "Hmmm... Which one...?"
  },
  {
   "id": "S_HEvent11:298",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "ねえ、!co11!まゆみ!!co15…",
-  "en": ""
+  "en": "Hey, !co11!まゆみ!!co15..."
  },
  {
   "id": "S_HEvent11:300",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "もしかして、大人も\\nマンガが好きなのかな？",
-  "en": ""
+  "en": "Do you think maybe\\ngrown-ups like comics, too?"
  },
  {
   "id": "S_HEvent11:302",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え～？　そんなわけないよ。\\nマンガは子供のものだよ～。",
-  "en": ""
+  "en": "Huuuh? No way! Comics are for kids!"
  },
  {
   "id": "S_HEvent11:304",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "ん～…　でもね、新聞に\\nマンガがのってるでしょ？",
-  "en": ""
+  "en": "Um... But you know how there's\\na comic in the newspaper?"
  },
  {
   "id": "S_HEvent11:306",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…！！！\\nあっ！　そっか！",
-  "en": ""
+  "en": "...!!! Ah! You're right!"
  },
  {
   "id": "S_HEvent11:308",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "新聞は大人が読むものなのに…",
-  "en": ""
+  "en": "But newspapers are for grown-ups..."
  },
  {
   "id": "S_HEvent11:310",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "ね？　変でしょ？",
-  "en": ""
+  "en": "See? Isn't it strange?"
  },
  {
   "id": "S_HEvent11:312",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "変だね…",
-  "en": ""
+  "en": "It IS strange..."
  },
  {
   "id": "S_HEvent11:314",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（いったい、なんの話だ…）",
-  "en": ""
+  "en": "(What in the world are they talking about...?)"
  },
  {
   "id": "S_HEvent11:316",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "子供が新聞を読むように\\nしかけられたワナかも…",
-  "en": ""
+  "en": "Maybe it's a trap to make\\nkids read the newspaper..."
  },
  {
   "id": "S_HEvent11:318",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "えっ…　!wa030ワ、ワナ…？",
-  "en": ""
+  "en": "Huh...? !wa030A t-trap...?"
  },
  {
   "id": "S_HEvent11:320",
@@ -1215,7 +1215,7 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "雨が降ると、虹が出るでしょ？",
-  "en": ""
+  "en": "You know how a rainbow\\ncomes out when it rains?"
  },
  {
   "id": "S_HEvent11:324",
@@ -1230,105 +1230,105 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "う～ん…　きっと、雨がやんだよ～って\\n教えてくれてるんじゃない？",
-  "en": ""
+  "en": "Hmmm... I bet it's telling us,\\n\"Hey, the rain stopped!\""
  },
  {
   "id": "S_HEvent11:328",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "…まゆ、雨がやんでも気づかないで\\nカサさしてることあるもん。",
-  "en": ""
+  "en": "...Sometimes Mayu doesn't notice,\\nand keeps her umbrella up."
  },
  {
   "id": "S_HEvent11:330",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "ふふふ、あたしも～。",
-  "en": ""
+  "en": "Hee hee hee, me too!"
  },
  {
   "id": "S_HEvent11:332",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（女の子の話は、わからないや…）",
-  "en": ""
+  "en": "(I just don't get girl talk...)"
  },
  {
   "id": "S_HEvent11:334",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "虹って、どうして７色なんだろう…？",
-  "en": ""
+  "en": "Why do rainbows have\\nseven colors, I wonder...?"
  },
  {
   "id": "S_HEvent11:336",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "う～ん、なんでだろ…？",
-  "en": ""
+  "en": "Hmmm, I wonder why...?"
  },
  {
   "id": "S_HEvent11:338",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "もうすぐ!co11!のりこ!!co15の誕生日だけど…\\n何あげようかな～…",
-  "en": ""
+  "en": "It's !co11!のりこ!!co15's birthday soon...\\nWhat should Mayu give her...?"
  },
  {
   "id": "S_HEvent11:340",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "!co11!のりこ!!co15の誕生日プレゼント…\\nカワイイ指輪とか、いいかなぁ…",
-  "en": ""
+  "en": "A birthday present for !co11!のりこ!!co15...\\nMaybe a cute ring or something..."
  },
  {
   "id": "S_HEvent11:342",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ねぇ、お兄ちゃん。\\nシュガーって、おさとうのことだよね？",
-  "en": ""
+  "en": "Hey, Onii-chan. Sugar's the\\nstuff you put in sweets, right?"
  },
  {
   "id": "S_HEvent11:344",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ん？　そうだよ。",
-  "en": ""
+  "en": "Hm? Yeah, it is."
  },
  {
   "id": "S_HEvent11:346",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "じゃ、シュガーレスって\\nどういう意味？",
-  "en": ""
+  "en": "Then what does \"Sugarless\" mean?"
  },
  {
   "id": "S_HEvent11:348",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　!wa060…ど、どうぞシュガーですって\\nオススメしてるんじゃないかな…",
-  "en": ""
+  "en": "Huh? !wa060...I-it's \"Sugar, 'less you're full.\"\\nLike they're offering you some, maybe..."
  },
  {
   "id": "S_HEvent11:350",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ふ～ん、そっかぁ。\\nさすがお兄ちゃん！",
-  "en": ""
+  "en": "Ooh, so that's it! You're so smart, Onii-chan!"
  },
  {
   "id": "S_HEvent11:352",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "い、いや…　あははは…",
-  "en": ""
+  "en": "N-no, not really... Ahahaha..."
  },
  {
   "id": "S_HEvent11:354",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "今度みんなに教えてあげよ～っと。",
-  "en": ""
+  "en": "Mayu's gonna tell everybody!"
  },
  {
   "id": "S_HEvent11:356",
@@ -1343,42 +1343,42 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃん、知ってた？\\nアイドルってトイレ行かないんだよ～。",
-  "en": ""
+  "en": "Did you know, Onii-chan?\\nIdols never go to the bathroom!"
  },
  {
   "id": "S_HEvent11:360",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "まゆも、トイレがまんしてたら\\nアイドルになれるかな～？",
-  "en": ""
+  "en": "If Mayu holds it in, can she be an idol, too?"
  },
  {
   "id": "S_HEvent11:362",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ふふ…　今度ね、みんながまゆの\\nお別れパーティーやってくれるんだ～♪",
-  "en": ""
+  "en": "Hee hee... Everybody's gonna throw\\nMayu a farewell party soon! ♪"
  },
  {
   "id": "S_HEvent11:364",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "まゆのお別れパーティー\\n!co11!のりこ!!co15ちに集まってやるんだよ～。",
-  "en": ""
+  "en": "We're all gonna meet at !co11!のりこ!!co15's\\nhouse for Mayu's farewell party!"
  },
  {
   "id": "S_HEvent11:366",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ～ん、そうなんだ。\\n…迷惑かけちゃダメだぞ？",
-  "en": ""
+  "en": "Huh, is that so? ...Don't you\\ncause them any trouble, okay?"
  },
  {
   "id": "S_HEvent11:368",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "だ～いじょうぶだって。\\nお兄ちゃんじゃないんだから～。",
-  "en": ""
+  "en": "It'll be fiiine. Mayu's not like you, Onii-chan."
  },
  {
   "id": "S_HEvent11:370",
@@ -1393,14 +1393,14 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うふふ…　楽しみ～。",
-  "en": ""
+  "en": "Hee hee... I can't wait!"
  },
  {
   "id": "S_HEvent11:374",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "まゆみ、お別れパーティー楽しかった？",
-  "en": ""
+  "en": "Mayumi, was your farewell party fun?"
  },
  {
   "id": "S_HEvent11:376",
@@ -1415,63 +1415,63 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっか～…　どんなことしたの？",
-  "en": ""
+  "en": "That's great... What did you all do?"
  },
  {
   "id": "S_HEvent11:380",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "えっと～…　いろいろ！",
-  "en": ""
+  "en": "Ummm... All kinds of stuff!"
  },
  {
   "id": "S_HEvent11:382",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（よく分かんないけど\\n　楽しかったみたいだな…）",
-  "en": ""
+  "en": "(I don't really get it, but it\\nsounds like she had fun...)"
  },
  {
   "id": "S_HEvent11:384",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "すっごく楽しかった～。",
-  "en": ""
+  "en": "It was sooo much fun!"
  },
  {
   "id": "S_HEvent11:386",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "パーティーは楽しかったけど…",
-  "en": ""
+  "en": "The party was fun, but..."
  },
  {
   "id": "S_HEvent11:388",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "「お別れ」じゃなかったら\\nもっとよかったのになぁ～…",
-  "en": ""
+  "en": "It would've been even better\\nif it wasn't a \"farewell\" one..."
  },
  {
   "id": "S_HEvent11:390",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃん…　!wa030まゆね…\\nやっぱり…　引っ越したくないの…",
-  "en": ""
+  "en": "Onii-chan... !wa030You know what...? Mayu...\\ndoesn't want to move after all..."
  },
  {
   "id": "S_HEvent11:392",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "でも、言ったらお父さんとお母さん…\\n困らせちゃうから…",
-  "en": ""
+  "en": "But if I say so, Dad and Mom...\\nThey'll be all upset..."
  },
  {
   "id": "S_HEvent11:394",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "でも…　!wa030グス…\\nやっぱり…　!wa030やだ…",
-  "en": ""
+  "en": "But... !wa030Sniff... I just... !wa030I don't wanna..."
  },
  {
   "id": "S_HEvent11:396",
@@ -1485,98 +1485,98 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "グス…\\nやっぱり…　!wa030引っ越しやだ…",
-  "en": ""
+  "en": "Sniff... I just... !wa030I don't wanna move..."
  },
  {
   "id": "S_HEvent11:400",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "グス…\\n!co11!のりこ!!co15と、もっと遊びたいよ～…",
-  "en": ""
+  "en": "Sniff... I wanna play with !co11!のりこ!!co15 mooore..."
  },
  {
   "id": "S_HEvent11:402",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "グス…\\n!co11!のりこ!!co15、約束だからね…",
-  "en": ""
+  "en": "Sniff... !co11!のりこ!!co15, it's a promise, okay...?"
  },
  {
   "id": "S_HEvent11:404",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "いっぱい手紙出すからね…",
-  "en": ""
+  "en": "Mayu's gonna send you\\nlots and lots of letters..."
  },
  {
   "id": "S_HEvent11:406",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "うん…あたしも…\\nいっぱい出す…",
-  "en": ""
+  "en": "Mm-hm... Me too... I'll send you lots..."
  },
  {
   "id": "S_HEvent11:408",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うぅ…　!co11!のりこ!!co15と\\nはなれたくないよぅ…",
-  "en": ""
+  "en": "Uuu... !co11!のりこ!!co15, I don't\\nwanna be apart from you..."
  },
  {
   "id": "S_HEvent11:410",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "あたしだって…　!wa060あたしだって…\\nグス…",
-  "en": ""
+  "en": "Me neither... !wa060Me neither... Sniff..."
  },
  {
   "id": "S_HEvent11:412",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "!co11!のりこ!!co15…　!wa030グス…!wa030\\nまた、ぜったい遊ぼうね…",
-  "en": ""
+  "en": "!co11!のりこ!!co15... !wa030Sniff...!wa030\\nWe've just gotta play together again..."
  },
  {
   "id": "S_HEvent11:414",
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "うん…　!wa030あたしたち…　!wa030グス…\\nずっと…　!wa030友だちでいようね…",
-  "en": ""
+  "en": "Mm-hm... !wa030Let's always...\\n!wa030sniff... always... !wa030be friends..."
  },
  {
   "id": "S_HEvent11:416",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ねぇねぇお兄ちゃん。\\n王子様と友だちなんでしょ？",
-  "en": ""
+  "en": "Hey, hey, Onii-chan.\\nYou're friends with the prince, right?"
  },
  {
   "id": "S_HEvent11:418",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "だから、王子様じゃないって\\n言ってるのに…",
-  "en": ""
+  "en": "I keep telling you, he's not a prince..."
  },
  {
   "id": "S_HEvent11:420",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うちに遊びに来ないの？\\nまゆ、見てみたいな～。",
-  "en": ""
+  "en": "Isn't he gonna come over to our house?\\nMayu wants to see him!"
  },
  {
   "id": "S_HEvent11:422",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あのなぁ、見せ物じゃないんだぞ。",
-  "en": ""
+  "en": "...Look, he's not some kind of sideshow."
  },
  {
   "id": "S_HEvent11:424",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え～、お兄ちゃんのケチ！",
-  "en": ""
+  "en": "Awww! You're such a meanie, Onii-chan!"
  },
  {
   "id": "S_HEvent11:426",
@@ -1591,14 +1591,14 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃん、王子様のおうち\\n遊びに行ったことあるの？",
-  "en": ""
+  "en": "Onii-chan, have you ever\\nbeen to the prince's house?"
  },
  {
   "id": "S_HEvent11:430",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "やっぱり、白いお城…？",
-  "en": ""
+  "en": "Is it a white castle...?"
  },
  {
   "id": "S_HEvent11:432",

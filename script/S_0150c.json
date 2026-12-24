@@ -372,7 +372,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "な、なんだか不気味だなあ…",
-  "en": ""
+  "en": "Th-this is kind of creepy..."
  },
  {
   "id": "S_0150c:96",
@@ -387,14 +387,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "い、いま…　なんか物音したよね…？",
-  "en": ""
+  "en": "J-just now... I heard something, right...?"
  },
  {
   "id": "S_0150c:100",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やっぱり、帰ろうかな…\\nでも、ノート取りに行かないと…",
-  "en": ""
+  "en": "Maybe I should just go home...\\nBut I've got to get my notebook..."
  },
  {
   "id": "S_0150c:102",
@@ -409,21 +409,21 @@
   "box": "say",
   "speaker": "",
   "jp": "ギャアアアアーーーーッ！！！",
-  "en": ""
+  "en": "EEEYAAAAAAAGH!!!"
  },
  {
   "id": "S_0150c:106",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "はあ～、ビックリした…",
-  "en": ""
+  "en": "Whew... That scared me..."
  },
  {
   "id": "S_0150c:108",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "こ、こっちのセリフよ！\\n心臓が止まるかと思ったじゃない！！",
-  "en": ""
+  "en": "Th-that's MY line!\\nI thought my heart was gonna stop!!"
  },
  {
   "id": "S_0150c:110",
@@ -438,42 +438,42 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "あんた、何しに来たのよ…！？",
-  "en": ""
+  "en": "What the heck\\nare you doing here...!?"
  },
  {
   "id": "S_0150c:114",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "しゅ、宿題のノート忘れたから\\n取りに来たんだけど…",
-  "en": ""
+  "en": "I f-forgot my homework notebook,\\nso I came to get it..."
  },
  {
   "id": "S_0150c:116",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "なんだ～…　!co11!おさむ!!co15もか。\\nあたしもノート忘れちゃったんだよね。",
-  "en": ""
+  "en": "Oh, is that all... You too, !co11!おさむ!!co15?\\nI forgot my notebook, too."
  },
  {
   "id": "S_0150c:118",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっか、じゃあボクも\\n取ってくるから、一緒に帰ろうよ。",
-  "en": ""
+  "en": "Oh, okay. Then I'll go get mine,\\nand we can walk home together."
  },
  {
   "id": "S_0150c:120",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "う、うん。",
-  "en": ""
+  "en": "Y-yeah."
  },
  {
   "id": "S_0150c:122",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "…あのさー、!co11!おさむ!!co15。\\n悪いんだけど、おんぶしてくんない？",
-  "en": ""
+  "en": "...Hey, uh, !co11!おさむ!!co15? Sorry, but...\\ncould you give me a piggyback ride?"
  },
  {
   "id": "S_0150c:124",
@@ -488,7 +488,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "あ、あたし…　腰が抜けちゃった。",
-  "en": ""
+  "en": "I-I... My legs gave out on me."
  },
  {
   "id": "S_0150c:128",
@@ -503,42 +503,42 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "な、何よその顔は…！\\n女の子が困ってんだから助けなさいよ！",
-  "en": ""
+  "en": "Wh-what's with that look...!?\\nThere's a girl in trouble here, so help!"
  },
  {
   "id": "S_0150c:132",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "あんたが突然、来たりするから\\nこんなことになったんでしょ～！！",
-  "en": ""
+  "en": "It's 'cause you showed up out of\\nnowhere that I'm like this, y'know!!"
  },
  {
   "id": "S_0150c:134",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "わ、分かったよ…",
-  "en": ""
+  "en": "O-okay, okay..."
  },
  {
   "id": "S_0150c:136",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "…ふん。",
-  "en": ""
+  "en": "...Hmph."
  },
  {
   "id": "S_0150c:138",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "分かればいいのよ、分かれば。",
-  "en": ""
+  "en": "Good. As long as you understand."
  },
  {
   "id": "S_0150c:140",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（なんだか、納得いかないなあ…）",
-  "en": ""
+  "en": "(Somehow, this doesn't seem fair...)"
  },
  {
   "id": "S_0150c.ws:1004",
@@ -553,35 +553,35 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!かおる!!co15、大丈夫？",
-  "en": ""
+  "en": "!co11!かおる!!co15, are you okay?"
  },
  {
   "id": "S_0150c:144",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "うむ、苦しゅうない。",
-  "en": ""
+  "en": "Verily, thou mayest be at ease."
  },
  {
   "id": "S_0150c:146",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（何それ…）",
-  "en": ""
+  "en": "(What's that supposed to be...?)"
  },
  {
   "id": "S_0150c:148",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "それにしても、まさか\\n腰を抜かすなんてなあ…",
-  "en": ""
+  "en": "Still, I never thought your legs\\nwould just give out like that..."
  },
  {
   "id": "S_0150c:150",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "う、うるさいわね！\\n…みんなにはナイショだからね！！",
-  "en": ""
+  "en": "Sh-shut up, you!\\n...And don't you tell anybody, got it!?"
  },
  {
   "id": "S_0150c:152",
@@ -596,42 +596,42 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "特に、!co11!あつし!!co15たちには\\nぜったい言っちゃダメだからね…！！",
-  "en": ""
+  "en": "And especially, ESPECIALLY\\nnot !co11!あつし!!co15 and those guys...!!"
  },
  {
   "id": "S_0150c:156",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "わ、分かったよ。",
-  "en": ""
+  "en": "O-okay, I won't."
  },
  {
   "id": "S_0150c:158",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ぜったいだからね！　約束だからね！！",
-  "en": ""
+  "en": "Not ever, got it!? You promised!!"
  },
  {
   "id": "S_0150c:160",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…分かったってば。",
-  "en": ""
+  "en": "...I said okay already."
  },
  {
   "id": "S_0150c:162",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "言ったら許さないからね！",
-  "en": ""
+  "en": "If you blab, I'll never forgive you!"
  },
  {
   "id": "S_0150c:164",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "はいはい…",
-  "en": ""
+  "en": "Yes, yes..."
  },
  {
   "id": "S_0150c.ws:108a",

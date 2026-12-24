@@ -404,7 +404,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "あ、!co11!おさむ!!co15。\\n今日は１人？",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15. Are you by yourself today?"
  },
  {
   "id": "S_geko:96",
@@ -419,7 +419,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "じゃあ、校門まで一緒に行かない？",
-  "en": ""
+  "en": "Then would you like to walk\\nto the school gate together?"
  },
  {
   "id": "S_geko:100",
@@ -434,77 +434,77 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ねえ、!co11!おさむ!!co15って",
-  "en": ""
+  "en": "Say, !co11!おさむ!!co15..."
  },
  {
   "id": "S_geko:104",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "お父さんとお母さん\\nどっちに似てるって言われる？",
-  "en": ""
+  "en": "Who do people say you look like,\\nyour father or your mother?"
  },
  {
   "id": "S_geko:106",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え…？　!wa015う～ん、そうだなあ。",
-  "en": ""
+  "en": "Huh...? !wa015Hmm, let me think."
  },
  {
   "id": "S_geko:108",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "お父さんかな…？",
-  "en": ""
+  "en": "Dad, I guess...?"
  },
  {
   "id": "S_geko:110",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "やっぱり！",
-  "en": ""
+  "en": "I knew it!"
  },
  {
   "id": "S_geko:112",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "やっぱりね、そうかなぁって\\n思ったんだ。",
-  "en": ""
+  "en": "I just knew it. I had a feeling that was it."
  },
  {
   "id": "S_geko:114",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うふふ、でも、急にどうしたの？",
-  "en": ""
+  "en": "Hee hee, but why do you ask all of a sudden?"
  },
  {
   "id": "S_geko:116",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "え？　う、うん、あのね",
-  "en": ""
+  "en": "Oh? Um, well, you see..."
  },
  {
   "id": "S_geko:118",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "私…　小さいときは、お父さんに\\n似てるって言われてたんだけど",
-  "en": ""
+  "en": "When I was little... they used\\nto say I looked like my father."
  },
  {
   "id": "S_geko:120",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "最近、お母さんに似てきたって\\nよく言われるの。",
-  "en": ""
+  "en": "But lately, people often tell me I've\\nstarted to look like my mother."
  },
  {
   "id": "S_geko:122",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "みんなは、どうかなと思って。",
-  "en": ""
+  "en": "So I wondered how it is for everyone else."
  },
  {
   "id": "S_geko:124",
@@ -528,7 +528,7 @@
   "speaker": "!はるみ!",
   "jp": "兄弟でも、似てる人と\\nそうでない人がいるよね。",
   "ptr": "37b2",
-  "en": ""
+  "en": "Even with brothers and sisters,\\nsome look alike and some don't, do they?"
  },
  {
   "id": "S_geko.ws:1150",
@@ -544,7 +544,7 @@
   "speaker": "!おさむ!",
   "jp": "うん、そうかもね。",
   "ptr": "37c6",
-  "en": ""
+  "en": "Yeah, I guess so."
  },
  {
   "id": "S_geko.ws:116e",
@@ -560,7 +560,7 @@
   "speaker": "!はるみ!",
   "jp": "うちも、!co11!おさむ!!co15んちも\\n似てるほうかもね。",
   "ptr": "37db",
-  "en": ""
+  "en": "I think in my family and in yours,\\n!co11!おさむ!!co15, we do look alike."
  },
  {
   "id": "S_geko.ws:11ac",
@@ -576,168 +576,168 @@
   "speaker": "!おさむ!",
   "jp": "うん、!co11!はるみ!!co15と\\n!co11!のりこ!!co15、よく似てるもんねぇ。",
   "ptr": "37ef",
-  "en": ""
+  "en": "Yeah, you and !co11!のりこ!!co15 do\\nlook a lot alike, !co11!はるみ!!co15."
  },
  {
   "id": "S_geko:126",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ふふ、やだぁ～。",
-  "en": ""
+  "en": "Hee hee, oh, stop it."
  },
  {
   "id": "S_geko:128",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "あ、そういえば\\n!co11!たけし!!co15の妹、知ってる？",
-  "en": ""
+  "en": "Oh, that reminds me.\\nDo you know !co11!たけし!!co15's little sister?"
  },
  {
   "id": "S_geko:130",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "すっごく、かわいいんだって！",
-  "en": ""
+  "en": "They say she's just the cutest thing!"
  },
  {
   "id": "S_geko:132",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うっそー、本当ぉ？",
-  "en": ""
+  "en": "No way, really?"
  },
  {
   "id": "S_geko.ws:f96",
   "box": "choice",
   "jp": "!たけし!に似なくて良かった",
   "ptr": "5f26",
-  "en": ""
+  "en": "Good thing she's not like !たけし!"
  },
  {
   "id": "S_geko.ws:fb2",
   "box": "choice",
   "jp": "ボクもかわいい妹が欲しいな",
   "ptr": "5f28",
-  "en": ""
+  "en": "I wish I had a cute little sister"
  },
  {
   "id": "S_geko.ws:fce",
   "box": "choice",
   "jp": "ちょっと見てみたいな",
   "ptr": "5f2a",
-  "en": ""
+  "en": "I'd kind of like to see her"
  },
  {
   "id": "S_geko:134",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!たけし!!co15に似なくて良かったね。",
-  "en": ""
+  "en": "Good thing she's not like !co11!たけし!!co15."
  },
  {
   "id": "S_geko:136",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ふふふ、♪い～けないんだ\\n!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Hee hee hee, ♪ Ooooh,\\nI'm telling, !co11!おさむ!!co15!"
  },
  {
   "id": "S_geko:138",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "!co11!たけし!!co15が聞いたら\\n怒るよぉ！",
-  "en": ""
+  "en": "!co11!たけし!!co15 will be so mad if he hears that!"
  },
  {
   "id": "S_geko:140",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふふふ…。",
-  "en": ""
+  "en": "Hee hee hee..."
  },
  {
   "id": "S_geko:142",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボクもかわいい妹が欲しいな。",
-  "en": ""
+  "en": "I wish I had a cute little sister."
  },
  {
   "id": "S_geko:144",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "あら、!co11!まゆみ!!co15かわいいじゃない？",
-  "en": ""
+  "en": "Why, !co11!まゆみ!!co15 is cute, isn't she?"
  },
  {
   "id": "S_geko:146",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうかなぁ。　でもときどき\\nすっごく憎たらしいんだよ。",
-  "en": ""
+  "en": "You think so? But sometimes\\nshe's a real little brat, you know."
  },
  {
   "id": "S_geko:148",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ふふふ…、そりゃぁお兄ちゃん\\nなんだもん",
-  "en": ""
+  "en": "Hee hee hee... Well, you are her big brother."
  },
  {
   "id": "S_geko:150",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "時々憎らしくっても、かわいがって\\nあげなくちゃ。",
-  "en": ""
+  "en": "Even if she's a brat sometimes,\\nyou have to be sweet to her."
  },
  {
   "id": "S_geko:152",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ちぇー、妹って得だねぇ。",
-  "en": ""
+  "en": "Aww, little sisters have it so easy."
  },
  {
   "id": "S_geko:154",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "まぁ!co11!おさむ!!co15ったら！",
-  "en": ""
+  "en": "Oh, my, !co11!おさむ!!co15!"
  },
  {
   "id": "S_geko:156",
   "box": "say",
   "speaker": "２人",
   "jp": "はははは…。",
-  "en": ""
+  "en": "Ha ha ha ha..."
  },
  {
   "id": "S_geko:158",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ちょっと見てみたいな。",
-  "en": ""
+  "en": "I'd kind of like to see her."
  },
  {
   "id": "S_geko:160",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ふふふ…\\nまだ、幼稚園なんだって。",
-  "en": ""
+  "en": "Hee hee hee... I hear she's still in kindergarten."
  },
  {
   "id": "S_geko:162",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そのまま大きくなるといいけどね？",
-  "en": ""
+  "en": "Let's hope she stays that way\\nwhen she grows up, huh?"
  },
  {
   "id": "S_geko:164",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "やだ、!co11!おさむ!!co15ったらぁ。",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15, you're awful!"
  },
  {
   "id": "S_geko:166",
@@ -752,21 +752,21 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "じゃあ、また明日ね。",
-  "en": ""
+  "en": "Well, see you tomorrow, then."
  },
  {
   "id": "S_geko:170",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、バイバイ！",
-  "en": ""
+  "en": "Yeah, bye-bye!"
  },
  {
   "id": "S_geko:172",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "あれー？\\n!co11!おさむ!!co15。今日は１人？",
-  "en": ""
+  "en": "Huh? Hey, !co11!おさむ!!co15. All by yourself today?"
  },
  {
   "id": "S_geko:174",
@@ -789,7 +789,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "じゃ、じゃあ、校門まで\\n一緒に行かない？",
-  "en": ""
+  "en": "Th-then, you wanna walk to\\nthe school gate together?"
  },
  {
   "id": "S_geko:180",
@@ -804,35 +804,35 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ねえ、!co11!かおる!!co15\\n前から聞きたかったんだけど…",
-  "en": ""
+  "en": "Say, !co11!かおる!!co15, there's something\\nI've been wanting to ask you..."
  },
  {
   "id": "S_geko:184",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "転校してきたときって\\nどんな感じだった？",
-  "en": ""
+  "en": "What was it like when you transferred here?"
  },
  {
   "id": "S_geko:186",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "う～ん、そうね…\\nちょっと怖かったけど…",
-  "en": ""
+  "en": "Hmm, let's see... I was a little scared, but..."
  },
  {
   "id": "S_geko:188",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "新しい友だちができると思って\\nワクワクもしてたかな。",
-  "en": ""
+  "en": "I guess I was excited, too,\\nthinking I'd make new friends."
  },
  {
   "id": "S_geko:190",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そう。…そっか…",
-  "en": ""
+  "en": "Oh. ...I see..."
  },
  {
   "id": "S_geko.ws:1218",
@@ -848,7 +848,7 @@
   "speaker": "!おさむ!",
   "jp": "!co11!かおる!!co15、すぐに\\nみんなと、なかよくなったよね。",
   "ptr": "3b5d",
-  "en": ""
+  "en": "!co11!かおる!!co15, you made friends with\\neverybody right away, didn't you?"
  },
  {
   "id": "S_geko.ws:125c",
@@ -864,7 +864,7 @@
   "speaker": "!かおる!",
   "jp": "ふふふ、ま、あたしってば\\nオトコオンナ…みたいに",
   "ptr": "3b72",
-  "en": ""
+  "en": "Hee hee hee, well, y'know me.\\n\"Tomboy\"... and stuff like that..."
  },
  {
   "id": "S_geko.ws:1296",
@@ -880,7 +880,7 @@
   "speaker": "!かおる!",
   "jp": "言われちゃうタイプだから？",
   "ptr": "3b86",
-  "en": ""
+  "en": "I'm just the type who gets\\ncalled names like that, right?"
  },
  {
   "id": "S_geko.ws:12bc",
@@ -904,84 +904,84 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "それはジョーダンにしても。",
-  "en": ""
+  "en": "But all jokes aside..."
  },
  {
   "id": "S_geko:194",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ほら、みんなが笑いかけて\\nくれたじゃない？",
-  "en": ""
+  "en": "You know, everybody gave\\nme a smile, didn't they?"
  },
  {
   "id": "S_geko:196",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "だから、すっと、みんなの中に\\n溶け込めたかなぁ…。",
-  "en": ""
+  "en": "So I guess I just slipped right\\nin with the rest of you..."
  },
  {
   "id": "S_geko:198",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっかぁ。それって、きっと\\n!co11!かおる!!co15が……",
-  "en": ""
+  "en": "I see. You know, !co11!かおる!!co15,\\nI bet that's because you......"
  },
  {
   "id": "S_geko.ws:fe4",
   "box": "choice",
   "jp": "ニコニコしてたからじゃない？",
   "ptr": "5f2e",
-  "en": ""
+  "en": "...were all smiles?"
  },
  {
   "id": "S_geko.ws:1002",
   "box": "choice",
   "jp": "変な顔だったからじゃない？",
   "ptr": "5f30",
-  "en": ""
+  "en": "...had a funny face?"
  },
  {
   "id": "S_geko:200",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いつもニコニコしてたからじゃない？",
-  "en": ""
+  "en": "...were always all smiles?"
  },
  {
   "id": "S_geko:202",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "え？　そう？\\nあたし、そんなに笑ってたかなぁ。",
-  "en": ""
+  "en": "Huh? You think?\\nWas I really smiling that much?"
  },
  {
   "id": "S_geko:204",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、…笑ってたよ。",
-  "en": ""
+  "en": "Yeah, ...you were smiling."
  },
  {
   "id": "S_geko:206",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ボクもみならって、笑顔で\\nいようかな。",
-  "en": ""
+  "en": "...Maybe I'll follow your example\\nand keep on smiling, too."
  },
  {
   "id": "S_geko:208",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そしたらきっと…",
-  "en": ""
+  "en": "Then I'm sure I'll..."
  },
  {
   "id": "S_geko:210",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "うん…　!co11!おさむ!!co15なら\\nすぐに、友だち、たっくさんできるよ。",
-  "en": ""
+  "en": "Yeah... You'll make tons of\\nfriends in no time, !co11!おさむ!!co15."
  },
  {
   "id": "S_geko:212",
@@ -996,56 +996,56 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "変な顔だったからじゃない？",
-  "en": ""
+  "en": "...had a funny face?"
  },
  {
   "id": "S_geko:216",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ちょっと、!co11!おさむ!!co15！",
-  "en": ""
+  "en": "Hey, watch it, !co11!おさむ!!co15!"
  },
  {
   "id": "S_geko:218",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あははは、ごめんごめん。\\nじょうだんだってばぁ。",
-  "en": ""
+  "en": "Ahahaha, sorry, sorry. I'm only joking!"
  },
  {
   "id": "S_geko:220",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "んもう～。",
-  "en": ""
+  "en": "Oh, youuu!"
  },
  {
   "id": "S_geko:222",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "うっふふふ…　!co11!おさむ!!co15…\\nそんなふうにいつも冗談言ってれば",
-  "en": ""
+  "en": "Hee hee hee... !co11!おさむ!!co15...\\nIf you're always cracking jokes like that..."
  },
  {
   "id": "S_geko:224",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "友だちなんて、自然にたぁーっくさん\\nできるよ。",
-  "en": ""
+  "en": "...you'll make tooons of\\nfriends without even trying."
  },
  {
   "id": "S_geko:226",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん…、ありがと。",
-  "en": ""
+  "en": "Y-yeah... Thanks."
  },
  {
   "id": "S_geko:228",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "じゃあ、また明日ね。",
-  "en": ""
+  "en": "Okay, see ya tomorrow."
  },
  {
   "id": "S_geko:230",
@@ -1060,7 +1060,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "あれ、!co11!おさむ!!co15。\\nいま帰り？",
-  "en": ""
+  "en": "Why, !co11!おさむ!!co15. Are you on your way home?"
  },
  {
   "id": "S_geko:234",
@@ -1075,7 +1075,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "じゃあ、たまには\\n一緒に帰りましょ。",
-  "en": ""
+  "en": "Then let's walk home together for a change."
  },
  {
   "id": "S_geko:238",
@@ -1090,56 +1090,56 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "…ねえ、!co11!おさむ!!co15\\nオール５って取ったことある？",
-  "en": ""
+  "en": "...Say, !co11!おさむ!!co15, have you\\never gotten straight 5s?"
  },
  {
   "id": "S_geko:242",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ、通信簿の話？",
-  "en": ""
+  "en": "Huh? You mean on a report card?"
  },
  {
   "id": "S_geko:244",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そんなの、取ったことないよ。",
-  "en": ""
+  "en": "I've never gotten anything like that."
  },
  {
   "id": "S_geko:246",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "そうか～…そうよねぇ。",
-  "en": ""
+  "en": "I see... No, I suppose not."
  },
  {
   "id": "S_geko:248",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "…あぁ、一度でいいから\\nオール５、取ってみたいわ…",
-  "en": ""
+  "en": "...Ahh, just once, I would\\nlove to get straight 5s..."
  },
  {
   "id": "S_geko:250",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11委員長!co15なら、取れるんじゃない？\\n頭いいし。",
-  "en": ""
+  "en": "I bet you could, !co11Class Rep!co15. You're so smart."
  },
  {
   "id": "S_geko:252",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "私…　体育が苦手なのよ…",
-  "en": ""
+  "en": "I'm... no good at P.E. ..."
  },
  {
   "id": "S_geko:254",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（そういえば、!co11委員長!co15って\\n　運動神経はあんまり良くないか…）",
-  "en": ""
+  "en": "(Come to think of it, !co11Class\\nRep!co15 isn't very athletic, is she...)"
  },
  {
   "id": "S_geko.ws:12f0",
@@ -1155,7 +1155,7 @@
   "speaker": "!おさむ!",
   "jp": "…でも、どうしたの？\\n急に通信簿の話なんて。",
   "ptr": "3ee9",
-  "en": ""
+  "en": "...But what's up?\\nWhy the sudden talk about report cards?"
  },
  {
   "id": "S_geko.ws:1326",
@@ -1171,7 +1171,7 @@
   "speaker": "!ちかこ!",
   "jp": "うん、この前さぁ\\n!co11!ひでき!!co15と話してたら",
   "ptr": "3f06",
-  "en": ""
+  "en": "Well, I was talking with\\n!co11!ひでき!!co15 the other day, and..."
  },
  {
   "id": "S_geko.ws:1360",
@@ -1187,7 +1187,7 @@
   "speaker": "!ちかこ!",
   "jp": "カレ、何回も\\nオール５取ってるんだって！",
   "ptr": "3f1a",
-  "en": ""
+  "en": "He says he's gotten straight\\n5s any number of times!"
  },
  {
   "id": "S_geko.ws:1392",
@@ -1203,126 +1203,126 @@
   "speaker": "!ちかこ!",
   "jp": "すごいよね～！",
   "ptr": "3f2e",
-  "en": ""
+  "en": "Isn't that amazing!?"
  },
  {
   "id": "S_geko:256",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ～ん…そうなんだぁ。",
-  "en": ""
+  "en": "Hmm... Is that right?"
  },
  {
   "id": "S_geko:258",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!ひでき!!co15って、頭もいいし\\nスポーツもできるもんなあ…",
-  "en": ""
+  "en": "Well, !co11!ひでき!!co15's smart,\\nand he's good at sports, too..."
  },
  {
   "id": "S_geko.ws:101e",
   "box": "choice",
   "jp": "ボクもオール５を目指すぞ！",
   "ptr": "5f36",
-  "en": ""
+  "en": "I'll go for straight 5s, too!"
  },
  {
   "id": "S_geko.ws:103a",
   "box": "choice",
   "jp": "委員長も取れるよ！",
   "ptr": "5f38",
-  "en": ""
+  "en": "You can get them too, Class Rep!"
  },
  {
   "id": "S_geko:260",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "よし、ボクもオール５を目指すぞ！",
-  "en": ""
+  "en": "Okay, I'll go for straight 5s, too!"
  },
  {
   "id": "S_geko:262",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "えっ、!co11!おさむ!!co15も…？",
-  "en": ""
+  "en": "What, you too, !co11!おさむ!!co15...?"
  },
  {
   "id": "S_geko:264",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、同じ人間だもん！",
-  "en": ""
+  "en": "Yeah, we're both human, aren't we?"
  },
  {
   "id": "S_geko:266",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!ひでき!!co15に出来て、ボクに\\n出来ない訳がない！",
-  "en": ""
+  "en": "If !co11!ひでき!!co15 can do it, there's no reason I can't!"
  },
  {
   "id": "S_geko:268",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "そ、そうか…\\nそうよね！",
-  "en": ""
+  "en": "I-I see... Yes, you're right!"
  },
  {
   "id": "S_geko:270",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "よ、よ～し！　私もがんばろう！",
-  "en": ""
+  "en": "A-all right! I'll do my best, too!"
  },
  {
   "id": "S_geko:272",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11委員長!co15もがんばって取りなよ！",
-  "en": ""
+  "en": "You try hard and get them too, !co11Class Rep!co15!"
  },
  {
   "id": "S_geko:274",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "だから～\\n私、体育が苦手なの！",
-  "en": ""
+  "en": "I told you, I'm no good at P.E.!"
  },
  {
   "id": "S_geko:276",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そんなの、やってみないと\\nわからないよ？",
-  "en": ""
+  "en": "You'll never know until you try, right?"
  },
  {
   "id": "S_geko:278",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "う～ん…\\nでもねぇ…",
-  "en": ""
+  "en": "Hmm... But still..."
  },
  {
   "id": "S_geko:280",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11委員長!co15、ムリだと思ったら\\nずっと、なんにもできないよ。",
-  "en": ""
+  "en": "!co11Class Rep!co15, if you decide you can't,\\nyou'll never be able to do anything."
  },
  {
   "id": "S_geko:282",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "今日の!co11!おさむ!!co15\\n変に力強いわね。",
-  "en": ""
+  "en": "You're strangely forceful today, !co11!おさむ!!co15."
  },
  {
   "id": "S_geko:284",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "じゃあ、また明日ね。",
-  "en": ""
+  "en": "Well, I will see you tomorrow."
  },
  {
   "id": "S_geko:286",
@@ -1337,7 +1337,7 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "!co11!おさむ!!co15、いまから帰るの？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, are you going home now?"
  },
  {
   "id": "S_geko:290",
@@ -1352,98 +1352,98 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ふ～ん…",
-  "en": ""
+  "en": "Hmmm..."
  },
  {
   "id": "S_geko:294",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "じゃ、校門まで一緒に行きましょ。",
-  "en": ""
+  "en": "Then let us walk to the school gate together."
  },
  {
   "id": "S_geko:296",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え…？\\nう、うん、いいよ。",
-  "en": ""
+  "en": "Huh...? Y-yeah, sure."
  },
  {
   "id": "S_geko:298",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!まこと!!co15、最近は\\nどんな本、読んでるの？",
-  "en": ""
+  "en": "!co11!まこと!!co15, what kind of books\\nhave you been reading lately?"
  },
  {
   "id": "S_geko:300",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "「源氏物語」…",
-  "en": ""
+  "en": "\"The Tale of Genji\"..."
  },
  {
   "id": "S_geko:302",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふふ…　!co11!おさむ!!co15は\\nもちろん読んだことないわよね。",
-  "en": ""
+  "en": "Kufufu... Naturally, you have\\nnever read it, !co11!おさむ!!co15."
  },
  {
   "id": "S_geko:304",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（なんか、決めつけてるし…）",
-  "en": ""
+  "en": "(She sounds awfully sure about that...)"
  },
  {
   "id": "S_geko:306",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "私、卒業するまでに\\n図書館の本、読破するのが目標なの。",
-  "en": ""
+  "en": "My goal is to peruse every book\\nin the library before I graduate."
  },
  {
   "id": "S_geko:308",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ドクハって…　全部読むってこと…？\\nすっごいなぁ～…",
-  "en": ""
+  "en": "Peruse...? You mean, read them all...?\\nWow, that's amazing..."
  },
  {
   "id": "S_geko:310",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふふ…、そんなことないわよ。",
-  "en": ""
+  "en": "Kufufu... It is nothing special."
  },
  {
   "id": "S_geko:312",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "小説家になるんだもん…\\n当たり前よ。",
-  "en": ""
+  "en": "I am going to be a novelist,\\nafter all... It is only natural."
  },
  {
   "id": "S_geko:314",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうかぁ。",
-  "en": ""
+  "en": "I see."
  },
  {
   "id": "S_geko:316",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "まことちゃん、小説家に\\nなりたいんだったねぇ？",
-  "en": ""
+  "en": "You want to be a novelist,\\ndon't you, Makoto-chan?"
  },
  {
   "id": "S_geko:318",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "言うは易し…　書くは難し…。",
-  "en": ""
+  "en": "Easier said... than written..."
  },
  {
   "id": "S_geko:320",
@@ -1466,7 +1466,7 @@
   "speaker": "!おさむ!",
   "jp": "じゃあ、いまも何か書いてるの？",
   "ptr": "42a6",
-  "en": ""
+  "en": "So are you writing something now, too?"
  },
  {
   "id": "S_geko.ws:13f4",
@@ -1482,35 +1482,35 @@
   "speaker": "!まこと!",
   "jp": "ええ、それが…\\nちょっと悩んでて…",
   "ptr": "42c3",
-  "en": ""
+  "en": "Yes, about that...\\nSomething has been troubling me..."
  },
  {
   "id": "S_geko:322",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へぇ～…\\nなんか、本格的だね。",
-  "en": ""
+  "en": "Wow... You sound like a real writer."
  },
  {
   "id": "S_geko:324",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ペンネーム、どうしようかなって。",
-  "en": ""
+  "en": "I cannot decide what my pen name should be."
  },
  {
   "id": "S_geko:326",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ペンネーム！？",
-  "en": ""
+  "en": "Pen name!?"
  },
  {
   "id": "S_geko:328",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "そう、小説家になるからには\\nペンネームも決めとかないと。",
-  "en": ""
+  "en": "Yes. If one is to be a novelist,\\none must have a pen name ready."
  },
  {
   "id": "S_geko:330",
@@ -1525,14 +1525,14 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふ…",
-  "en": ""
+  "en": "Kufufu..."
  },
  {
   "id": "S_geko:334",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "決まったら!co11!おさむ!!co15にも\\nサインしてあげるわ。",
-  "en": ""
+  "en": "Once I have decided, I shall give\\nyou my autograph, too, !co11!おさむ!!co15."
  },
  {
   "id": "S_geko:336",
@@ -1547,42 +1547,42 @@
   "box": "choice",
   "jp": "楽しみにしてるよ",
   "ptr": "5f3e",
-  "en": ""
+  "en": "I'm looking forward to it"
  },
  {
   "id": "S_geko.ws:1060",
   "box": "choice",
   "jp": "みんなに自慢しようかな",
   "ptr": "5f40",
-  "en": ""
+  "en": "Maybe I'll show it off to everybody"
  },
  {
   "id": "S_geko.ws:1078",
   "box": "choice",
   "jp": "一緒にペンネーム考えてあげるよ",
   "ptr": "5f42",
-  "en": ""
+  "en": "I'll help you think of a pen name"
  },
  {
   "id": "S_geko:338",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "楽しみにしてるよ。",
-  "en": ""
+  "en": "I'm looking forward to it."
  },
  {
   "id": "S_geko:340",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふふ、!co11!おさむ!!co15には\\nいちばん最初にサインしてあげるわ。",
-  "en": ""
+  "en": "Kufufu... You shall have the very\\nfirst autograph, !co11!おさむ!!co15."
  },
  {
   "id": "S_geko:342",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "お友だちだもんねぇ～…",
-  "en": ""
+  "en": "We are friends, after all..."
  },
  {
   "id": "S_geko:344",
@@ -1597,28 +1597,28 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "サインもらったら\\nみんなに自慢しちゃおうかな？",
-  "en": ""
+  "en": "If I get your autograph, maybe\\nI'll show it off to everybody."
  },
  {
   "id": "S_geko:348",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "くふふふ、あんまり\\n見せびらかしちゃダメよ。",
-  "en": ""
+  "en": "Kufufu... You mustn't flaunt it too much."
  },
  {
   "id": "S_geko:350",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "みんなが欲しがったら\\nいっぱい書かなくちゃいけないし。",
-  "en": ""
+  "en": "If everyone wants one,\\nI shall have to write a great many."
  },
  {
   "id": "S_geko:352",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "面倒だわ…",
-  "en": ""
+  "en": "How tiresome..."
  },
  {
   "id": "S_geko:354",
@@ -1633,21 +1633,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "一緒にペンネーム考えてあげようか？",
-  "en": ""
+  "en": "Want me to help you think of a pen name?"
  },
  {
   "id": "S_geko:358",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "う～ん、それはダメね。",
-  "en": ""
+  "en": "Hmm... No, that will not do."
  },
  {
   "id": "S_geko:360",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "だって、!co11!おさむ!!co15\\nセンス悪そうだもの…",
-  "en": ""
+  "en": "You see, !co11!おさむ!!co15...\\nI suspect you have terrible taste..."
  },
  {
   "id": "S_geko:362",
@@ -1662,21 +1662,21 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "じゃあ、また会う日まで。",
-  "en": ""
+  "en": "Well then, until we meet again."
  },
  {
   "id": "S_geko:366",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、う、うん。バイバイ。",
-  "en": ""
+  "en": "Oh, um, yeah. Bye-bye."
  },
  {
   "id": "S_geko:368",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "おっ？　!co11!おさむ!!co15！\\nいま帰り？",
-  "en": ""
+  "en": "Yo, !co11!おさむ!!co15! Headin' home?"
  },
  {
   "id": "S_geko:370",
@@ -1691,7 +1691,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "じゃあ、一緒に帰ろうよ！",
-  "en": ""
+  "en": "Then let's walk home together!"
  },
  {
   "id": "S_geko:374",
@@ -1714,35 +1714,35 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "女子と男子でさぁドッヂボールしたら\\nどうかなって思ってんだけど…。",
-  "en": ""
+  "en": "I was thinkin', how 'bout a\\ndodgeball game, girls against boys?"
  },
  {
   "id": "S_geko:380",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へぇ、面白いけど。\\n男子の圧勝じゃない？",
-  "en": ""
+  "en": "Huh, sounds fun.\\nBut wouldn't the boys win by a mile?"
  },
  {
   "id": "S_geko:382",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "んなことないよー。\\nこっちには、あたしがいるしさ。",
-  "en": ""
+  "en": "No way! Our side's got me, ya know."
  },
  {
   "id": "S_geko:384",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!かおる!!co15だって\\nけっこうやると思うよ。",
-  "en": ""
+  "en": "And I bet !co11!かおる!!co15's pretty good, too."
  },
  {
   "id": "S_geko:386",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そっか…。\\nう～ん…",
-  "en": ""
+  "en": "I see... Hmm..."
  },
  {
   "id": "S_geko.ws:143e",
@@ -1758,7 +1758,7 @@
   "speaker": "!せつこ!",
   "jp": "だって、!co11!たけし!!co15なんてさぁ\\n腕力は強いかも知れないけど。",
   "ptr": "461d",
-  "en": ""
+  "en": "I mean, take !co11!たけし!!co15.\\nHe's got strong arms, sure..."
  },
  {
   "id": "S_geko.ws:148a",
@@ -1774,7 +1774,7 @@
   "speaker": "!せつこ!",
   "jp": "ボール投げてもさぁ、ノーコンじゃね。\\nぜんぜん怖くないっしょぉ！",
   "ptr": "4631",
-  "en": ""
+  "en": "But what good's that when he\\ncan't aim? Ain't scary one bit!"
  },
  {
   "id": "S_geko.ws:14d4",
@@ -1790,7 +1790,7 @@
   "speaker": "!おさむ!",
   "jp": "そ、そりゃぁまぁそうだよねぇ。\\nケンカじゃないんだし。",
   "ptr": "464e",
-  "en": ""
+  "en": "W-well, yeah, I guess so.\\nIt's not like it's a fight."
  },
  {
   "id": "S_geko.ws:1514",
@@ -1806,70 +1806,70 @@
   "speaker": "!せつこ!",
   "jp": "だろ？",
   "ptr": "4663",
-  "en": ""
+  "en": "See?"
  },
  {
   "id": "S_geko:388",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "男子の試合見てたらさぁ、この前も\\n味方に当ててたじゃん。",
-  "en": ""
+  "en": "I was watchin' the boys' game the other day,\\nand he hit his own teammate!"
  },
  {
   "id": "S_geko:390",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、そうそう。",
-  "en": ""
+  "en": "Oh, right, right."
  },
  {
   "id": "S_geko:392",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!よしお!!co15、ぶつけられて\\n痛がってたね。",
-  "en": ""
+  "en": "!co11!よしお!!co15 got hit, and it looked like it really hurt."
  },
  {
   "id": "S_geko:394",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "だろだろ？",
-  "en": ""
+  "en": "See, see?"
  },
  {
   "id": "S_geko:396",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "まぁ、要注意人物は\\n!co11!あつし!!co15ぐらいかなぁ。",
-  "en": ""
+  "en": "I guess the only one we gotta\\nwatch out for is !co11!あつし!!co15."
  },
  {
   "id": "S_geko:398",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あいつ、スピードもあるし\\nコントロールもいいから",
-  "en": ""
+  "en": "That guy's got speed,\\nand he's got good control, too..."
  },
  {
   "id": "S_geko:400",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ちょっと怖いんだよね～。",
-  "en": ""
+  "en": "So he's kinda scary."
  },
  {
   "id": "S_geko:402",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!あつし!!co15、野球やってるからね。",
-  "en": ""
+  "en": "Well, !co11!あつし!!co15 plays baseball."
  },
  {
   "id": "S_geko:404",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、あのボクは？　怖くないの？",
-  "en": ""
+  "en": "U-um, what about me? Aren't I scary?"
  },
  {
   "id": "S_geko:406",
@@ -1883,98 +1883,98 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!おさむ!!co15の、見てると\\nヘナチョコボールばっかじゃぁ～ん…。",
-  "en": ""
+  "en": "From what I've seen, !co11!おさむ!!co15,\\nall ya throw is wimpy little baaalls..."
  },
  {
   "id": "S_geko:410",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "チェー…",
-  "en": ""
+  "en": "Aww, phooey..."
  },
  {
   "id": "S_geko:412",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!おさむ!!co15なんか、いちばん\\n最初に倒しちゃうよぉ！",
-  "en": ""
+  "en": "!co11!おさむ!!co15, you're the very first\\none I'm gonna knock out!"
  },
  {
   "id": "S_geko.ws:1098",
   "box": "choice",
   "jp": "かんべんしてよ…",
   "ptr": "5f46",
-  "en": ""
+  "en": "Give me a break..."
  },
  {
   "id": "S_geko.ws:10aa",
   "box": "choice",
   "jp": "負けないぞ！",
   "ptr": "5f48",
-  "en": ""
+  "en": "I won't lose!"
  },
  {
   "id": "S_geko:414",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ええ？　か、かんべんしてよ…",
-  "en": ""
+  "en": "Huh? G-give me a break..."
  },
  {
   "id": "S_geko:416",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あはははは。\\nほんじゃあ、２番目にしてあげるかな。",
-  "en": ""
+  "en": "Ahahahaha! Okay, guess I'll\\ntake ya out second, then."
  },
  {
   "id": "S_geko:418",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ちぇ、たいして変わらないじゃないか…",
-  "en": ""
+  "en": "Aww, that's hardly any different..."
  },
  {
   "id": "S_geko:420",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うう、ボクだって負けないよ！",
-  "en": ""
+  "en": "Urgh, I won't lose, either!"
  },
  {
   "id": "S_geko:422",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "おっ、強気じゃん！",
-  "en": ""
+  "en": "Ooh, big talk!"
  },
  {
   "id": "S_geko:424",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "よーし、ほんじゃあたしの剛速球\\n取れるかな～？",
-  "en": ""
+  "en": "All right, think ya can catch\\nmy cannonball, then?"
  },
  {
   "id": "S_geko:426",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、顔面はなしね顔面は。\\n胸から下…。",
-  "en": ""
+  "en": "Oh, but not the face, okay?\\nNo face shots. Chest and below..."
  },
  {
   "id": "S_geko:428",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あはははは…。",
-  "en": ""
+  "en": "Ahahahaha..."
  },
  {
   "id": "S_geko:430",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "じゃあ、また明日ね！　グッバイ！",
-  "en": ""
+  "en": "Okay, see ya tomorrow! Goodbye!"
  },
  {
   "id": "S_geko:432",
@@ -1989,7 +1989,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あ、!co11!おさむ!!co15！\\n今日は１人？",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15! All alone today?"
  },
  {
   "id": "S_geko:436",
@@ -2004,7 +2004,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "じゃあ、一緒に帰ろう？",
-  "en": ""
+  "en": "Then let's walk home together, okay?"
  },
  {
   "id": "S_geko:440",
@@ -2019,63 +2019,63 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!みよ!!co15、今日は\\n練習じゃないの？",
-  "en": ""
+  "en": "!co11!みよ!!co15, don't you have practice today?"
  },
  {
   "id": "S_geko:444",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "「レッスン」ね。",
-  "en": ""
+  "en": "They're called \"lessons,\" silly."
  },
  {
   "id": "S_geko:446",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "今日は先生の都合でお休みなんだ。",
-  "en": ""
+  "en": "My teacher couldn't make it today,\\nso I've got the day off."
  },
  {
   "id": "S_geko:448",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ～ん、そっかぁ…",
-  "en": ""
+  "en": "Oh, I see..."
  },
  {
   "id": "S_geko:450",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いつも大変だよねぇ。\\nいろんな練習してて。",
-  "en": ""
+  "en": "It must be hard, always\\npracticing so many things."
  },
  {
   "id": "S_geko:452",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "たまに、友だちと遊びたく\\nなったりしない？",
-  "en": ""
+  "en": "Don't you sometimes wish you\\ncould play with your friends?"
  },
  {
   "id": "S_geko:454",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "まぁ、たしかにきついときもあるけど…",
-  "en": ""
+  "en": "Well, sure, it does get rough sometimes..."
  },
  {
   "id": "S_geko:456",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "アイドルになるためだし\\n楽しいからへいきだよ♪",
-  "en": ""
+  "en": "But it's to be an idol, and it's fun,\\nso I don't mind a bit ♪"
  },
  {
   "id": "S_geko:458",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そうなんだぁ。",
-  "en": ""
+  "en": "O-oh, I see."
  },
  {
   "id": "S_geko.ws:1544",
@@ -2091,7 +2091,7 @@
   "speaker": "!みよ!",
   "jp": "あたし、いつもテレビ見て\\nアイドルの研究してんだぁ。",
   "ptr": "49fd",
-  "en": ""
+  "en": "You know, I'm always watching\\nTV to do my idol research!"
  },
  {
   "id": "S_geko.ws:1580",
@@ -2107,7 +2107,7 @@
   "speaker": "!おさむ!",
   "jp": "け、研究？",
   "ptr": "4a20",
-  "en": ""
+  "en": "R-research?"
  },
  {
   "id": "S_geko.ws:1596",
@@ -2123,7 +2123,7 @@
   "speaker": "!みよ!",
   "jp": "そう！",
   "ptr": "4a3d",
-  "en": ""
+  "en": "Yep!"
  },
  {
   "id": "S_geko.ws:15a6",
@@ -2139,7 +2139,7 @@
   "speaker": "!みよ!",
   "jp": "だからテレビ見るときは\\nいつも真剣勝負なの！",
   "ptr": "4a51",
-  "en": ""
+  "en": "So when I watch TV,\\nit's always serious business!"
  },
  {
   "id": "S_geko.ws:15da",
@@ -2155,189 +2155,189 @@
   "speaker": "!おさむ!",
   "jp": "す、すごいね。",
   "ptr": "4a6e",
-  "en": ""
+  "en": "Th-that's amazing."
  },
  {
   "id": "S_geko:460",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "うん、まぁね！",
-  "en": ""
+  "en": "Hee hee, isn't it?"
  },
  {
   "id": "S_geko:462",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "で、!co11!おさむ!!co15はいつも\\nどんな番組を見てるの？",
-  "en": ""
+  "en": "So what shows do you\\nalways watch, !co11!おさむ!!co15?"
  },
  {
   "id": "S_geko:464",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え、うち？　!wa015うちは…",
-  "en": ""
+  "en": "Huh, at my house? !wa015At my house..."
  },
  {
   "id": "S_geko.ws:10b8",
   "box": "choice",
   "jp": "お父さんがナイター見てるんだ",
   "ptr": "5f4e",
-  "en": ""
+  "en": "Dad watches the night game"
  },
  {
   "id": "S_geko.ws:10d6",
   "box": "choice",
   "jp": "お笑い番組",
   "ptr": "5f50",
-  "en": ""
+  "en": "Comedy shows"
  },
  {
   "id": "S_geko.ws:10e2",
   "box": "choice",
   "jp": "あんまりテレビは見ない",
   "ptr": "5f52",
-  "en": ""
+  "en": "I don't watch much TV"
  },
  {
   "id": "S_geko:466",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "お父さんが、もう広島カープの\\n大ファンだからねぇ。",
-  "en": ""
+  "en": "Dad's just crazy about the\\nHiroshima Carp, you see."
  },
  {
   "id": "S_geko:468",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "野球かぁ…興味ないなぁ…",
-  "en": ""
+  "en": "Baseball, huh... Not my thing..."
  },
  {
   "id": "S_geko:470",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "うちはね、パパもママも\\nおじいちゃんもおばあちゃんも",
-  "en": ""
+  "en": "At my house, it's Papa and Mama\\nand Grandpa and Grandma..."
  },
  {
   "id": "S_geko:472",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "み～んな一緒に歌番組！",
-  "en": ""
+  "en": "Aaall of us watching song shows together!"
  },
  {
   "id": "S_geko:474",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "だって、家族みんなであたしが\\nアイドルになるの",
-  "en": ""
+  "en": "'Cause, you know, my whole\\nfamily's cheering for me..."
  },
  {
   "id": "S_geko:476",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "応援してくれてるんだよ♪",
-  "en": ""
+  "en": "...to become an idol ♪"
  },
  {
   "id": "S_geko:478",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そうなんだぁ…",
-  "en": ""
+  "en": "O-oh, I see..."
  },
  {
   "id": "S_geko:480",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（すっごいなぁ、…それは…）",
-  "en": ""
+  "en": "(Wow, ...that's really something...)"
  },
  {
   "id": "S_geko:482",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "お笑い番組かな。",
-  "en": ""
+  "en": "Comedy shows, I guess."
  },
  {
   "id": "S_geko:484",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "家族みんなで見てるよ。",
-  "en": ""
+  "en": "The whole family watches them together."
  },
  {
   "id": "S_geko:486",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ふ～ん…それって\\nいつも男子がマネしてるやつ？",
-  "en": ""
+  "en": "Hmmm... You mean the ones\\nthe boys are always imitating?"
  },
  {
   "id": "S_geko:488",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、そうそう。",
-  "en": ""
+  "en": "Yeah, that's them."
  },
  {
   "id": "S_geko:490",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ふ～ん…",
-  "en": ""
+  "en": "Hmmm..."
  },
  {
   "id": "S_geko:492",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あたしも今度、見てみようかな。",
-  "en": ""
+  "en": "Maybe I'll try watching one sometime, too."
  },
  {
   "id": "S_geko:494",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あんまりテレビは見ないなあ。",
-  "en": ""
+  "en": "I don't watch much TV."
  },
  {
   "id": "S_geko:496",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "特に、晩ごはんのときは\\nテレビは消すことになってるから。",
-  "en": ""
+  "en": "We have a rule that the TV\\ngoes off, especially at dinner."
  },
  {
   "id": "S_geko:498",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "え～～！？　どうしてぇ？",
-  "en": ""
+  "en": "Whaaat!? But whyyy?"
  },
  {
   "id": "S_geko:500",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、食事のときは\\n今日あったことを話しなさいって…",
-  "en": ""
+  "en": "Um, at meals, we're supposed to talk\\nabout what happened that day..."
  },
  {
   "id": "S_geko:502",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "ええ～～、テレビ見れないなんて\\n耐えられない…",
-  "en": ""
+  "en": "Ewww, no TV? I could never stand it..."
  },
  {
   "id": "S_geko:504",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "じゃあ、また明日ね～！　バイバイ！",
-  "en": ""
+  "en": "Okay, see you tomorrow! Bye-byeee!"
  },
  {
   "id": "S_geko:506",

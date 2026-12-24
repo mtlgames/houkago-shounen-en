@@ -2108,7 +2108,7 @@
   "speaker": "!おさむ!",
   "jp": "ま、まあね…",
   "same": "S_0040:214",
-  "en": ""
+  "en": "Y-yeah, I guess I am..."
  },
  {
   "id": "S_0140:558",
@@ -2167,7 +2167,7 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…その様子じゃ、まだ飼い主さんは\\n見つかってないみたいだけど…？",
-  "en": "...From the look of things,\\nyou haven't found an owner yet, have you?"
+  "en": "...By the look of you, you're still\\nhunting for an owner, aren't you?"
  },
  {
   "id": "S_0140:574",
@@ -2571,7 +2571,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "はい…",
-  "en": "No, Sensei..."
+  "en": "Yes, Sensei..."
  },
  {
   "id": "S_0140:672",
@@ -5225,7 +5225,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "親せきのお姉ちゃんに\\nちょっと教えてもらってるだけ。",
-  "en": "An older girl in my family\\nis just teaching me a little."
+  "en": "An older cousin of mine\\nis just teaching me a little."
  },
  {
   "id": "S_0140:1412",
@@ -6192,7 +6192,7 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…先生の…!wa030　ううう…!wa030\\n先生の…　!wa030じまんの生徒です…",
-  "en": "...You are... !wa030*Sob*...\\n!wa030You are a student... !wa030I am so proud of..."
+  "en": "...You are... !wa030Sniff...\\n!wa030You are a student... !wa030I am so proud of..."
  },
  {
   "id": "S_0140:1654",
@@ -6255,7 +6255,7 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…うう…　!wa030がんばってね？",
-  "en": "...*Sob*... !wa030Do your best, all right?"
+  "en": "...Sniff... !wa030Do your best, all right?"
  },
  {
   "id": "S_0140:1672",
@@ -6474,7 +6474,7 @@
   "box": "say",
   "speaker": "",
   "jp": "　　～黒板のラクガキについて～",
-  "en": "-- Doodling on the Blackboard --"
+  "en": "              Doodling on the Blackboard"
  },
  {
   "id": "S_0140:1732",
@@ -6518,7 +6518,7 @@
   "speaker": "!おさむ!",
   "jp": "は、はい…",
   "same": "S_0010c:150",
-  "en": ""
+  "en": "Y-yes, ma'am..."
  },
  {
   "id": "S_0140:1744",

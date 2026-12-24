@@ -372,7 +372,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!おさむ!!co15、なかなかやるなあ…",
-  "en": ""
+  "en": "Not bad at all, !co11!おさむ!!co15..."
  },
  {
   "id": "S_mg_end:96",
@@ -387,14 +387,14 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…よ～し！　んじゃあ、次からは\\n!co13めんこ!co15で!co13３回!co15俺に勝ったら",
-  "en": ""
+  "en": "...All right! From now on,\\nif you beat me at !co13menko!co15 !co13three times!co15,"
  },
  {
   "id": "S_mg_end:100",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺の!co13めんこ!co15、!co11!おさむ!!co15にやるよ。",
-  "en": ""
+  "en": "my !co13menko!co15 is yours, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_end:102",
@@ -409,21 +409,21 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おう！　…その代わり\\n俺も本気出していくからな！",
-  "en": ""
+  "en": "Yeah! ...But I'm gonna play\\nfor real from now on, too!"
  },
  {
   "id": "S_mg_end:106",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うっ…　うん！",
-  "en": ""
+  "en": "Ulp... O-okay!"
  },
  {
   "id": "S_mg_end:108",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オ、オレが負けるなんて…",
-  "en": ""
+  "en": "M-me, losin'? No way..."
  },
  {
   "id": "S_mg_end:110",
@@ -438,7 +438,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "クッソ～！　…んじゃあ\\n今度はオレの!co13マシン!co15をかけて勝負だ！",
-  "en": ""
+  "en": "Dang it! ...Okay, next time\\nwe're playin' for my !co13machine!co15!"
  },
  {
   "id": "S_mg_end:114",
@@ -453,14 +453,14 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…次から、!co13スー消し!co15で\\nオレに!co13５回!co15勝てたら",
-  "en": ""
+  "en": "...From now on, if ya beat\\nme at !co13car erasers!co15 !co13five times!co15,"
  },
  {
   "id": "S_mg_end:118",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレの!co13マシン!co15は\\n!co11!おさむ!!co15にやるよ。",
-  "en": ""
+  "en": "ya get to keep my !co13machine!co15, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_end:120",
@@ -475,49 +475,49 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへへ、勝てたらの話だけどな～。",
-  "en": ""
+  "en": "Heh heh heh, that's IF ya can win, pal!"
  },
  {
   "id": "S_mg_end:124",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（よっぽど自信があるのかな…）",
-  "en": ""
+  "en": "(He must be really sure of himself...)"
  },
  {
   "id": "S_mg_end:126",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "や、やっぱりダメか…",
-  "en": ""
+  "en": "I-I knew it, I'm no good..."
  },
  {
   "id": "S_mg_end:128",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "え～と…　じゃあ、今度から\\n!co13めんこ!co15で!co13３回!co15ぼくに勝ったら",
-  "en": ""
+  "en": "Ummm... Okay, from now on,\\nif you beat me at !co13menko!co15 !co13three times!co15,"
  },
  {
   "id": "S_mg_end:130",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼくが使ってる!co13めんこ!co15\\n!co11!おさむ!!co15にあげるね。",
-  "en": ""
+  "en": "I'll give you the !co13menko!co15 I'm using, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_end:132",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ…！　ホントに？",
-  "en": ""
+  "en": "Wow...! Really?"
  },
  {
   "id": "S_mg_end:134",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うん、だって!co11!あつし!!co15たちとも\\nそうやって遊んでるし。",
-  "en": ""
+  "en": "Uh-huh, 'cause that's how I play\\nwith !co11!あつし!!co15 and the guys, too."
  },
  {
   "id": "S_mg_end:136",
@@ -532,14 +532,14 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あ～あ、またすぐに\\n取られちゃうのかな～…",
-  "en": ""
+  "en": "Awww, I bet it'll get taken\\naway again in no time..."
  },
  {
   "id": "S_mg_end:140",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふ、ふん！　遊びで負けたくらい\\n別になんてことないけどね。",
-  "en": ""
+  "en": "H-hmph! Losing a mere game\\nis nothing to me, you know."
  },
  {
   "id": "S_mg_end:142",
@@ -554,49 +554,49 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "くそ…　別の!co13マシン!co15だったら\\n勝てたかもしれないな。",
-  "en": ""
+  "en": "Blast... With a different !co13machine!co15,\\nI might well have won."
  },
  {
   "id": "S_mg_end:146",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…そうだ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "...I have it, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_end:148",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "今度から、!co13スー消し!co15で\\nボクに!co13５回!co15勝てたら",
-  "en": ""
+  "en": "From now on, if you can beat\\nme at !co13car erasers!co15 !co13five times!co15,"
  },
  {
   "id": "S_mg_end:150",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ボクの!co13マシン!co15はキミにやるよ。",
-  "en": ""
+  "en": "my !co13machine!co15 is yours."
  },
  {
   "id": "S_mg_end:152",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ？　いいの？",
-  "en": ""
+  "en": "Huh? Are you sure?"
  },
  {
   "id": "S_mg_end:154",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ああ、キミに負けた!co13マシン!co15なんて\\nホントはもういらないけど",
-  "en": ""
+  "en": "Yes. I hardly want a !co13machine!co15\\nthat lost to the likes of you, but"
  },
  {
   "id": "S_mg_end:156",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "タダでやっても、おもしろくないし。\\nいいアイデアだろ？",
-  "en": ""
+  "en": "simply giving it away would be no fun.\\nA fine idea, wouldn't you say?"
  },
  {
   "id": "S_mg_end:158",
@@ -611,7 +611,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…ま、次は負けないけどね。\\nふふん。",
-  "en": ""
+  "en": "...Not that I shall lose next time. Hmph."
  },
  {
   "id": "S_mg_end:162",
@@ -634,7 +634,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "くそ…　別の!co13めんこ!co15だったら\\n勝てたかもしれないな。",
-  "en": ""
+  "en": "Blast... With a different !co13menko!co15,\\nI might well have won."
  },
  {
   "id": "S_mg_end:168",
@@ -649,14 +649,14 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "今度から、!co13めんこ!co15で\\nボクに!co13３回!co15勝てたら",
-  "en": ""
+  "en": "From now on, if you can beat\\nme at !co13menko!co15 !co13three times!co15,"
  },
  {
   "id": "S_mg_end:172",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ボクの!co13めんこ!co15はキミにやるよ。",
-  "en": ""
+  "en": "my !co13menko!co15 is yours."
  },
  {
   "id": "S_mg_end:174",
@@ -671,7 +671,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ああ、キミに負けた!co13めんこ!co15なんて\\nホントはもういらないけど",
-  "en": ""
+  "en": "Yes. I hardly want a !co13menko!co15\\nthat lost to the likes of you, but"
  },
  {
   "id": "S_mg_end:178",
@@ -702,21 +702,21 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ほらね…　どうしたら\\n勝てるようになるのかなあ…",
-  "en": ""
+  "en": "S-see...? What do I have to do\\nto get good enough to win...?"
  },
  {
   "id": "S_mg_end:186",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…じゃあ、次から!co13スー消し!co15で\\n!co13５回!co15ぼくに勝ったら",
-  "en": ""
+  "en": "...Okay, from now on, if you\\nbeat me at !co13car erasers!co15 !co13five times!co15,"
  },
  {
   "id": "S_mg_end:188",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!おさむ!!co15に!co13マシン!co15あげるね。",
-  "en": ""
+  "en": "I'll give you my !co13machine!co15, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_end:190",
@@ -731,14 +731,14 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "う、うん…　だって\\nそのほうが楽しそうでしょ？",
-  "en": ""
+  "en": "Y-yeah... I mean, it'd be\\nmore fun that way, right?"
  },
  {
   "id": "S_mg_end:194",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…ぼく、負けないように\\nがんばるからね！",
-  "en": ""
+  "en": "...I-I'll try hard not to lose, okay!"
  },
  {
   "id": "S_mg_end:196",
@@ -761,14 +761,14 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…じゃあ、次から!co13めんこ!co15で\\n!co13３回!co15ぼくに勝ったら",
-  "en": ""
+  "en": "...Okay, from now on, if you\\nbeat me at !co13menko!co15 !co13three times!co15,"
  },
  {
   "id": "S_mg_end:202",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "!co11!おさむ!!co15に!co13めんこ!co15あげるね。",
-  "en": ""
+  "en": "I'll give you my !co13menko!co15, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_end:204",
@@ -807,21 +807,21 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "お前、ズルしてねえよなあ…？",
-  "en": ""
+  "en": "You ain't cheatin', are ya...?"
  },
  {
   "id": "S_mg_end:214",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ…　してないよ～。",
-  "en": ""
+  "en": "Heh heh heh... No, I'm not."
  },
  {
   "id": "S_mg_end:216",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ク、クソ～…　しょうがねえ！",
-  "en": ""
+  "en": "D-dang it... Fine, then!"
  },
  {
   "id": "S_mg_end:218",
@@ -836,28 +836,28 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…今度、!co13スー消し!co15でオレに勝ったら\\nオレの!co13マシン!co15はお前のもんだ！",
-  "en": ""
+  "en": "...Next time, beat me at !co13car\\nerasers!co15 and my !co13machine!co15's all yours!"
  },
  {
   "id": "S_mg_end:222",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ？　ホントに？",
-  "en": ""
+  "en": "Huh? Really?"
  },
  {
   "id": "S_mg_end:224",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "フン！　もし勝てたらな！",
-  "en": ""
+  "en": "Hmph! If ya can win, that is!"
  },
  {
   "id": "S_mg_end:226",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…１回じゃつまんねえから\\n!co13５回!co15くらいにしといてやるぜ！",
-  "en": ""
+  "en": "...Just once'd be boring, so I'll go\\neasy on ya and make it !co13five times!co15!"
  },
  {
   "id": "S_mg_end:228",
@@ -872,7 +872,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（い、いいのかな…？）",
-  "en": ""
+  "en": "(I-is he sure about this...?)"
  },
  {
   "id": "S_mg_end:232",
@@ -911,7 +911,7 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…今度、!co13めんこ!co15でオレに勝ったら\\nオレの!co13めんこ!co15はお前のもんだ！",
-  "en": ""
+  "en": "...Next time, beat me at !co13menko!co15\\nand my !co13menko!co15's all yours!"
  },
  {
   "id": "S_mg_end:242",
@@ -934,7 +934,7 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…１回じゃつまんねえから\\n!co13３回!co15くらいにしといてやるぜ！",
-  "en": ""
+  "en": "...Just once'd be boring, so I'll go\\neasy on ya and make it !co13three times!co15!"
  },
  {
   "id": "S_mg_end:248",
@@ -957,14 +957,14 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "そんな…　ぼくの計算上では\\n９９％勝てたはずなのに…",
-  "en": ""
+  "en": "But... By my calculations,\\nmy chance of winning was 99%..."
  },
  {
   "id": "S_mg_end:254",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…むむむ、!co11!おさむ!!co15が\\nここまでやるとは思いませんでした…",
-  "en": ""
+  "en": "...Hmmmm. I did not expect you\\nto be this good, !co11!おさむ!!co15..."
  },
  {
   "id": "S_mg_end:256",
@@ -979,7 +979,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…じゃあ、こういうのはどうでしょう？",
-  "en": ""
+  "en": "...Then may I propose the following?"
  },
  {
   "id": "S_mg_end:260",
@@ -994,49 +994,49 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "次からは、!co11!おさむ!!co15が\\n!co13スー消し!co15でぼくに勝つことができたら",
-  "en": ""
+  "en": "From now on, if you are able to\\nbeat me at !co13car erasers!co15, !co11!おさむ!!co15,"
  },
  {
   "id": "S_mg_end:264",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼくの!co13マシン!co15、!co11!おさむ!!co15に\\nあげてもいいですよ。",
-  "en": ""
+  "en": "I am prepared to give you\\nmy !co13machine!co15, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_end:266",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ、ボクにくれるの？",
-  "en": ""
+  "en": "Wow, you'd give it to me?"
  },
  {
   "id": "S_mg_end:268",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ただぁ～し！　!co13５回!co15勝つことが\\nできたらですけどね。",
-  "en": ""
+  "en": "Howeverrr! Only if you\\nare able to win !co13five times!co15."
  },
  {
   "id": "S_mg_end:270",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…挑戦しますか？",
-  "en": ""
+  "en": "...Do you accept the challenge?"
  },
  {
   "id": "S_mg_end:272",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん！　もちろん！",
-  "en": ""
+  "en": "Y-yeah! Of course!"
  },
  {
   "id": "S_mg_end:274",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "そうこなくっちゃ！",
-  "en": ""
+  "en": "That is the spirit!"
  },
  {
   "id": "S_mg_end:276",
@@ -1083,14 +1083,14 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "次からは、!co11!おさむ!!co15が\\n!co13めんこ!co15でぼくに勝つことができたら",
-  "en": ""
+  "en": "From now on, if you are able to\\nbeat me at !co13menko!co15, !co11!おさむ!!co15,"
  },
  {
   "id": "S_mg_end:288",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼくの!co13めんこ!co15、!co11!おさむ!!co15に\\nあげてもいいですよ。",
-  "en": ""
+  "en": "I am prepared to give you\\nmy !co13menko!co15, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_end:290",
@@ -1105,7 +1105,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ただぁ～し！　!co13３回!co15勝つことが\\nできたらですけどね。",
-  "en": ""
+  "en": "Howeverrr! Only if you are\\nable to win !co13three times!co15."
  },
  {
   "id": "S_mg_end:294",
@@ -1136,7 +1136,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "ふーん、!co11!おさむ!!co15って\\nけっこう強いんだねえ…",
-  "en": ""
+  "en": "Ohhh... You're pretty good, !co11!おさむ!!co15..."
  },
  {
   "id": "S_mg_end:302",
@@ -1151,21 +1151,21 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "…そうだ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "...Oh, I know, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_end:306",
   "box": "say",
   "speaker": "!いく!",
   "jp": "今度から、!co13スー消し!co15で\\n!co13５回!co15ぼくに勝てたら",
-  "en": ""
+  "en": "From now on... if you beat\\nme at !co13car erasers!co15 !co13five times!co15,"
  },
  {
   "id": "S_mg_end:308",
   "box": "say",
   "speaker": "!いく!",
   "jp": "!co11!おさむ!!co15に!co13マシン!co15あげるね。",
-  "en": ""
+  "en": "I'll give you my !co13machine!co15, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_end:310",
@@ -1180,14 +1180,14 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "うん…　ほかのみんなも\\nそうしてるみたいだし…",
-  "en": ""
+  "en": "Mm-hm... Everybody else\\nseems to do it that way, too..."
  },
  {
   "id": "S_mg_end:314",
   "box": "say",
   "speaker": "!いく!",
   "jp": "なんか、楽しそうだから。",
-  "en": ""
+  "en": "It sounds kind of fun."
  },
  {
   "id": "S_mg_end:316",
@@ -1226,14 +1226,14 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "今度から、!co13めんこ!co15で\\n!co13３回!co15ぼくに勝てたら",
-  "en": ""
+  "en": "From now on...\\nif you beat me at !co13menko!co15 !co13three times!co15,"
  },
  {
   "id": "S_mg_end:326",
   "box": "say",
   "speaker": "!いく!",
   "jp": "!co11!おさむ!!co15に!co13めんこ!co15あげるね。",
-  "en": ""
+  "en": "I'll give you my !co13menko!co15, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_end:328",
@@ -1272,7 +1272,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!おさむ!!co15に負けるなんて…\\nな～んか、くやしいなあ。",
-  "en": ""
+  "en": "Me, losing to !co11!おさむ!!co15... Boy, that kinda stings."
  },
  {
   "id": "S_mg_end:338",
@@ -1287,28 +1287,28 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…あ、そうそう。\\nあんた、あたしの!co13マシン!co15欲しい？",
-  "en": ""
+  "en": "...Oh, yeah! Hey, you want my !co13machine!co15?"
  },
  {
   "id": "S_mg_end:342",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ？　そ、そりゃ欲しいけど…",
-  "en": ""
+  "en": "Huh? W-well, sure I do, but..."
  },
  {
   "id": "S_mg_end:344",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ふ～ん…　!co11!あつし!!co15に\\n聞いたんだけどさ～。",
-  "en": ""
+  "en": "Hmmm... So here's what I heard from !co11!あつし!!co15."
  },
  {
   "id": "S_mg_end:346",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "５回勝ったほうが、相手の!co13マシン!co15\\nもらえるんだって。",
-  "en": ""
+  "en": "Whoever wins five times gets\\nthe other guy's !co13machine!co15, he says."
  },
  {
   "id": "S_mg_end:348",
@@ -1323,14 +1323,14 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "でも、あたし!co11!おさむ!!co15の!co13マシン!co15\\n別に欲しくないから…",
-  "en": ""
+  "en": "But I don't really want\\nyour !co13machine!co15, !co11!おさむ!!co15, so..."
  },
  {
   "id": "S_mg_end:352",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あたしに!co13５回!co15勝てたら\\n!co13マシン!co15あげるってことでいいよね？",
-  "en": ""
+  "en": "If you can beat me !co13five times!co15,\\nI give you my !co13machine!co15. Sound good?"
  },
  {
   "id": "S_mg_end:354",
@@ -1345,14 +1345,14 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "じゃ、決まりね！",
-  "en": ""
+  "en": "Then it's a deal!"
  },
  {
   "id": "S_mg_end:358",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!せつこ!!co15…　太っ腹だなあ）",
-  "en": ""
+  "en": "(!co11!せつこ!!co15... has such a big heart.)"
  },
  {
   "id": "S_mg_end:360",
@@ -1375,7 +1375,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…あ、そうそう。\\nあんた、あたしの!co13めんこ!co15欲しい？",
-  "en": ""
+  "en": "...Oh, yeah! Hey, you want my !co13menko!co15?"
  },
  {
   "id": "S_mg_end:366",
@@ -1398,7 +1398,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "３回勝ったほうが、相手の!co13めんこ!co15\\nもらえるんだって。",
-  "en": ""
+  "en": "Whoever wins three times gets\\nthe other guy's !co13menko!co15, he says."
  },
  {
   "id": "S_mg_end:372",
@@ -1413,14 +1413,14 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "でも、あたし!co11!おさむ!!co15の!co13めんこ!co15\\n別に欲しくないから…",
-  "en": ""
+  "en": "But I don't really want\\nyour !co13menko!co15, !co11!おさむ!!co15, so..."
  },
  {
   "id": "S_mg_end:376",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "あたしに!co13３回!co15勝てたら\\n!co13めんこ!co15あげるってことでいいよね？",
-  "en": ""
+  "en": "If you can beat me !co13three times!co15,\\nI give you my !co13menko!co15. Sound good?"
  },
  {
   "id": "S_mg_end:378",
@@ -1459,14 +1459,14 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ん…？　これで３回目か。",
-  "en": ""
+  "en": "Hm...? So that makes three, huh?"
  },
  {
   "id": "S_mg_end:388",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…じゃあ、この!co13めんこ!co15は\\n!co11!おさむ!!co15のものだな。",
-  "en": ""
+  "en": "...Okay, this !co13menko!co15 belongs\\nto you now, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_end:390",
@@ -1489,35 +1489,35 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…なあ、!co11!かずゆき!!co15と対戦したか？\\n!co13レース!co15はあいつのほうが強いぜ。",
-  "en": ""
+  "en": "...Hey, have you played !co11!かずゆき!!co15 yet?\\nHe's better than me at !co13races!co15."
  },
  {
   "id": "S_mg_end:396",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…なあ、!co11!たけし!!co15と対戦したか？\\n!co13すもう!co15はあいつも強いみたいだぜ。",
-  "en": ""
+  "en": "...Hey, have you played !co11!たけし!!co15 yet?\\nI hear he's good at !co13sumo!co15, too."
  },
  {
   "id": "S_mg_end:398",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…なあ、!co11!たけし!!co15と対戦したか？\\n!co13めんこ!co15はあいつも強いみたいだぜ。",
-  "en": ""
+  "en": "...Hey, have you played !co11!たけし!!co15 yet?\\nI hear he's good at !co13menko!co15, too."
  },
  {
   "id": "S_mg_end:400",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "いい勝負だったな。\\nまたいつでも対戦してやるぜ。",
-  "en": ""
+  "en": "Good match! I'll take you on again anytime."
  },
  {
   "id": "S_mg_end:402",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…そうだ、!co11!よしお!!co15が相手なら\\n勝てるかもしれないぜ。",
-  "en": ""
+  "en": "...Hey, against !co11!よしお!!co15, you might just win."
  },
  {
   "id": "S_mg_end:404",
@@ -1532,21 +1532,21 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…そうだ、!co11!かずゆき!!co15が相手なら\\n勝てるかもしれないぜ。",
-  "en": ""
+  "en": "...Hey, against !co11!かずゆき!!co15, you might just win."
  },
  {
   "id": "S_mg_end:408",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "また対戦しような。",
-  "en": ""
+  "en": "Let's play again sometime."
  },
  {
   "id": "S_mg_end:410",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なんだ、やらないのか。",
-  "en": ""
+  "en": "What, you're not gonna play?"
  },
  {
   "id": "S_mg_end:412",
@@ -1561,14 +1561,14 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "げっ！　これで５回目か…\\n…オレ、けっこう負けてるなあ。",
-  "en": ""
+  "en": "Yikes! That makes five, huh...\\n...I sure have been losin' a lot."
  },
  {
   "id": "S_mg_end:416",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…しょうがない、オレの!co13マシン!co15\\n!co11!おさむ!!co15にやるよ。",
-  "en": ""
+  "en": "...Oh, all right, !co11!おさむ!!co15,\\nya can have my !co13machine!co15."
  },
  {
   "id": "S_mg_end:418",
@@ -1591,42 +1591,42 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…お前なら、!co11!いく!!co15にも\\n!co13レース!co15で勝てるかもな～。",
-  "en": ""
+  "en": "...Y'know, you might even beat !co11!いく!!co15 at !co13races!co15."
  },
  {
   "id": "S_mg_end:424",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…お前なら、!co11!たけし!!co15にも\\n!co13すもう!co15で勝てるかもな～。",
-  "en": ""
+  "en": "...Y'know, you might even\\nbeat !co11!たけし!!co15 at !co13sumo!co15."
  },
  {
   "id": "S_mg_end:426",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…お前なら、!co11!あつし!!co15にも\\n!co13めんこ!co15で勝てるかもな～。",
-  "en": ""
+  "en": "...Y'know, you might even\\nbeat !co11!あつし!!co15 at !co13menko!co15."
  },
  {
   "id": "S_mg_end:428",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへへ、どうだ～！\\nオレ、けっこう強いだろ？",
-  "en": ""
+  "en": "Heh heh heh, how d'ya like that?\\nI'm pretty good, ain't I?"
  },
  {
   "id": "S_mg_end:430",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…へへへ、!co11!あつし!!co15が\\n相手だったら勝てたかもな～。",
-  "en": ""
+  "en": "...Heh heh heh, ya might've won\\nif ya were up against !co11!あつし!!co15!"
  },
  {
   "id": "S_mg_end:432",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…へへへ、!co11!よしお!!co15が\\n相手だったら勝てたかもな～。",
-  "en": ""
+  "en": "...Heh heh heh, ya might've won\\nif ya were up against !co11!よしお!!co15!"
  },
  {
   "id": "S_mg_end:434",
@@ -1641,14 +1641,14 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "また対戦しようぜ～。",
-  "en": ""
+  "en": "C'mon back for another match!"
  },
  {
   "id": "S_mg_end:438",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんだよ～、つまんねえの。",
-  "en": ""
+  "en": "Aw, c'mon! You're no fun."
  },
  {
   "id": "S_mg_end:440",
@@ -1663,14 +1663,14 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "はぁ…　ひょっとして\\nいまので３回目だよね？",
-  "en": ""
+  "en": "Haah... Was that the third\\ntime just now, by any chance?"
  },
  {
   "id": "S_mg_end:444",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あ～あ、また!co13めんこ!co15取られちゃうよ…\\nはい!co11!おさむ!!co15にあげる。",
-  "en": ""
+  "en": "Awww, there goes another !co13menko!co15...\\nHere, !co11!おさむ!!co15, it's yours."
  },
  {
   "id": "S_mg_end:446",
@@ -1693,35 +1693,35 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…でも、!co13レース!co15だったら\\n!co11!あつし!!co15のほうが強いからね！",
-  "en": ""
+  "en": "...B-but when it's !co13races!co15,\\n!co11!あつし!!co15's better than me!"
  },
  {
   "id": "S_mg_end:452",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…でも、!co13すもう!co15だったら\\n!co11!ひでき!!co15のほうが強いからね。",
-  "en": ""
+  "en": "...B-but when it's !co13sumo!co15,\\n!co11!ひでき!!co15's better than me."
  },
  {
   "id": "S_mg_end:454",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…でも、!co13めんこ!co15だったら\\n!co11!かずゆき!!co15のほうが強いからね！",
-  "en": ""
+  "en": "...B-but when it's !co13menko!co15,\\n!co11!かずゆき!!co15's better than me!"
  },
  {
   "id": "S_mg_end:456",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!おさむ!!co15に勝てるなんて\\n思わなかったな～。",
-  "en": ""
+  "en": "Wooow, I never thought\\nI could beat you, !co11!おさむ!!co15..."
  },
  {
   "id": "S_mg_end:458",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…そうそう、!co11!だいすけ!!co15も\\nぼくと同じくらいの強さだからね。",
-  "en": ""
+  "en": "...Oh, and !co11!だいすけ!!co15's about\\nas good as I am, okay?"
  },
  {
   "id": "S_mg_end:460",
@@ -1744,14 +1744,14 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "負けなくてよかった…",
-  "en": ""
+  "en": "I'm so glad I didn't lose..."
  },
  {
   "id": "S_mg_end:466",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ほっ…",
-  "en": ""
+  "en": "Phew..."
  },
  {
   "id": "S_mg_end:468",
@@ -1766,21 +1766,21 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "はっ！　ま、まさか…　これで５回目…",
-  "en": ""
+  "en": "Hah! I-it can't be... Is this the fifth time...?"
  },
  {
   "id": "S_mg_end:472",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ボクがそんなに負けるなんて…\\nやっぱり、!co13マシン!co15が悪かったんだな。",
-  "en": ""
+  "en": "For me to lose so often...\\nThe !co13machine!co15 must have been at fault after all."
  },
  {
   "id": "S_mg_end:474",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…じゃあ、約束通り\\nこの!co13マシン!co15はキミにあげるよ！",
-  "en": ""
+  "en": "...Very well, as promised, this !co13machine!co15 is yours!"
  },
  {
   "id": "S_mg_end:476",
@@ -1803,21 +1803,21 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "はっ！　ま、まさか…　これで３回目…",
-  "en": ""
+  "en": "Hah! I-it can't be... Is this the third time...?"
  },
  {
   "id": "S_mg_end:482",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ボクがそんなに負けるなんて…\\nやっぱり、!co13めんこ!co15が悪かったんだな。",
-  "en": ""
+  "en": "For me to lose so often...\\nThe !co13menko!co15 must have been at fault after all."
  },
  {
   "id": "S_mg_end:484",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…じゃあ、約束通り\\nこの!co13めんこ!co15はキミにあげるよ！",
-  "en": ""
+  "en": "...Very well, as promised, this !co13menko!co15 is yours!"
  },
  {
   "id": "S_mg_end:486",
@@ -1840,14 +1840,14 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…ふふん、どうせ!co11!ともひろ!!co15には\\n勝てっこないだろうけどね。",
-  "en": ""
+  "en": "...Hmph, you haven't a hope\\nagainst !co11!ともひろ!!co15 in any case."
  },
  {
   "id": "S_mg_end:492",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…ふふん、どうせ!co11!たけし!!co15には\\n勝てっこないだろうけどね。",
-  "en": ""
+  "en": "...Hmph, you haven't a hope\\nagainst !co11!たけし!!co15 in any case."
  },
  {
   "id": "S_mg_end:494",
@@ -1862,42 +1862,42 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふふん、もう気がすんだだろ？",
-  "en": ""
+  "en": "Hmph. Satisfied now, I take it?"
  },
  {
   "id": "S_mg_end:498",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…そうだ、!co11!だいすけ!!co15が相手なら\\n!co13レース!co15はキミでも勝てるかもね。",
-  "en": ""
+  "en": "...Ah yes, against !co11!だいすけ!!co15,\\neven you might win at !co13races!co15."
  },
  {
   "id": "S_mg_end:500",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…そうだ、!co11!だいすけ!!co15が相手なら\\n!co13すもう!co15はキミでも勝てるかもね。",
-  "en": ""
+  "en": "...Ah yes, against !co11!だいすけ!!co15,\\neven you might win at !co13sumo!co15."
  },
  {
   "id": "S_mg_end:502",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…そうだ、!co11!だいすけ!!co15が相手なら\\n!co13めんこ!co15はキミでも勝てるかもね。",
-  "en": ""
+  "en": "...Ah yes, against !co11!だいすけ!!co15,\\neven you might win at !co13menko!co15."
  },
  {
   "id": "S_mg_end:504",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…もう気がすんだかい？",
-  "en": ""
+  "en": "...Are you satisfied now?"
  },
  {
   "id": "S_mg_end:506",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "な、なんだよ！　バカにしてるのか？",
-  "en": ""
+  "en": "Wh-what is this!? Are you making fun of me?"
  },
  {
   "id": "S_mg_end:508",
@@ -1912,14 +1912,14 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "えぇと…　いまので５回目だったよね？",
-  "en": ""
+  "en": "Um... That was the fifth\\ntime just now, wasn't it?"
  },
  {
   "id": "S_mg_end:512",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "はぁ…　じゃあ、この!co13マシン!co15は\\n!co11!おさむ!!co15にあげるね。",
-  "en": ""
+  "en": "Haah... Then I'll give you\\nthis !co13machine!co15, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_end:514",
@@ -1942,14 +1942,14 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "えぇと…　いまので３回目だったよね？",
-  "en": ""
+  "en": "Um... That was the third\\ntime just now, wasn't it?"
  },
  {
   "id": "S_mg_end:520",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "はぁ…　じゃあ、この!co13めんこ!co15は\\n!co11!おさむ!!co15にあげるね。",
-  "en": ""
+  "en": "Haah... Then I'll give you\\nthis !co13menko!co15, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_end:522",
@@ -1972,7 +1972,7 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "はぁ…　せっかく!co11!たけし!!co15に\\n勝てるコツ教えてもらったのになあ。",
-  "en": ""
+  "en": "Haah... And after !co11!たけし!!co15 gave\\nme tips on how to win, too..."
  },
  {
   "id": "S_mg_end:528",
@@ -1995,42 +1995,42 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "やった…　ぼくでも勝てた～。",
-  "en": ""
+  "en": "I did it... Even I can win..."
  },
  {
   "id": "S_mg_end:534",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…がんばれば、!co11!よしお!!co15にも\\n!co13レース!co15で勝てるかも…",
-  "en": ""
+  "en": "...If I try hard, maybe I can\\nbeat !co11!よしお!!co15 at !co13races!co15, too..."
  },
  {
   "id": "S_mg_end:536",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…がんばれば、!co11!よしお!!co15にも\\n!co13すもう!co15で勝てるかも…",
-  "en": ""
+  "en": "...If I try hard, maybe I can\\nbeat !co11!よしお!!co15 at !co13sumo!co15, too..."
  },
  {
   "id": "S_mg_end:538",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "…がんばれば、!co11!ともひろ!!co15にも\\n!co13めんこ!co15で勝てるようになるかも…",
-  "en": ""
+  "en": "...If I try hard, maybe someday I can\\nbeat !co11!ともひろ!!co15 at !co13menko!co15, too..."
  },
  {
   "id": "S_mg_end:540",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "なんか、疲れたなあ…",
-  "en": ""
+  "en": "I'm sort of tired..."
  },
  {
   "id": "S_mg_end:542",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "そ、そうだよね…",
-  "en": ""
+  "en": "Y-yeah, I figured..."
  },
  {
   "id": "S_mg_end:544",
@@ -2053,14 +2053,14 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ク、クソ…　これで５回目か…",
-  "en": ""
+  "en": "D-dang it... That makes five, huh..."
  },
  {
   "id": "S_mg_end:550",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ふん！　こんな!co13マシン!co15お前にやるよ！",
-  "en": ""
+  "en": "Hmph! Take this stupid !co13machine!co15, see if I care!"
  },
  {
   "id": "S_mg_end:552",
@@ -2091,14 +2091,14 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ク、クソ…　これで３回目か…",
-  "en": ""
+  "en": "D-dang it... That makes three, huh..."
  },
  {
   "id": "S_mg_end:560",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ふん！　こんな!co13めんこ!co15お前にやるよ！",
-  "en": ""
+  "en": "Hmph! Take this stupid !co13menko!co15, see if I care!"
  },
  {
   "id": "S_mg_end:562",
@@ -2121,35 +2121,35 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…ふん！　!co13レース!co15は好きじゃねえんだ。\\n!co11!ともひろ!!co15とでもやってろよ。",
-  "en": ""
+  "en": "...Hmph! I don't like !co13races!co15.\\nGo play !co11!ともひろ!!co15 or somebody."
  },
  {
   "id": "S_mg_end:568",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…ふん！　!co13すもう!co15は好きじゃねえんだ。\\n!co11!ともひろ!!co15とでもやってろよ。",
-  "en": ""
+  "en": "...Hmph! I don't like !co13sumo!co15.\\nGo play !co11!ともひろ!!co15 or somebody."
  },
  {
   "id": "S_mg_end:570",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "クソ…　まさか、!co11!あつし!!co15にも\\n勝てたりしねえよな…？",
-  "en": ""
+  "en": "Dang it... Don't tell me ya\\ncan beat !co11!あつし!!co15, too...?"
  },
  {
   "id": "S_mg_end:572",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "ふん！　弱いくせに\\n勝負なんてすんなよな～。",
-  "en": ""
+  "en": "Hmph! Don't go pickin'\\nfights when you're that weak!"
  },
  {
   "id": "S_mg_end:574",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…!co11!だいすけ!!co15なら、弱っちいから\\nお前でも勝てるかもな！　ガハハ！",
-  "en": ""
+  "en": "...!co11!だいすけ!!co15's such a wimp,\\neven you might beat him! Gahaha!"
  },
  {
   "id": "S_mg_end:576",
@@ -2164,21 +2164,21 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…お前、!co11!ともひろ!!co15より\\n弱いんじゃねえか？　ガハハ！",
-  "en": ""
+  "en": "...Ain't you even weaker\\nthan !co11!ともひろ!!co15? Gahaha!"
  },
  {
   "id": "S_mg_end:580",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…ま、次はオレが勝つけどな。",
-  "en": ""
+  "en": "...Well, I'm winnin' the next one."
  },
  {
   "id": "S_mg_end:582",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "なんだよ、逃げんのかよ。",
-  "en": ""
+  "en": "What, ya runnin' away?"
  },
  {
   "id": "S_mg_end:584",
@@ -2201,14 +2201,14 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…むむむ、ひょっとして\\nこれで５回目の勝利ですね？",
-  "en": ""
+  "en": "...Hmmmm. Would this, by any\\nchance, be your fifth victory?"
  },
  {
   "id": "S_mg_end:590",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "では、約束通りこの!co13マシン!co15は\\n!co11!おさむ!!co15のものです。",
-  "en": ""
+  "en": "Then, as promised, this !co13machine!co15\\nbelongs to you, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_end:592",
@@ -2223,7 +2223,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15に負けた!co13マシン!co15なんて\\n縁起が悪いですからね。…やれやれ。",
-  "en": ""
+  "en": "A !co13machine!co15 that lost to !co11!おさむ!!co15\\nis bad luck, after all. ...Dear me."
  },
  {
   "id": "S_mg_end:596",
@@ -2254,14 +2254,14 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…むむむ、ひょっとして\\nこれで３回目の勝利ですね？",
-  "en": ""
+  "en": "...Hmmmm. Would this, by any\\nchance, be your third victory?"
  },
  {
   "id": "S_mg_end:604",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "では、約束通りこの!co13めんこ!co15は\\n!co11!おさむ!!co15のものです。",
-  "en": ""
+  "en": "Then, as promised, this !co13menko!co15\\nbelongs to you, !co11!おさむ!!co15."
  },
  {
   "id": "S_mg_end:606",
@@ -2276,7 +2276,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15に負けた!co13めんこ!co15なんて\\n縁起が悪いですからね。…やれやれ。",
-  "en": ""
+  "en": "A !co13menko!co15 that lost to !co11!おさむ!!co15\\nis bad luck, after all. ...Dear me."
  },
  {
   "id": "S_mg_end:610",
@@ -2299,35 +2299,35 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "言っときますけど、!co13レース!co15に関しては\\n!co11!いく!!co15もあなどれませんよ！",
-  "en": ""
+  "en": "Let me tell you, where !co13races!co15 are concerned,\\n!co11!いく!!co15 is not to be underestimated!"
  },
  {
   "id": "S_mg_end:616",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "言っときますけど、!co13すもう!co15に関しては\\n!co11!あつし!!co15もあなどれませんよ！",
-  "en": ""
+  "en": "Let me tell you, where !co13sumo!co15 is concerned,\\n!co11!あつし!!co15 is not to be underestimated!"
  },
  {
   "id": "S_mg_end:618",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "まさか、!co11!たけし!!co15のほかに\\n!co13めんこ!co15でぼくに勝てる人がいるとは…",
-  "en": ""
+  "en": "To think that someone besides\\n!co11!たけし!!co15 could beat me at !co13menko!co15..."
  },
  {
   "id": "S_mg_end:620",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼく、けっこう強いでしょ？",
-  "en": ""
+  "en": "I am rather good, am I not?"
  },
  {
   "id": "S_mg_end:622",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…ふふふ、勝ちにこだわるなら\\n!co11!ひでき!!co15がいい相手ですよ。",
-  "en": ""
+  "en": "...Heh heh heh, if winning is all you want,\\n!co11!ひでき!!co15 would suit you well."
  },
  {
   "id": "S_mg_end:624",
@@ -2342,21 +2342,21 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…ふふふ、勝ちにこだわるなら\\n!co11!だいすけ!!co15がいい相手ですよ。",
-  "en": ""
+  "en": "...Heh heh heh, if winning is all you want,\\n!co11!だいすけ!!co15 would suit you well."
  },
  {
   "id": "S_mg_end:628",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼくの計算上では、９９％\\n勝てたはずなんですけどね…",
-  "en": ""
+  "en": "By my calculations, my chance of\\nwinning should have been 99%..."
  },
  {
   "id": "S_mg_end:630",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "な、何がしたいんですか？",
-  "en": ""
+  "en": "Wh-what is it that you want to do?"
  },
  {
   "id": "S_mg_end:632",
@@ -2371,7 +2371,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "…じゃあ、これで５回目だから\\nぼくの!co13マシン!co15あげるね。",
-  "en": ""
+  "en": "...So, that's five times now.\\nI'll give you my !co13machine!co15."
  },
  {
   "id": "S_mg_end:636",
@@ -2394,7 +2394,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "…じゃあ、これで３回目だから\\nぼくの!co13めんこ!co15あげるね。",
-  "en": ""
+  "en": "...So, that's three times now.\\nI'll give you my !co13menko!co15."
  },
  {
   "id": "S_mg_end:642",
@@ -2417,63 +2417,63 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "!co11!かずゆき!!co15も強いみたいだけど…\\nレースは誰がいちばん強いのかな？",
-  "en": ""
+  "en": "!co11!かずゆき!!co15 seems good, too...\\nI wonder who's the best at races?"
  },
  {
   "id": "S_mg_end:648",
   "box": "say",
   "speaker": "!いく!",
   "jp": "!co11!あつし!!co15も強いみたいだけど…\\nすもうは誰がいちばん強いのかな？",
-  "en": ""
+  "en": "!co11!あつし!!co15 seems good, too...\\nI wonder who's the best at sumo?"
  },
  {
   "id": "S_mg_end:650",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ぼく…　!co13めんこ!co15は苦手なんだ。\\n!co11!ひでき!!co15は得意みたいだけど。",
-  "en": ""
+  "en": "I'm... not much good at !co13menko!co15.\\n!co11!ひでき!!co15 seems to be, though."
  },
  {
   "id": "S_mg_end:652",
   "box": "say",
   "speaker": "!いく!",
   "jp": "運が良かったのかな…",
-  "en": ""
+  "en": "I guess I got lucky..."
  },
  {
   "id": "S_mg_end:654",
   "box": "say",
   "speaker": "!いく!",
   "jp": "たしか…　!co11!あつし!!co15は\\n!co13レース!co15が苦手だったと思うよ。",
-  "en": ""
+  "en": "I think... !co11!あつし!!co15\\nwasn't very good at !co13races!co15."
  },
  {
   "id": "S_mg_end:656",
   "box": "say",
   "speaker": "!いく!",
   "jp": "たしか…　!co11!ひでき!!co15は\\n!co13すもう!co15が苦手だったと思うよ。",
-  "en": ""
+  "en": "I think... !co11!ひでき!!co15 wasn't very good at !co13sumo!co15."
  },
  {
   "id": "S_mg_end:658",
   "box": "say",
   "speaker": "!いく!",
   "jp": "たしか…　!co11!よしお!!co15も\\nぼく同じくらいだったと思うよ。",
-  "en": ""
+  "en": "I think... !co11!よしお!!co15 was about as good as me."
  },
  {
   "id": "S_mg_end:660",
   "box": "say",
   "speaker": "!いく!",
   "jp": "ま、こういうときもあるよね。",
-  "en": ""
+  "en": "Oh well... It goes like this sometimes."
  },
  {
   "id": "S_mg_end:662",
   "box": "say",
   "speaker": "!いく!",
   "jp": "あれ、気分が変わったの？",
-  "en": ""
+  "en": "Oh... Did you change your mind?"
  },
  {
   "id": "S_mg_end:664",
@@ -2488,14 +2488,14 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "え～と…　たしかこれで５回目だよね？",
-  "en": ""
+  "en": "Lemme see... That's the fifth time, right?"
  },
  {
   "id": "S_mg_end:668",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…じゃあ、この!co13マシン!co15は\\n!co11!おさむ!!co15にあげるね。",
-  "en": ""
+  "en": "...Okay, !co11!おさむ!!co15, this !co13machine!co15's all yours."
  },
  {
   "id": "S_mg_end:670",
@@ -2518,14 +2518,14 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "え～と…　たしかこれで３回目だよね？",
-  "en": ""
+  "en": "Lemme see... That's the third time, right?"
  },
  {
   "id": "S_mg_end:676",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…じゃあ、この!co13めんこ!co15は\\n!co11!おさむ!!co15にあげるね。",
-  "en": ""
+  "en": "...Okay, !co11!おさむ!!co15, this !co13menko!co15's all yours."
  },
  {
   "id": "S_mg_end:678",
@@ -2548,56 +2548,56 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "まあ、こんなもんかな。",
-  "en": ""
+  "en": "Yep, that's about how it goes!"
  },
  {
   "id": "S_mg_end:684",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "また勝負しようね！",
-  "en": ""
+  "en": "Let's have another match sometime!"
  },
  {
   "id": "S_mg_end:686",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "え～、なんなのよもう！",
-  "en": ""
+  "en": "Hey, what's the big idea!?"
  },
  {
   "id": "S_mg_end:688",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "やるな、!co11!おさむ!!co15！\\nまた今度一緒に遊ぼうな。",
-  "en": ""
+  "en": "Not bad, !co11!おさむ!!co15!\\nLet's play together again sometime."
  },
  {
   "id": "S_mg_end:690",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "はっはっは、父さんの勝ちだな！",
-  "en": ""
+  "en": "Ha ha ha, your dad wins!"
  },
  {
   "id": "S_mg_end:692",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "またいつでも遊んでやるからな！",
-  "en": ""
+  "en": "I'll play with you again anytime, son!"
  },
  {
   "id": "S_mg_end:694",
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "はっはっは、そうか。\\nいつでも相手になってやるぞ。",
-  "en": ""
+  "en": "Ha ha ha, I see. I'll take you on anytime you like."
  },
  {
   "id": "S_mg_end:696",
   "box": "say",
   "speaker": "",
   "jp": "!co13「あそびチャンピオン」のカード!co15が\\nカード画面に追加されました！",
-  "en": ""
+  "en": "The !co13\"Play Champion\" card!co15\\nwas added to the card screen!"
  },
  {
   "id": "S_mg_end:698",

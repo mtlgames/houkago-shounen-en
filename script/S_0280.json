@@ -372,140 +372,140 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "はぁ…　はぁ…",
-  "en": ""
+  "en": "Haah... Haah..."
  },
  {
   "id": "S_0280:96",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ねぇねぇ…\\nいいアイデアがあるんだけど…",
-  "en": ""
+  "en": "Hey, guuuys... I've got a good idea..."
  },
  {
   "id": "S_0280:98",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なんだい？",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "S_0280:100",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "すこし休んでかない？\\nちかれたび～…。",
-  "en": ""
+  "en": "Can't we take a little rest?\\nI'm plumb tuckered..."
  },
  {
   "id": "S_0280:102",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なんだよぉー\\nまだ登りだしたばっかじゃないか。",
-  "en": ""
+  "en": "Aw, come on! We only just started climbing!"
  },
  {
   "id": "S_0280:104",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "だから食いすぎるなって\\n言ったんだよ。",
-  "en": ""
+  "en": "That's why I toldja not to stuff yourself."
  },
  {
   "id": "S_0280:106",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ふぅふぅー…。\\nだって…た、体力つけないとって…。",
-  "en": ""
+  "en": "Phew, phew... But...\\nI needed to b-build up my stamina..."
  },
  {
   "id": "S_0280:108",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!よしお!!co15がんばれ！",
-  "en": ""
+  "en": "Come on, !co11!よしお!!co15!"
  },
  {
   "id": "S_0280:110",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "まだへたばるのは早いぞ！",
-  "en": ""
+  "en": "It's too early to be conkin' out!"
  },
  {
   "id": "S_0280:112",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "がんばるけど…\\nけど…",
-  "en": ""
+  "en": "I'm tryyying, but... but..."
  },
  {
   "id": "S_0280:114",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ふう…ふう…",
-  "en": ""
+  "en": "Phew... Phew..."
  },
  {
   "id": "S_0280:116",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "これでも、!co11!よしお!!co15に合わせて\\nゆっくり登ってるんだぜぇ。",
-  "en": ""
+  "en": "We're already climbing slow,\\njust for you, !co11!よしお!!co15!"
  },
  {
   "id": "S_0280:118",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "はぁ…　はぁ…\\nそんなこと言ったって",
-  "en": ""
+  "en": "Haah... Haah... That's easy for you to say..."
  },
  {
   "id": "S_0280:120",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!あつし!!co15とぼくは…\\nちがうんだってば…",
-  "en": ""
+  "en": "!co11!あつし!!co15, you and me... we're not the saaame..."
  },
  {
   "id": "S_0280:122",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "はぁ…ふう…",
-  "en": ""
+  "en": "Haah... Phew..."
  },
  {
   "id": "S_0280:124",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "おてんとさん、まだ沈むなよ！",
-  "en": ""
+  "en": "Hey, Mr. Sun! Don't you set on us yet!"
  },
  {
   "id": "S_0280:126",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!よしお!!co15、がんばれよ！",
-  "en": ""
+  "en": "Hang in there, !co11!よしお!!co15!"
  },
  {
   "id": "S_0280:128",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "はぁ…!wa015はぁ…!wa015\\nうん…　!wa030がんばってるよ…　!wa015はぁ…",
-  "en": ""
+  "en": "Haah...!wa015 Haah...!wa015 Yeah...\\n!wa030I'm hanging in there... !wa015Haah..."
  },
  {
   "id": "S_0280.ws:fb4",
   "box": "choice",
   "jp": "よっちゃん、大丈夫？",
   "ptr": "6a0e",
-  "en": ""
+  "en": "Yocchan, are you okay?"
  },
  {
   "id": "S_0280.ws:fca",
   "box": "choice",
   "jp": "よっちゃん、がんばって！",
   "ptr": "6a10",
-  "en": ""
+  "en": "You can do it, Yocchan!"
  },
  {
   "id": "S_0280:130",
@@ -520,140 +520,140 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "はぁ…はぁ…　!wa015だ、大丈夫…\\n今日は、がんばるから…　!wa015はぁ…",
-  "en": ""
+  "en": "Haah... Haah... !wa015I-I'm okay...\\nI'm gonna do my best today... !wa015Haah..."
  },
  {
   "id": "S_0280:134",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!よしお!!co15、がんばって！",
-  "en": ""
+  "en": "You can do it, !co11!よしお!!co15!"
  },
  {
   "id": "S_0280:136",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "う、うん！",
-  "en": ""
+  "en": "Y-yeah!"
  },
  {
   "id": "S_0280:138",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…!co11!おさむ!!co15と一緒だから\\nがんばる…　!wa015はぁはぁ…",
-  "en": ""
+  "en": "...I'm with you, !co11!おさむ!!co15,\\nso I'll try... !wa015Haah, haah..."
  },
  {
   "id": "S_0280:140",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なあ、ここ…　あやしくないか？",
-  "en": ""
+  "en": "Hey, this spot... Doesn't it look fishy?"
  },
  {
   "id": "S_0280:142",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "よし、じゃ、きっとこの奥だ。",
-  "en": ""
+  "en": "Okay, then it's gotta be back in here."
  },
  {
   "id": "S_0280:144",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…　この奥は行ったことないね…",
-  "en": ""
+  "en": "Yeah... We've never been past this point..."
  },
  {
   "id": "S_0280:146",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ね、ねえ～！\\n「立入禁止」って書いてあるよ。",
-  "en": ""
+  "en": "H-hey, guuuys! It says \"Keep Out\"!"
  },
  {
   "id": "S_0280:148",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "まずいまずい、早く帰ろう！ ",
-  "en": ""
+  "en": "This is bad, this is bad! Let's go home, quick!"
  },
  {
   "id": "S_0280:150",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、勝手に入ったら\\n怒られちゃうかな～？",
-  "en": ""
+  "en": "Hmm, would we get scolded if we just went in?"
  },
  {
   "id": "S_0280:152",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "誰にだよ？",
-  "en": ""
+  "en": "Scolded? Who by?"
  },
  {
   "id": "S_0280.ws:1008",
   "box": "choice",
   "jp": "トンネルを作った人に",
   "ptr": "6a62",
-  "en": ""
+  "en": "The people who built the tunnel"
  },
  {
   "id": "S_0280.ws:101e",
   "box": "choice",
   "jp": "幽霊に",
   "ptr": "6a64",
-  "en": ""
+  "en": "A ghost"
  },
  {
   "id": "S_0280:154",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co12トンネル!co15を作った人とか？",
-  "en": ""
+  "en": "Like, the people who built the !co12tunnel!co15?"
  },
  {
   "id": "S_0280:156",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そんな人、もう生きてないんじゃない？\\nそれに、誰も見てないし…。",
-  "en": ""
+  "en": "They can't still be alive, can they?\\nBesides, nobody's looking..."
  },
  {
   "id": "S_0280:158",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ううう、でも!co12トンネル!co15を作った人の\\n幽霊が見てるかも知れないし…。",
-  "en": ""
+  "en": "Ohhh, but the ghosts of the people\\nwho built the !co12tunnel!co15 might be looking..."
  },
  {
   "id": "S_0280:160",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへっ、そいつはおもしろいかも。\\nとにかく、入ってみようぜ。",
-  "en": ""
+  "en": "Heheh, now that could be fun.\\nAnyhow, let's go on in."
  },
  {
   "id": "S_0280:162",
   "box": "say",
   "speaker": "３人",
   "jp": "おー！",
-  "en": ""
+  "en": "Yeah!"
  },
  {
   "id": "S_0280:164",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ま…　まってよ～。",
-  "en": ""
+  "en": "W-wait for meee!"
  },
  {
   "id": "S_0280:166",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、ほら。!co11!まこと!!co15が\\n言ってた幽霊に…",
-  "en": ""
+  "en": "Oh, you know. That ghost\\n!co11!まこと!!co15 talked about..."
  },
  {
   "id": "S_0280:168",
@@ -676,119 +676,119 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼぼぼ、ぼく帰ろうかな…！",
-  "en": ""
+  "en": "M-m-maybe I'll go home...!"
  },
  {
   "id": "S_0280:174",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "お、おい…　!co11!おさむ!!co15が\\n変なこと言うから！",
-  "en": ""
+  "en": "H-hey...! It's 'cause you went and\\nsaid somethin' weird, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0280:176",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、だって…。",
-  "en": ""
+  "en": "Oh, but..."
  },
  {
   "id": "S_0280:178",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あんなの迷信だよ、!co11!よしお!!co15\\n幽霊なんているわけないだろう…。",
-  "en": ""
+  "en": "That's just superstition, !co11!よしお!!co15.\\nThere's no such thing as ghosts..."
  },
  {
   "id": "S_0280:180",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "だって、!co11!まこと!!co15が…",
-  "en": ""
+  "en": "But !co11!まこと!!co15 saaaid..."
  },
  {
   "id": "S_0280:182",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "バカだなぁ、あいつは\\n小説家志望なんだぜ。",
-  "en": ""
+  "en": "You dope, she's the one\\nwho wants to be a novelist!"
  },
  {
   "id": "S_0280:184",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "どうせ、作り話だよ。\\nな、!co11!おさむ!!co15？",
-  "en": ""
+  "en": "She just made it up, I'm tellin' ya.\\nRight, !co11!おさむ!!co15?"
  },
  {
   "id": "S_0280:186",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん…。だと、いいんだけど…。",
-  "en": ""
+  "en": "Y-yeah... I hope so, anyway..."
  },
  {
   "id": "S_0280:188",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ほらまた、そういう…。",
-  "en": ""
+  "en": "See, there you go agaaain..."
  },
  {
   "id": "S_0280:190",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あれ？　こっちでいいのか？",
-  "en": ""
+  "en": "Huh? Is this the right way?"
  },
  {
   "id": "S_0280:192",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ねぇ…　やっぱり帰ろうよ…",
-  "en": ""
+  "en": "Hey... Let's just go hooome..."
  },
  {
   "id": "S_0280:194",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "何言ってんだよ。\\nこれからがおもしろいんじゃないか！",
-  "en": ""
+  "en": "Whaddaya talkin' about?\\nThis is where it gets good!"
  },
  {
   "id": "S_0280:196",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "だ、だって\\n何かあったらどうするんだよ…",
-  "en": ""
+  "en": "B-but what'll we do if something haaappens...?"
  },
  {
   "id": "S_0280:198",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "何もないから大丈夫だって！！",
-  "en": ""
+  "en": "Nothin's gonna happen, so quit worryin'!!"
  },
  {
   "id": "S_0280:200",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ねぇ！　なんか先にあるよ！",
-  "en": ""
+  "en": "Hey! There's something up ahead!"
  },
  {
   "id": "S_0280:202",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あ！　ほんとだ！！",
-  "en": ""
+  "en": "Oh! You're right!!"
  },
  {
   "id": "S_0280:204",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そういやこの山でも、よく遊んだな。",
-  "en": ""
+  "en": "Come to think of it, we sure\\nplayed on this hill a lot, too."
  },
  {
   "id": "S_0280:206",
@@ -803,49 +803,49 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "虫取りだろ？　…川で釣りもしたなぁ。",
-  "en": ""
+  "en": "Catching bugs, right?\\n...And we went fishing in the river, too."
  },
  {
   "id": "S_0280:210",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あ、!co11!おさむ!!co15\\nセミに、おしっこかけられたよね？",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15, remember when\\nthat cicada peed on you?"
  },
  {
   "id": "S_0280:212",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "たっくさん！",
-  "en": ""
+  "en": "A whooole lot!"
  },
  {
   "id": "S_0280:214",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ええ？\\nそ、そんな、ちょびっとだよ。",
-  "en": ""
+  "en": "What? N-no, it was just a teeny bit!"
  },
  {
   "id": "S_0280:216",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ちょびっと。\\nちゃんと、つかまえてたし！",
-  "en": ""
+  "en": "A teeny bit. And I did catch it!"
  },
  {
   "id": "S_0280:218",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そうだっけ？",
-  "en": ""
+  "en": "Did you?"
  },
  {
   "id": "S_0280:220",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "なんだよ、!co11!あつし!!co15まで～。",
-  "en": ""
+  "en": "Aw, not you too, !co11!あつし!!co15!"
  },
  {
   "id": "S_0280:222",
@@ -860,21 +860,21 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "はぁ…　!wa015はぁ…",
-  "en": ""
+  "en": "Haah... !wa015Haah..."
  },
  {
   "id": "S_0280:226",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!よしお!!co15、大丈夫か！",
-  "en": ""
+  "en": "!co11!よしお!!co15, you okay!?"
  },
  {
   "id": "S_0280:228",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "う…　!wa015うん！　…平気！\\n!co11!たつや!!co15…　!wa030元気に…",
-  "en": ""
+  "en": "Y... !wa015Yeah! ...I'm fine!\\n!co11!たつや!!co15... !wa030Please get well..."
  },
  {
   "id": "S_0280.ws:11c6",
@@ -888,21 +888,21 @@
   "box": "say",
   "speaker": "",
   "jp": "　こっち：千願神社　　あっち：山頂",
-  "en": ""
+  "en": "This way: Sengan Shrine   That way: Summit"
  },
  {
   "id": "S_0280:232",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あれ？　裏に何か書いてある。",
-  "en": ""
+  "en": "...Huh? There's something written on the back."
  },
  {
   "id": "S_0280:234",
   "box": "say",
   "speaker": "",
   "jp": "　　　　　　　バーカ",
-  "en": ""
+  "en": "DUMMY!"
  },
  {
   "id": "S_0280:236",
@@ -916,63 +916,63 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ん？　よく見たら、何か書いてある…",
-  "en": ""
+  "en": "...Hm? If you look close,\\nthere's something written here..."
  },
  {
   "id": "S_0280:240",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、うすくて分かんないけど\\n「あいあいがさ」なのかな…？",
-  "en": ""
+  "en": "Hmm, it's too faint to tell, but is it\\na couple under a \"love umbrella\"...?"
  },
  {
   "id": "S_0280:242",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あれ？　下の方に何か書いてある。",
-  "en": ""
+  "en": "...Huh? There's something\\nwritten down at the bottom."
  },
  {
   "id": "S_0280:244",
   "box": "say",
   "speaker": "",
   "jp": "　　　おてんと参り１００回目！",
-  "en": ""
+  "en": "Sun Pilgrimage, 100th time!"
  },
  {
   "id": "S_0280:246",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ…！　すごいや！\\n誰が書いたんだろ…？",
-  "en": ""
+  "en": "Whoa...! That's amazing!\\nI wonder who wrote it...?"
  },
  {
   "id": "S_0280:248",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "「立ち入り禁止」って書いてある…",
-  "en": ""
+  "en": "It says \"Keep Out\"..."
  },
  {
   "id": "S_0280:250",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "この先に何があるんだろ？",
-  "en": ""
+  "en": "I wonder what's up ahead."
  },
  {
   "id": "S_0280:252",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "きっとこの奥に、宝の山が…",
-  "en": ""
+  "en": "I bet there's a mountain\\nof treasure back there..."
  },
  {
   "id": "S_0280:254",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…へへへ、なーんてね！",
-  "en": ""
+  "en": "...Heh heh heh, just kidding!"
  },
  {
   "id": "S_0280:256",
@@ -995,14 +995,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "トンネル…",
-  "en": ""
+  "en": "The tunnel..."
  },
  {
   "id": "S_0280:262",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ちょっと行ってみようかな。",
-  "en": ""
+  "en": "Maybe I'll go have a look."
  },
  {
   "id": "S_0280:264",

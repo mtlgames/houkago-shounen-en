@@ -372,105 +372,105 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…あっ！　!co11!おさむ!!co15…！！",
-  "en": ""
+  "en": "...Ah! !co11!おさむ!!co15...!!"
  },
  {
   "id": "S_HEvent08:96",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "そ、それは…　もしかして\\n博覧会の!co13記念切手!co15では…？",
-  "en": ""
+  "en": "Th-that is... Could it be a\\n!co13commemorative stamp!co15 from the Expo...?"
  },
  {
   "id": "S_HEvent08:98",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　この切手のこと？",
-  "en": ""
+  "en": "Huh? You mean this stamp?"
  },
  {
   "id": "S_HEvent08:100",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "や、やはりそうです…！",
-  "en": ""
+  "en": "I-I knew it...!"
  },
  {
   "id": "S_HEvent08:102",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "その切手は、数年前の博覧会のときに\\n記念として１００枚だけ作られた",
-  "en": ""
+  "en": "Only 100 of those stamps were made,\\nto commemorate the Expo a few years ago."
  },
  {
   "id": "S_HEvent08:104",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "とってもめずらしいものなんです！",
-  "en": ""
+  "en": "It is an extremely rare item!"
  },
  {
   "id": "S_HEvent08:106",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "な、なぜ!co11!おさむ!!co15が…？",
-  "en": ""
+  "en": "Wh-why do you have it, !co11!おさむ!!co15...?"
  },
  {
   "id": "S_HEvent08:108",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　!co12あられ屋!co15の前で拾ったんだけど。",
-  "en": ""
+  "en": "Huh? I just picked it up in front of !co12Arareya!co15."
  },
  {
   "id": "S_HEvent08:110",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あ、!co12あられ屋!co15の前に！？\\nそれはラッキーでしたね…",
-  "en": ""
+  "en": "I-in front of !co12Arareya!co15!?\\nThat was a stroke of luck..."
  },
  {
   "id": "S_HEvent08:112",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "……この切手、あげようか？",
-  "en": ""
+  "en": "......Do you want this stamp?"
  },
  {
   "id": "S_HEvent08:114",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼぼぼ、ぼくにくれるんですかー！？",
-  "en": ""
+  "en": "Y-y-you are giving it to me!?"
  },
  {
   "id": "S_HEvent08:116",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、ボクは別にいらないし。",
-  "en": ""
+  "en": "Yeah, I don't really need it."
  },
  {
   "id": "S_HEvent08:118",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あ、ありがとう…!co11!おさむ!!co15！！\\nこの恩は一生忘れません！",
-  "en": ""
+  "en": "Th-thank you... !co11!おさむ!!co15!!\\nI will never forget this kindness!"
  },
  {
   "id": "S_HEvent08:120",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…大げさだなあ。",
-  "en": ""
+  "en": "...Don't you think that's a bit much?"
  },
  {
   "id": "S_HEvent08:122",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "代わりと言ってはなんですが\\n!co11!おさむ!!co15にこれをあげます！",
-  "en": ""
+  "en": "It is not much in return,\\nbut please take this, !co11!おさむ!!co15!"
  },
  {
   "id": "S_HEvent08:124",
@@ -493,49 +493,49 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "一生大切にします！",
-  "en": ""
+  "en": "I will treasure it all my life!"
  },
  {
   "id": "S_HEvent08:130",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "おや。\\n!co11!おさむ!!co15じゃないですか。",
-  "en": ""
+  "en": "Oh? If it is not !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent08:132",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼくに何か用ですか…？",
-  "en": ""
+  "en": "Do you have some business with me...?"
  },
  {
   "id": "S_HEvent08:134",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっと…",
-  "en": ""
+  "en": "Um..."
  },
  {
   "id": "S_HEvent08:136",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…いや、待ってくださいよ！",
-  "en": ""
+  "en": "...No, please wait!"
  },
  {
   "id": "S_HEvent08:138",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15が話したいことを\\n推理して見せます！",
-  "en": ""
+  "en": "I shall deduce what you wish\\nto talk about, !co11!おさむ!!co15!"
  },
  {
   "id": "S_HEvent08:140",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "むむむ…",
-  "en": ""
+  "en": "Hmmmmm..."
  },
  {
   "id": "S_HEvent08:142",
@@ -550,21 +550,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（う～ん、!co11!ともひろ!!co15って\\n　変なやつだなぁ…）",
-  "en": ""
+  "en": "(Hmm, !co11!ともひろ!!co15's kind of a strange guy...)"
  },
  {
   "id": "S_HEvent08:146",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "さては…　!wa030「特に用事はない」ですね？",
-  "en": ""
+  "en": "I have it... !wa030\"Nothing in particular.\" Am I right?"
  },
  {
   "id": "S_HEvent08:148",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15。\\nちょっといいですか？",
-  "en": ""
+  "en": "!co11!おさむ!!co15. May I have a moment?"
  },
  {
   "id": "S_HEvent08:150",
@@ -579,35 +579,35 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼく、!co11!まこと!!co15と\\n図書館でよく会うんですけど…",
-  "en": ""
+  "en": "I often run into !co11!まこと!!co15\\nat the library, and..."
  },
  {
   "id": "S_HEvent08:154",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "彼女、ヘンな本ばっかり\\n読んでるみたいなんですよ…",
-  "en": ""
+  "en": "She seems to read nothing\\nbut strange books..."
  },
  {
   "id": "S_HEvent08:156",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ヘンな本？",
-  "en": ""
+  "en": "Strange books?"
  },
  {
   "id": "S_HEvent08:158",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ええ…、魔術だとか神秘だとか…",
-  "en": ""
+  "en": "Yes... Books on magic, the occult, and so on..."
  },
  {
   "id": "S_HEvent08:160",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ちょっとヘンでしょ？",
-  "en": ""
+  "en": "It is a bit strange, is it not?"
  },
  {
   "id": "S_HEvent08:162",
@@ -622,7 +622,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "これからは科学の時代ですよね！",
-  "en": ""
+  "en": "From now on, it is the age of science!"
  },
  {
   "id": "S_HEvent08:166",
@@ -637,28 +637,28 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "「天才は１％のひらめきと\\n　　　　　９９％の努力である！！」",
-  "en": ""
+  "en": "\"Genius is 1% inspiration and\\n     99% perspiration!!\""
  },
  {
   "id": "S_HEvent08:170",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "わ！　いきなりどうしたの？",
-  "en": ""
+  "en": "Whoa! Where did that come from?"
  },
  {
   "id": "S_HEvent08:172",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ふぅ…",
-  "en": ""
+  "en": "Phew..."
  },
  {
   "id": "S_HEvent08:174",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "自分の力に限界を感じたとき、この\\n言葉を思い出すと元気が出るんです。",
-  "en": ""
+  "en": "When I feel I have reached my limits,\\nthose words give me new strength."
  },
  {
   "id": "S_HEvent08:176",
@@ -673,7 +673,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "もういっちょ！",
-  "en": ""
+  "en": "Once more!"
  },
  {
   "id": "S_HEvent08:180",
@@ -688,161 +688,161 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "夕方になると…　!wa030どこからともなく\\n聞こえてくる、とうふ屋のラッパ…",
-  "en": ""
+  "en": "When evening falls... !wa030the tofu seller's\\nhorn is heard from out of nowhere..."
  },
  {
   "id": "S_HEvent08:184",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "しかし、その姿を見たものはいない…!wa030\\nみすてりぃですね…",
-  "en": ""
+  "en": "Yet no one has ever seen him...\\n!wa030It is a myyystery..."
  },
  {
   "id": "S_HEvent08:186",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…!co13ガチャだま!co15に入ってないめずらしい\\nスーパーカー消しゴムがある…",
-  "en": ""
+  "en": "...There is a rare supercar eraser\\nthat is not in the !co13capsule toys!co15..."
  },
  {
   "id": "S_HEvent08:188",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "と、いうウワサを聞いたのですが…",
-  "en": ""
+  "en": "Or so I have heard. It is only a rumor..."
  },
  {
   "id": "S_HEvent08:190",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼくは実際に、この目で見たものしか\\n信じませんよ…",
-  "en": ""
+  "en": "I believe only in what I have\\nseen with my own eyes..."
  },
  {
   "id": "S_HEvent08:192",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!ともひろ!!co15、何やってるの？",
-  "en": ""
+  "en": "What are you doing, !co11!ともひろ!!co15?"
  },
  {
   "id": "S_HEvent08:194",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ども、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Good day, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent08:196",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ちょっと、考えごとをしてたんです。",
-  "en": ""
+  "en": "I was just doing a little thinking."
  },
  {
   "id": "S_HEvent08:198",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…え？　!wa020だったら、家でおちついて\\n考えればいいのに。",
-  "en": ""
+  "en": "...Huh? !wa020Why don't you go home\\nand think there, where it's quiet?"
  },
  {
   "id": "S_HEvent08:200",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ふふふ…\\nシロウトですねぇ!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Heh heh heh...\\nYou are such an amateur, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent08:202",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "こうして外にいるほうが、いい考えが\\n浮かぶこともあるんですよ。",
-  "en": ""
+  "en": "Sometimes one gets better\\nideas by being outdoors like this."
  },
  {
   "id": "S_HEvent08:204",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "たとえば、目や耳から入ってくる情報は\\n外のほうが、あっとうてきに…",
-  "en": ""
+  "en": "For example, the information entering\\nour eyes and ears outdoors is by far..."
  },
  {
   "id": "S_HEvent08:206",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ！　!wa030じゃ、ボクはこのへんで…",
-  "en": ""
+  "en": "Oh! !wa030Well, I'd better get going..."
  },
  {
   "id": "S_HEvent08:208",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…そうですか？\\nここからがいいところなんですが…",
-  "en": ""
+  "en": "...Is that so? I was just\\ngetting to the good part..."
  },
  {
   "id": "S_HEvent08:210",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "おや、やっぱりぼくの話に興味が？",
-  "en": ""
+  "en": "Oh? So my talk does interest you after all?"
  },
  {
   "id": "S_HEvent08:212",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ううむ…",
-  "en": ""
+  "en": "Hmmm..."
  },
  {
   "id": "S_HEvent08:214",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!まこと!!co15の言ってることは\\n科学的なコンキョが無い…",
-  "en": ""
+  "en": "What !co11!まこと!!co15 says\\nhas no scientific basis..."
  },
  {
   "id": "S_HEvent08:216",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "なのに、ヘンな迫力がある…!wa030\\nなぜだ…",
-  "en": ""
+  "en": "And yet it is strangely compelling...\\n!wa030Why is that...?"
  },
  {
   "id": "S_HEvent08:218",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!まこと!!co15って…\\n　言い方がこわいからなぁ…）",
-  "en": ""
+  "en": "(It's just the scary way\\n!co11!まこと!!co15 says things...)"
  },
  {
   "id": "S_HEvent08:220",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "おや、!co11!おさむ!!co15。\\n心なしか元気がないようですが？",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15.\\nYou seem somewhat downhearted?"
  },
  {
   "id": "S_HEvent08:222",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…、ちょっとね…",
-  "en": ""
+  "en": "Yeah... A little..."
  },
  {
   "id": "S_HEvent08:224",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "待ってください！",
-  "en": ""
+  "en": "Please wait!"
  },
  {
   "id": "S_HEvent08:226",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "その先は、ぼくが推理してみましょう！",
-  "en": ""
+  "en": "Allow me to deduce the rest!"
  },
  {
   "id": "S_HEvent08:228",
@@ -857,14 +857,14 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "む!wa010む!wa010む!wa010む…",
-  "en": ""
+  "en": "Hm!wa010 hm!wa010 hm!wa010 hm..."
  },
  {
   "id": "S_HEvent08:232",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "わからない…\\n謎は深まるばかりだ…",
-  "en": ""
+  "en": "I do not know... The mystery only deepens..."
  },
  {
   "id": "S_HEvent08:234",
@@ -879,35 +879,35 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ど、ども…",
-  "en": ""
+  "en": "G-good day..."
  },
  {
   "id": "S_HEvent08:238",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "……ふむ、今日は調子が\\nわるそうですね。",
-  "en": ""
+  "en": "......Hmm, you seem to be out of sorts today."
  },
  {
   "id": "S_HEvent08:240",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15ちって\\n!co12あられ屋!co15が近くていいですよね。",
-  "en": ""
+  "en": "It must be nice to live so\\nclose to !co12Arareya!co15, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent08:242",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼくんち、!co12学校!co15の反対側だからなあ…",
-  "en": ""
+  "en": "My house is on the opposite\\nside of the !co12school!co15..."
  },
  {
   "id": "S_HEvent08:244",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "まったく、ひどい話ですよ…",
-  "en": ""
+  "en": "Honestly, it is just terrible..."
  },
  {
   "id": "S_HEvent08:246",
@@ -922,77 +922,77 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "この前!co11!かずゆき!!co15に教科書\\n貸してあげたら…",
-  "en": ""
+  "en": "The other day, I lent\\n!co11!かずゆき!!co15 my textbook, and..."
  },
  {
   "id": "S_HEvent08:250",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "かえってきたときには\\nラクガキだらけになってたんです…",
-  "en": ""
+  "en": "When it came back to me,\\nit was covered in scribbles..."
  },
  {
   "id": "S_HEvent08:252",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ～…",
-  "en": ""
+  "en": "Ohhh..."
  },
  {
   "id": "S_HEvent08:254",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "もう二度と！　!wa030!co11!かずゆき!!co15に\\n教科書は貸しません！",
-  "en": ""
+  "en": "Never again! !wa030I will never lend\\n!co11!かずゆき!!co15 a textbook again!"
  },
  {
   "id": "S_HEvent08:256",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ねえ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Say, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent08:258",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "２１世紀になったら、どんな\\n世界になってると思いますか？",
-  "en": ""
+  "en": "What do you think the world\\nwill be like in the 21st century?"
  },
  {
   "id": "S_HEvent08:260",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "２１世紀…？",
-  "en": ""
+  "en": "The 21st century...?"
  },
  {
   "id": "S_HEvent08:262",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ええ！　!wa030…きっと色んな発明が進んで",
-  "en": ""
+  "en": "Yes! !wa030...There will surely be\\nall kinds of new inventions."
  },
  {
   "id": "S_HEvent08:264",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "テレビ電話とか、空飛ぶ車とか\\n夢じゃなくなってるんですよ！",
-  "en": ""
+  "en": "Videophones, flying cars...\\nThey will no longer be just a dream!"
  },
  {
   "id": "S_HEvent08:266",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あ～、早く２１世紀にならないかな～…",
-  "en": ""
+  "en": "Ahh, if only the 21st century\\nwould hurry up and come..."
  },
  {
   "id": "S_HEvent08:268",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "２１世紀かあ…",
-  "en": ""
+  "en": "The 21st century, huh...?"
  },
  {
   "id": "S_HEvent08:270",
@@ -1007,210 +1007,210 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あ、!co11!おさむ!!co15！\\n聞いてくださいよ～。",
-  "en": ""
+  "en": "Ah, !co11!おさむ!!co15! Please, you must hear this."
  },
  {
   "id": "S_HEvent08:274",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!ともひろ!!co15！　どうしたの？",
-  "en": ""
+  "en": "!co11!ともひろ!!co15! What's wrong?"
  },
  {
   "id": "S_HEvent08:276",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "この前、図書館で\\n推理小説を借りたんですが",
-  "en": ""
+  "en": "I borrowed a mystery novel from\\nthe library the other day, and..."
  },
  {
   "id": "S_HEvent08:278",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "途中のページに、犯人の名前が\\n書いてあったんですよ！",
-  "en": ""
+  "en": "Someone had written the culprit's\\nname on a page in the middle!"
  },
  {
   "id": "S_HEvent08:280",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うわぁ…",
-  "en": ""
+  "en": "Ouch..."
  },
  {
   "id": "S_HEvent08:282",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ひどい話でしょう？",
-  "en": ""
+  "en": "Is that not terrible?"
  },
  {
   "id": "S_HEvent08:284",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "まったく、犯人を推理するという\\n楽しみをうばうなんて～！",
-  "en": ""
+  "en": "Honestly, to rob me of the\\njoy of deducing the culprit!"
  },
  {
   "id": "S_HEvent08:286",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "どこのどいつですか～！",
-  "en": ""
+  "en": "Who in the world would do that!?"
  },
  {
   "id": "S_HEvent08:288",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "イタズラにも、ほどがありますよ！",
-  "en": ""
+  "en": "There are limits, even for a prank!"
  },
  {
   "id": "S_HEvent08:290",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…最近、スパイ手帳とやらが\\n人気みたいですが…",
-  "en": ""
+  "en": "...It seems a thing called the Spy\\nNotebook is popular of late..."
  },
  {
   "id": "S_HEvent08:292",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "スパイより、だんぜん探偵ですよね！",
-  "en": ""
+  "en": "But detectives are far better than spies!"
  },
  {
   "id": "S_HEvent08:294",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "この前、テレビで\\nホラー特集をやってましたが…",
-  "en": ""
+  "en": "There was a horror special\\non television the other day..."
  },
  {
   "id": "S_HEvent08:296",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あんなものは、ウソっぱちです！",
-  "en": ""
+  "en": "Such things are pure humbug!"
  },
  {
   "id": "S_HEvent08:298",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "だって、科学じゃ\\n証明できないんですよ？",
-  "en": ""
+  "en": "After all, science cannot prove them, can it?"
  },
  {
   "id": "S_HEvent08:300",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "……べ、別に\\n怖くて言ってるわけじゃ…",
-  "en": ""
+  "en": "......I-it is not as if I am saying\\nthis because I am scared..."
  },
  {
   "id": "S_HEvent08:302",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!ひでき!!co15が、となり町で\\nバイオリンを習ってるそうですが…",
-  "en": ""
+  "en": "I hear that !co11!ひでき!!co15 is learning\\nthe violin in the next town..."
  },
  {
   "id": "S_HEvent08:304",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "音楽は、脳にもいいらしいですね…",
-  "en": ""
+  "en": "They say music is good for the brain too..."
  },
  {
   "id": "S_HEvent08:306",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼくもやってみようかな？",
-  "en": ""
+  "en": "Perhaps I should try it as well?"
  },
  {
   "id": "S_HEvent08:308",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…この前、ふと\\nいいアイデアが思い浮かんだので",
-  "en": ""
+  "en": "...The other day, a good\\nidea suddenly came to me."
  },
  {
   "id": "S_HEvent08:310",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "急いでカベにメモしてたら…",
-  "en": ""
+  "en": "I was hurriedly noting it\\ndown on a wall, when..."
  },
  {
   "id": "S_HEvent08:312",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ラクガキするな！　って\\n怒られちゃいました…",
-  "en": ""
+  "en": "\"No scribbling!\"\\nI was told, and got a scolding..."
  },
  {
   "id": "S_HEvent08:314",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ラクガキなんかじゃないのに…",
-  "en": ""
+  "en": "But it was not a scribble at all..."
  },
  {
   "id": "S_HEvent08:316",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "もうすぐ夏ですねぇ…",
-  "en": ""
+  "en": "It will soon be summer..."
  },
  {
   "id": "S_HEvent08:318",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "とくに意味は無いですけど…",
-  "en": ""
+  "en": "Not that I mean anything\\nin particular by that..."
  },
  {
   "id": "S_HEvent08:320",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "おや、!co11!おさむ!!co15。\\n元気になったようですね。",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15.\\nYou appear to have recovered."
  },
  {
   "id": "S_HEvent08:322",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、おかげさまで。",
-  "en": ""
+  "en": "Yeah, thanks to you."
  },
  {
   "id": "S_HEvent08:324",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…ひじょうに残念です。",
-  "en": ""
+  "en": "...That is most unfortunate."
  },
  {
   "id": "S_HEvent08:326",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ…！？　な、なんで？",
-  "en": ""
+  "en": "Huh...!? Wh-why?"
  },
  {
   "id": "S_HEvent08:328",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼくの推理で!co11!おさむ!!co15の\\n悩みを解決したかったのですが…",
-  "en": ""
+  "en": "I wanted to solve your troubles with\\nmy deductions, !co11!おさむ!!co15, but..."
  },
  {
   "id": "S_HEvent08:330",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "けっきょく、何もできませんでした…",
-  "en": ""
+  "en": "In the end, I was not able to do anything..."
  },
  {
   "id": "S_HEvent08:332",
@@ -1225,63 +1225,63 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "まあ、何はともあれ!co11!おさむ!!co15が\\n元気になってよかったです。",
-  "en": ""
+  "en": "Well, in any case, I am glad you\\nare feeling better, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent08:336",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "人間、落ち込むと\\nなんでも悪いほうへ考えちゃって",
-  "en": ""
+  "en": "When people are downhearted,\\nthey see the bad side of everything,"
  },
  {
   "id": "S_HEvent08:338",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ろくなことないですよね。",
-  "en": ""
+  "en": "and nothing good ever comes of that."
  },
  {
   "id": "S_HEvent08:340",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "最近…　!co11!いく!!co15\\n学校に来ませんねぇ…",
-  "en": ""
+  "en": "!co11!いく!!co15... has not been\\ncoming to school lately..."
  },
  {
   "id": "S_HEvent08:342",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!いく!!co15、大丈夫でしょうか…\\n心配です。",
-  "en": ""
+  "en": "I wonder if !co11!いく!!co15 is all right... I am worried."
  },
  {
   "id": "S_HEvent08:344",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15が\\n転校してしまうなんて…",
-  "en": ""
+  "en": "To think that !co11!おさむ!!co15 is\\ngoing to change schools..."
  },
  {
   "id": "S_HEvent08:346",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "まったく信じられませんよ…",
-  "en": ""
+  "en": "I simply cannot believe it..."
  },
  {
   "id": "S_HEvent08:348",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15が転校という展開は…",
-  "en": ""
+  "en": "!co11!おさむ!!co15 changing schools...\\nThat was a twist in the plot..."
  },
  {
   "id": "S_HEvent08:350",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼくの推理力をもってしても\\n読めませんでしたよ…",
-  "en": ""
+  "en": "Even with my powers of deduction,\\nI did not see it coming..."
  },
  {
   "id": "S_HEvent08:352",
@@ -1296,63 +1296,63 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "体そうの選手って、すごいですよね。",
-  "en": ""
+  "en": "Gymnasts are amazing, are they not?"
  },
  {
   "id": "S_HEvent08:356",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "この鉄棒を、あんなに軽々と\\nグルグル回っちゃうんですから。",
-  "en": ""
+  "en": "They spin round and round\\nthis bar as if it were nothing."
  },
  {
   "id": "S_HEvent08:358",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "いったい、どんなもの\\n食べてるんだろう…",
-  "en": ""
+  "en": "What in the world do they eat...?"
  },
  {
   "id": "S_HEvent08:360",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "やや、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Why, hello, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent08:362",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "今日も、!co11!あつし!!co15たちと\\n遊びに行くんですか？",
-  "en": ""
+  "en": "Are you going to play with !co11!あつし!!co15\\nand the others again today?"
  },
  {
   "id": "S_HEvent08:364",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あ、!co11!おさむ!!co15！",
-  "en": ""
+  "en": "Ah, !co11!おさむ!!co15!"
  },
  {
   "id": "S_HEvent08:366",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "さっき、学校のほうに\\n空飛ぶ円盤が見えませんでしたか？",
-  "en": ""
+  "en": "Did you not see a flying saucer\\njust now, over by the school?"
  },
  {
   "id": "S_HEvent08:368",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "きっと、何かの見まちがいじゃ…",
-  "en": ""
+  "en": "I'm sure you just mistook something for..."
  },
  {
   "id": "S_HEvent08:370",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "どどど、どうしよう…\\nぼく、宇宙人にさらわれちゃうのかな…",
-  "en": ""
+  "en": "Wh-wh-what shall I do...?\\nWill I be abducted by aliens...?"
  },
  {
   "id": "S_HEvent08:372",
@@ -1367,98 +1367,98 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あ、!co11!おさむ!!co15！\\n知ってますか？",
-  "en": ""
+  "en": "Ah, !co11!おさむ!!co15! Have you heard?"
  },
  {
   "id": "S_HEvent08:376",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11あられ屋のおばあちゃん!co15と\\n!co11カミナリおやじ!co15のウワサ…",
-  "en": ""
+  "en": "The rumor about !co11the Arareya\\ngranny!co15 and !co11Old Man Thunder!co15..."
  },
  {
   "id": "S_HEvent08:378",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　ウワサって、なんの…？",
-  "en": ""
+  "en": "Huh? What rumor...?"
  },
  {
   "id": "S_HEvent08:380",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ふふふ、聞きたいですか？\\nビックリしますよ。",
-  "en": ""
+  "en": "Heh heh heh, do you wish to know?\\nYou will be surprised."
  },
  {
   "id": "S_HEvent08:382",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼくが聞いたところによると…\\n実は、あの２人…",
-  "en": ""
+  "en": "According to what I have heard...\\nthose two, in fact..."
  },
  {
   "id": "S_HEvent08:384",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "昔、恋人同士だったんです！",
-  "en": ""
+  "en": "Were sweethearts, long ago!"
  },
  {
   "id": "S_HEvent08:386",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～っ！！　ホ、ホントに～！？",
-  "en": ""
+  "en": "Whaaat!? R-really!?"
  },
  {
   "id": "S_HEvent08:388",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ね？　ビックリでしょ？",
-  "en": ""
+  "en": "You see? A surprise, is it not?"
  },
  {
   "id": "S_HEvent08:390",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…ま、あくまでもウワサなので\\n真相は分かりませんけどね。",
-  "en": ""
+  "en": "...Well, it is only a rumor,\\nso I do not know the truth of it."
  },
  {
   "id": "S_HEvent08:392",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そっか…　でも\\nホントだったらビックリだなあ…",
-  "en": ""
+  "en": "O-oh... But if it's true, that sure is a surprise..."
  },
  {
   "id": "S_HEvent08:394",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "次は、どんな本を読もうかな…",
-  "en": ""
+  "en": "Now, what sort of book shall I read next...?"
  },
  {
   "id": "S_HEvent08:396",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "下じきに、超人ライダーのシールを\\nはってる人がいるみたいですけど…",
-  "en": ""
+  "en": "It seems some people put Super Rider\\nstickers on their pencil boards..."
  },
  {
   "id": "S_HEvent08:398",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あれじゃ、ゴツゴツして\\n書きにくいですよね？",
-  "en": ""
+  "en": "Would that not make them\\nbumpy and hard to write on?"
  },
  {
   "id": "S_HEvent08:400",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "誰か…",
-  "en": ""
+  "en": "Is there anyone..."
  },
  {
   "id": "S_HEvent08:402",
@@ -1473,14 +1473,14 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…大きいほうの鉄棒で\\nさかあがりできる人、いるのかな？",
-  "en": ""
+  "en": "...who can do a back hip circle\\non the taller bar, I wonder?"
  },
  {
   "id": "S_HEvent08:406",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あんな高いとこで、できるわけないよ…",
-  "en": ""
+  "en": "No one could possibly do it that high up..."
  },
  {
   "id": "S_HEvent08:408",
@@ -1503,7 +1503,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "「ようかいけむり」の神秘について\\n語ってくれる人、いないかな？",
-  "en": ""
+  "en": "...who will discuss the mysteries of\\n\"Monster Smoke\" with me, I wonder?"
  },
  {
   "id": "S_HEvent08:414",
@@ -1518,98 +1518,98 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ねえ、!co11!おさむ!!co15！",
-  "en": ""
+  "en": "Say, !co11!おさむ!!co15!"
  },
  {
   "id": "S_HEvent08:418",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…１００円のガチャだまって\\nやったことありますか？",
-  "en": ""
+  "en": "...Have you ever tried the\\n100-yen capsule toys?"
  },
  {
   "id": "S_HEvent08:420",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ライターとか、ミニラジオが\\n入ってるらしいですよ！",
-  "en": ""
+  "en": "They say there are lighters\\nand mini radios inside!"
  },
  {
   "id": "S_HEvent08:422",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "なんだか、ワクワクします！",
-  "en": ""
+  "en": "It is rather thrilling!"
  },
  {
   "id": "S_HEvent08:424",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…ザンネンながら、!co12あられ屋!co15には\\n置いてないみたいですけど…",
-  "en": ""
+  "en": "...Unfortunately, it seems they\\ndo not have them at !co12Arareya!co15..."
  },
  {
   "id": "S_HEvent08:426",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あ、!co11!おさむ!!co15。\\n聞いてくださいよ～…",
-  "en": ""
+  "en": "Ah, !co11!おさむ!!co15. Please, you must hear this..."
  },
  {
   "id": "S_HEvent08:428",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…ぼく、クワガタがたくさん\\n取れる場所を見つけたので",
-  "en": ""
+  "en": "...I found a place where one can\\ncatch a great many stag beetles,"
  },
  {
   "id": "S_HEvent08:430",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!だいすけ!!co15だけに、こっそり\\n教えてあげたんですけど…",
-  "en": ""
+  "en": "and I told !co11!だいすけ!!co15,\\nand only him, in secret..."
  },
  {
   "id": "S_HEvent08:432",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…あの人、!co11!たけし!!co15にも\\n言っちゃったんですよ～。",
-  "en": ""
+  "en": "...But he went and told\\n!co11!たけし!!co15 about it too!"
  },
  {
   "id": "S_HEvent08:434",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "２人だけのひみつって言ったのに…\\nひどいでしょ～？",
-  "en": ""
+  "en": "I said it was a secret just between us...\\nIs that not terrible?"
  },
  {
   "id": "S_HEvent08:436",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "あ、!co11!おさむ!!co15。聞いてください！",
-  "en": ""
+  "en": "Ah, !co11!おさむ!!co15. Please listen to this!"
  },
  {
   "id": "S_HEvent08:438",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!ひでき!!co15ちの学習机って\\nすごくカッコイイんですよ～。",
-  "en": ""
+  "en": "The study desk at !co11!ひでき!!co15's\\nhouse is extremely cool."
  },
  {
   "id": "S_HEvent08:440",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "時計とか、エンピツけずりとか\\n色んなものがついてて…",
-  "en": ""
+  "en": "It has a clock, a pencil sharpener,\\nand all sorts of things on it..."
  },
  {
   "id": "S_HEvent08:442",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼくも、あんな机が欲しいなあ…",
-  "en": ""
+  "en": "I wish I had a desk like that too..."
  },
  {
   "id": "S_HEvent08:444",
@@ -1624,42 +1624,42 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼく、理科の教材セットで\\nモーターつきの船を作ってたんですけど",
-  "en": ""
+  "en": "I have been building a motorboat\\nfrom a science kit, and..."
  },
  {
   "id": "S_HEvent08:448",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ついに完成したんですよ～！",
-  "en": ""
+  "en": "I have finally completed it!"
  },
  {
   "id": "S_HEvent08:450",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ～ん、モーターつきの船か…\\nすごいね～。",
-  "en": ""
+  "en": "Ohhh, a boat with a motor,\\nhuh...? That's really neat."
  },
  {
   "id": "S_HEvent08:452",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "でしょ～？",
-  "en": ""
+  "en": "Is it not?"
  },
  {
   "id": "S_HEvent08:454",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…でも、外で遊ぼう思ったのに\\nいい場所が見つからなくて…",
-  "en": ""
+  "en": "...But I wanted to play with it outside,\\nand I cannot find a good place..."
  },
  {
   "id": "S_HEvent08:456",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "川に浮かべたら、どこかに\\n流れていっちゃう気もするし…",
-  "en": ""
+  "en": "If I put it in the river, I fear it\\nmay drift away somewhere..."
  },
  {
   "id": "S_HEvent08:458",
@@ -1682,21 +1682,21 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…彼女、ちょっと変わった本を\\n借りてるみたいですね。",
-  "en": ""
+  "en": "...She seems to borrow rather unusual books."
  },
  {
   "id": "S_HEvent08:464",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "変わった本…？",
-  "en": ""
+  "en": "Unusual books...?"
  },
  {
   "id": "S_HEvent08:466",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ええ、西洋魔術とか\\n宇宙の神秘とか…　変でしょ？",
-  "en": ""
+  "en": "Yes, on Western magic,\\nthe mysteries of space... Odd, is it not?"
  },
  {
   "id": "S_HEvent08:468",
@@ -1719,21 +1719,21 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…２１世紀になったら、どんな\\n世界になってると思いますか？",
-  "en": ""
+  "en": "...What do you think the world\\nwill be like in the 21st century?"
  },
  {
   "id": "S_HEvent08:474",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "に、２１世紀…？",
-  "en": ""
+  "en": "Th-the 21st century...?"
  },
  {
   "id": "S_HEvent08:476",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ええ！　…きっと色んな発明が進んで",
-  "en": ""
+  "en": "Yes! ...There will surely be\\nall kinds of new inventions."
  },
  {
   "id": "S_HEvent08:478",
@@ -1772,42 +1772,42 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "「かたぬき」やったことありますか？",
-  "en": ""
+  "en": "Have you ever tried \"candy cutting\"?"
  },
  {
   "id": "S_HEvent08:488",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ぼく、まだ１回も成功したこと\\nないんですよね…",
-  "en": ""
+  "en": "I have yet to succeed at it even once..."
  },
  {
   "id": "S_HEvent08:490",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "やっぱり、集中力が足りないのかな…",
-  "en": ""
+  "en": "Perhaps I do not have enough concentration..."
  },
  {
   "id": "S_HEvent08:492",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "しゅ、集中力ねえ…　大げさだなあ。",
-  "en": ""
+  "en": "C-concentration, huh...?\\nYou're making a big deal out of it."
  },
  {
   "id": "S_HEvent08:494",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "むむむ、どっちへ行けばよいのやら…",
-  "en": ""
+  "en": "Hmmmm, which way ought I to go...?"
  },
  {
   "id": "S_HEvent08:496",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…!co11!ともひろ!!co15、何やってるの？",
-  "en": ""
+  "en": "...!co11!ともひろ!!co15, what are you doing?"
  },
  {
   "id": "S_HEvent08:498",
@@ -1822,13 +1822,13 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "白い線だけ、ふんで帰りたいので\\nどっちへ行くか考えてるんです。",
-  "en": ""
+  "en": "I want to step only on the white lines on\\nmy way home, so I am choosing a route."
  },
  {
   "id": "S_HEvent08:502",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふ、ふ～ん…　たいへんそうだね。",
-  "en": ""
+  "en": "O-oh... Sounds like hard work."
  }
 ]

@@ -372,35 +372,35 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ビ、ビックリした…",
-  "en": ""
+  "en": "Th-that scared me..."
  },
  {
   "id": "S_0200:96",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "はあ、はあ…",
-  "en": ""
+  "en": "Haah, haah..."
  },
  {
   "id": "S_0200:98",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ビ、ビックリした…",
-  "en": ""
+  "en": "Th-that scared me..."
  },
  {
   "id": "S_0200:100",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ご、ごめんね。\\n!co11!あつし!!co15のボール…",
-  "en": ""
+  "en": "...S-sorry. Your ball, !co11!あつし!!co15..."
  },
  {
   "id": "S_0200:102",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "いや、気にすんなって。\\nボールなら、まだあるから。",
-  "en": ""
+  "en": "Nah, don't worry about it.\\nI've still got more balls."
  },
  {
   "id": "S_0200:104",
@@ -415,70 +415,70 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "そんなことより、!co11!おさむ!!co15\\n思いっきりやっちまったな～。",
-  "en": ""
+  "en": "Never mind that, !co11!おさむ!!co15.\\nYou really let him have it!"
  },
  {
   "id": "S_0200:108",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、手がすべって…",
-  "en": ""
+  "en": "Yeah, my hand slipped..."
  },
  {
   "id": "S_0200:110",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "お前、そんなに!co11カミナリおやじ!co15が\\nにくいのかよ～。",
-  "en": ""
+  "en": "You hate !co11Old Man Thunder!co15 that much, huh?"
  },
  {
   "id": "S_0200:112",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そんなんじゃないよ～！",
-  "en": ""
+  "en": "N-no, it's nothing like that!"
  },
  {
   "id": "S_0200:114",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "あはははは！",
-  "en": ""
+  "en": "Ahahahaha!"
  },
  {
   "id": "S_0200:116",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "もう…",
-  "en": ""
+  "en": "Come on..."
  },
  {
   "id": "S_0200:118",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "はぁ、はぁ…　ビビった…",
-  "en": ""
+  "en": "Haah, haah... I was scared stiff..."
  },
  {
   "id": "S_0200:120",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "なんだよ、みんな！\\n気づいてるなら、言ってくれよな～。",
-  "en": ""
+  "en": "What gives, you guys!?\\nIf ya saw him, ya coulda told me!"
  },
  {
   "id": "S_0200:122",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "だ、だって…",
-  "en": ""
+  "en": "B-but..."
  },
  {
   "id": "S_0200:124",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "いや、まさかあそこで\\n出てくるとは思わなかったな…",
-  "en": ""
+  "en": "Man, I never thought he'd\\ncome out right then..."
  },
  {
   "id": "S_0200:126",
@@ -493,49 +493,49 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "…あーあ、せっかくボールが\\n取れそうだったのになあ。",
-  "en": ""
+  "en": "...Aw, man, and I almost had the ball, too."
  },
  {
   "id": "S_0200:130",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ま、今日のところはあきらめるか。",
-  "en": ""
+  "en": "Oh well, guess I'll call it quits for today."
  },
  {
   "id": "S_0200:132",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（こりないなあ…）",
-  "en": ""
+  "en": "(He never learns...)"
  },
  {
   "id": "S_0200:134",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "へへへ、おもしれ～！",
-  "en": ""
+  "en": "Heh heh heh, what a riot!"
  },
  {
   "id": "S_0200:136",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ちょっと、!co11!かずゆき!!co15！\\n家の人が出てきたらどうするんだよ～。",
-  "en": ""
+  "en": "Hey, !co11!かずゆき!!co15! What if somebody\\nhad come out of the house?"
  },
  {
   "id": "S_0200:138",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "わりい、わりい。\\nでも、おもしろかっただろ？",
-  "en": ""
+  "en": "My bad, my bad. But it was fun, wasn't it?"
  },
  {
   "id": "S_0200:140",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "このドキドキがたまらねえよな～。",
-  "en": ""
+  "en": "Gets your heart poundin'! Ya just can't beat it."
  },
  {
   "id": "S_0200:142",
@@ -550,21 +550,21 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "んじゃ、またな～！",
-  "en": ""
+  "en": "Welp, see ya!"
  },
  {
   "id": "S_0200:146",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ちょ、ちょっと…\\n行っちゃったよ、もう。",
-  "en": ""
+  "en": "H-hey, wait... And he's gone. Honestly."
  },
  {
   "id": "S_0200:148",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（まったく、何がしたかったんだよ…）",
-  "en": ""
+  "en": "(What on earth was he trying to do...?)"
  },
  {
   "id": "S_0200.ws:10dc",

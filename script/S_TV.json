@@ -372,21 +372,21 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!おさむ!!co15、何してるんだ？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, what're you up to?"
  },
  {
   "id": "S_TV:96",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ、ちょっとね。",
-  "en": ""
+  "en": "Heh heh heh, just a little something."
  },
  {
   "id": "S_TV:98",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!おさむ!!co15、何してんだよ？",
-  "en": ""
+  "en": "Hey, !co11!おさむ!!co15, what the heck are ya doin'?"
  },
  {
   "id": "S_TV:100",
@@ -401,7 +401,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!おさむ!!co15～、何してんの～？",
-  "en": ""
+  "en": "!co11!おさむ!!co15... What are you doooing?"
  },
  {
   "id": "S_TV:104",
@@ -424,7 +424,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "!co11!おさむ!!co15、何してるんだい？\\nテレビなんか運んで。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, what are you doing,\\ncarrying a TV about?"
  },
  {
   "id": "S_TV:110",
@@ -439,14 +439,14 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…変なやつだな。",
-  "en": ""
+  "en": "...What an odd fellow."
  },
  {
   "id": "S_TV:114",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "えっ！　!co11!おさむ!!co15…\\nそのテレビ、どうしたの…！？",
-  "en": ""
+  "en": "Huh!? !co11!おさむ!!co15...\\nWh-what's with that TV...!?"
  },
  {
   "id": "S_TV:116",
@@ -461,28 +461,28 @@
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "お、教えてくれないんだ…",
-  "en": ""
+  "en": "Y-you won't tell me..."
  },
  {
   "id": "S_TV:120",
   "box": "say",
   "speaker": "!だいすけ!",
   "jp": "ちょ、ちょっとくらい\\n教えてくれたっていいのに…",
-  "en": ""
+  "en": "Y-you could at least tell me a little..."
  },
  {
   "id": "S_TV:122",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "何やってんだ～、!co11!おさむ!!co15？",
-  "en": ""
+  "en": "Whaddya think you're doin', !co11!おさむ!!co15?"
  },
  {
   "id": "S_TV:124",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "そのテレビ、どこに持ってくんだよ？",
-  "en": ""
+  "en": "Where ya takin' that TV?"
  },
  {
   "id": "S_TV:126",
@@ -497,14 +497,14 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "…お前、テレビの中の磁石\\n取り出すつもりだろ？",
-  "en": ""
+  "en": "...You're gonna take the\\nmagnet outta that TV, ain'tcha?"
  },
  {
   "id": "S_TV:130",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "それなら、高いところから落として\\nぶっ壊すのがコツだぜ。",
-  "en": ""
+  "en": "Then the trick is to drop it from\\nway up high and smash it to bits."
  },
  {
   "id": "S_TV:132",
@@ -519,7 +519,7 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "やるなら、ハデにやれよな。",
-  "en": ""
+  "en": "If ya do it, do it with a bang."
  },
  {
   "id": "S_TV:136",
@@ -534,7 +534,7 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "おや？　!co11!おさむ!!co15。\\nどうしたんですか？　そのテレビ。",
-  "en": ""
+  "en": "Oh? !co11!おさむ!!co15.\\nWhat is the matter with that TV?"
  },
  {
   "id": "S_TV:140",
@@ -549,14 +549,14 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "…フムフム、壊れたテレビを運んで\\nいったいどこへ持っていくのか…",
-  "en": ""
+  "en": "...Hmm, I see. Carrying a broken TV...\\nWhere on earth could he be taking it..."
  },
  {
   "id": "S_TV:144",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "また新たなナゾですね？",
-  "en": ""
+  "en": "So this is yet another new mystery?"
  },
  {
   "id": "S_TV:146",
@@ -571,21 +571,21 @@
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "ふふふ、!co11!おさむ!!co15。\\nその挑戦、ぼくが受けましょう！",
-  "en": ""
+  "en": "Heh heh heh, !co11!おさむ!!co15.\\nI accept your challenge!"
  },
  {
   "id": "S_TV:150",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "そのナゾは、ぼくが\\n解決してみせますからね！",
-  "en": ""
+  "en": "I shall solve this mystery, just you wait!"
  },
  {
   "id": "S_TV:152",
   "box": "say",
   "speaker": "!ともひろ!",
   "jp": "!co11!おさむ!!co15がテレビを拾った\\n場所を推測すると…　ブツブツ。",
-  "en": ""
+  "en": "If I deduce where !co11!おさむ!!co15\\nfound the TV... Mumble, mumble."
  },
  {
   "id": "S_TV:154",
@@ -600,7 +600,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "…あ、!co11!おさむ!!co15。\\nなんか、大変そうだねえ…",
-  "en": ""
+  "en": "...Oh, !co11!おさむ!!co15. That looks kind of hard..."
  },
  {
   "id": "S_TV:158",
@@ -623,42 +623,42 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お兄ちゃん、何やってんの～！？",
-  "en": ""
+  "en": "Onii-chan, what are you DOING!?"
  },
  {
   "id": "S_TV:164",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "なんでテレビなんか運んでるの？",
-  "en": ""
+  "en": "Why are you carrying a TV around?"
  },
  {
   "id": "S_TV:166",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ねえ～！　そのテレビ\\nどこから持ってきたの～？",
-  "en": ""
+  "en": "Hey! Where'd you get that TV from?"
  },
  {
   "id": "S_TV:168",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うるさいなあ…\\n!co11!まゆみ!!co15には関係ないだろ。",
-  "en": ""
+  "en": "Y-you're so noisy...\\nIt's none of your business, !co11!まゆみ!!co15."
  },
  {
   "id": "S_TV:170",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あ～！　どっかから\\n勝手に持ってきたんでしょ～！",
-  "en": ""
+  "en": "Ahhh! I bet you took it from\\nsomewhere without asking!"
  },
  {
   "id": "S_TV:172",
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お母さんに言いつけるからね～。",
-  "en": ""
+  "en": "Mayu's gonna tell Mom on you!"
  },
  {
   "id": "S_TV:174",
@@ -673,7 +673,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（話しかけなきゃよかった…）",
-  "en": ""
+  "en": "(I shouldn't have talked to her...)"
  },
  {
   "id": "S_TV:178",
@@ -712,14 +712,14 @@
   "box": "say",
   "speaker": "!のりこ!",
   "jp": "あの…　そのテレビ…？",
-  "en": ""
+  "en": "Um... That TV...?"
  },
  {
   "id": "S_TV:188",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ひみつ。",
-  "en": ""
+  "en": "It's a secret."
  },
  {
   "id": "S_TV:190",
@@ -741,7 +741,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "…!co11!おさむ!!co15、何やってんの？\\nテレビなんか運んじゃって。",
-  "en": ""
+  "en": "...!co11!おさむ!!co15, what are you doing,\\nlugging a TV around?"
  },
  {
   "id": "S_TV:196",
@@ -756,77 +756,77 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ねえ、そのテレビ壊れてない？",
-  "en": ""
+  "en": "Hey, isn't that TV broken?"
  },
  {
   "id": "S_TV:200",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、知ってるよ。",
-  "en": ""
+  "en": "Yeah, I know."
  },
  {
   "id": "S_TV:202",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ふ～ん…",
-  "en": ""
+  "en": "Hmmm..."
  },
  {
   "id": "S_TV:204",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "どうせ、!co12ひみつ基地!co15にでも\\n置くつもりなんでしょ？",
-  "en": ""
+  "en": "I bet you're gonna put it in your\\n!co12secret base!co15 or something, right?"
  },
  {
   "id": "S_TV:206",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ…！？　なんでそれを…",
-  "en": ""
+  "en": "Wha...!? How did you know..."
  },
  {
   "id": "S_TV:208",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ふふ～ん、やっぱりね。\\nホント、男子って子供だよね～。",
-  "en": ""
+  "en": "Heh heh, thought so.\\nBoys really are such babies."
  },
  {
   "id": "S_TV:210",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うぅ…",
-  "en": ""
+  "en": "Urgh..."
  },
  {
   "id": "S_TV:212",
   "box": "say",
   "speaker": "!かおる!",
   "jp": "ホント、男子って子供だよね～。",
-  "en": ""
+  "en": "Boys really are such babies."
  },
  {
   "id": "S_TV:214",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "あら、!co11!おさむ!!co15。\\nなんだか、大変そうね…？",
-  "en": ""
+  "en": "Oh, my, !co11!おさむ!!co15.\\nThat looks like hard work..."
  },
  {
   "id": "S_TV:216",
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "…よく分からないけど、がんばってね。",
-  "en": ""
+  "en": "...I don't quite understand,\\nbut good luck with it."
  },
  {
   "id": "S_TV:218",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う、うん…　ありがとう。",
-  "en": ""
+  "en": "Y-yeah... Thanks."
  },
  {
   "id": "S_TV:220",
@@ -841,7 +841,7 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ど、どうしたの？　!co11!おさむ!!co15。\\nテレビなんか運んで。",
-  "en": ""
+  "en": "Wh-what is going on, !co11!おさむ!!co15?\\nWhy are you carrying a TV?"
  },
  {
   "id": "S_TV:224",
@@ -856,42 +856,42 @@
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "…そのテレビ、どこから持ってきたの？",
-  "en": ""
+  "en": "...Where did you get that TV?"
  },
  {
   "id": "S_TV:228",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ？　いや、これはその…",
-  "en": ""
+  "en": "Huh? Oh, well, this is, um..."
  },
  {
   "id": "S_TV:230",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "あっ！　また何か\\n悪いこと考えてるんでしょう？",
-  "en": ""
+  "en": "Oh! You're up to no good again, aren't you?"
  },
  {
   "id": "S_TV:232",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "な、なんにも悪いことなんか\\n考えてないよ！",
-  "en": ""
+  "en": "I-I'm not up to anything bad at all!"
  },
  {
   "id": "S_TV:234",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "ふ～ん、あやしいわね…",
-  "en": ""
+  "en": "Hmmm, that is suspicious..."
  },
  {
   "id": "S_TV:236",
   "box": "say",
   "speaker": "!ちかこ!",
   "jp": "な～んか、あやしいのよね。",
-  "en": ""
+  "en": "There is something suspicious about this."
  },
  {
   "id": "S_TV:238",
@@ -906,35 +906,35 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "そんなもの運んで、何してるの？\\nあいかわらず、ヒマそうね。",
-  "en": ""
+  "en": "What are you doing, carrying that thing?\\nNothing better to do, as usual."
  },
  {
   "id": "S_TV:242",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "べ、別にヒマっていうわけじゃ…",
-  "en": ""
+  "en": "I-it's not like I've got nothing better to do..."
  },
  {
   "id": "S_TV:244",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "そのテレビ、ずいぶん古そうだけど\\n何に使うつもり？",
-  "en": ""
+  "en": "That TV looks awfully old.\\nWhat do you intend to use it for?"
  },
  {
   "id": "S_TV:246",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　うん、ちょっとね。",
-  "en": ""
+  "en": "Huh? Oh, just a little something."
  },
  {
   "id": "S_TV:248",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "ふーん…",
-  "en": ""
+  "en": "Hmmm..."
  },
  {
   "id": "S_TV:250",
@@ -949,7 +949,7 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "……？　!wa060まだ何か？",
-  "en": ""
+  "en": "......? !wa060Was there something else?"
  },
  {
   "id": "S_TV:254",
@@ -964,14 +964,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（り、理由は聞かないのか…）",
-  "en": ""
+  "en": "(Sh-she's not going to ask why...?)"
  },
  {
   "id": "S_TV:258",
   "box": "say",
   "speaker": "!まこと!",
   "jp": "!co11!おさむ!!co15って\\nどうしてそんなにヒマそうなの？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, why do you always look\\nlike you have nothing better to do?"
  },
  {
   "id": "S_TV:260",
@@ -986,7 +986,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "!co11!おさむ!!co15…？　あんた\\nそんなもの運んで何してるの？",
-  "en": ""
+  "en": "!co11!おさむ!!co15...? What're you doing,\\nhauling that thing around?"
  },
  {
   "id": "S_TV:264",
@@ -1001,70 +1001,70 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "…あ、ひょっとして誰かの手伝い？\\nえらいじゃない！　!co11!おさむ!!co15。",
-  "en": ""
+  "en": "...Oh, are you helping somebody out?\\nGood for you, !co11!おさむ!!co15!"
  },
  {
   "id": "S_TV:268",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "えっ…？　いや、これはその…",
-  "en": ""
+  "en": "Huh...? Oh, well, this is, um..."
  },
  {
   "id": "S_TV:270",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "それ、どこまで運ぶの？\\nあたしも少し手伝ってあげるよ！",
-  "en": ""
+  "en": "How far are you hauling it? I'll give you a hand!"
  },
  {
   "id": "S_TV:272",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "い、いいよ！　大丈夫だから！",
-  "en": ""
+  "en": "N-no, that's okay! I'm fine, really!"
  },
  {
   "id": "S_TV:274",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "……？　そう？",
-  "en": ""
+  "en": "......? You sure?"
  },
  {
   "id": "S_TV:276",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（ふう～…）",
-  "en": ""
+  "en": "(Phew...)"
  },
  {
   "id": "S_TV:278",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ホントに大丈夫？\\n!co11!おさむ!!co15って、力弱そうだし…",
-  "en": ""
+  "en": "You really okay? I mean,\\nyou look kinda weak, !co11!おさむ!!co15..."
  },
  {
   "id": "S_TV:280",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "だ、大丈夫だってば…！",
-  "en": ""
+  "en": "I-I told you, I'm fine...!"
  },
  {
   "id": "S_TV:282",
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "ふーん…",
-  "en": ""
+  "en": "Hmmm..."
  },
  {
   "id": "S_TV:284",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あれ～？　!co11!おさむ!!co15。\\n何やってるの？",
-  "en": ""
+  "en": "Huuuh? !co11!おさむ!!co15, what are you doing?"
  },
  {
   "id": "S_TV:286",
@@ -1079,28 +1079,28 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "…そのテレビ、重そうだね～。\\n落としたら、壊れちゃうかな？",
-  "en": ""
+  "en": "...That TV looks sooo heavy!\\nWould it break if you dropped it?"
  },
  {
   "id": "S_TV:290",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　う～ん、そうかもね。",
-  "en": ""
+  "en": "Huh? Um, yeah, I guess it might."
  },
  {
   "id": "S_TV:292",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（たぶん、もう壊れてるけど…）",
-  "en": ""
+  "en": "(It's probably broken already, though...)"
  },
  {
   "id": "S_TV:294",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "んふふ～！　じゃあ\\nちょっとイジワルしちゃおうっと。",
-  "en": ""
+  "en": "Hee hee hee! Then I'm gonna tease you a little!"
  },
  {
   "id": "S_TV:296",
@@ -1115,28 +1115,28 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "な、何してんの…！？",
-  "en": ""
+  "en": "Wh-what are you doing...!?"
  },
  {
   "id": "S_TV:300",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やめてよ、!co11!みよ!!co15！\\nくすぐったいってば…！",
-  "en": ""
+  "en": "Cut it out, !co11!みよ!!co15! That tickles...!"
  },
  {
   "id": "S_TV:302",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、危ない…！",
-  "en": ""
+  "en": "L-look out...!"
  },
  {
   "id": "S_TV:304",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "んふふ～。はい、おしまい。\\nあ～、楽しかった。",
-  "en": ""
+  "en": "Hee hee hee! Okay, all done.\\nAhh, that was fun!"
  },
  {
   "id": "S_TV:306",
@@ -1151,14 +1151,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（な、何がしたかったんだよ\\n　まったく…）",
-  "en": ""
+  "en": "(Wh-what was that all about? Good grief...)"
  },
  {
   "id": "S_TV:310",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "あ～、楽しかった。",
-  "en": ""
+  "en": "Ahh, that was fun!"
  },
  {
   "id": "S_TV:312",

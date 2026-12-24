@@ -372,14 +372,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "い、行っちゃった…",
-  "en": ""
+  "en": "H-he's gone..."
  },
  {
   "id": "S_0241:96",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!よしお!!co15、弟と\\n　ケンカでもしたのかなあ…？）",
-  "en": ""
+  "en": "(I wonder if !co11!よしお!!co15 had a\\nfight with his little brother...?)"
  },
  {
   "id": "S_0241:98",
@@ -394,7 +394,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ、!co11!よしお!!co15。",
-  "en": ""
+  "en": "Hi, !co11!よしお!!co15."
  },
  {
   "id": "S_0241:102",
@@ -409,28 +409,28 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あ、!co11!おさむ!!co15か…",
-  "en": ""
+  "en": "Oh, it's you, !co11!おさむ!!co15..."
  },
  {
   "id": "S_0241:106",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（……？　!co11!よしお!!co15\\n　なんだか元気がないなあ…）",
-  "en": ""
+  "en": "(......? !co11!よしお!!co15 seems kind of down...)"
  },
  {
   "id": "S_0241:108",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!よしお!!co15、どうしたの？\\nおなかすいてるの？",
-  "en": ""
+  "en": "What's the matter, !co11!よしお!!co15? Are you hungry?"
  },
  {
   "id": "S_0241:110",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ううん、そんなんじゃないよ…",
-  "en": ""
+  "en": "Nuh-uh, it's not that..."
  },
  {
   "id": "S_0241:112",
@@ -445,28 +445,28 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…ねえ、!co11!おさむ!!co15。\\n運動会の徒競走、何位だった？",
-  "en": ""
+  "en": "...Hey, !co11!おさむ!!co15. What place did you\\nget in the footrace on sports day?"
  },
  {
   "id": "S_0241:116",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　どうして？",
-  "en": ""
+  "en": "Huh? Why?"
  },
  {
   "id": "S_0241:118",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…ぼく、ビリだったんだけど\\n弟の!co11保!co15からバカにされちゃってさ～。",
-  "en": ""
+  "en": "...I came in last, and my little\\nbrother !co11Tamotsu!co15 made fun of meee."
  },
  {
   "id": "S_0241:120",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "お互い、お兄ちゃんって大変だよね…",
-  "en": ""
+  "en": "I don't think it's ever easy,\\nbeing a big brother, do you...?"
  },
  {
   "id": "S_0241:122",
@@ -481,70 +481,70 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "はぁ…　!co11!おさむ!!co15はいいよね～。",
-  "en": ""
+  "en": "Haah... You're so lucky, !co11!おさむ!!co15."
  },
  {
   "id": "S_0241:126",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "な、なんの話？",
-  "en": ""
+  "en": "Wh-what do you mean?"
  },
  {
   "id": "S_0241:128",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!おさむ!!co15、!co11!まゆみ!!co15と\\n仲がいいでしょ？",
-  "en": ""
+  "en": "You and !co11!まゆみ!!co15\\nget along so well, !co11!おさむ!!co15."
  },
  {
   "id": "S_0241:130",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼくも妹が欲しかったな～。",
-  "en": ""
+  "en": "I wish I had a little sister, tooo."
  },
  {
   "id": "S_0241:132",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…でも、!co11!よしお!!co15も弟がいるよね？",
-  "en": ""
+  "en": "...But you've got a little brother,\\ndon't you, !co11!よしお!!co15?"
  },
  {
   "id": "S_0241:134",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "え～！　弟なんてナマイキだよ～。",
-  "en": ""
+  "en": "Whaaat? Little brothers are such braaats!"
  },
  {
   "id": "S_0241:136",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "だって、ぼくのこと\\n「与太郎」って言うんだよ？",
-  "en": ""
+  "en": "I mean, he calls me a \"Yotaro,\" you know?"
  },
  {
   "id": "S_0241:138",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "よ…？　何それ？",
-  "en": ""
+  "en": "A Yo...? What's that?"
  },
  {
   "id": "S_0241:140",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…落語に出てくるんだけどね。",
-  "en": ""
+  "en": "...It's somebody in rakugo stories."
  },
  {
   "id": "S_0241:142",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "何をやっても失敗ばっかりで\\nダメな男の人のことなんだよ…",
-  "en": ""
+  "en": "He flops at everything he tries.\\nHe's a man who's just no good..."
  },
  {
   "id": "S_0241:144",
@@ -559,14 +559,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…でも、!co11!よしお!!co15は\\nダメなんかじゃないと思うよ。",
-  "en": ""
+  "en": "...But I don't think you're\\nno good at all, !co11!よしお!!co15."
  },
  {
   "id": "S_0241:148",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…ホント！？　そうだよね～！",
-  "en": ""
+  "en": "...Really!? Yeah, you're riiight!"
  },
  {
   "id": "S_0241:150",
@@ -581,217 +581,217 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あ、!co11!おさむ!!co15！",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0241:154",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ちょっと聞いてよ、!co11保!co15がさ～…",
-  "en": ""
+  "en": "Listen to this, !co11Tamotsu!co15 went and..."
  },
  {
   "id": "S_0241:156",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "……？　どうしたの？",
-  "en": ""
+  "en": "......? What's the matter?"
  },
  {
   "id": "S_0241:158",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!あつし!!co15がお兄ちゃんだったら\\nよかったなんて言うんだよ～！",
-  "en": ""
+  "en": "He said he wishes !co11!あつし!!co15\\nwas his big brother instead!"
  },
  {
   "id": "S_0241:160",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え、なんで？",
-  "en": ""
+  "en": "Huh? How come?"
  },
  {
   "id": "S_0241:162",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…だって、!co11!あつし!!co15は\\n運動神経がすごくいいし",
-  "en": ""
+  "en": "...Well, !co11!あつし!!co15's really, really good at sports,"
  },
  {
   "id": "S_0241:164",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "少年野球のヒーローだもんね。",
-  "en": ""
+  "en": "and he's the hero of his baseball team."
  },
  {
   "id": "S_0241:166",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…それにひきかえ、ぼくは\\nドジだし、おっちょこちょいだし…",
-  "en": ""
+  "en": "...And then there's me.\\nI'm clumsy, and I'm a scatterbrain..."
  },
  {
   "id": "S_0241:168",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "だからね、ついカッとなって\\n泣かせちゃったんだ…",
-  "en": ""
+  "en": "So, you know, I just blew up\\nat him, and I made him cry..."
  },
  {
   "id": "S_0241:170",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうなんだ…\\nなんとなく分かるよ、その気持ち。",
-  "en": ""
+  "en": "Oh, I see... I think I kind of know how you feel."
  },
  {
   "id": "S_0241:172",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "はぁー…　ケンカしちゃうし\\n!co11保!co15を泣かせちゃうし",
-  "en": ""
+  "en": "Haah... I get in fights,\\nand I make !co11Tamotsu!co15 cry..."
  },
  {
   "id": "S_0241:174",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼくって、ホントに\\nダメなやつだよね…",
-  "en": ""
+  "en": "I really am just no good, aren't I...?"
  },
  {
   "id": "S_0241:176",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そんなことないよ！",
-  "en": ""
+  "en": "N-no, that's not true!"
  },
  {
   "id": "S_0241:178",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!よしお!!co15だけの\\nいいところも、いっぱいあるよ！",
-  "en": ""
+  "en": "You've got lots of good points\\nthat only you have, !co11!よしお!!co15!"
  },
  {
   "id": "S_0241:180",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ホント…？　例えば？",
-  "en": ""
+  "en": "Really...? Like what?"
  },
  {
   "id": "S_0241:182",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、そうだなあ…",
-  "en": ""
+  "en": "Um, let me see..."
  },
  {
   "id": "S_0241.ws:fb6",
   "box": "choice",
   "jp": "ごはんをいっぱい食べられるところ",
   "ptr": "578e",
-  "en": ""
+  "en": "You can eat lots and lots"
  },
  {
   "id": "S_0241.ws:fd8",
   "box": "choice",
   "jp": "食いしん坊なところ",
   "ptr": "5790",
-  "en": ""
+  "en": "You're a glutton"
  },
  {
   "id": "S_0241:184",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ごはんいっぱい食べられるところ…？",
-  "en": ""
+  "en": "You can eat lots and lots...?"
  },
  {
   "id": "S_0241:186",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うん、お母さんにも\\nよくほめられるんだよ～。",
-  "en": ""
+  "en": "Yeah, my mom's always telling\\nme how good I am at thaaat."
  },
  {
   "id": "S_0241:188",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…それから？",
-  "en": ""
+  "en": "...And what else?"
  },
  {
   "id": "S_0241:190",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "食いしん坊なところ…？",
-  "en": ""
+  "en": "You're a glutton...?"
  },
  {
   "id": "S_0241:192",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼ、ぼくは食いしん坊じゃ\\nないってば～。",
-  "en": ""
+  "en": "I-I told you, I'm not a gluttooon."
  },
  {
   "id": "S_0241:194",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…他にはないの？",
-  "en": ""
+  "en": "...Isn't there anything else?"
  },
  {
   "id": "S_0241.ws:fec",
   "box": "choice",
   "jp": "やさしいところ",
   "ptr": "5794",
-  "en": ""
+  "en": "You're kind"
  },
  {
   "id": "S_0241.ws:ffc",
   "box": "choice",
   "jp": "気が弱いところ",
   "ptr": "5796",
-  "en": ""
+  "en": "You're timid"
  },
  {
   "id": "S_0241:196",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やさしいところかな…",
-  "en": ""
+  "en": "You're kind, I guess..."
  },
  {
   "id": "S_0241:198",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "えへへ…　なんか照れるなあ。",
-  "en": ""
+  "en": "Hehe... You're making me blush."
  },
  {
   "id": "S_0241:200",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "それから？",
-  "en": ""
+  "en": "And what else?"
  },
  {
   "id": "S_0241:202",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "気が弱いところかな…",
-  "en": ""
+  "en": "You're timid, I guess..."
  },
  {
   "id": "S_0241:204",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "それ、あんまりうれしくないよ～…",
-  "en": ""
+  "en": "That one doesn't make me very happyyy..."
  },
  {
   "id": "S_0241:206",
@@ -806,28 +806,28 @@
   "box": "choice",
   "jp": "泣かないところ",
   "ptr": "579a",
-  "en": ""
+  "en": "You don't cry"
  },
  {
   "id": "S_0241.ws:101c",
   "box": "choice",
   "jp": "怒らないところ",
   "ptr": "579c",
-  "en": ""
+  "en": "You don't get mad"
  },
  {
   "id": "S_0241:208",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "泣かないところ？",
-  "en": ""
+  "en": "You don't cry?"
  },
  {
   "id": "S_0241:210",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "う、うん！　ぼく\\n泣き虫なんかじゃないもんね～。",
-  "en": ""
+  "en": "Y-yeah! I'm no crybaby, not meee."
  },
  {
   "id": "S_0241:212",
@@ -842,14 +842,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "怒らないところ？",
-  "en": ""
+  "en": "You don't get mad?"
  },
  {
   "id": "S_0241:216",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "で、でも…　ぼく、カッとなって\\n!co11保!co15のこと泣かせちゃったんだよね…",
-  "en": ""
+  "en": "B-but... I blew up and made\\n!co11Tamotsu!co15 cry, didn't I...?"
  },
  {
   "id": "S_0241:218",
@@ -864,49 +864,49 @@
   "box": "choice",
   "jp": "話が上手なところ",
   "ptr": "57a0",
-  "en": ""
+  "en": "You tell things well"
  },
  {
   "id": "S_0241.ws:103e",
   "box": "choice",
   "jp": "落語が好きなところ",
   "ptr": "57a2",
-  "en": ""
+  "en": "You love rakugo"
  },
  {
   "id": "S_0241:220",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "話が上手なところ？",
-  "en": ""
+  "en": "You tell things well?"
  },
  {
   "id": "S_0241:222",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "えへへ～、うれしいなあ。",
-  "en": ""
+  "en": "Hehe, that makes me so happy."
  },
  {
   "id": "S_0241:224",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "落語が好きなところ？",
-  "en": ""
+  "en": "You love rakugo?"
  },
  {
   "id": "S_0241:226",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "う～ん、たしかに好きだけど…",
-  "en": ""
+  "en": "Hmm, I do love it, but..."
  },
  {
   "id": "S_0241:228",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "落語がうまいとか、話がうまいとか\\n言ってほしかったな～…",
-  "en": ""
+  "en": "I wish you'd said I'm good at rakugo,\\nor good at telling thiiings..."
  },
  {
   "id": "S_0241:230",
@@ -920,49 +920,49 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!おさむ!!co15！　ぼく…\\nだんだん元気が出てきたよ！",
-  "en": ""
+  "en": "!co11!おさむ!!co15! I'm... I'm starting\\nto feel a whole lot better!"
  },
  {
   "id": "S_0241:234",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ありがとう！",
-  "en": ""
+  "en": "Thank you!"
  },
  {
   "id": "S_0241:236",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、早く!co11保!co15と仲直りしなよ。",
-  "en": ""
+  "en": "Good. Now go and make\\nup with !co11Tamotsu!co15 soon."
  },
  {
   "id": "S_0241:238",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "うん、バイバイ～！",
-  "en": ""
+  "en": "Okay, bye-byeee!"
  },
  {
   "id": "S_0241:240",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "は～…　もういいよ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Haaah... That's enough, !co11!おさむ!!co15."
  },
  {
   "id": "S_0241:242",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "なぐさめてくれて、ありがとう…",
-  "en": ""
+  "en": "Thanks for trying to cheer me up..."
  },
  {
   "id": "S_0241:244",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あ、!co11!おさむ!!co15！　聞いてよ！",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15! Guess what!"
  },
  {
   "id": "S_0241:246",
@@ -977,7 +977,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼく、!co11保!co15と仲直りできたよ～！",
-  "en": ""
+  "en": "I made up with !co11Tamotsu!co15! I diiid!"
  },
  {
   "id": "S_0241:250",
@@ -992,28 +992,28 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!おさむ!!co15が、いっぱい\\nなぐさめてくれたから",
-  "en": ""
+  "en": "You did so much to cheer me up, !co11!おさむ!!co15,"
  },
  {
   "id": "S_0241:254",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼく、がんばって\\n!co11保!co15にあやまろうって思ったんだよ。",
-  "en": ""
+  "en": "so I made up my mind to be\\nbrave and say sorry to !co11Tamotsu!co15."
  },
  {
   "id": "S_0241:256",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!おさむ!!co15、ありがとう！",
-  "en": ""
+  "en": "Thank you, !co11!おさむ!!co15!"
  },
  {
   "id": "S_0241:258",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "へへへ…　ぼくにしかない\\nいいところだって、あるもんね！",
-  "en": ""
+  "en": "Heh heh heh... I do have good\\npoints that nobody else has!"
  },
  {
   "id": "S_0241:260",
@@ -1059,21 +1059,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ここ、!co13水切り遊び!co15ができそうだなあ。",
-  "en": ""
+  "en": "This looks like a good spot for !co13skipping stones!co15."
  },
  {
   "id": "S_0241:270",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ちょっと、やってみようかな。",
-  "en": ""
+  "en": "...Maybe I'll give it a little try."
  },
  {
   "id": "S_0241:272",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、!数!回かあ…　失敗…",
-  "en": ""
+  "en": "Hmm, only !数!... I blew it..."
  },
  {
   "id": "S_0241:274",
@@ -1088,7 +1088,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あっ…　!数!回！",
-  "en": ""
+  "en": "Ah... I got !数!!"
  },
  {
   "id": "S_0241:278",
@@ -1103,35 +1103,35 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やっ…　やった～！　!数!回！！",
-  "en": ""
+  "en": "I did... I did it! I got !数!!!"
  },
  {
   "id": "S_0241:282",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "最高記録だ～！！",
-  "en": ""
+  "en": "My best record ever!!"
  },
  {
   "id": "S_0241:284",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へへへ、やった～！　!数!回！",
-  "en": ""
+  "en": "Heh heh heh, hooray! I got !数!!"
  },
  {
   "id": "S_0241:286",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あっ…　惜しい～！　!数!回かあ…",
-  "en": ""
+  "en": "Ah... Sooo close! I got !数!..."
  },
  {
   "id": "S_0241:288",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!数!回かあ…　まあまあかな？",
-  "en": ""
+  "en": "I got !数!, huh... Not too bad, I guess?"
  },
  {
   "id": "S_0241:290",

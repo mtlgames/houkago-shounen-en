@@ -468,7 +468,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あるよぉ～。",
-  "en": "not truuue... Okay, it is."
+  "en": "...wroooong!"
  },
  {
   "id": "S_0140_e00:122",
@@ -652,7 +652,7 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ははは\\n本気じゃない野球なんかないさ",
-  "en": "Hahaha! There's no baseball except for real!"
+  "en": "Hahaha! If you're not playing\\nfor real, it's not baseball!"
  },
  {
   "id": "S_0140_e00:174",
@@ -1232,14 +1232,14 @@
   "box": "say",
   "speaker": "!たけし!",
   "jp": "なんだよ、!co11!だいすけ!!co15！",
-  "en": "What is it, !co11!だいすけ!!co15!?"
+  "en": "What're ya mumblin' about, !co11!だいすけ!!co15!?"
  },
  {
   "id": "S_0140_e00:338",
   "box": "say",
   "speaker": "!たけし!",
   "jp": "さっさと言えよ！\\n帰れねぇーだろ！",
-  "en": "Spit it out already! We can't go home!"
+  "en": "Spit it out already!\\nWe ain't gettin' home till ya do!"
  },
  {
   "id": "S_0140_e00:340",
@@ -1810,7 +1810,7 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "１学期が終わったら!co11!おさむ!!co15が\\n転校することになりました。",
-  "en": "Once this term ends, !co11!おさむ!!co15 will\\nbe transferring to another school."
+  "en": "Once this term ends,\\n!co11!おさむ!!co15 will be changing schools."
  },
  {
   "id": "S_0140_e00:500",

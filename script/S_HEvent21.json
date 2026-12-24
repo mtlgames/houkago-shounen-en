@@ -372,56 +372,56 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ねぇ、先生って何才なの？",
-  "en": ""
+  "en": "Hey, Sensei, how old are you?"
  },
  {
   "id": "S_HEvent21:96",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "２４よ。",
-  "en": ""
+  "en": "I'm 24."
  },
  {
   "id": "S_HEvent21:98",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…あれ？\\n去年も２４って言ってなかった？",
-  "en": ""
+  "en": "...Huh? Didn't you say 24 last year, too?"
  },
  {
   "id": "S_HEvent21:100",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "先生、２４よ。",
-  "en": ""
+  "en": "Your teacher is 24."
  },
  {
   "id": "S_HEvent21:102",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…ほかに用事は？",
-  "en": ""
+  "en": "...Was there anything else?"
  },
  {
   "id": "S_HEvent21:104",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…!wa020…!wa020…!wa020\\n…ありません。",
-  "en": ""
+  "en": "...!wa020...!wa020...!wa020 ...No, Sensei."
  },
  {
   "id": "S_HEvent21:106",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "はい♪\\nじゃあ気をつけて帰りなさい。",
-  "en": ""
+  "en": "Good! ♪ Then get home safely, now."
  },
  {
   "id": "S_HEvent21:108",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…!wa020…!wa020…はーい。",
-  "en": ""
+  "en": "...!wa020...!wa020...Okay."
  },
  {
   "id": "S_HEvent21:110",
@@ -436,63 +436,63 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "教頭先生のジャージ…",
-  "en": ""
+  "en": "The vice-principal's gym clothes..."
  },
  {
   "id": "S_HEvent21:114",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "いつ洗たくしてるのかしら…？",
-  "en": ""
+  "en": "When does he ever wash them, I wonder...?"
  },
  {
   "id": "S_HEvent21:116",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!おさむ!!co15、黒板に\\nラクガキしちゃダメよ。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, no scribbling\\non the blackboard, now."
  },
  {
   "id": "S_HEvent21:118",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…あ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "...Oh, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent21:120",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!あつし!!co15、見なかった？",
-  "en": ""
+  "en": "Have you seen !co11!あつし!!co15?"
  },
  {
   "id": "S_HEvent21:122",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "……？　!co11!あつし!!co15がどうしたの？",
-  "en": ""
+  "en": "......? What about !co11!あつし!!co15?"
  },
  {
   "id": "S_HEvent21:124",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!あつし!!co15ったら\\n授業中ずっと寝ちゃってたから",
-  "en": ""
+  "en": "!co11!あつし!!co15 slept straight\\nthrough class, that boy,"
  },
  {
   "id": "S_HEvent21:126",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "先生、注意しとこうと思ったのよ。",
-  "en": ""
+  "en": "so I thought I'd better have a word with him."
  },
  {
   "id": "S_HEvent21:128",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "野球、がんばってるみたいだけど\\n勉強もがんばってもらわないとね。",
-  "en": ""
+  "en": "I know he's working hard at baseball,\\nbut he needs to work hard at his studies, too."
  },
  {
   "id": "S_HEvent21:130",
@@ -515,35 +515,35 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!よしお!!co15、見なかった？",
-  "en": ""
+  "en": "Have you seen !co11!よしお!!co15?"
  },
  {
   "id": "S_HEvent21:136",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "……？　!co11!よしお!!co15がどうしたの？",
-  "en": ""
+  "en": "......? What about !co11!よしお!!co15?"
  },
  {
   "id": "S_HEvent21:138",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "あの子から没収したおかしを\\n返してあげようと思ったんだけど…",
-  "en": ""
+  "en": "I was going to give him back the\\nsweets I took away from him, but..."
  },
  {
   "id": "S_HEvent21:140",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…忘れちゃったのかしら？",
-  "en": ""
+  "en": "...Do you suppose he forgot?"
  },
  {
   "id": "S_HEvent21:142",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "じゃ、先生のおやつにしちゃおうかな♪",
-  "en": ""
+  "en": "Well then, maybe they'll be my snack! ♪"
  },
  {
   "id": "S_HEvent21:144",
@@ -558,35 +558,35 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!かずゆき!!co15、見なかった？",
-  "en": ""
+  "en": "Have you seen !co11!かずゆき!!co15?"
  },
  {
   "id": "S_HEvent21:148",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "……？　!co11!かずゆき!!co15がどうしたの？",
-  "en": ""
+  "en": "......? What about !co11!かずゆき!!co15?"
  },
  {
   "id": "S_HEvent21:150",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "あの子、また!co12廊下!co15を走ってたから\\n注意しようと思ったんだけど",
-  "en": ""
+  "en": "He was running in the !co12hallway!co15 again,\\nso I was going to scold him, but..."
  },
  {
   "id": "S_HEvent21:152",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "ピュ～って逃げられちゃったのよ。",
-  "en": ""
+  "en": "Zoom! He got away from me."
  },
  {
   "id": "S_HEvent21:154",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "ふぅ…\\nまったくすばしっこいんだから。",
-  "en": ""
+  "en": "Whew... Honestly,\\nthat boy is quick on his feet."
  },
  {
   "id": "S_HEvent21:156",
@@ -601,70 +601,70 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "遊びに行くのもいいけど\\nちゃんと、宿題もやってちょうだいね。",
-  "en": ""
+  "en": "It's fine to go out and play, but do\\nyour homework properly too, please."
  },
  {
   "id": "S_HEvent21:160",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "あら、今日は!co11!あつし!!co15たちと\\n一緒じゃないね。",
-  "en": ""
+  "en": "Oh, you're not with !co11!あつし!!co15\\nand the others today."
  },
  {
   "id": "S_HEvent21:162",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "まあ、そんな日もあるわよね。",
-  "en": ""
+  "en": "Well, there are days like that, aren't there."
  },
  {
   "id": "S_HEvent21:164",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…ちゃんとまっすぐ\\nおうちに帰りなさいね。",
-  "en": ""
+  "en": "...Be sure to go straight home, now."
  },
  {
   "id": "S_HEvent21:166",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!おさむ!!co15。\\n今日は１日中ボーっとしてたけど…",
-  "en": ""
+  "en": "!co11!おさむ!!co15. You were in a daze all day today..."
  },
  {
   "id": "S_HEvent21:168",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "何かあったの？",
-  "en": ""
+  "en": "Did something happen?"
  },
  {
   "id": "S_HEvent21:170",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、いえ…　大丈夫です…",
-  "en": ""
+  "en": "Oh, no... I'm fine..."
  },
  {
   "id": "S_HEvent21:172",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "そう？　なにかあったらえんりょなく\\n先生に話してちょうだいね。",
-  "en": ""
+  "en": "Are you sure? If anything's wrong,\\ndon't hesitate to tell me."
  },
  {
   "id": "S_HEvent21:174",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "なにかあったらえんりょなく\\n先生に話してちょうだいね。",
-  "en": ""
+  "en": "If anything's wrong, don't hesitate to tell me."
  },
  {
   "id": "S_HEvent21:176",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!おさむ!!co15。\\n最近、ちょっと様子が変だけど…",
-  "en": ""
+  "en": "!co11!おさむ!!co15. You haven't\\nseemed quite yourself lately..."
  },
  {
   "id": "S_HEvent21:178",
@@ -679,28 +679,28 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "あら、!co11!おさむ!!co15。\\n元気になったみたいね。",
-  "en": ""
+  "en": "Why, !co11!おさむ!!co15.\\nYou seem to have cheered up."
  },
  {
   "id": "S_HEvent21:182",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "先生、安心したわ。",
-  "en": ""
+  "en": "That's a load off your teacher's mind."
  },
  {
   "id": "S_HEvent21:184",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "次に、困ったことがあったら\\nすぐに相談してちょうだいね。",
-  "en": ""
+  "en": "Next time something's troubling you,\\ncome and talk to me right away."
  },
  {
   "id": "S_HEvent21:186",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!おさむ!!co15が\\n明るい顔にもどってうれしいわ。",
-  "en": ""
+  "en": "I'm so happy to see your\\nbright face again, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent21:188",
@@ -722,21 +722,21 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "お引っ越しのこと、そのうち\\nみんなにも、ちゃんと伝えなきゃね。",
-  "en": ""
+  "en": "We'll have to tell everyone properly\\nabout your move before long, won't we?"
  },
  {
   "id": "S_HEvent21:194",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!おさむ!!co15が\\n元気なかったのって…",
-  "en": ""
+  "en": "!co11!おさむ!!co15, when you were feeling so down..."
  },
  {
   "id": "S_HEvent21:196",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "もしかして、お引っ越しのせい？",
-  "en": ""
+  "en": "Could it have been because of the move?"
  },
  {
   "id": "S_HEvent21:198",
@@ -751,35 +751,35 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…そっか。\\nよく、立ち直ったね。",
-  "en": ""
+  "en": "...I see. You did well to get back on your feet."
  },
  {
   "id": "S_HEvent21:202",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "エライぞ。",
-  "en": ""
+  "en": "Good for you."
  },
  {
   "id": "S_HEvent21:204",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "エライぞ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Good for you, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent21:206",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "いろいろ大変だろうけど\\n最後の日まで、がんばろうね。",
-  "en": ""
+  "en": "I'm sure it's hard in all sorts of ways,\\nbut let's do our best to the last day."
  },
  {
   "id": "S_HEvent21:208",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "お引っ越しのこと\\n!co11!あつし!!co15たちには言ってるの？",
-  "en": ""
+  "en": "Have you told !co11!あつし!!co15 and\\nthe others about the move?"
  },
  {
   "id": "S_HEvent21:210",
@@ -794,112 +794,112 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…そっか。\\nじゃあ、思い残すことの無いように。",
-  "en": ""
+  "en": "...I see. Then, so that you have no regrets..."
  },
  {
   "id": "S_HEvent21:214",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "しっかり遊びなさい！　!wa060…ねっ？",
-  "en": ""
+  "en": "Go and play your heart out! !wa060...Okay?"
  },
  {
   "id": "S_HEvent21:216",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "はい。",
-  "en": ""
+  "en": "Yes, Sensei."
  },
  {
   "id": "S_HEvent21:218",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "あ…　でもイタズラは\\nほどほどにね。",
-  "en": ""
+  "en": "Oh... But go easy on the mischief."
  },
  {
   "id": "S_HEvent21:220",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!いく!!co15、大丈夫かしら…",
-  "en": ""
+  "en": "!co11!いく!!co15... I do hope he's all right..."
  },
  {
   "id": "S_HEvent21:222",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "あれから連絡もとれないし…\\n!co11!いく!!co15、大丈夫かしら…",
-  "en": ""
+  "en": "I haven't been able to reach them since...\\nI do hope !co11!いく!!co15 is all right..."
  },
  {
   "id": "S_HEvent21:224",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!いく!!co15、元気になって\\nよかったわ。",
-  "en": ""
+  "en": "I'm so glad !co11!いく!!co15 is feeling better."
  },
  {
   "id": "S_HEvent21:226",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!いく!!co15のこと\\nはげましてあげてね。",
-  "en": ""
+  "en": "Be sure to cheer !co11!いく!!co15 up, won't you?"
  },
  {
   "id": "S_HEvent21:228",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!おさむ!!co15といられるのも\\nあと少しか……",
-  "en": ""
+  "en": "We only have !co11!おさむ!!co15 with\\nus for a little while longer......"
  },
  {
   "id": "S_HEvent21:230",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "ふふ…　!wa030先生が泣いちゃ\\nダメよね。",
-  "en": ""
+  "en": "Hehe... !wa030It won't do for\\nthe teacher to cry, will it?"
  },
  {
   "id": "S_HEvent21:232",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "みんな、ビックリしてたわね…",
-  "en": ""
+  "en": "Everyone was so surprised, weren't they..."
  },
  {
   "id": "S_HEvent21:234",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!おさむ!!co15、ちゃんと\\nみんなとお別れしておくのよ？",
-  "en": ""
+  "en": "!co11!おさむ!!co15, be sure to say a proper\\ngoodbye to everyone, all right?"
  },
  {
   "id": "S_HEvent21:236",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11!たつや!!co15…　早く学校に\\n来られるといいわね…",
-  "en": ""
+  "en": "!co11!たつや!!co15... I hope he\\ncan come to school soon..."
  },
  {
   "id": "S_HEvent21:238",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "あ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Oh, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent21:240",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "どう、!co11!たつや!!co15\\n元気にしてる？",
-  "en": ""
+  "en": "Tell me, is !co11!たつや!!co15 doing well?"
  },
  {
   "id": "S_HEvent21:242",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "いつもの調子でさわぎすぎて\\nムリさせちゃダメよ？",
-  "en": ""
+  "en": "Don't get as rowdy as you always\\ndo and wear him out, now."
  },
  {
   "id": "S_HEvent21:244",
@@ -914,28 +914,28 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…次の音楽の時間は\\n新しいお歌をやりますからね。",
-  "en": ""
+  "en": "...In our next music class,\\nwe'll be learning a new song."
  },
  {
   "id": "S_HEvent21:248",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "!co11委員長さん!co15って…\\nホント、がんばり屋よね。",
-  "en": ""
+  "en": "!co11Class Rep!co15... She really is such\\na hard worker, isn't she?"
  },
  {
   "id": "S_HEvent21:250",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "なんだか、私の子どもの頃みたい。",
-  "en": ""
+  "en": "She reminds me a little of myself as a girl."
  },
  {
   "id": "S_HEvent21:252",
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…!co11!おさむ!!co15、彼女のこと\\nときどき助けてあげてね。",
-  "en": ""
+  "en": "...!co11!おさむ!!co15, lend her a hand\\nnow and then, won't you?"
  },
  {
   "id": "S_HEvent21:254",
@@ -957,6 +957,6 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "あら、!co11!おさむ!!co15…\\n…まだ帰ってなかったの？",
-  "en": ""
+  "en": "Why, !co11!おさむ!!co15...\\n...Haven't you gone home yet?"
  }
 ]

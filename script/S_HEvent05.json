@@ -372,56 +372,56 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ねえ、この消しゴム!co11!ひでき!!co15の？",
-  "en": ""
+  "en": "Hey, !co11!ひでき!!co15, is this eraser yours?"
  },
  {
   "id": "S_HEvent05:96",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "……？　ボクのじゃないみたいだね。",
-  "en": ""
+  "en": "......? It doesn't appear to be mine."
  },
  {
   "id": "S_HEvent05:98",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え、ちがうの？　!co11!ひでき!!co15の\\n名前が書いてあるんだけど…",
-  "en": ""
+  "en": "Huh, it's not? But it's got\\nyour name on it, !co11!ひでき!!co15..."
  },
  {
   "id": "S_HEvent05:100",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…!co11!おさむ!!co15、よく考えてみろよ。",
-  "en": ""
+  "en": "...!co11!おさむ!!co15, do use your head."
  },
  {
   "id": "S_HEvent05:102",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "自分の名前に「君」なんて\\nつけるわけないだろう？",
-  "en": ""
+  "en": "Who on earth would put\\n\"-kun\" after his own name?"
  },
  {
   "id": "S_HEvent05:104",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あ、それもそうだね。",
-  "en": ""
+  "en": "Oh, yeah. Good point."
  },
  {
   "id": "S_HEvent05:106",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…じゃあ、この消しゴム誰のだろう？",
-  "en": ""
+  "en": "...So whose eraser is this, then?"
  },
  {
   "id": "S_HEvent05:108",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "知らないよ、そんなこと。\\n自分で調べるんだね。",
-  "en": ""
+  "en": "How should I know? Look into it yourself."
  },
  {
   "id": "S_HEvent05:110",
@@ -436,7 +436,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（もしかして、何かの\\n　おまじないかなあ…）",
-  "en": ""
+  "en": "(Maybe it's some kind of good-luck charm...)"
  },
  {
   "id": "S_HEvent05:114",
@@ -451,35 +451,35 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…まったく、キミってやつは\\nこんな所をウロウロしてるなんて",
-  "en": ""
+  "en": "...Honestly, look at you,\\nwandering about in a place like this."
  },
  {
   "id": "S_HEvent05:118",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "あいかわらずヒマそうだよな。",
-  "en": ""
+  "en": "Nothing better to do, as usual."
  },
  {
   "id": "S_HEvent05:120",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "たまには勉強でもしたらどうだい？",
-  "en": ""
+  "en": "Why not try studying for a change?"
  },
  {
   "id": "S_HEvent05:122",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ボクみたいに、テストで１００点\\n取れるかもしれないよ。",
-  "en": ""
+  "en": "You might even score 100 on a test, as I do."
  },
  {
   "id": "S_HEvent05:124",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふふん。",
-  "en": ""
+  "en": "Hmph."
  },
  {
   "id": "S_HEvent05:126",
@@ -494,7 +494,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!ひでき!!co15って、ホント\\n　イヤなやつだなあ…）",
-  "en": ""
+  "en": "(!co11!ひでき!!co15 really is a stuck-up jerk...)"
  },
  {
   "id": "S_HEvent05:130",
@@ -509,70 +509,70 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "やあ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Ah, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent05:134",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "もうすぐ夏休みだけど\\nキミはどこかに行ったりしないのかい？",
-  "en": ""
+  "en": "It's nearly summer vacation.\\nAren't you going away anywhere?"
  },
  {
   "id": "S_HEvent05:136",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え…\\nいや…　別に…",
-  "en": ""
+  "en": "Uh... No... Not really..."
  },
  {
   "id": "S_HEvent05:138",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふふん。\\nちなみにボクは別荘に行くんだ。",
-  "en": ""
+  "en": "Hmph. I, for one, am going to our villa."
  },
  {
   "id": "S_HEvent05:140",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "へぇー…",
-  "en": ""
+  "en": "Wow..."
  },
  {
   "id": "S_HEvent05:142",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "木漏れ日の下で、優雅に\\nいれたてのコーヒーをいただく…",
-  "en": ""
+  "en": "Sunlight filtering through the trees,\\nan elegant cup of fresh coffee..."
  },
  {
   "id": "S_HEvent05:144",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "う～ん…　早く夏にならないかなぁ～。",
-  "en": ""
+  "en": "Ahh... If only summer\\nwould hurry up and come."
  },
  {
   "id": "S_HEvent05:146",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～、コーヒーって苦いじゃん。",
-  "en": ""
+  "en": "Ew, but coffee's all bitter."
  },
  {
   "id": "S_HEvent05:148",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…ふぅ。",
-  "en": ""
+  "en": "...Sigh."
  },
  {
   "id": "S_HEvent05:150",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "まったく、キミってやつは\\nお子様だなぁ。",
-  "en": ""
+  "en": "Honestly, my dear fellow, you are such a child."
  },
  {
   "id": "S_HEvent05:152",
@@ -595,91 +595,91 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "なあ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "I say, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent05:158",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "みんな、ごはんのときって\\nテレビをつけてるのか？",
-  "en": ""
+  "en": "Does everyone have the\\ntelevision on during meals?"
  },
  {
   "id": "S_HEvent05:160",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、どうかな？\\nつけてるかもしれないね。",
-  "en": ""
+  "en": "Hmm, I don't know. I guess they might."
  },
  {
   "id": "S_HEvent05:162",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…う～ん。\\nやっぱり、そうなのか…",
-  "en": ""
+  "en": "...Hmm. So that is how it's done..."
  },
  {
   "id": "S_HEvent05:164",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!ひでき!!co15んちは、ちがうの？",
-  "en": ""
+  "en": "Isn't it like that at your house, !co11!ひでき!!co15?"
  },
  {
   "id": "S_HEvent05:166",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…うちでは、テレビなんかつけずに\\nクラシックをかけているのさ。",
-  "en": ""
+  "en": "...At our house, we play classical\\nmusic, not the television."
  },
  {
   "id": "S_HEvent05:168",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "どうだい？　いいだろ。",
-  "en": ""
+  "en": "Well? Rather nice, isn't it?"
  },
  {
   "id": "S_HEvent05:170",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え～？　テレビのほうが\\nおもしろいと思うけどなあ。",
-  "en": ""
+  "en": "Huh? I think TV's more fun, though."
  },
  {
   "id": "S_HEvent05:172",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ごはんのときは、テレビなんかつけずに\\n会話を楽しむもんだよ。",
-  "en": ""
+  "en": "Mealtimes are for enjoying\\nconversation, not for television."
  },
  {
   "id": "S_HEvent05:174",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "やあ、!co11!ひでき!!co15。",
-  "en": ""
+  "en": "Hi, !co11!ひでき!!co15."
  },
  {
   "id": "S_HEvent05:176",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ああ、!co11!おさむ!!co15か…",
-  "en": ""
+  "en": "Oh, it's you, !co11!おさむ!!co15..."
  },
  {
   "id": "S_HEvent05:178",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミは、あいかわらず\\nヒマそうでいいなぁ。",
-  "en": ""
+  "en": "How nice for you, having\\nnothing better to do, as usual."
  },
  {
   "id": "S_HEvent05:180",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そんなことないよ。\\nボクだって色々と…",
-  "en": ""
+  "en": "That's not true. I've got all kinds of..."
  },
  {
   "id": "S_HEvent05:182",
@@ -694,49 +694,49 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…そんなに忙しくない、かも。",
-  "en": ""
+  "en": "...Maybe I'm not that busy."
  },
  {
   "id": "S_HEvent05:186",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふぅ。\\nキミは、ヒマそうでいいなぁ。",
-  "en": ""
+  "en": "Sigh. How nice for you,\\nhaving nothing better to do."
  },
  {
   "id": "S_HEvent05:188",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミは、ヒマそうでいいなぁ。",
-  "en": ""
+  "en": "How nice for you,\\nhaving nothing better to do."
  },
  {
   "id": "S_HEvent05:190",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…おや、キミもどこか出かけるのかい？",
-  "en": ""
+  "en": "...Oh? Are you off somewhere too?"
  },
  {
   "id": "S_HEvent05:192",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いや、別に…",
-  "en": ""
+  "en": "No, not really..."
  },
  {
   "id": "S_HEvent05:194",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!ひでき!!co15は、どこか行くの？",
-  "en": ""
+  "en": "Are you going somewhere, !co11!ひでき!!co15?"
  },
  {
   "id": "S_HEvent05:196",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "まぁね！　!wa030ちょっとヴァイオリンの\\nレッスンを受けに、となり町へね。",
-  "en": ""
+  "en": "Naturally! !wa030Just off to the next\\ntown for my violin lesson."
  },
  {
   "id": "S_HEvent05:198",
@@ -751,7 +751,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ヴァイオリンのレッスンを受けに\\nとなり町へ行くんだ。",
-  "en": ""
+  "en": "I'm going to the next\\ntown for my violin lesson."
  },
  {
   "id": "S_HEvent05:202",
@@ -774,28 +774,28 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "いいよな、キミは。\\nいつも楽しそうで。",
-  "en": ""
+  "en": "Lucky you. You always seem to be having fun."
  },
  {
   "id": "S_HEvent05:208",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…何かあったの？",
-  "en": ""
+  "en": "...Did something happen?"
  },
  {
   "id": "S_HEvent05:210",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "いや、なに…\\nテストの点が、よくなくてね…",
-  "en": ""
+  "en": "Oh, it's only...\\nMy test score wasn't very good..."
  },
  {
   "id": "S_HEvent05:212",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "今回、９０点しか取れなかったよ…",
-  "en": ""
+  "en": "I got a mere 90 this time..."
  },
  {
   "id": "S_HEvent05:214",
@@ -810,49 +810,49 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "学校のテストなら\\n１００点取らないとな。",
-  "en": ""
+  "en": "On a school test, one simply must score 100."
  },
  {
   "id": "S_HEvent05:218",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "やあ、!co11!おさむ!!co15。知ってるかい？",
-  "en": ""
+  "en": "Ah, !co11!おさむ!!co15. Have you heard?"
  },
  {
   "id": "S_HEvent05:220",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "!co11!だいすけ!!co15のヤツ、放課後に残って\\n金魚のエサやってるみたいだけど",
-  "en": ""
+  "en": "It seems !co11!だいすけ!!co15 stays after\\nschool to feed the goldfish."
  },
  {
   "id": "S_HEvent05:222",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "自分の金魚でもないのに\\nよくやるよなぁ。",
-  "en": ""
+  "en": "They aren't even his own.\\nI don't know why he bothers."
  },
  {
   "id": "S_HEvent05:224",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "でも、そこが\\n!co11!だいすけ!!co15らしいよね。",
-  "en": ""
+  "en": "But that's just like !co11!だいすけ!!co15, isn't it?"
  },
  {
   "id": "S_HEvent05:226",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "そうだな、カレのああいうところは\\nボクにはマネできないな。",
-  "en": ""
+  "en": "True. That side of him is\\nsomething even I couldn't imitate."
  },
  {
   "id": "S_HEvent05:228",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "!co11!だいすけ!!co15のああいうところは\\nボクにはマネできないな。",
-  "en": ""
+  "en": "That side of !co11!だいすけ!!co15 is something\\neven I couldn't imitate."
  },
  {
   "id": "S_HEvent05:230",
@@ -867,7 +867,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "帰りの会って、たまにすごく\\n長いときがあるじゃないか。",
-  "en": ""
+  "en": "You know how the class meeting\\ndrags on terribly at times?"
  },
  {
   "id": "S_HEvent05:234",
@@ -882,14 +882,14 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミたちが、何か悪さすると\\n!co11委員長!co15が発表するだろう？",
-  "en": ""
+  "en": "When you lot get up to no good,\\n!co11Class Rep!co15 reports it, yes?"
  },
  {
   "id": "S_HEvent05:238",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "あれ…　困るんだよな。\\nボクもそんなにヒマじゃないし。",
-  "en": ""
+  "en": "That... is a nuisance. I do have\\nbetter things to do, you know."
  },
  {
   "id": "S_HEvent05:240",
@@ -904,7 +904,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "まったく、カンベンしてくれよな。",
-  "en": ""
+  "en": "Honestly, do spare me."
  },
  {
   "id": "S_HEvent05:244",
@@ -919,14 +919,14 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "なあ、!co11!おさむ!!co15。\\nキミの妹、元気すぎないか？",
-  "en": ""
+  "en": "I say, !co11!おさむ!!co15. Isn't your sister a bit too lively?"
  },
  {
   "id": "S_HEvent05:248",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "この前、服をドロドロにして\\n走りまわってたぞ？",
-  "en": ""
+  "en": "The other day she was running\\nabout with mud all over her clothes."
  },
  {
   "id": "S_HEvent05:250",
@@ -941,35 +941,35 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "子供は、もう帰る時間だよ。",
-  "en": ""
+  "en": "It's time for children to go home."
  },
  {
   "id": "S_HEvent05:254",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!ひでき!!co15だって子供じゃないか。",
-  "en": ""
+  "en": "You're a child too, !co11!ひでき!!co15!"
  },
  {
   "id": "S_HEvent05:256",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふっ…　!wa030思ったとおりの返事だね。",
-  "en": ""
+  "en": "Heh... !wa030Just the answer I expected."
  },
  {
   "id": "S_HEvent05:258",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "とうぜん、ボクも今から帰るところさ。",
-  "en": ""
+  "en": "Naturally, I'm on my way home now too."
  },
  {
   "id": "S_HEvent05:260",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "家で宿題しなくちゃいけないしね。",
-  "en": ""
+  "en": "I have homework to do, after all."
  },
  {
   "id": "S_HEvent05:262",
@@ -984,7 +984,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "さぁさぁ！\\n子供は、もう帰る時間だよ。",
-  "en": ""
+  "en": "Come, come! It's time for children to go home."
  },
  {
   "id": "S_HEvent05:266",
@@ -999,7 +999,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミたち、この家の人のこと\\n!co11カミナリおやじ!co15って呼んでるんだって？",
-  "en": ""
+  "en": "I hear you lot call the man in\\nthis house !co11Old Man Thunder!co15?"
  },
  {
   "id": "S_HEvent05:270",
@@ -1014,70 +1014,70 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "すぐ怒鳴ってきて怖いんだ。",
-  "en": ""
+  "en": "He starts yelling right away. It's scary."
  },
  {
   "id": "S_HEvent05:274",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "そりゃあ、キミたちが\\n悪さばっかりしてるからだろう？",
-  "en": ""
+  "en": "Surely that's because you lot\\ndo nothing but make mischief?"
  },
  {
   "id": "S_HEvent05:276",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!co11!ひでき!!co15は怒られたことないの？",
-  "en": ""
+  "en": "Hasn't he ever yelled at you, !co11!ひでき!!co15?"
  },
  {
   "id": "S_HEvent05:278",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふふん、!wa030あったりまえじゃぁないか",
-  "en": ""
+  "en": "Hmph. !wa030Of course he hasn't."
  },
  {
   "id": "S_HEvent05:280",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ボクは、キミらとちがって\\nイタズラなんかしないからね。",
-  "en": ""
+  "en": "Unlike you lot, I don't play pranks."
  },
  {
   "id": "S_HEvent05:282",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "他人に迷惑かけるようなことは\\nしないことだね。",
-  "en": ""
+  "en": "One simply shouldn't do things\\nthat trouble other people."
  },
  {
   "id": "S_HEvent05:284",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "よう、!co11!おさむ!!co15。\\n今日もヒマそうだな。",
-  "en": ""
+  "en": "Hello there, !co11!おさむ!!co15.\\nNothing better to do today either, I see."
  },
  {
   "id": "S_HEvent05:286",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "たまにはボクを見習って",
-  "en": ""
+  "en": "Why not follow my example for once,"
  },
  {
   "id": "S_HEvent05:288",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "習いごとの１つでも\\nやってみたらどうだ？",
-  "en": ""
+  "en": "and take a lesson or two in something?"
  },
  {
   "id": "S_HEvent05:290",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "充実した日々がおくれるぞ。!wa030\\nあっはっはっは…",
-  "en": ""
+  "en": "Your days would be so fulfilling. !wa030Ha ha ha ha..."
  },
  {
   "id": "S_HEvent05:292",
@@ -1092,42 +1092,42 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…なんだよ、何か言い返してこないと\\nボクがイヤなやつみたいじゃないか。",
-  "en": ""
+  "en": "...What? If you don't talk back,\\nI look like the nasty one here."
  },
  {
   "id": "S_HEvent05:296",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "なんか調子くるうな…",
-  "en": ""
+  "en": "This is throwing me off..."
  },
  {
   "id": "S_HEvent05:298",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…キミ、なんか悩んでるみたいだけど\\nあんまり考えすぎるなよ？",
-  "en": ""
+  "en": "...Something seems to be troubling you.\\nDon't think too hard about it."
  },
  {
   "id": "S_HEvent05:300",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "バカの考え休むに似たり、だ。\\nなんでもいいからボクに相談しろよ。",
-  "en": ""
+  "en": "A fool thinking is just a fool resting.\\nCome to me, whatever it is."
  },
  {
   "id": "S_HEvent05:302",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "よう、!co11!おさむ!!co15。\\n人生って、ときどきツライよな…",
-  "en": ""
+  "en": "Hello there, !co11!おさむ!!co15.\\nLife can be hard at times, can't it...?"
  },
  {
   "id": "S_HEvent05:304",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…キミたちは、いつも\\n気楽そうでいいよな。",
-  "en": ""
+  "en": "...You lot always seem so carefree.\\nHow nice for you."
  },
  {
   "id": "S_HEvent05:306",
@@ -1142,21 +1142,21 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…いや、すまない。\\nいまのは、さすがに失礼だったな。",
-  "en": ""
+  "en": "...No, forgive me. That really was rude of me."
  },
  {
   "id": "S_HEvent05:310",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミたちにあたるなんて\\nボクも、まだまだ未熟だな。",
-  "en": ""
+  "en": "Taking it out on you...\\nI still have a lot of growing up to do."
  },
  {
   "id": "S_HEvent05:312",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ちょっと嫌なことがあってな…\\nすまん、ゆるしてくれ。",
-  "en": ""
+  "en": "Something unpleasant happened...\\nSorry. Do forgive me."
  },
  {
   "id": "S_HEvent05:314",
@@ -1171,91 +1171,91 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミは何か\\n習いごとはやってないのかい？",
-  "en": ""
+  "en": "Don't you take lessons in anything?"
  },
  {
   "id": "S_HEvent05:318",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、別に…",
-  "en": ""
+  "en": "No, not really..."
  },
  {
   "id": "S_HEvent05:320",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふぅ…\\nキミは気楽でいいよな…",
-  "en": ""
+  "en": "Sigh... What a carefree life you lead..."
  },
  {
   "id": "S_HEvent05:322",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "な、なんだよ…　勉強なら、学校で\\nちゃんとやってるからいいじゃないか！",
-  "en": ""
+  "en": "Wh-what? I do all my studying at school,\\nso what's wrong with that!?"
  },
  {
   "id": "S_HEvent05:324",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふぅ…",
-  "en": ""
+  "en": "Sigh..."
  },
  {
   "id": "S_HEvent05:326",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "学校の勉強のほかにも、いろいろやって\\nおくべきだと思うよ。",
-  "en": ""
+  "en": "I think you should be doing all sorts\\nof things besides schoolwork."
  },
  {
   "id": "S_HEvent05:328",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "将来のためにもさ。",
-  "en": ""
+  "en": "For the sake of your future."
  },
  {
   "id": "S_HEvent05:330",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボクは別にいいよ…　そんなの。",
-  "en": ""
+  "en": "I'm fine without... all that."
  },
  {
   "id": "S_HEvent05:332",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふ～ん…　そうかい？",
-  "en": ""
+  "en": "Hmm... Are you, now?"
  },
  {
   "id": "S_HEvent05:334",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "将来のために、いまのうちから\\n色々やっといたほうがいいよ？",
-  "en": ""
+  "en": "You'd do well to try all sorts\\nof things now, for your future."
  },
  {
   "id": "S_HEvent05:336",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "最近、そこの!co13掲示板!co15にイタズラする\\nヤツがいるみたいだけど",
-  "en": ""
+  "en": "Someone has been playing pranks\\non that !co13bulletin board!co15 lately."
  },
  {
   "id": "S_HEvent05:338",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "まさか、キミじゃないよな？",
-  "en": ""
+  "en": "It wouldn't be you, would it?"
  },
  {
   "id": "S_HEvent05:340",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "よう、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Hello there, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent05:342",
@@ -1270,35 +1270,35 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふふん。キミは、あいもかわらず\\nヒマそうにしてるなぁ。",
-  "en": ""
+  "en": "Hmph. Nothing better to do, as ever, I see."
  },
  {
   "id": "S_HEvent05:346",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "限りある時間を、もっと有意義に\\n使ったらどうだい？",
-  "en": ""
+  "en": "Our time is limited.\\nWhy not put yours to better use?"
  },
  {
   "id": "S_HEvent05:348",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うるさいなぁ…\\nボクはボクなりに忙しいの！",
-  "en": ""
+  "en": "Oh, be quiet... I'm busy in my own way!"
  },
  {
   "id": "S_HEvent05:350",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "よし。\\nいつも通り元気になってるな。",
-  "en": ""
+  "en": "Good. You're back to your usual lively self."
  },
  {
   "id": "S_HEvent05:352",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "なにがあったか知らないけど\\nやっぱりキミは、そうじゃなくちゃ！",
-  "en": ""
+  "en": "I don't know what happened,\\nbut that's how you ought to be!"
  },
  {
   "id": "S_HEvent05:354",
@@ -1313,28 +1313,28 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふふふ…\\n!co11!ひでき!!co15、ありがとね。",
-  "en": ""
+  "en": "Heh heh... Thanks, !co11!ひでき!!co15."
  },
  {
   "id": "S_HEvent05:358",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふふん…　ボクは\\n礼を言われるようなことはしてないよ。",
-  "en": ""
+  "en": "Hmph... I've done nothing\\nthat calls for thanks."
  },
  {
   "id": "S_HEvent05:360",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "何があったか知らないけど\\nやっぱり元気なほうがキミらしいよ。",
-  "en": ""
+  "en": "I don't know what happened,\\nbut being lively suits you better."
  },
  {
   "id": "S_HEvent05:362",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミが暗い顔してると、こっちまで\\n暗くなるからな。",
-  "en": ""
+  "en": "When you look gloomy,\\nit makes me gloomy too."
  },
  {
   "id": "S_HEvent05:364",
@@ -1349,7 +1349,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…時々、キミたちが\\nうらやましく思えるよ。",
-  "en": ""
+  "en": "...At times, I find myself envying you lot."
  },
  {
   "id": "S_HEvent05:368",
@@ -1364,98 +1364,98 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "勉強は出来るし、運動も得意だし…",
-  "en": ""
+  "en": "You're good at schoolwork,\\nand you're good at sports..."
  },
  {
   "id": "S_HEvent05:372",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ボクのほうこそ、!co11!ひでき!!co15が\\nうらやましいよ。",
-  "en": ""
+  "en": "I'm the one who envies you, !co11!ひでき!!co15."
  },
  {
   "id": "S_HEvent05:374",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふぅ…、それってつまり、勉強も運動も\\nいつも力が抜けないってことでさ…",
-  "en": ""
+  "en": "Sigh... Which means I can never\\nlet up, in schoolwork or sports..."
  },
  {
   "id": "S_HEvent05:376",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ボクだって、たまには成績を気にせず\\nのびのびやってみたい…",
-  "en": ""
+  "en": "Even I'd like to forget about\\ngrades and just enjoy myself..."
  },
  {
   "id": "S_HEvent05:378",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…って、思うこともあるのさ！",
-  "en": ""
+  "en": "...is a thought I have now and then!"
  },
  {
   "id": "S_HEvent05:380",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふふん！　成績が良いからこそ\\n感じる苦悩ってヤツさ！",
-  "en": ""
+  "en": "Hmph! Such is the anguish known\\nonly to those with good grades!"
  },
  {
   "id": "S_HEvent05:382",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（!co11!ひでき!!co15も、いろいろ\\n　大変なんだなぁ…）",
-  "en": ""
+  "en": "(I guess !co11!ひでき!!co15 has it pretty rough too...)"
  },
  {
   "id": "S_HEvent05:384",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふふん！\\n天才の苦悩ってヤツさ！",
-  "en": ""
+  "en": "Hmph! Such is the anguish of a genius!"
  },
  {
   "id": "S_HEvent05:386",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "まさか、キミが転校しちゃうなんてな…",
-  "en": ""
+  "en": "I never dreamed you'd be\\nthe one to change schools..."
  },
  {
   "id": "S_HEvent05:388",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミの、ヒマそうな顔が\\n見れなくなるとさみしくなるな…",
-  "en": ""
+  "en": "I'll miss that face of yours,\\nwith nothing better to do..."
  },
  {
   "id": "S_HEvent05:390",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "やぁ、!co11!おさむ!!co15。",
-  "en": ""
+  "en": "Ah, !co11!おさむ!!co15."
  },
  {
   "id": "S_HEvent05:392",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミのお別れ会\\nみんなで合唱することになってね",
-  "en": ""
+  "en": "We're all going to sing in\\nchorus at your farewell party."
  },
  {
   "id": "S_HEvent05:394",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "いま、練習中なんだ。",
-  "en": ""
+  "en": "We're in the middle of rehearsals now."
  },
  {
   "id": "S_HEvent05:396",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そうなんだ…\\nみんながボクのために…",
-  "en": ""
+  "en": "Oh, wow... Everybody's doing that for me..."
  },
  {
   "id": "S_HEvent05:398",
@@ -1470,42 +1470,42 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "まっ、ボクが指揮するんだ\\n期待しててくれよ。",
-  "en": ""
+  "en": "Well, I am the conductor.\\nYou may expect great things."
  },
  {
   "id": "S_HEvent05:402",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん…　ありがとう…",
-  "en": ""
+  "en": "Yeah... Thank you..."
  },
  {
   "id": "S_HEvent05:404",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ボクが指揮するんだ\\n期待しててくれよ。",
-  "en": ""
+  "en": "I am the conductor.\\nYou may expect great things."
  },
  {
   "id": "S_HEvent05:406",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミのお別れ会…\\n盛大にやるから、期待しててくれよ。",
-  "en": ""
+  "en": "Your farewell party...\\nIt'll be a grand affair, so look forward to it."
  },
  {
   "id": "S_HEvent05:408",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…いいよな、!co11!おさむ!!co15は。\\nいつも楽しそうでさ。",
-  "en": ""
+  "en": "...Lucky you, !co11!おさむ!!co15.\\nYou always seem to be having fun."
  },
  {
   "id": "S_HEvent05:410",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "あれ、今日は!co11!あつし!!co15たちと\\n一緒じゃないのかい？",
-  "en": ""
+  "en": "Oh? Aren't you with !co11!あつし!!co15\\nand the others today?"
  },
  {
   "id": "S_HEvent05:412",
@@ -1520,14 +1520,14 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "給食ってさ、たまに変な\\n組み合わせのときがないかい？",
-  "en": ""
+  "en": "Don't they serve some odd\\ncombinations for school lunch at times?"
  },
  {
   "id": "S_HEvent05:416",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…給食のおばさんも\\nもう少し考えてほしいものだね。",
-  "en": ""
+  "en": "...I do wish the lunch ladies would\\ngive it a little more thought."
  },
  {
   "id": "S_HEvent05:418",
@@ -1542,7 +1542,7 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "!co11!おさむ!!co15って、あいかわらず\\nヒマそうだよな～。",
-  "en": ""
+  "en": "!co11!おさむ!!co15, you really do have\\nnothing better to do, as usual."
  },
  {
   "id": "S_HEvent05:422",
@@ -1565,49 +1565,49 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "この前、!co11!かずゆき!!co15が授業中に\\nギャグみたいなこと言ってたけど…",
-  "en": ""
+  "en": "The other day, !co11!かずゆき!!co15 came out\\nwith some sort of gag in class..."
  },
  {
   "id": "S_HEvent05:428",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "あれって、テレビのマネだろ？",
-  "en": ""
+  "en": "He was copying something\\non television, wasn't he?"
  },
  {
   "id": "S_HEvent05:430",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "よくやるよなあ。",
-  "en": ""
+  "en": "I don't know how he does it."
  },
  {
   "id": "S_HEvent05:432",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "やあ、!co11!おさむ!!co15。\\n知ってるかい？",
-  "en": ""
+  "en": "Ah, !co11!おさむ!!co15. Have you heard?"
  },
  {
   "id": "S_HEvent05:434",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "!co11!だいすけ!!co15が、セミの抜けがらを\\n集めてるんだってさ。",
-  "en": ""
+  "en": "They say !co11!だいすけ!!co15 is collecting\\nempty cicada shells."
  },
  {
   "id": "S_HEvent05:436",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…あんなもの、なんのために\\n集めてるんだろう？",
-  "en": ""
+  "en": "...What could he possibly\\nwant with those things?"
  },
  {
   "id": "S_HEvent05:438",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ま、彼らしいけどね。",
-  "en": ""
+  "en": "Well, that's just like him."
  },
  {
   "id": "S_HEvent05:440",
@@ -1622,28 +1622,28 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…キミ、!co12教室!co15のロッカーの荷物\\nちゃんと持って帰ってるかい？",
-  "en": ""
+  "en": "...You do take home the things in\\nyour !co12classroom!co15 locker, don't you?"
  },
  {
   "id": "S_HEvent05:444",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "!co11!たけし!!co15が、体操服をロッカーに\\n入れっぱなしにしてるんだけど…",
-  "en": ""
+  "en": "!co11!たけし!!co15 just leaves his gym\\nclothes sitting in his locker..."
  },
  {
   "id": "S_HEvent05:446",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "体操服なんて、洗わないと\\nくさくなるじゃないか。",
-  "en": ""
+  "en": "Gym clothes start to smell\\nif one doesn't wash them."
  },
  {
   "id": "S_HEvent05:448",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "信じられないよな…",
-  "en": ""
+  "en": "Simply unbelievable..."
  },
  {
   "id": "S_HEvent05:450",
@@ -1658,21 +1658,21 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミ、ベッドから落ちたことないかい？",
-  "en": ""
+  "en": "Have you ever fallen out of bed?"
  },
  {
   "id": "S_HEvent05:454",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…昨日の夜、変な夢を見てたせいで\\nベッドから落ちちゃってさ",
-  "en": ""
+  "en": "...I had a strange dream last night,\\nand it made me fall out of mine."
  },
  {
   "id": "S_HEvent05:456",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "さすがに、あれはビックリしたな～。",
-  "en": ""
+  "en": "That gave even me quite a shock."
  },
  {
   "id": "S_HEvent05:458",
@@ -1687,7 +1687,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（うちはベッドじゃないからなあ…）",
-  "en": ""
+  "en": "(We don't have beds at my house, though...)"
  },
  {
   "id": "S_HEvent05:462",
@@ -1702,28 +1702,28 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…キミ、朝はどうやって起きてる？",
-  "en": ""
+  "en": "...How do you wake up in the morning?"
  },
  {
   "id": "S_HEvent05:466",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "朝…？　お母さんに\\n起こしてもらってるけど…",
-  "en": ""
+  "en": "In the morning...? My mom wakes me up, but..."
  },
  {
   "id": "S_HEvent05:468",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふふふ、やっぱりキミは子どもだな。",
-  "en": ""
+  "en": "Heh heh heh, you really are a child."
  },
  {
   "id": "S_HEvent05:470",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "もう６年生なんだから\\n朝くらい、自分で起きたらどうだい？",
-  "en": ""
+  "en": "You're in sixth grade.\\nWhy not at least get up by yourself?"
  },
  {
   "id": "S_HEvent05:472",
@@ -1746,14 +1746,14 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミんち、ごはんのときは\\nテレビをつけてるかい？",
-  "en": ""
+  "en": "Do you have the television on\\nduring meals at your house?"
  },
  {
   "id": "S_HEvent05:478",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…うちはね、テレビなんかつけずに\\nクラシック曲をかけているのさ。",
-  "en": ""
+  "en": "...At ours, we play classical\\npieces, never the television."
  },
  {
   "id": "S_HEvent05:480",
@@ -1784,35 +1784,35 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミ、となり町の映画館に\\n行ったことあるかい？",
-  "en": ""
+  "en": "Have you ever been to the\\nmovie theater in the next town?"
  },
  {
   "id": "S_HEvent05:488",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ないけど…　あ、怪獣映画やってるの？",
-  "en": ""
+  "en": "No... Oh, are they showing a monster movie?"
  },
  {
   "id": "S_HEvent05:490",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "怪獣映画？",
-  "en": ""
+  "en": "A monster movie?"
  },
  {
   "id": "S_HEvent05:492",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…ふん、ボクはそんなもの見ないよ。",
-  "en": ""
+  "en": "...Hmph, I don't watch that sort of thing."
  },
  {
   "id": "S_HEvent05:494",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミって、ホントに子どもだな。",
-  "en": ""
+  "en": "You really are such a child."
  },
  {
   "id": "S_HEvent05:496",
@@ -1827,21 +1827,21 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "（自分だって、子どものくせに…）",
-  "en": ""
+  "en": "(Look who's talking. He's a kid too...)"
  },
  {
   "id": "S_HEvent05:500",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "今日はそろそろ帰らないと…",
-  "en": ""
+  "en": "I ought to be going home soon..."
  },
  {
   "id": "S_HEvent05:502",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…あのバス、いつもあそこにいるよな。",
-  "en": ""
+  "en": "...That bus is always sitting there, isn't it?"
  },
  {
   "id": "S_HEvent05:504",
@@ -1856,14 +1856,14 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "…キミ、まさかあの!co13掲示板!co15に\\nイタズラしたりしてないよな？",
-  "en": ""
+  "en": "...You haven't been playing pranks\\non that !co13bulletin board!co15, I trust?"
  },
  {
   "id": "S_HEvent05:508",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "駅の人に怒られても知らないからな。",
-  "en": ""
+  "en": "Don't blame me if the station staff scold you."
  },
  {
   "id": "S_HEvent05:510",
@@ -1894,35 +1894,35 @@
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ふふん、バカだなあ。",
-  "en": ""
+  "en": "Hmph, how silly."
  },
  {
   "id": "S_HEvent05:518",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "キミたちが、悪さしてるから\\n怒られてるだけだろう？",
-  "en": ""
+  "en": "He only scolds you because\\nyou lot make mischief, surely?"
  },
  {
   "id": "S_HEvent05:520",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "ホントは、すごく\\nやさしい人なのかもしれないな。",
-  "en": ""
+  "en": "He may actually be a very kind man."
  },
  {
   "id": "S_HEvent05:522",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そうかなあ…？",
-  "en": ""
+  "en": "Y-you really think so...?"
  },
  {
   "id": "S_HEvent05:524",
   "box": "say",
   "speaker": "!ひでき!",
   "jp": "今日は、ピアノひいてないのかな…",
-  "en": ""
+  "en": "No piano playing today, I wonder...?"
  },
  {
   "id": "S_HEvent05:526",

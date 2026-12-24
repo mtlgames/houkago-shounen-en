@@ -372,91 +372,91 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "お、来た来た。",
-  "en": ""
+  "en": "Hey, here he comes."
  },
  {
   "id": "S_7fsg:96",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "みんな、おまたせ。",
-  "en": ""
+  "en": "Sorry to keep you guys waiting."
  },
  {
   "id": "S_7fsg:98",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "いやぁ、みんなで銭湯なんて\\nひさしぶりだねぇ～。",
-  "en": ""
+  "en": "Gosh, it's been aaages since we all\\nwent to the bathhouse together."
  },
  {
   "id": "S_7fsg:100",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　銭湯って？",
-  "en": ""
+  "en": "Huh? What bathhouse?"
  },
  {
   "id": "S_7fsg:102",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…え？",
-  "en": ""
+  "en": "...Huh?"
  },
  {
   "id": "S_7fsg:104",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "まぁいいからいいから。",
-  "en": ""
+  "en": "Now, now, never you mind."
  },
  {
   "id": "S_7fsg:106",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "じゃあ、さっそく潜入しようぜ！",
-  "en": ""
+  "en": "Okay, let's get to sneakin' in!"
  },
  {
   "id": "S_7fsg:108",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "潜入？　ちょっとちょっと\\nどういうこと？",
-  "en": ""
+  "en": "Sneaking in? Wait, wait, what do you meeean?"
  },
  {
   "id": "S_7fsg:110",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ぼくたち、お風呂屋さんに\\n行くんじゃないの？",
-  "en": ""
+  "en": "Aren't we going to the bathhouse?"
  },
  {
   "id": "S_7fsg:112",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え…？　どういうこと？",
-  "en": ""
+  "en": "Um...? What's going on?"
  },
  {
   "id": "S_7fsg:114",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "けへへへ、だからぁ、!co11!よしお!!co15\\n銭湯には後で行くってば。",
-  "en": ""
+  "en": "Keh heh heh, I told ya, !co11!よしお!!co15,\\nwe're goin' to the bathhouse later."
  },
  {
   "id": "S_7fsg:116",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "その前に、オレたち行くとこあんの！",
-  "en": ""
+  "en": "We just gotta make a little stop first!"
  },
  {
   "id": "S_7fsg:118",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "へ？",
-  "en": ""
+  "en": "Whaaa?"
  },
  {
   "id": "S_7fsg.ws:f6c",
@@ -471,105 +471,105 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ウソつき～！！",
-  "en": ""
+  "en": "You big liaaar!!"
  },
  {
   "id": "S_7fsg:122",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!かずゆき!!co15が、銭湯に行こうって\\n言ったから来たのに…",
-  "en": ""
+  "en": "I only came because !co11!かずゆき!!co15 said we\\nwere going to the bathhouse..."
  },
  {
   "id": "S_7fsg:124",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ああ…なるほど。そういうことか…。",
-  "en": ""
+  "en": "Ohh... I get it. So that's what happened..."
  },
  {
   "id": "S_7fsg:126",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "!co11!よしお!!co15、ウソついてないって。",
-  "en": ""
+  "en": "C'mon, !co11!よしお!!co15, I didn't lie."
  },
  {
   "id": "S_7fsg:128",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ブランコ見に行ったあとに\\nみんなで一緒に銭湯行こうっての。",
-  "en": ""
+  "en": "I said we'd all hit the bathhouse\\ntogether after we go see the swing."
  },
  {
   "id": "S_7fsg:130",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "大事なところが抜けてるってば！",
-  "en": ""
+  "en": "You left out the important paaart!"
  },
  {
   "id": "S_7fsg:132",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "と、とにかくぼくは行かないからね！",
-  "en": ""
+  "en": "A-anyway, I'm not going, okay!?"
  },
  {
   "id": "S_7fsg:134",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "!co11!よしお!!co15…。しょうがないなぁ\\n…じゃあ、ここで待ってろよ。",
-  "en": ""
+  "en": "!co11!よしお!!co15... Oh, all right. ...Then you wait here."
  },
  {
   "id": "S_7fsg:136",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "俺たちだけで行ってくるから。",
-  "en": ""
+  "en": "The rest of us'll go without you."
  },
  {
   "id": "S_7fsg:138",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "え！？",
-  "en": ""
+  "en": "Whaaat!?"
  },
  {
   "id": "S_7fsg:140",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "こ、こんな所で\\n１人で待ちたくないよ！",
-  "en": ""
+  "en": "I d-don't want to wait all\\nalone in a place like thiiis!"
  },
  {
   "id": "S_7fsg:142",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "んじゃ、しょうがないな。\\n!co11!よしお!!co15も一緒に行こうぜ。",
-  "en": ""
+  "en": "Then there's no helpin' it.\\nYou're comin' with us, !co11!よしお!!co15."
  },
  {
   "id": "S_7fsg:144",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "で、でも…！",
-  "en": ""
+  "en": "B-but...!"
  },
  {
   "id": "S_7fsg:146",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "大丈夫だよ、みんなで行けば\\n怖くない怖くない。",
-  "en": ""
+  "en": "It's okay. If we all go together,\\nit won't be scary at all."
  },
  {
   "id": "S_7fsg:148",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "そ、そんなあ…　!wa015!co11!おさむ!!co15まで…",
-  "en": ""
+  "en": "Awww, nooo... !wa015Not you too, !co11!おさむ!!co15..."
  },
  {
   "id": "S_7fsg.ws:f8e",
@@ -583,77 +583,77 @@
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ど、どうだ…？",
-  "en": ""
+  "en": "S-see anything...?"
  },
  {
   "id": "S_7fsg:152",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "暗くてよく分からないね…",
-  "en": ""
+  "en": "It's so dark, I can't really tell..."
  },
  {
   "id": "S_7fsg:154",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "あ、でもよー。…なんか\\nちょっとだけ揺れてないか？",
-  "en": ""
+  "en": "Hey, hang on.\\n...Ain't it swingin', just a teeny bit?"
  },
  {
   "id": "S_7fsg:156",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ウ、ウソでしょ！？",
-  "en": ""
+  "en": "Y-you're lying, right!?"
  },
  {
   "id": "S_7fsg:158",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ウソじゃないって、よく見てみろよ。",
-  "en": ""
+  "en": "I ain't lyin'. Take a good look."
  },
  {
   "id": "S_7fsg:160",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ホントだ…",
-  "en": ""
+  "en": "You're right..."
  },
  {
   "id": "S_7fsg:162",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "出たか！？",
-  "en": ""
+  "en": "Is it the ghost!?"
  },
  {
   "id": "S_7fsg:164",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "何も見えないぞ…？",
-  "en": ""
+  "en": "I don't see anything..."
  },
  {
   "id": "S_7fsg:166",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あっ…　止まった！",
-  "en": ""
+  "en": "Ah... It stopped!"
  },
  {
   "id": "S_7fsg:168",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ど、どうしたんだろ。",
-  "en": ""
+  "en": "Wh-what happened to it?"
  },
  {
   "id": "S_7fsg:170",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "わ…分かんねえけど\\nもう少し、近づいてみよう！",
-  "en": ""
+  "en": "B-beats me, but let's get a little closer!"
  },
  {
   "id": "S_7fsg:172",
@@ -668,7 +668,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ね、ねえ～！　!wa015もう帰ろうよ！",
-  "en": ""
+  "en": "H-heeey! !wa015Let's go home alreadyyy!"
  },
  {
   "id": "S_7fsg.ws:f9a",
@@ -683,42 +683,42 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "や、やっぱり止まってるね…",
-  "en": ""
+  "en": "I-it really has stopped, hasn't it..."
  },
  {
   "id": "S_7fsg:178",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "ああ…　とにかく見てみよう。",
-  "en": ""
+  "en": "Yeah... Anyway, let's check it out."
  },
  {
   "id": "S_7fsg:180",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "あああ～～～っ！！",
-  "en": ""
+  "en": "Aaaaaaaaah!!"
  },
  {
   "id": "S_7fsg:182",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "……！？　な、なんだよ…急に。",
-  "en": ""
+  "en": "......!? Wh-what's the big idea... yellin' like that?"
  },
  {
   "id": "S_7fsg:184",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "だ、だって…\\n大声出してないと、怖いんだもん。",
-  "en": ""
+  "en": "B-but... it's too scary if\\nI don't yell reeeally loud."
  },
  {
   "id": "S_7fsg:186",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "バカ！　その声のほうが怖いんだよ！",
-  "en": ""
+  "en": "Dummy! Your yellin' is what's scary!"
  },
  {
   "id": "S_7fsg:188",
@@ -741,14 +741,14 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "な、何…？",
-  "en": ""
+  "en": "Wh-what was that...?"
  },
  {
   "id": "S_7fsg:194",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…なんかいたぞ！？",
-  "en": ""
+  "en": "...Something was there!"
  },
  {
   "id": "S_7fsg:196",
@@ -763,14 +763,14 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "はあ…　!wa030ビックリした…",
-  "en": ""
+  "en": "Haah... !wa030That scared meee..."
  },
  {
   "id": "S_7fsg:200",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "いまの…　!wa030!co13黒猫!co15だったよな？",
-  "en": ""
+  "en": "That just now... !wa030It was a !co13black cat!co15, right?"
  },
  {
   "id": "S_7fsg:202",
@@ -785,70 +785,70 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…ひょっとして、ブランコが\\n揺れてたのは",
-  "en": ""
+  "en": "...Then maybe what was\\nmaking the swing move"
  },
  {
   "id": "S_7fsg:206",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あの猫のしわざ？",
-  "en": ""
+  "en": "was that cat?"
  },
  {
   "id": "S_7fsg:208",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "闇夜の黒猫…？　へへへ、これまた\\nオソマツなオチでやんしたね。",
-  "en": ""
+  "en": "A black cat on a dark night...? Heh heh heh,\\na sorry punch line, good neighbors!"
  },
  {
   "id": "S_7fsg:210",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "…おあとがよろしいようで…。",
-  "en": ""
+  "en": "...And on that note, folks...!"
  },
  {
   "id": "S_7fsg:212",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "ちぇ、落語が出るほど元気に\\nなりやがって…。",
-  "en": ""
+  "en": "Tch, he's feelin' good\\nenough to do rakugo again..."
  },
  {
   "id": "S_7fsg:214",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "なんだぁ、…やっぱり\\n幽霊じゃなかったな。",
-  "en": ""
+  "en": "Aw, man... So it wasn't a ghost after all."
  },
  {
   "id": "S_7fsg:216",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "あはは、でもこれで、また１つ\\n七不思議が解明できたね。",
-  "en": ""
+  "en": "Ahaha, but now we've solved one\\nmore of the Seven Mysteries."
  },
  {
   "id": "S_7fsg:218",
   "box": "say",
   "speaker": "!よしお!",
   "jp": "ふぅー、やれやれ。\\nでもぼく、けっこう汗かいちゃったよ。",
-  "en": ""
+  "en": "Phewww, thank goodness.\\nBut now I'm all sweatyyy."
  },
  {
   "id": "S_7fsg:220",
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "オレも…",
-  "en": ""
+  "en": "Me too..."
  },
  {
   "id": "S_7fsg:222",
   "box": "say",
   "speaker": "!あつし!",
   "jp": "…じゃあ、みんなで一緒に銭湯行くか。",
-  "en": ""
+  "en": "...Then let's all go to the bathhouse together."
  },
  {
   "id": "S_7fsg:224",

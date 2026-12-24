@@ -372,21 +372,21 @@
   "box": "say",
   "speaker": "!たつや!",
   "jp": "エンピツを削るのって\\nみんなボンナイフってほんと？",
-  "en": ""
+  "en": "Does everybody really use a\\npenknife to sharpen their pencils?"
  },
  {
   "id": "S_HEvent10:96",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "うちでは危ないから、エンピツ削りしか\\n使わせてもらえないんだ…",
-  "en": ""
+  "en": "My family says it's dangerous, so they\\nonly let me use a pencil sharpener..."
  },
  {
   "id": "S_HEvent10:98",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ナイフでエンピツ削るのって…\\nカッコイイよね～。",
-  "en": ""
+  "en": "Sharpening pencils with a knife...\\nThat's so cool."
  },
  {
   "id": "S_HEvent10:100",
@@ -401,21 +401,21 @@
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ボク、具合がいい日は\\n外に出られるから",
-  "en": ""
+  "en": "On days when I'm feeling well,\\nI'm allowed to go outside."
  },
  {
   "id": "S_HEvent10:104",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "たまに学校を見に行くんだけど…\\n中に入ったことがないんだ…",
-  "en": ""
+  "en": "So I go look at the school now and then...\\nBut I've never been inside..."
  },
  {
   "id": "S_HEvent10:106",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ねえ!co11!おさむ!!co15。\\n海って見たことある？",
-  "en": ""
+  "en": "Say, !co11!おさむ!!co15. Have you ever seen the sea?"
  },
  {
   "id": "S_HEvent10:108",
@@ -430,272 +430,272 @@
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ふ～ん…　そっかぁ…",
-  "en": ""
+  "en": "Ooh... You have..."
  },
  {
   "id": "S_HEvent10:112",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ボク…　今度は海の絵を描きたいなぁ。",
-  "en": ""
+  "en": "Next... I'd like to paint a picture of the sea."
  },
  {
   "id": "S_HEvent10:114",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、でも、波とか動いてるから\\n描きにくそうだなぁ～…",
-  "en": ""
+  "en": "Hmm, but the waves and stuff keep moving.\\nIt sounds pretty hard to paint..."
  },
  {
   "id": "S_HEvent10:116",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "あはは…　そうかもね。",
-  "en": ""
+  "en": "Ahaha... You may be right."
  },
  {
   "id": "S_HEvent10:118",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "海の絵…　!wa030描きたいなぁ。",
-  "en": ""
+  "en": "A picture of the sea... !wa030I'd love to paint one."
  },
  {
   "id": "S_HEvent10:120",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "実はね、ボク…　小さいころは\\n都会のほうに住んでたんだけど…",
-  "en": ""
+  "en": "You know, when I was little...\\nI used to live in the city..."
  },
  {
   "id": "S_HEvent10:122",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "空気のキレイなこの町に\\n引っ越してきたんだ。",
-  "en": ""
+  "en": "Then we moved here, to this town,\\nbecause the air is so clean."
  },
  {
   "id": "S_HEvent10:124",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そ、そう…!wa030\\n引っ越してきたんだ…",
-  "en": ""
+  "en": "O-oh...!wa030 You moved here..."
  },
  {
   "id": "S_HEvent10:126",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "…ん？　どうしたの？",
-  "en": ""
+  "en": "...Hm? What's the matter?"
  },
  {
   "id": "S_HEvent10:128",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "いや、なんでもないよ！!wa030\\nあははは…　!wa030いい町でしょ？",
-  "en": ""
+  "en": "Oh, it's nothing!!wa030 Ahahaha...\\n!wa030It's a nice town, isn't it?"
  },
  {
   "id": "S_HEvent10:130",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "うん！　とってもいい町だよね。",
-  "en": ""
+  "en": "Yes! It's a really nice town."
  },
  {
   "id": "S_HEvent10:132",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ここに来て、ほんとうに良かったよ。",
-  "en": ""
+  "en": "I'm truly glad we came here."
  },
  {
   "id": "S_HEvent10:134",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ねえ、!co11!あつし!!co15って\\n野球がうまいの？",
-  "en": ""
+  "en": "Say, is !co11!あつし!!co15 good at baseball?"
  },
  {
   "id": "S_HEvent10:136",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、４番バッターなんだ。\\n",
-  "en": ""
+  "en": "Yeah, he bats fourth."
  },
  {
   "id": "S_HEvent10:138",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "へえ～…、４番ってすごいの？",
-  "en": ""
+  "en": "Ooh... Is batting fourth a big deal?"
  },
  {
   "id": "S_HEvent10:140",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "え？　４番って、チームで１番\\nすごいバッターのことだよ。",
-  "en": ""
+  "en": "Huh? The one who bats fourth is\\nthe number one hitter on the team."
  },
  {
   "id": "S_HEvent10:142",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "へ～、そうなんだ～。",
-  "en": ""
+  "en": "Ooh, is that so?"
  },
  {
   "id": "S_HEvent10:144",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ボク、野球のことはよくわかんないけど\\n!co11!あつし!!co15って、すごいんだね。",
-  "en": ""
+  "en": "I don't know much about baseball,\\nbut !co11!あつし!!co15 is really something, isn't he?"
  },
  {
   "id": "S_HEvent10:146",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "４番目の人が、いちばんすごいって…\\n野球って、なんか変だね。",
-  "en": ""
+  "en": "The fourth person is the best one...\\nBaseball's kind of funny, isn't it?"
  },
  {
   "id": "S_HEvent10:148",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ねえ、!co11!かずゆき!!co15って\\nいつも、あんな感じなの？",
-  "en": ""
+  "en": "Say, is !co11!かずゆき!!co15 always like that?"
  },
  {
   "id": "S_HEvent10:150",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "うん、いつもあんな感じ…かな。",
-  "en": ""
+  "en": "Yeah, he's always like that... I guess."
  },
  {
   "id": "S_HEvent10:152",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "イタズラばっかりして、!co11委員長!co15とか\\n先生に怒られてるよ。",
-  "en": ""
+  "en": "He's always pulling pranks and getting\\nyelled at by !co11Class Rep!co15 or Sensei."
  },
  {
   "id": "S_HEvent10:154",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "うふふ、!co11!かずゆき!!co15と\\n一緒だったら退屈しないね。",
-  "en": ""
+  "en": "Hee hee, you'd never be\\nbored with !co11!かずゆき!!co15 around."
  },
  {
   "id": "S_HEvent10:156",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "!co11!かずゆき!!co15と一緒だったら\\n退屈しないね。",
-  "en": ""
+  "en": "You'd never be bored with !co11!かずゆき!!co15 around."
  },
  {
   "id": "S_HEvent10:158",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "!co11!よしお!!co15って\\nおかしをおいしそうに食べるよね。",
-  "en": ""
+  "en": "!co11!よしお!!co15 looks so happy\\nwhen he's eating sweets."
  },
  {
   "id": "S_HEvent10:160",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "う～ん、おかしだけじゃなくて\\nなんでもおいしそうに食べるよ。",
-  "en": ""
+  "en": "Hmm, it's not just sweets.\\nHe looks that happy eating anything."
  },
  {
   "id": "S_HEvent10:162",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "へ～…、すごいね～。\\n好き嫌いとか、ないのかな？",
-  "en": ""
+  "en": "Ooh... That's amazing.\\nIsn't there any food he doesn't like?"
  },
  {
   "id": "S_HEvent10:164",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "そういえば、聞いたことないな…",
-  "en": ""
+  "en": "Come to think of it, I've never heard of any..."
  },
  {
   "id": "S_HEvent10:166",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "う～ん…\\nボクも!co11!よしお!!co15を見習わないとな。",
-  "en": ""
+  "en": "Hmm... I should follow\\n!co11!よしお!!co15's example, too."
  },
  {
   "id": "S_HEvent10:168",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "なんでも食べないと\\n元気になれないよね。",
-  "en": ""
+  "en": "I won't get well unless I eat\\na bit of everything, will I?"
  },
  {
   "id": "S_HEvent10:170",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "!co11!おさむ!!co15！\\n明日は海に行くんだよね！？",
-  "en": ""
+  "en": "!co11!おさむ!!co15! We're going to\\nthe sea tomorrow, right!?"
  },
  {
   "id": "S_HEvent10:172",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "しー…！\\n声が大きいよ…",
-  "en": ""
+  "en": "Shhh...! You're too loud..."
  },
  {
   "id": "S_HEvent10:174",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "親には秘密なんだからね…",
-  "en": ""
+  "en": "It's a secret from our parents, remember...?"
  },
  {
   "id": "S_HEvent10:176",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "あ、ごめん…",
-  "en": ""
+  "en": "Oh, sorry..."
  },
  {
   "id": "S_HEvent10:178",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "でもボク、海なんて写真やテレビでしか\\n見たことないから",
-  "en": ""
+  "en": "But I've only ever seen the\\nsea in photos and on TV."
  },
  {
   "id": "S_HEvent10:180",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "すっごくワクワクしてるんだ。\\nこんなのはじめてだよ！",
-  "en": ""
+  "en": "I'm so excited. I've never felt like this before!"
  },
  {
   "id": "S_HEvent10:182",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "ふふふ…　明日はがんばろうね。",
-  "en": ""
+  "en": "Heh heh heh...\\nLet's give it our best tomorrow."
  },
  {
   "id": "S_HEvent10:184",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "ふふふ…　!wa030ラジャー。",
-  "en": ""
+  "en": "Hee hee hee... !wa030Roger."
  },
  {
   "id": "S_HEvent10:186",
   "box": "say",
   "speaker": "!たつや!",
   "jp": "早く明日にならないかな～。",
-  "en": ""
+  "en": "I wish tomorrow would hurry up and come."
  }
 ]
