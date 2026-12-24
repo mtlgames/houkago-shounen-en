@@ -27,7 +27,7 @@ MAPS = {
     4: [(BLUE, (39, 137, 89, 162), "To the\nBack Hill", (64, 151)),
         (BLUE, (195, 118, 254, 153), "To the\nVacant Lot", (224, 135))],
     5: [(BLUE, (13, 29, 61, 58), "To School", (39, 43)),
-        (RED, (153, 37, 208, 58), "Showa\nStation", (173, 45)),
+        (RED, (153, 37, 208, 58), "Showa\nStation", (184, 45)),
         (BLUE, (175, 139, 242, 160), "To the Shops", (209, 149))],
     6: [(BLUE, (34, 27, 93, 46), "Arareya", (60, 36)),
         (RED, (121, 126, 171, 157), "Secret\nBase", (146, 143))],
@@ -38,6 +38,11 @@ MAPS = {
 # arrows that reach into a box: {area map: [(x0, y0, x1, y1)]}
 ARROWS = {1: [(167, 18, 190, 33)], 3: [(182, 155, 208, 176)], 4: [(214, 148, 232, 175)], 5: [(0, 42, 23, 62)],
           7: [(228, 160, 250, 176)]}
+
+# scenery the fill must not cut: the tree and the path at the lot, the station's tower
+SCENERY = {2: [(114, 37, 115, 55), (114, 44, 128, 55)], 5: [(153, 37, 157, 58), (153, 50, 166, 58)]}
+# pipes at the lot the Japanese half hid, redrawn from the two clear ones: (x0, y0, x1, y1, dx, dy)
+PIPES = [(139, 62, 153, 74, -18, -22), (139, 62, 153, 74, -7, -13), (154, 62, 168, 74, -8, -13)]
 
 
 def dilate(a, n):
@@ -117,10 +122,21 @@ def draw(arc):
         before = canvas.copy()
         for color, box, _, _ in labels:
             hole = holes(before.astype(int), color, box, 80 if n == 5 else 30)  # the roof beside the station's label is brown
-            diffuse(canvas, hole)
-            if color == RED and n in (2, 5):  # and would smear in, as the red roofs under "Thunder" do
-                canvas[hole] = np.maximum(canvas[hole], (238, 236, 200))
+            if color == RED and n in SCENERY:  # trees, path and roofs near the hole are filled with it, or they would smear in
+                near = dilate(hole, 12) & (before[..., 1] < 215)
+                diffuse(canvas, hole | near)
+                near &= ~hole
+                canvas[near] = before[near]
+            else:
+                diffuse(canvas, hole)
+        for x0, y0, x1, y1 in SCENERY.get(n, []):
+            keep[y0:y1, x0:x1] = True
         canvas[keep] = before[keep]  # arrows were filled too, so their ink did not bleed into the ground
+        for x0, y0, x1, y1, dx, dy in PIPES if n == 2 else []:
+            pipe = before[y0:y1, x0:x1]
+            solid = pipe[..., 2] < 200
+            solid = np.maximum.accumulate(solid, 1) & np.maximum.accumulate(solid[:, ::-1], 1)[:, ::-1]
+            canvas[y0 + dy:y1 + dy, x0 + dx:x1 + dx][solid] = pipe[solid]
         for color, _, word, (cx, cy) in labels:
             letters(canvas, word, cx, cy, color)
         requantize(p, canvas, (np.abs(canvas - before) > 1).any(2))

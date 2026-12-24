@@ -28,6 +28,7 @@ KEYS = {"おさむ": "Osamu", "あつし": "Atsushi", "かずゆき": "Kazu", "�
 BACK = {v: k for k, v in KEYS.items()}
 # typos in the Japanese that the English mends: id -> the Japanese as it was meant, for the code check only
 MENDED = {"speaker:46": "!だいすけ!","S_HEvent02:806": "!co12あぜ道!co15", "S_0260:126": "!co12基地!co15", "S_0150:180": "", "S_0050.ws:1206": "!wa120",
+          "S_0140_e00:228": "!wa010!co11!おさむ!!co15!wa010!co11!あつし!!co15!wa010!co11!かずゆき!!co15",
           "S_0020c.ws:1ce8": "自分の部屋"}  # place names expand no !name!; this one makes the game show the player's name
 
 

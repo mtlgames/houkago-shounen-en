@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release in progress. Last build: sha1 `5f7f211fc97490f2fcf4176bc8cccd356ef6ede7` (2026-12-25).
+- **Phase:** 9 done: release 1.0 is built and verified, not published. Build: sha1 `050fbdba6fe211ab68251ceedc225ad403e9c815` (2026-12-25).
 - **Done:**
   - Phase 0: hooks, guard, dump check, build and check commands, DeSmuME QA fork qa-5, xdelta3, boot route, rulings D1-D9.
   - Phase 1: formats, text locations, control codes, font, archives and the graphics-text survey are in `docs/re/`
@@ -30,12 +30,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     names, minigames, every scene's start) beside the original. All 691 sheets have a passing verdict, 22,555 texts were seen shown,
     9 are waived with the reason (`docs/text_unshown.tsv`). Check: `tools/phase8_check.py`. What reviewers must not report, with why:
     `docs/visual-qa-brief.md`.
-- **Next:** phase 9. Done: `tools/release.py`, `docs/release/README.md`, English DS-menu title, page screenshots. Left, in order:
-  1. Agent playtests on `work/playtest/rc1.nds` (p0-p8, `docs/playtester-brief.md`): reports in `work/playtest/p*/report.md`; replay each
-     line on the original, fix it or rule it in `docs/bugs.md`.
-  2. Re-tour the final build (below), new verdicts, `tools/phase6_check.py`.
-  3. `tools/release.py --version 1.0`, then flip phase 9. Never publish without the user.
-  - After any change to the build: `tools/screens.py run-en`, `tools/tour.py texts`, both `sheets`, then `qa_gate.py init`, `todo`,
+  - Phase 9: `release/HoukagoShounen_EN_v1.0.zip` (xdelta patch + README) from `tools/release.py`, every gate passed. Playtests of the
+    32 days, minigames, shop and menus: every finding fixed or ruled in `docs/bugs.md`. English DS-menu title (D14).
+- **Next:** the user publishes `release/HoukagoShounen_EN_v1.0.zip`. Never publish without the user. After a fix: the steps below, then
+  `tools/release.py` with a new `--version`.
+  - After any change to the build: `tools/screens.py run-en`, `tools/tour.py texts`, both `sheets`, then `qa_gate.py init --build build/houkago_en.nds`, `todo`,
     `vqa.py` (~25 min; unchanged text blocks are skipped, unchanged sheets keep their verdict). Wait for both runs to end first.
   - After any script edit run `tools/phase6_check.py`: it re-makes the story chapters, and a changed one needs a new verdict.
   - Look at scenes with `tools/debug/shoot.py SCENE ..` (6 emulators side by side), at pictures with `tools/draw.py sheet GROUP`.
