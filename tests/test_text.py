@@ -59,13 +59,13 @@ def test_roundtrip(game, script):
 
 
 def test_plates(game):
-    """The lines of gametext.PLATES go out under Osamu's name."""
+    """The lines of gametext.PLATES go out under the name of the child who really speaks."""
     files, _ = gt.insert(*game, gt.load())
-    for name, i in gt.PLATES:
+    for (name, i), who in gt.PLATES.items():
         old, new = (dict(gt.MES_LINE.findall(f[name + ".mes"])) for f in (game[0], files))
-        osamu = next(k for k, s in old.items() if int(k) % 2 and s == gt.encode(gt.OSAMU))
+        right = next(k for k, s in old.items() if int(k) % 2 and s == gt.encode(who))
         k = next(k for k in old if int(k) == i)
-        assert old[k] != old[osamu] and new[k] == new[osamu], (name, i)
+        assert old[k] != old[right] and new[k] == new[right], (name, i)
 
 
 def test_dead_scripts(game):

@@ -217,10 +217,10 @@ def passion(c):
     c.rect(35, 82, 96, 99, PAPER)
     c.text(64, 36, "MILK DRINK", 14, dark, 62)
     c.text(64, 65, "PASSION MILK", 18, PAPER, 104)
-    c.text(65, 89, "BEST BY", 10, dark, font=FIRA)
-    c.text(64, 101, "RAW MILK 100%", 9, dark, font=FIRA)
+    c.text(65, 87, "BEST BY", 9, dark, font=FIRA)
+    c.text(64, 97, "RAW MILK 100%", 9, dark, 50, FIRA)
     c.arc(FAT, 51, pale, size=9, span=130)
-    c.arc(SOLIDS, 52, pale, 90, size=10, span=120)
+    c.arc(SOLIDS, 53, pale, 90, size=9, span=105)
 
 
 def strawberry(c):
@@ -363,9 +363,9 @@ def fruit(c):
     c.sector(46, 59, PAPER, 150, 390)
     c.rect(39, 28, 90, 57, PAPER)
     c.sector(35.5, 52, purple, 20, 160, (64, 66))
-    c.arc(FAT, 51, pale, size=9, span=140)
+    c.arc(FAT, 51, pale, size=9, span=128)
     c.arc(SOLIDS, 40, pale, size=9, span=115)
-    c.arc("TANIGAWA", 52, pale, 180, size=9, span=56)
+    c.arc("TANIGAWA", 52, pale, 179, size=8, span=40)
     c.arc("BEST BY", 52, pale, 0, size=8, span=50)
     c.text(64, 45, "MILK", 18, navy)
     c.arc("FRUIT MILK", 43.5, PAPER, 90, size=14, font=KNEW, span=115, c=(64, 66))

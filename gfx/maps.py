@@ -12,7 +12,7 @@ BLUE, RED, HALO = (48, 88, 168), (200, 48, 40), (248, 248, 232)
 
 # area map: [(color, box of the Japanese (x0, y0, x1, y1), English, centre of the English)]
 MAPS = {
-    1: [(BLUE, (125, 25, 171, 45), "To the Hill", (146, 36)),
+    1: [(BLUE, (125, 25, 171, 45), "To the\nBack Hill", (146, 37)),
         (RED, (92, 53, 130, 72), "Shrine", (111, 62)),
         (RED, (68, 98, 116, 122), "Arareya", (92, 109)),
         (BLUE, (199, 89, 247, 110), "To School", (222, 99)),
@@ -21,10 +21,10 @@ MAPS = {
     2: [(BLUE, (8, 10, 57, 42), "New\nTown", (31, 25)),
         (RED, (114, 22, 169, 55), "Old Man\nThunder", (141, 38)),
         (BLUE, (91, 140, 132, 162), "To the Station", (112, 151))],
-    3: [(BLUE, (150, 20, 198, 49), "To the Hill", (175, 35)),
+    3: [(BLUE, (150, 20, 198, 49), "To the\nBack Hill", (182, 35)),
         (BLUE, (8, 132, 71, 157), "To My House", (35, 145)),
         (BLUE, (174, 134, 250, 172), "To Motomachi\nStreet", (215, 145))],
-    4: [(BLUE, (39, 137, 89, 162),"To the Hill", (64, 151)),
+    4: [(BLUE, (39, 137, 89, 162), "To the\nBack Hill", (64, 151)),
         (BLUE, (195, 118, 254, 153), "To the\nVacant Lot", (224, 135))],
     5: [(BLUE, (13, 29, 61, 58), "To School", (39, 43)),
         (RED, (153, 37, 208, 58), "Showa Station", (180, 47)),

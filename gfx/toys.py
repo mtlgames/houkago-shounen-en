@@ -8,7 +8,7 @@ UNCHANGED = ()
 
 SANS, BRUSH = "FiraSansCondensed-Medium.ttf", "Knewave-Regular.ttf"
 # tags by centre, read from top to bottom
-TAGS = [("Uranus", 53, 104), ("Neptune", 195, 115), ("Miss", 70, 155), ("Win", 93, 145), ("Miss", 114, 155), ("Pluto", 159, 164)]
+TAGS = [("Uranus", 53, 104), ("Neptune", 195, 115), ("Lose", 70, 155), ("Win", 93, 145), ("Lose", 114, 155), ("Pluto", 159, 164)]
 # bg5's tags lie flat, clear of the rails: word, centre, the original tag's rect. map3 shows bg5 64 px higher
 FLAT = [("Venus", 83, 126, (69, 114, 11, 25)), ("Mercury", 134, 121, (115, 114, 11, 21)), ("Earth", 169, 146, (177, 135, 11, 21)),
         ("Mars", 200, 188, (191, 173, 11, 25)), ("Jupiter", 108, 218, (75, 191, 11, 26)), ("Sun", 89, 244, (84, 233, 11, 23)),
@@ -49,9 +49,9 @@ def scratch(a):
     for x in (43, 213):
         p.text((x, 144), "Lucky", BRUSH, red, size=23, outline=white, thick=3, anchor="m", aa=True, width=78)
     p.text((128, 207), "Scratch Card", BRUSH, red, size=17, outline=white, thick=2, anchor="m", aa=True)
-    p.text((128, 231), "Scratch the circles!", SANS, red, size=15, anchor="m", aa=True)
+    p.text((128, 231), "Scratch the circle!", SANS, red, size=15, anchor="m", aa=True)
     p.fill((108, 151, 40, 18), p.ix[145, 128])
-    p.text((128, 153), "Miss", "helvb8", red, anchor="m")
+    p.text((128, 153), "Lose", "helvb8", red, anchor="m")
 
     q = a.tex("asb_mp0050_tg02a")
     ink = q.near((216, 56, 48))

@@ -32,7 +32,7 @@ def draw(arc):
         p.fill((4, 2, 160, 12), 1)
         p.text((86, 2), word, "helvb", 4, anchor="m")
 
-    for c, back in enumerate(["Back to car select", "Back to menko select"]):
+    for c, back in enumerate(["Back to machine select", "Back to menko select"]):
         a.cell(32, c).bar([(3, 12, "Start game"), (91, 100, back)], 10)
 
     for c, word, rect in [(2, "Controls", (14, 4, 49, 14)), (4, "How to Play", (12, 4, 67, 14))]:

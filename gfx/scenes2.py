@@ -1,4 +1,4 @@
-"""The calligraphy sheets on the wall of the hero's room. The other lettering of the group cannot be read at 4x: left as it is."""
+"""The calligraphy sheets on the wall of the hero's room."""
 import sys
 from pathlib import Path
 
@@ -8,9 +8,8 @@ from PIL import Image, ImageDraw
 sys.path.insert(0, str(Path(__file__).parent))
 from packs import label  # noqa: E402
 
-ROWS = ["own_room", "arareya_street", "secret_base_sign", "road_barrier"]
-UNCHANGED = ("scene_0040a:asb_mp004a_bk", "scene_0040b:asb_mp004b_bk", "scene_0260:kanban", "scene_0090:asb_mp0090_gm02",
-             "scene_0270b:asb_mp027b_gm02", "scene_0280a:asb_mp028a_gm02", "scene_0280a:asb_mp028_ob02")
+ROWS = ["own_room"]
+UNCHANGED = ()
 FIRA = "FiraSansCondensed-Medium.ttf"
 
 
@@ -25,6 +24,7 @@ def sheet(p, poly, paper):
 
 def room(p, paper, ink):
     p.ix[:65, 62:84] = p.ix[:65, 61:62]  # above row 65 the texture only repeats it: the old sheet, smeared upward
+    p.ix[65:75, 43:84] = p.ix[65:75, 2:43].copy()  # the old sheets' tops, which the new ones leave uncovered: bare wall
     sheet(p, [(30, 75), (60, 68), (60, 90), (30, 97)], paper)
     sheet(p, [(62, 68), (93, 65), (93, 81), (62, 88)], paper)
     label(p, 45, 77, "BEWARE", FIRA, ink, 9, angle=12, aa=True, width=25)

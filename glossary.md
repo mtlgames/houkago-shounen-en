@@ -46,7 +46,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 昭和町商店 | Showa-cho Store | | | |
+| 昭和町商店 | Showa-cho Store | | the painted shop sign, 40 px wide, says "SHOWA STORE" (`gfx/scenes.py`) | |
 | 昭和町 | Showa-cho / Town | | "town" only in the three album titles that have no room | Showa Town |
 | あられ屋 | Arareya | | sweet shop; its owner is Granny, "the Arareya granny" | Araya |
 | 千願神社 | Sengan Shrine | | | |

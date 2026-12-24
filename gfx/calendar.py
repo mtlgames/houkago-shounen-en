@@ -1,4 +1,6 @@
 """The June and July calendars, July's two pasted marks, and the line written on the sunset photo."""
+import numpy as np
+
 import draw as gfxdraw
 
 ROWS = ["calendar_06", "calendar_07", "sunset_photo"]
@@ -39,6 +41,9 @@ def photo(p):
     ink = p.near((96, 80, 80))
     for k, s in enumerate(("Come home now and then to see", "the sunset over Showa-cho.")):
         m = gfxdraw.mask(s, "helv8", None, 0, False)
-        x = 140 - m.shape[1] // 2
+        if "-" in s:  # the font's hyphen is 2 px and touches the "a": a gap before it, and a third pixel
+            w = gfxdraw.mask(s[:s.index("-")], "helv8", None, 0, False).shape[1]
+            m = np.hstack([m[:, :w], 0 * m[:, :1], m[:, w:w + 1], m[:, w:]])
+        x =140 - m.shape[1] // 2
         for c in range(m.shape[1]):
             p.ink(x + c, mid(x + c) - 8 + 8 * k, m[:, c:c + 1], ink)

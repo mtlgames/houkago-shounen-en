@@ -16,11 +16,11 @@ FAREWELLS = [  # by chapter number; speakers told apart by portrait and wording
     "Where there's a will,\nthere's a way.\nDo your best at\nyour new school.",  # Chikako
     "You, moving away...\nTruth is stranger\nthan fiction.",  # Makoto
     "Come back and\nplay someday.\nI'll always be waiting!",  # Kaoru
-    "You're really going,\nhuh.\nDon't forget about me",  # Miyo (the note is pasted from the original)
+    "You're really\nleaving us...\nDon't forget about me",  # Miyo (the note is pasted from the original)
     "Forget about us\nand you'll be sorry!\nTake care, bye-bye.",  # Setsuko
     "I'm glad we were\nin the same class.\nWe'll meet again,\nwon't we?",  # Harumi
-    "I'll come over to play\nreal soon, so you\nbe waiting!",  # Kazu
-    "Let's go to Arareya\ntogether again.\nYou've gotta!",  # Yoshio
+    "I'll come over to play\nreal soon, so\nbe ready for me!",  # Kazu
+    "Let's go to Arareya\ntogether again.\nPromise me!",  # Yoshio
     "We're friends\nforever!",  # Atsushi
     "I'm going to\nget well.\nLet's play again.",  # Tatsuya
 ]

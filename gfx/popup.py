@@ -18,7 +18,7 @@ def draw(arc):
     for a, m in ((p, 13), (arc("mini_mapSP"), 6)):
         for c in (1, 2, 4, 5):
             parts = [(0, 25, "Zoom out" if c in (1, 4) else "Zoom in"), (60, 83, "Save"), (129, 138, "Menu")]
-            a.cell(m, c).bar(parts + [(193, 202, "Help")] * (c > 2), WHITE)
+            a.cell(m, c).bar(parts + [(193, 202, "Info")] * (c > 2), WHITE)
         a.cell(m, 3).bar([(3, 12, "Close menu")], WHITE)
 
     help_bars = {

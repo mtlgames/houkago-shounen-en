@@ -5,8 +5,8 @@ ROWS = ["intro_captions"]
 UNCHANGED = ()
 
 FONT, SIZE = "PatrickHand-Regular.ttf", 20
-POEM = {21: "The memories that still remain --", 24: "Days when a boy's every day shone --",
-        27: "With the friends I treasured --", 30: "We played until the sun went down."}
+POEM = {21: "The memories that still remain --", 24: "Boyhood, when every day shone --",
+        27: "With the friends I treasured --", 30: "I played until the sun went down."}
 
 
 def inks(p, rgb):
@@ -29,7 +29,7 @@ def draw(arc):
         line(p, 128, 67 if i in (30, 33) else 77, POEM[min(i, 30)], white, "m")
         if i == 33:
             # a map tile has one palette row: white ends before column 128, orange runs 132..234, dots from 240
-            line(p, 2, 90, "Back to those days", white, width=126)
+            line(p, 126, 90, "Once more, our", white, "r", width=124)
             line(p, 132, 90, "\u201cAfter School\u201d", orange)
             line(p, 240, 90, "...", white)
     for i in (21, 24, 27, 30, 33):

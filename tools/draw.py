@@ -598,7 +598,10 @@ def check(read, only=None):
                 bad.append(f"{g}: no row {r} in the survey")
                 continue
             done[r] = g
-            bad += [f"{r}: {s} not drawn" for s in rows[r][3].split(" ") if s not in drawn and s not in getattr(m, "UNCHANGED", ())]
+            sources = rows[r][3].split(" ")
+            bad += [f"{r}: {s} not drawn" for s in sources if s not in drawn and s not in getattr(m, "UNCHANGED", ())]
+            if not drawn & set(sources):
+                bad.append(f"{r}: nothing drawn, so it belongs in gfx/keep.tsv with a reason, not in ROWS of {g}")
     if not only:
         bad += [f"{r}: not drawn by any group" for r, row in rows.items() if r not in done and r not in kept and row[1] != "dead"]
     print(*bad, f"{len(rows)} rows, {len(done)} drawn, {len(kept)} kept, {len(bad)} problems", sep="\n")

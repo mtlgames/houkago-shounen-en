@@ -33,7 +33,7 @@ def touch(t):
 
 
 def bars(t):
-    for member, c, word in [(36, 0, "Select a save file"), (36, 1, "Select an option"), (40, 0, "Recording today's memories"),
+    for member, c, word in [(36, 0, "Select a save file"), (36, 1, "Select an option"), (40, 0, "Record today's memories"),
                             (87, 0, "Look at the cards you have"), (91, 0, "Cards")]:
         p = t.cell(member, c)
         white = (p.pal[p.ix].min(2) > 230) & (p.ix > 0)
@@ -64,13 +64,13 @@ def modes(t):
             p.ix[:14] = 15  # strokes that all the words share
             hand(p, 6, -6, MODES[c % 7], 1 if c < 7 else 6)
     slots = [np.s_[y:y + 24, 32:104] for y in (24, 56, 88, 120)]
-    for i in (55, 58):
+    for i, grey in ((55, 65), (58, 33)):  # where the map's palette row of greys starts
         p = t.map(i)
         clean = bare(p, [(p, a) for a in slots])
         for a, word in zip(slots, MODES):
             y = a[0].start
-            p.put(32, y, p.pal[clean], np.ones(clean.shape, bool), among=range(65, 80))  # one palette row with greys
-            p.ix[y:y + 14, 32:104] = 79
+            p.put(32, y, p.pal[clean], np.ones(clean.shape, bool), among=range(grey, grey + 15))
+            p.ix[y:y + 14, 32:104] = grey + 14
             hand(p, 37, y - 6, word, (176, 168, 160))
 
 

@@ -16,9 +16,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 5: proportional English in every renderer (`docs/re/engine.md`), marker build, 46 boxes measured with a shot each
     (`docs/boxes.tsv`), width gate `tools/fit.py`.
   - Phase 6: all 22,663 entries in English, line review and story pass (17 chapters) applied, `docs/polish.md` ticked. Graphics
-    text is drawn by `gfx/*.py` through `tools/draw.py` in every build; 3 logo rows stay (`gfx/keep.tsv`). Textures the
-    game stores again in other archives follow by themselves (`gfx/copies.txt`; `tools/draw.py copies` after a new one). Two nameplates that
-    are wrong in the original are corrected (`PLATES` in `tools/gametext.py`). Check: `tools/phase6_check.py`.
+    text is drawn by `gfx/*.py` through `tools/draw.py` in every build; 68 rows are drawn, 6 stay
+    (`gfx/keep.tsv`: 3 logos, 3 unreadable signs, D13). Textures the game stores again in other archives follow by themselves
+    (`gfx/copies.txt`; `tools/draw.py copies` after a new one). Four nameplates that are wrong in the original are corrected
+    (`PLATES` in `tools/gametext.py`). Check: `tools/phase6_check.py`. The phase-6 review's findings are fixed.
 - **Next:** phase 7: a one-command check (lint, control codes, `romdiff.py` for writes outside the allowed ranges) in `docs/status.json`.
   - After any script edit run `tools/phase6_check.py`: it re-makes the story chapters, and a changed one needs a new verdict.
   - Look at scenes with `tools/debug/shoot.py SCENE ..` (6 emulators side by side), at pictures with `tools/draw.py sheet GROUP`.
