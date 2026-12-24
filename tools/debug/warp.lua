@@ -87,8 +87,9 @@ for d = 0, 31 do
 end
 
 local def = SCENE and (SCENES[SCENE] or (STATES[SCENE] and { state = STATES[SCENE], pokes = SCENE:match("^mg") and FULL }) or { ws = SCENE })
+if OP then def.op, def.still = OP, true end -- OP="{0x0A01,29}": a system call to make in the scene (0A01 event picture, 0A08 map; 0x73 = credits)
 local state = def and (def.state or 9)
-if VIEW then def.quiet = true end
+if VIEW then def.quiet, def.still = not INSCENE, true end -- INSCENE=true: the viewer in the script's own scene, set-up and all
 local warped = def == nil -- no SCENE: only the flag check (scene_states.py --sav-cases)
 
 local function install()
@@ -150,7 +151,7 @@ local function wrapper(op)
     if rd(c + i) == 0xC7 and rd(c + i + 1) == 6 and rd16(c + i + 4) == op and rd16(c + i + 6) == 0x06C7
       and rd16(c + i + 8) == rd16(c + i + 2) + 2 and rd16(c + i + 10) == 0 then
       local j = i
-      while j > 0 and rd(c + j - 1) ~= 0xC3 do j = j - 1 end
+      while j > 0 and (rd(c + j - 1) ~= 0xC3 or rd(c + j - 2) == 0x8B) do j = j - 1 end -- 8B C3 is mov ax, bx
       return j
     end
   end
@@ -178,17 +179,17 @@ local function in_field() return rd(CUR) == 9 and rd32(LOOP_CALL) == LOOP_NEW en
 local function idle() return in_field() and rd32(MODE) == 0 and rd32(COUNT) == 0 and rd32(BOX) == 0 and rd32(VM_RUN) == 0 end
 
 local TALK = 0x020C84F4 -- dialogue box: +0 state (3 typing, 2 finished), +0x28 frames per character, +0x30 wait
-local calm, started, vi, vt, page = 0, false, 0, 0, 0
+local calm, started, vi, vt, page, framed = 0, false, 0, 0, 0, false
 local function drive(n)
   if rd(CUR) == 9 and rd32(LOOP_CALL) == LOOP_OLD then -- overlay 1 just loaded, its loop not running yet
     if rd32(MAIN_CALL) ~= MAIN_OLD or rd32(INIT_CALL) ~= INIT_OLD then L.fail("unexpected code in overlay 1") end
     wr32(LOOP_CALL, LOOP_NEW)
     if def.quiet then wr32(MAIN_CALL, NOP) end
-    if VIEW then wr32(INIT_CALL, NOP) end -- a sub-script's set-up plays its event and unloads it
+    if VIEW and not INSCENE then wr32(INIT_CALL, NOP) end -- a sub-script's set-up plays its event and unloads it
   end
   if (def.quiet or def.still) and not started and in_field() then
     wr32(STORY + 0x84, 9) -- the script's callback for its opening event; every script has a bare ret at 9
-    if VIEW then -- no set-up ran: the callbacks are all 0, and the loader leaves the VM running at address 0
+    if VIEW and not INSCENE then -- no set-up ran: the callbacks are all 0, and the loader leaves the VM running at address 0
       for _, o in ipairs({ 0x7C, 0x80, 0x90, 0x94, 0xAC, 0xB0, 0xB8, 0xBC }) do wr32(STORY + o, 9) end
       wr32(VM_RUN, 0)
     end
@@ -205,23 +206,44 @@ local function drive(n)
     for i = 1, #(def.keys or {}), 2 do L.press(def.keys[i], 6); L.press("-", def.keys[i + 1]) end
   end
   if VIEW and started then
-    local mode, st = rd32(MODE), rd32(TALK)
+    if framed then wr32(0x04000350, 0x001F0000) end -- 3D clear colour black: narration is white on the bare scene
+    local mode, st, wait = rd32(MODE), rd32(TALK), VIEW[vi] and VIEW[vi].wait
+    if wait and vt < wait + 30 then -- a call without a text box: shoot after so many frames
+      local place = VIEW[vi].op == 3 or VIEW[vi].op == 0xB06 -- SELECT zooms the map in, which names the place
+      vt = vt + 1
+      if place and (vt == 2 or vt == wait) then L.press("select", 6) end
+      if vt == wait then
+        L.shot(string.format("v%05d_1.png", vi))
+        L.log(string.format("VIEW f%d %d page 1", n, vi))
+      end
+      return
+    end
     if (mode == 13 or mode == 2) and st == 3 then -- typing: one character a frame, no scripted waits
       wr32(TALK + 0x28, 0); wr32(TALK + 0x30, 0)
+      wr32(TALK + 0x34, 0) -- 0506 takes a time to close by itself from the stack, which a posted call leaves to chance
       vt = 0
     elseif (mode == 13 and st == 2) or mode == 2 then -- box finished (dialogue), or a choice window sliding in
       vt = vt + 1
-      -- choices slide in, narration (0x504) fades in
-      if vt == ((mode == 2 or VIEW[vi].op == 0x504) and 90 or 3) then
+      if vt == (mode == 2 and 90 or VIEW[vi].op == 0x504 and 20 or 3) then -- choices slide in, narration (0x504) fades in
         page = page + 1
         L.shot(string.format("v%05d_%d.png", vi, page))
         L.log(string.format("VIEW f%d %d page %d", n, vi, page))
-        L.press("a", 4); L.press("-", 4)
-      elseif vt > 100 and vt % 12 == 0 then L.press("a", 4); L.press("-", 4) end
+        if VIEW[vi].op == 0x504 then wr32(TALK, 0); wr32(MODE, 0) -- a narration takes no key and would stay for a minute
+        else L.press("a", 4); L.press("-", 4) end
+      elseif vt > 100 and vt % 12 == 0 and VIEW[vi].op ~= 0x504 then L.press("a", 4); L.press("-", 4) end
     elseif calm >= 2 then
+      local v = VIEW[vi + 1]
+      if v and v.op == 0x504 and not framed then -- the scripts call 0503 (2 = no box) before their narrations
+        framed, calm = true, 0
+        post(0x0503, 2)
+        return
+      end
       vi, vt, page = vi + 1, 0, 0
-      if vi > #VIEW then L.log("VIEW done " .. #VIEW); L.stop(); return end
-      local v = VIEW[vi]
+      if vi > #VIEW then
+        if vi == #VIEW + 1 then L.log("VIEW done " .. #VIEW) end
+        L.stop()
+        return
+      end
       post(v.op or 0x0501, unpack(v))
       calm = 0
     end

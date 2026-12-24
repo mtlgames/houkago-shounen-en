@@ -45,7 +45,9 @@ def draw(arc):
             p.fill(rect, bg)
             p.text((x + w // 2, 5), word, "helvb", ink, anchor="m")
 
-    help_page(a.map(22))
+    heading(a.map(22), (22, 15, 66, 13), 24, 14, "Rules", 49, 57)
+    heading(a.map(22), (16, 93, 84, 15), 18, 93, "Tips", 49, 58)
+    heading(a.map(23), (20, 15, 64, 13), 24, 14, "Controls", 113, 119)
     versus(a.map(0))
 
 
@@ -54,14 +56,14 @@ def flat(m, x, y, rgb, mask):
     m.put(x, y, np.broadcast_to(rgb, (1, len(mask), 3)), mask[None])
 
 
-def help_page(m):
-    for (x, y, w, h), word in [((23, 16, 62, 12), "Rules"), ((18, 93, 75, 13), "Tips")]:
-        for j in range(y, y + h):
-            row = m.ix[j, x:x + w]
-            keep = (row >= 112)  # black tiles the game fills
-            clean = row[~keep & ~((row >= 49) & (row <= 53))]
-            flat(m, x, j, m.pal[mode(clean)], ~keep)  # each tile keeps its palette row
-        m.text((x + 3, y + 1), word, "helvb", 49)
+def heading(m, rect, x, y, word, ink, marker):
+    """A heading in ink with a stripe of marker pen behind its lower half. The game loads other colors into rows 3 and 7
+    than the archive holds, so all goes by index: 63 and 126 are the page's white."""
+    rx, ry, w, h = rect
+    area = m.ix[ry:ry + h, rx:rx + w]
+    area[area >> 4 == 3], area[area >> 4 == 7] = 63, 126
+    m.fill((x, y + 6, D.mask(word, "helvb", None, 0, False).shape[1] + 9, 6), marker)
+    m.text((x + 4, y), word, "helvb", ink)
 
 
 def erase(m, region, ink, win=9):

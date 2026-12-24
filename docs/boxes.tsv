@@ -25,7 +25,7 @@ sweet_text	px	88	work/qa/boxes/sweets.png	5	16	paper under the picture
 album_text	px	94	work/qa/boxes/album.png	4	16	right page
 menko_text	px	92	work/qa/boxes/menko_text.png	5	31	panel after Y
 car_text	px	92	work/qa/boxes/cars_text.png	5	31	panel after Y
-memo	px	110	work/qa/boxes/memo.png	10	12	left page; 255 bytes in all with the names put in
+memo	px	109	work/qa/boxes/memo.png	10	12	left page; 255 bytes in all with the names put in
 no_items	px	98	work/qa/boxes/no_items.png	1	-	list row
 clock_help	px	90	work/qa/boxes/clock.png	1	-	four lines, one text each
 clock_label	px	72	work/qa/boxes/clock_done.png	1	-	time setting

@@ -35,3 +35,4 @@ def room(p, paper, ink):
 def draw(arc):
     room(arc("scene_0030a").tex("asb_mp0030a_bk"), (168, 160, 144), (40, 32, 32))
     room(arc("scene_0030b").tex("asb_mp0030b_bk"), (160, 128, 112), (48, 24, 24))
+    room(arc("scene_0030c").tex("asb_mp0030c_bk"), (120, 104, 72), (40, 28, 12))

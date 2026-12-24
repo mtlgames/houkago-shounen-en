@@ -63,31 +63,31 @@
   "id": "ovl1:020bed04",
   "jp": "持ち物はありません",
   "ptr": "02090d34",
-  "en": "You have no items."
+  "en": "   You have no items."
  },
  {
   "id": "ovl1:020bed18",
   "jp": "物語中の時間の",
   "ptr": "02092020",
-  "en": "Choose how fast"
+  "en": "Choose how"
  },
  {
   "id": "ovl1:020bed28",
   "jp": "進み方を選択す",
   "ptr": "02092024",
-  "en": "time passes"
+  "en": "fast time"
  },
  {
   "id": "ovl1:020bed38",
   "jp": "ることができま",
   "ptr": "02092028",
-  "en": "in the"
+  "en": "passes in"
  },
  {
   "id": "ovl1:020bed48",
   "jp": "す。",
   "ptr": "0209202c",
-  "en": "story."
+  "en": "the story."
  },
  {
   "id": "ovl1:020bed50",
@@ -1115,7 +1115,7 @@
   "id": "ovl1:020bfea0",
   "jp": "だんだん海が@近づいてきた。c*03cが@とてもつらそう…",
   "ptr": "020bf214 020bf218",
-  "en": "The sea's getting@closer. c*03c looks@worn out..."
+  "en": "The sea's getting@closer. c*03c@looks worn out..."
  },
  {
   "id": "ovl1:020bfed4",
@@ -1283,7 +1283,7 @@
   "id": "ovl1:020c04dc",
   "jp": "海をめざして@ボクらの冒険がはじまった。@c*03cだけつらそう…",
   "ptr": "020bf204 020bf208",
-  "en": "Off to the sea! Our@adventure began.@Only c*03c looked@beat..."
+  "en": "Off to the sea! Our@adventure began.@Only c*03c@looked beat..."
  },
  {
   "id": "ovl1:020c0518",
@@ -1817,7 +1817,7 @@
   "id": "ovl1:020c20b0",
   "jp": "いつも、むずかし@そうな本ばっかり@読んでいる。@小説を書くために@町の七不思議を@集めたらしい。@…どんな小説が@書けるんだろう？",
   "ptr": "020bee6c",
-  "en": "Always reading@hard-looking books. I@hear she collected the@town's Seven Mysteries@to write a novel.@...What kind of novel@will it be?"
+  "en": "Always reading@hard-looking books. I@hear she collected the@town's Seven@Mysteries to write a@novel. ...What kind@of novel will it be?"
  },
  {
   "id": "ovl1:020c2130",
@@ -1865,7 +1865,7 @@
   "id": "ovl1:020c24c4",
   "jp": "５年生のときに@転校してきた@元気いっぱいの@明るい女子。@ボクが転校しても@文通しようって@約束したけど…@どんなことを書け@ばいいのかな？",
   "ptr": "020beea8",
-  "en": "Transferred here in 5th@grade. A cheerful girl,@full of energy. We@promised to be pen pals@after I move, but...@what should I write?"
+  "en": "Transferred here in 5th@grade. A cheerful girl,@full of energy. We@promised to be pen@pals after I move, but...@what should I write?"
  },
  {
   "id": "ovl1:020c254c",
@@ -1949,7 +1949,7 @@
   "id": "ovl1:020c2c90",
   "jp": "とても気が弱い@泣き虫なやつで@いつもみんなに@からかわれてる。@金魚の飼育係。@好き嫌いが多くて@いつも残って@給食を食べてる。@c委員長cたちとは@幼なじみらしい。",
   "ptr": "020bede4",
-  "en": "Really timid and a@crybaby. Everybody's@always teasing him. He@takes care of the@goldfish. Such a picky@eater, he's always left@behind finishing his@lunch. Grew up with the@{Class Rep} and her@friends, it seems."
+  "en": "Really timid and a@crybaby. Everybody's@always teasing him. He@takes care of the@goldfish. Such a picky@eater, he's always left@behind finishing his@lunch. Grew up with@the {Class Rep} and her@friends, it seems."
  },
  {
   "id": "ovl1:020c2d30",
@@ -2211,151 +2211,151 @@
   "id": "ovl1:020c3e1c",
   "jp": "あんずアメ　　　　　　２０円",
   "ptr": "020c3bf8 020c3c50",
-  "en": "Apricot Candy    20 yen"
+  "en": "Apricot Candy       ``20 yen"
  },
  {
   "id": "ovl1:020c3e3c",
   "jp": "酢イカ　　　　　　　　３０円",
   "ptr": "020c3bfc 020c3c54",
-  "en": "Pickled Squid      30 yen"
+  "en": "Pickled Squid         ``30 yen"
  },
  {
   "id": "ovl1:020c3e5c",
   "jp": "コーヒー牛乳　　　　１００円",
   "ptr": "020c3c00 020c3c58",
-  "en": "Coffee Milk           100 yen"
+  "en": "Coffee Milk          `100 yen"
  },
  {
   "id": "ovl1:020c3e7c",
   "jp": "ヒモつきアメ　　　　　１０円",
   "ptr": "020c3c08 020c3c60",
-  "en": "String Candy      10 yen"
+  "en": "String Candy         `10 yen"
  },
  {
   "id": "ovl1:020c3e9c",
   "jp": "きなこアメ　　　　　　１０円",
   "ptr": "020c3c0c 020c3c64",
-  "en": "Kinako Candy     10 yen"
+  "en": "Kinako Candy        ``10 yen"
  },
  {
   "id": "ovl1:020c3ebc",
   "jp": "さくらもち　　　　　　２０円",
   "ptr": "020c3c10 020c3c68",
-  "en": "Sakuramochi       20 yen"
+  "en": "Sakuramochi          ``20 yen"
  },
  {
   "id": "ovl1:020c3edc",
   "jp": "まきラムネ　　　　　　１０円",
   "ptr": "020c3c18 020c3c70",
-  "en": "Ramune Roll        10 yen"
+  "en": "Ramune Roll           `10 yen"
  },
  {
   "id": "ovl1:020c3efc",
   "jp": "粉末ジュース　　　　　１０円",
   "ptr": "020c3c1c 020c3c74",
-  "en": "Juice Powder      10 yen"
+  "en": "Juice Powder         ``10 yen"
  },
  {
   "id": "ovl1:020c3f1c",
   "jp": "串カステラ　　　　　　２０円",
   "ptr": "020c3c20 020c3c78",
-  "en": "Castella Stick      20 yen"
+  "en": "Castella Stick         `20 yen"
  },
  {
   "id": "ovl1:020c3f3c",
   "jp": "ラーメンスナック　　　１０円",
   "ptr": "020c3c24 020c3c7c",
-  "en": "Ramen Snack      10 yen"
+  "en": "Ramen Snack         `10 yen"
  },
  {
   "id": "ovl1:020c3f5c",
   "jp": "スティックゼリー　　　２０円",
   "ptr": "020c3c28 020c3c80",
-  "en": "Jelly Stick            20 yen"
+  "en": "Jelly Stick               20 yen"
  },
  {
   "id": "ovl1:020c3f7c",
   "jp": "ソースあられ　　　　　２０円",
   "ptr": "020c3c2c 020c3c84",
-  "en": "Sauce Arare        20 yen"
+  "en": "Sauce Arare           ``20 yen"
  },
  {
   "id": "ovl1:020c3f9c",
   "jp": "コインチョコ　　　　　１０円",
   "ptr": "020c3c30 020c3c88",
-  "en": "Choco Coin        10 yen"
+  "en": "Choco Coin           `10 yen"
  },
  {
   "id": "ovl1:020c3fbc",
   "jp": "？？？？　　　　　　　１０枚",
   "ptr": "020c3c34",
-  "en": "????                   10 medals"
+  "en": "????                      10 medals"
  },
  {
   "id": "ovl1:020c3fdc",
   "jp": "？？？？　　　　　　　３０枚",
   "ptr": "020c3c38",
-  "en": "????                   30 medals"
+  "en": "????                      30 medals"
  },
  {
   "id": "ovl1:020c3ffc",
   "jp": "フルーツガム　　　　　１０円",
   "ptr": "020c3c14 020c3c6c",
-  "en": "Fruit Gum            10 yen"
+  "en": "Fruit Gum               10 yen"
  },
  {
   "id": "ovl1:020c401c",
   "jp": "？？？？　　　　　　１００枚",
   "ptr": "020c3c3c",
-  "en": "????                     100 medals"
+  "en": "????                    100 medals"
  },
  {
   "id": "ovl1:020c403c",
   "jp": "ニオイ消しゴム　　　　１０枚",
   "ptr": "020c3c8c",
-  "en": "Scented Eraser   10 medals"
+  "en": "Scented Eraser      `10 medals"
  },
  {
   "id": "ovl1:020c405c",
   "jp": "ちえの輪　　　　　　　３０枚",
   "ptr": "020c3c90",
-  "en": "Wire Puzzle         30 medals"
+  "en": "Wire Puzzle            ``30 medals"
  },
  {
   "id": "ovl1:020c407c",
   "jp": "チョコボール　　　　　５０円",
   "ptr": "020c3c04 020c3c5c",
-  "en": "Choco Ball          50 yen"
+  "en": "Choco Ball             `50 yen"
  },
  {
   "id": "ovl1:020c409c",
   "jp": "超マシンダン合金　　１００枚",
   "ptr": "020c3c94",
-  "en": "Machindan Alloy    100 medals"
+  "en": "Machindan Alloy   100 medals"
  },
  {
   "id": "ovl1:020c40bc",
   "jp": "めんこ　　　　　　　　３０円",
   "ptr": "020c3be8 020c3c40",
-  "en": "Menko                30 yen"
+  "en": "Menko                   ``30 yen"
  },
  {
   "id": "ovl1:020c40dc",
   "jp": "ブロマイド　　　　　　３０円",
   "ptr": "020c3bec 020c3c44",
-  "en": "Star Photo         30 yen"
+  "en": "Star Photo            ``30 yen"
  },
  {
   "id": "ovl1:020c40fc",
   "jp": "ふ菓子　　　　　　　　１０円",
   "ptr": "020c3bf4 020c3c4c",
-  "en": "Fugashi               10 yen"
+  "en": "Fugashi                  `10 yen"
  },
  {
   "id": "ovl1:020c411c",
   "jp": "スクラッチくじ　　　　１０円",
   "ptr": "020c3bf0 020c3c48",
-  "en": "Scratch Card      10 yen"
+  "en": "Scratch Card         `10 yen"
  },
  {
   "id": "ovl1:020c413c",

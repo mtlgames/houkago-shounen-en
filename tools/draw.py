@@ -428,12 +428,7 @@ class Archive:
                         continue
                     row = one_row(a, e >> 12, p.name, x, y)
                     t8 = a & 15
-                    for flip, v in ((0, t8), (0x400, t8[:, ::-1]), (0x800, t8[::-1]), (0xC00, t8[::-1, ::-1])):
-                        if (v.tobytes(),) in where:
-                            now[y, x] = where[(v.tobytes(),)] | flip | row << 12
-                            break
-                    else:
-                        now[y, x] = place((t8.tobytes(),)) | row << 12
+                    now[y, x] = place((t8.tobytes(),)) | row << 12  # never a mirrored tile: the menus drop the flip bits
             ms[i] = d[:4] + now.tobytes()
         if len(tiles) > 1024:
             raise ValueError(f"{self.name}: member {t} needs {len(tiles)} tiles, the most is 1024")

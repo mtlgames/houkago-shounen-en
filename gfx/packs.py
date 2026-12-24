@@ -113,8 +113,10 @@ def angel(p, ink):
     g = p.pal[p.ix][..., 1]
     letters = np.array(im) & (g > 40) & (g < 205)
     p.put(0, 0, np.broadcast_to(p.pal[yellow].astype(float), (p.h, p.w, 3)), letters)
-    label(p, 59, 98, "Silver" if ink[2] > 60 else "Gold", "helvb8", ink, angle=-18)
-    label(p, 55, 109, "Angel", "helvb8", ink, angle=-18)
+    for s, cx, y in (("Silver" if ink[2] > 60 else "Gold", 60, 91), ("Angel", 56, 101)):
+        m = mask(s, "helvb8", None, 0, False)
+        for c in range(m.shape[1]):  # sheared, not turned: the letters stay whole
+            p.ink(cx - m.shape[1] // 2 + c, y + round((c - m.shape[1] / 2) * 0.3), m[:, c:c + 1], ink)
 
 
 def cabbage(p):

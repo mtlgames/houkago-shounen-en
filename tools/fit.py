@@ -147,6 +147,7 @@ def names_for(script):
             kind = 0 if SUFFIX[s][n] == "-" else int(SUFFIX[s][n])
             said[other] = nick[n] if kind > 3 else longest[n] + end[kind]
     out["plate"] = {**longest, **{k: longest[n] for n, k in enumerate(keys)}}
+    out[None] = {**longest, **{n: out["!おさむ!"][k] for n, k in enumerate(keys)}}  # menus (c*NNc) say names as the hero does
     return out
 
 

@@ -62,6 +62,39 @@ def test_lookup(cpu):
         assert look(cpu, "lookup", c.encode("cp932"))[1] == 12
 
 
+def test_room_name(cpu):
+    """"<name>'s Room" with the longest name a player can type fits the buffers it is copied to (too long hung S_0190)."""
+    for literal in (0x0201B05C, 0x0201DB80, 0x0202BB84):
+        assert int.from_bytes(cpu.mu.mem_read(literal, 4), "little") == cpu.labels["placebuf"]
+    room = next(e["en"] for e in gametext.load()["arm9"] if e["id"] == "arm9:02050d60")
+    assert 7 * 2 + len(latin.encode(room)) + 1 <= cpu.labels["end"] - cpu.labels["placebuf"]
+
+
+def test_blit(cpu):
+    """Letters copied one by one to one address join up; a shadow follows its letter; a new text that starts within 1 px of
+    the last letter's place in the game's 12-px grid is no shadow (the shop: Oh? "Fugashi"?)."""
+    def x_of(cell, x, y=50):
+        look(cpu, "lookup", latin.ENCODE[cell])
+        cpu.mu.mem_write(0x023E0000, (1).to_bytes(4, "little"))  # the canvas
+        for reg, v in ((UC_ARM_REG_R0, x), (UC_ARM_REG_R1, y), (UC_ARM_REG_LR, STOP), (UC_ARM_REG_SP, 0x023E0000)):
+            cpu.mu.reg_write(reg, v)
+        cpu.mu.emu_start(cpu.labels["blit"], 0x02024A98, count=1000)
+        return cpu.mu.reg_read(UC_ARM_REG_R0)
+    w = {c: latin.width(c) for c in ("ga", "sh", '"')}
+    assert x_of("ga", 100) == 100
+    assert x_of("sh", 112) == 100 + w["ga"]
+    assert x_of("sh", 113, 51) == 101 + w["ga"]
+    assert x_of('"', 111) == 111
+    assert x_of("?", 123) == 111 + w['"']
+
+
+def test_shop_question():
+    """The widths that centre the shop's questions are those of the English around the name."""
+    en = {e["id"]: e["en"] for e in gametext.load()["ovl1"]}
+    width = lambda *ids: sum(latin.FONT[c][0] for i in ids for c in en[f"ovl1:{i}"])  # noqa: E731
+    assert engine.ASK == (width("020c413c"), width("020c414c", "020c4158"))
+
+
 def test_nick(cpu):
     mu = cpu.mu
     for k in (1, 3, 16):

@@ -78,3 +78,25 @@
 - [x] ovl1:020bf404 - ちえの輪 - Osamu calls this prize "a wire puzzle" when he gets it (S_0050:644), and the glossary says the same. "Puzzle Ring" sounds like jewelry, next to the real "Bead Ring" and a note about "two tangled rods". - EN: `Wire Puzzle`
 - [x] ovl1:020c405c - ちえの輪 ３０枚 - Same item in the prize list, so it must match the item name. Keep the script's column spacing; both names are 11 letters. - EN: `Wire Puzzle         30 medals`
 - [x] ovl1:020c01a0 - cまゆみcが学校で拾った指輪 - The highlight covers the verb ("Mayumi found") where the Japanese colors only the name, so it looks like a mistake on screen. I avoided a bare `{Mayumi}` because it may be read as a name code. - EN: `{Mayumi's} find from@school. I won it at@rock, paper,@scissors.`
+
+## Phase 8, first visual review of the menus (screens/*)
+- [x] cars, mg: stat label "Hit" broken; cars, menko: help box frame and letters broken: the menus drop the flip bits of a map, so `tools/draw.py` no longer reuses mirrored tiles
+- [x] rare stamp 珍 on caps, sweets, menko and cars (menu and minigames): RARE
+- [x] shop: price column to the px (a backtick is a 1-px space, `tools/latin.py`)
+- [x] shop questions: name and rest put together to the px; the closing quote was taken for a shadow (`blit`). "Short on medals" stays two centred lines, as in the original
+- [x] matches: counter 回 removed
+- [x] key bar: "Info" on the line of its neighbours
+- [x] album: captions with a name were too wide; the width gate now uses the name the hero says (Yocchan)
+- [x] minigame help: headings redrawn in the page's real colours, 操作説明 is "Controls"; a line that ended on a colour code ran on into the next string
+- [x] July calendar: "Move"
+- [x] friend notes: page is 109 px wide, three memos reflowed. The name starts where the original's does
+- [x] items: "Angel" redrawn. 記念切手 is "Souvenir Stamp" in the list: "commemorative" does not fit. Marks on the stamp, book, soda and postcard are no legible characters in the original either: kept (`gfx/keep.tsv`)
+- [x] cards: "You do not have this card yet." and the card names centred
+- [x] class "6-1": the digit is a full-width letter the player types, 12 px wide like the name: kept
+- [x] name entry: "Nickname" fills its plate, readable: kept
+- [x] menko: size mark "Sq."
+- [x] car name "Wagn Crime" (ワグン・クライム, a made-up brand like the others): kept; line breaks of text_02, 17, 19 looked at, fine
+- [x] staff roll: columns of Special Thanks moved apart
+- [x] space game: "10 yen" and "Jupiter" are tight but whole: kept
+- [x] sunset photo: one line
+- [x] radio: long song titles lost their last letters (found with all songs unlocked)

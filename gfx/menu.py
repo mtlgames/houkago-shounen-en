@@ -4,7 +4,7 @@ import numpy as np
 from draw import mask
 
 ROWS = ["menu_icons", "menu_date", "menu_titles", "collection_icons", "match_marks", "menko_sizes", "help_button",
-        "stat_labels", "stat_help"]
+        "stat_labels", "stat_help", "rare_stamp"]
 UNCHANGED = ()
 
 ASOBI, S, M = "main_menu_asobi", "minigame_s_menu", "minigame_m_menu"
@@ -18,7 +18,7 @@ def plate(p, *lines):
     white = base + 1 + int(lum.sum(1).argmax())
     dark = base + 1 + int(lum.sum(1).argmin())
     ys, xs = np.nonzero(((p.ix >> 4) == row) & (p.pal[p.ix].min(2) > 230) & (p.ix > 0))
-    top, high = int(ys.min()), int(ys.max() - ys.min()) + 1
+    top, high = int(ys.min()), max(int(ys.max() - ys.min()) + 1, 9 * len(lines) + 2)
     mid, wide = int(xs.min() + xs.max() + 1) // 2, int(xs.max() - xs.min()) + 1
     wide = max(wide, max(mask(s, "helvb8", None, 0, False).shape[1] for s in lines) + 6)
     pad = -top % 8  # the origin moves with it: same place on screen, and the plate starts on a tile
@@ -31,17 +31,17 @@ def plate(p, *lines):
     p.ix[top + 1:top + high - 1, x:x + wide] = white
     first = top + (high - 9 * len(lines) + 2) // 2 - 1
     for n, s in enumerate(lines):
-        p.text((mid, first + 9 * n), s, "helvb8", dark, anchor="m")
+        p.text((mid, first + 9 * n), s, "helvb8", dark, anchor="m", track=int(len(s) < 6))  # "It" and "Ti" run together
 
 
 def icons(arc):
     a = arc("main_menu_main")
-    words = ["Items", "Collection", "Album", "Friend Notes", "Match Notes", "Time Speed"]
+    words = [["Items"], ["Collection"], ["Album"], ["Friend", "Notes"], ["Match", "Notes"], ["Time", "Speed"]]
     for c in range(12):
         p = a.cell(8, c)
         if c == 9:
             p.ix[:, :50] = 0  # junk tiles left of the icon; the rest is cell 8.8 at another origin
-        plate(p, words[c // 2])
+        plate(p, *words[c // 2])
     a = arc("main_menu_arare")
     words = [["Milk Caps"], ["Menko"], ["Car", "Erasers"], ["Arareya"]]
     for c in range(8):
@@ -83,10 +83,17 @@ def marks(arc):
         p.ix[top + 2:top + 15, 4:27] = p.ix[top + 2:top + 15, 3:4]  # each row's own box color
         p.text((15, top + 4), word, "helvb8", (int(p.ix.max()) >> 4) * 16 + 1, anchor="m")
     for name, member in ((ASOBI, 23), (M, 5)):
-        for c, word in zip(range(48, 52), ["S", "M", "L", "Square"]):
+        for c, word in zip(range(48, 52), ["S", "M", "L", "Sq."]):
             p = arc(name).cell(member, c)
             p.ix[2:16, 5:27] = p.ix[2:16, 4:5]
             p.text((15, 5), word, "helv8", 33, anchor="m")
+
+
+def counters(arc):
+    """The counter word after the numbers of the match notes, part of the page."""
+    for i in (3, 4, 10):
+        for y in (113, 133, 153):
+            arc(ASOBI).map(i).inpaint((78, y, 12, 11), "x")
 
 
 def help_button(arc):
@@ -94,7 +101,28 @@ def help_button(arc):
         p = arc(name).cell(member, c)
         ink = int(p.ix[3:14, 20:].max())
         p.fill((17, 0, p.w - 17, p.h), 0)
-        p.text((20, 3), "Info", "helv", ink)
+        p.text((20, 2), "Info", "helv", ink)
+
+
+RARE = ["##. .#. ##. ###", "#.# #.# #.# #..", "#.# #.# #.# #..", "##. ### ##. ##.", "#.# #.# #.# #..", "#.# #.# #.# #..", "#.# #.# #.# ###"]
+
+
+def rare(arc):
+    """The seal on a rare find, lying flat, lifting and turned over: the letters go only where the original shows its own."""
+    for name, member, cells in (("main_menu_milk", 9, (0, 12, 13)), ("main_menu_arare", 9, (0, 12, 13)), (ASOBI, 15, (51, 50, 49)),
+                                (S, 8, (51, 50, 49)), (ASOBI, 23, (47, 55, 54)), (M, 5, (47, 55, 54))):
+        for c, (cx, cy) in zip(cells, ((14, 11), (13, 11), (9, 7)) if member == 9 else ((18, 15), (18, 15), (18, 15))):
+            p = arc(name).cell(member, c)
+            rgb = p.pal[p.ix].astype(int)
+            red = (rgb[..., 0] > 215) & (rgb[..., 1] < 130) & (p.ix > 0)
+            ink = int(np.bincount(p.ix[red]).argmax())
+            paper = int(p.ix.flat[(rgb.sum(2) * (p.ix > 0)).argmax()])
+            for y in range(max(0, cy - 9), min(p.h, cy + 10)):
+                xs = np.nonzero(red[y])[0]
+                for x in range(max(0, cx - 9), (int(xs.max()) if len(xs) else -1) + 1):
+                    if (x - cx) ** 2 + (y - cy) ** 2 < 74:
+                        j, i = y - cy + 3, x - cx + 7
+                        p.ix[y, x] = ink if 0 <= j < 7 and 0 <= i < 15 and RARE[j][i] == "#" else paper
 
 
 def stat_tabs(arc):
@@ -132,5 +160,5 @@ def stat_help(arc):
 
 
 def draw(arc):
-    for part in (icons, calendar, titles, marks, help_button, stat_tabs, stat_help):
+    for part in (icons, calendar, titles, marks, counters, rare, help_button, stat_tabs, stat_help):
         part(arc)

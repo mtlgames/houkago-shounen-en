@@ -1308,13 +1308,13 @@
   "id": "ovl5:02083168",
   "jp": "めんこがc02高い位置にあるときに離すc14と",
   "ptr": "02081270",
-  "en": "c02Let go while the menko is up highc14"
+  "en": "c02Let go while the menko is up highc14 "
  },
  {
   "id": "ovl5:02083194",
   "jp": "タッチペンをc02スライドさせてから離すc14と",
   "ptr": "02081278",
-  "en": "c02Slide the stylus before you let goc14"
+  "en": "c02Slide the stylus before you let goc14 "
  },
  {
   "id": "ovl5:020831c0",

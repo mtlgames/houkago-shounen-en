@@ -747,7 +747,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "思い切って、両方ってのもいいなぁ～。",
-  "en": "Or why not go all out and have booooth?"
+  "en": "Or why not go all out and have them both?"
  },
  {
   "id": "S_HEvent04:202",
@@ -1865,7 +1865,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "どっちもだといいな～。",
-  "en": "I hope it's booooth."
+  "en": "I hope it's both of them."
  },
  {
   "id": "S_HEvent04:514",

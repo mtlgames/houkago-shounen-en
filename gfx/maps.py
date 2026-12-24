@@ -20,14 +20,14 @@ MAPS = {
         (BLUE, (13, 140, 42, 166), "To the\nRiver", (24, 153))],
     2: [(BLUE, (8, 10, 57, 42), "New\nTown", (31, 25)),
         (RED, (114, 22, 169, 55), "Old Man\nThunder", (141, 38)),
-        (BLUE, (91, 140, 132, 162), "To the Station", (112, 151))],
+        (BLUE, (91, 140, 132, 162), "To the\nStation", (106, 148))],
     3: [(BLUE, (150, 20, 198, 49), "To the\nBack Hill", (182, 35)),
         (BLUE, (8, 132, 71, 157), "To My House", (35, 145)),
-        (BLUE, (174, 134, 250, 172), "To Motomachi\nStreet", (215, 145))],
+        (BLUE, (174, 134, 250, 172), "Motomachi\nStreet", (220, 145))],  # "To" would stand on the bushes; the arrow says it
     4: [(BLUE, (39, 137, 89, 162), "To the\nBack Hill", (64, 151)),
         (BLUE, (195, 118, 254, 153), "To the\nVacant Lot", (224, 135))],
     5: [(BLUE, (13, 29, 61, 58), "To School", (39, 43)),
-        (RED, (153, 37, 208, 58), "Showa Station", (180, 47)),
+        (RED, (153, 37, 208, 58), "Showa\nStation", (180, 45)),
         (BLUE, (175, 139, 242, 160), "To the Shops", (209, 149))],
     6: [(BLUE, (34, 27, 93, 46), "Arareya", (60, 36)),
         (RED, (121, 126, 171, 157), "Secret\nBase", (146, 143))],
@@ -115,7 +115,7 @@ def draw(arc):
         requantize(p, canvas, (np.abs(canvas - before) > 1).any(2))
 
     a = arc("mini_mapSP")
-    for c, lines in [(7, [("I'm", 16, 3), ("here", 16, 11)]), (8, [("Goal", 16, 6)])]:
+    for c, lines in [(7, [("Here", 16, 6)]), (8, [("Goal", 16, 6)])]:
         p = a.cell(2, c)
         face = p.ix[3:18, 4:28]
         face[(face == 65) | (face == 66) | (face == 76) | (face == 77)] = 79

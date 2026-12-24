@@ -65,7 +65,7 @@ def draw(arc):
         if role:
             line(roll, 128, top, f"< {role} >")
         for k, s in enumerate(names, 1):
-            for x, one in zip((128,) if isinstance(s, str) else (74, 182), (s,) if isinstance(s, str) else s):
+            for x, one in zip((128,) if isinstance(s, str) else (69, 187), (s,) if isinstance(s, str) else s):
                 line(roll, x, top + 15 * k, one)
     for n, p in enumerate(blocks):
         if n in (22, 23):

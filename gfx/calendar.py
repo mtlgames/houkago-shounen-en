@@ -21,29 +21,25 @@ def draw(arc):
             p.inpaint((x + 3, 92, 23, 20), axis="x")
             p.text((x + 15, 92), day, SANS, p.near(rgb), size=13, anchor="m", aa=True)
 
-    for tex, word in (("check16", "Sea"), ("check21", "Moving")):
+    for tex, word in (("check16", "Sea"), ("check21", "Move")):  # the screen shows the middle 24 px
         p = arc("event_106b").tex(tex)
         for y in range(21, p.h):
             p.ix[y] = p.ix[y, 0]
         red = p.near((216, 24, 32))
-        p.text((16, 17 if word == "Moving" else 18), word, "helvb8", red, anchor="m")
+        p.text((16, 18), word, "helvb8", red, anchor="m")
 
     photo(arc("event_009").tex("asb_ev009"))
 
 
 def photo(p):
-    """Two 8 px lines in the 17 px white strip under the photo, sheared (not rotated: stays crisp) to its slope."""
+    """One line in the 17 px white strip under the photo, sheared (not rotated: stays crisp) to its slope."""
     def mid(x):
         return round(229 - (x - 70) * 0.115)
 
     for x in range(68, 210):
         p.inpaint((x, mid(x) - 6, 1, 13), axis="y")
     ink = p.near((96, 80, 80))
-    for k, s in enumerate(("Come home now and then to see", "the sunset over Showa-cho.")):
-        m = gfxdraw.mask(s, "helv8", None, 0, False)
-        if "-" in s:  # the font's hyphen is 2 px and touches the "a": a gap before it, and a third pixel
-            w = gfxdraw.mask(s[:s.index("-")], "helv8", None, 0, False).shape[1]
-            m = np.hstack([m[:, :w], 0 * m[:, :1], m[:, w:w + 1], m[:, w:]])
-        x =140 - m.shape[1] // 2
-        for c in range(m.shape[1]):
-            p.ink(x + c, mid(x + c) - 8 + 8 * k, m[:, c:c + 1], ink)
+    m = gfxdraw.mask("Come home for our sunset sometimes", "helv8", None, 0, False)
+    x = 140 - m.shape[1] // 2
+    for c in range(m.shape[1]):
+        p.ink(x + c, mid(x + c) - 5, m[:, c:c + 1], ink)

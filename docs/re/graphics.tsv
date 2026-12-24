@@ -30,7 +30,9 @@ menu_date	ui	main menu date and clock	main_menu_main:cell12	月 火 水 木 金 
 menu_logo_bg	ui	vertical logo on the menu background	main_menu_main:map3 main_menu_arare:map11	放課後少年
 menu_titles	ui	title bars of the menu pages	main_menu_album:cell5 main_menu_arare:cell5 main_menu_asobi:cell15 main_menu_asobi:cell19 main_menu_asobi:cell23 main_menu_asobi:cell27 main_menu_friend:cell5 main_menu_item:cell5 main_menu_milk:cell5 minigame_s_menu:cell8 minigame_m_menu:cell5	アルバム / あられ屋コレクション / スーパーカー消しゴム / レース / すもう / めんこ / 友だちメモ / 持ちもの / 牛乳キャップコレクション
 collection_icons	ui	collection page icons	main_menu_arare:cell16	牛乳キャップ / めんこ / スーパーカー消しゴム / あられ屋
-match_marks	ui	match memo result marks	main_menu_asobi:cell19 main_menu_asobi:cell27	勝ち / 負け / 分け
+match_marks	ui	match memo result marks	main_menu_asobi:cell19 main_menu_asobi:cell27 main_menu_asobi:map3 main_menu_asobi:map4 main_menu_asobi:map10	勝ち / 負け / 分け / 回
+item_marks	ui	item close-ups with letter-like marks	bustup_item_02:map0 bustup_item_14:map0 bustup_item_19:map0	(no legible characters)
+rare_stamp	ui	seal on a rare find	main_menu_milk:cell9 main_menu_arare:cell9 main_menu_asobi:cell15 main_menu_asobi:cell23 minigame_s_menu:cell8 minigame_m_menu:cell5	珍
 menko_sizes	ui	menko size marks	main_menu_asobi:cell23 minigame_m_menu:cell5	小 / 中 / 大 / 角
 help_button	ui	Y button label	main_menu_asobi:cell15 main_menu_asobi:cell23 minigame_m_menu:cell5 minigame_s_menu:cell8	説明
 stat_labels	ui	car and menko stat labels	main_menu_asobi:map0 main_menu_asobi:map7 minigame_s_menu:map0 minigame_s_menu:map3 minigame_m_menu:map0	おもさ / すべり / あたり
@@ -39,7 +41,7 @@ mg_turn	ui	minigame turn banners	minigame:cell5	相手の番です / あなた�
 mg_result	ui	minigame result rows	minigame:cell5	勝ち 回 / 負け 回 / 分け 回
 mg_titles	ui	minigame title bars	minigame:cell28	スーパーカー消しゴム（すもう） / スーパーカー消しゴム（レース） / めんこ
 mg_key_help	ui	minigame key help and tabs	minigame:cell32	ゲーム開始 / マシン選択に戻る / めんこ選択に戻る / 操作説明 / あそびの説明
-mg_help_bg	ui	minigame rules page headings	minigame:map22	ルールなど / 遊び方のコツ
+mg_help_bg	ui	minigame rules page headings	minigame:map22 minigame:map23	ルールなど / 遊び方のコツ / 操作説明
 mg_versus_bg	scene	versus screen background doodles	minigame:map0	勝負 / 正正 tally marks
 shop_ui	ui	shop key help and buttons	shop_sp:cell2	選択 / 買う / やめる / 決定 / 戻る / 交換する
 ending_messages	ui	16 farewell messages beside portraits in the ending	end_ch01:cell2 end_ch02:cell2 end_ch03:cell2 end_ch04:cell2 end_ch05:cell2 end_ch06:cell2 end_ch07:cell2 end_ch08:cell2 end_ch09:cell2 end_ch10:cell2 end_ch11:cell2 end_ch12:cell2 end_ch13:cell2 end_ch14:cell2 end_ch15:cell2 end_ch16:cell2	one farewell per classmate, e.g. キミなら、きっとたくさんお友達ができるわ。先生、また会える日を楽しみにしてるよ。元気でね。
@@ -64,7 +66,7 @@ machine_broken	scene	out-of-order note on the machine	scene_0050a:kosyo	故障�
 shop_street	scene	Motomachi street, day and evening	scene_0080a:asb_mp0080a_bk scene_0080b:asb_mp0080b_bk	太陽貸本 (cut off) / たばこ / 昭和町商店 / 雑貨・日用品 / 竹竹商店 style pole signs
 station_front	scene	station front, day and evening, and its roof overlay	scene_0210a:asb_mp0210a_bk scene_0210a:asb_mp0210a_ft scene_0210b:asb_mp0210b_bk scene_0210b:asb_mp0210b_ft	昭和駅
 farewell_board	scene	classroom blackboard at the farewell party	scene_0140d:mp0140d	元気でね！！
-own_room	scene	protagonist's room wall calligraphy	scene_0030a:asb_mp0030a_bk scene_0030b:asb_mp0030b_bk	火の用心 style and 友達 sheets, 6-8 px high
+own_room	scene	protagonist's room wall calligraphy	scene_0030a:asb_mp0030a_bk scene_0030b:asb_mp0030b_bk scene_0030c:asb_mp0030c_bk	火の用心 style and 友達 sheets, 6-8 px high
 secret_base_sign	scene	carved board at the secret base	scene_0260:kanban	ひみつきち style carving around a face
 road_barrier	scene	construction barrier and wooden barricade	scene_0090:asb_mp0090_gm02 scene_0270b:asb_mp027b_gm02 scene_0280a:asb_mp028a_gm02 scene_0280a:asb_mp028_ob02	工事中 style, 3-5 px high
 moving_boxes	scene	moving boxes	scene_0021a:asb_mp0021_ob01	みかん and print too small to read

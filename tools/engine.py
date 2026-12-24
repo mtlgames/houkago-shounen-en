@@ -29,6 +29,8 @@ lasty: .word 0
 lastw: .word 0
 canvas: .word 0
 off: .word 0          @ px to add to the game's x: what the characters before it on the line saved
+lastg: .word 0        @ its glyph
+curg: .word 0         @ glyph looked up last
 
 @ r1, r2 = lead and trail byte -> r0 glyph (-1: none), r1 width
 index:
@@ -105,6 +107,7 @@ lookup:
   ldrb r2, [r0, #1]
   bl index
   str r1, [r4, #4]
+  str r0, [r4, #36]
   pop {{r4, pc}}
 
 @ in front of the blit: r0 = x, r1 = y, [sp] = canvas. The game steps x by a full cell (12 px, choices 13) for each
@@ -124,8 +127,12 @@ blit:
   bne other
   add ip, r7, #1        @ the same character again: its shadow is drawn at x + 1, y + 1
   cmp ip, #2
-  bhi step
-  ldr ip, [r4, #16]     @ not if it is on another line: some renderers copy each character to the same address
+  bhi step              @ not if it is another one or on another line: some renderers copy each character to the same address
+  ldr r6, [r4, #36]
+  ldr ip, [r4, #32]
+  cmp r6, ip
+  bne fresh
+  ldr ip, [r4, #16]
   sub ip, r1, ip
   add ip, ip, #1
   cmp ip, #2
@@ -162,6 +169,8 @@ fresh:
   mov r6, #0
 store:
   str r6, [r4, #28]
+  ldr r6, [r4, #36]
+  str r6, [r4, #32]
   str r5, [r4, #8]
   str r0, [r4, #12]
   str r1, [r4, #16]
@@ -390,11 +399,12 @@ nick:
   movne r1, r2
   b #{0x02041598}
 linebuf:
-""" + "  .word 0\n" * 16 + "end:\n"
+""" + "  .word 0\n" * 16 + "placebuf:\n" + "  .word 0\n" * 6 + "end:\n"  # placebuf: as long as the stack copy it is filled from
 
 ROWS, ROW = 0x128, 42  # the six names a menu list shows: offset in its struct (they were at 0x18, 18 bytes each), bytes each
 SHOWN = ROWS + 6 * ROW  # in the same struct: 256 bytes, a copy of the description or memo shown (was at 0x84, 164 bytes)
 STRLEN = "bl #0x20414b4"
+ASK = 61, 37  # px of ", is it, dearie?" and of 'Oh? "' + '"?', the shop's questions around a name (tests/test_engine.py)
 # {module: {address: (instruction there, the one that replaces it)}}. "b"/"bl" with a name goes to that hook.
 SITES = {
     "arm9": {
@@ -406,8 +416,11 @@ SITES = {
         0x020264B0: ("cmp r7, #0xf4", "cmp r7, #0x1a0"),  # 18 characters at most: 32
         0x02026554: ("mov r1, #0xd", "mov r1, #1"),
         # place name
-        0x0202BA9C: (STRLEN, "bl bytes6"),
-        0x0202BB18: (STRLEN, "bl bytes6"),
+        **{a: (STRLEN, "bl pixels") for a in (0x0202BA9C, 0x0202BB18)},  # centred to the px, not in steps of 6
+        **{a: ("rsb r0, r0, #0x14", "rsb r0, r0, #0x78") for a in (0x0202BAA0, 0x0202BB1C)},
+        **{a: ("mov r2, #6", "mov r2, #1") for a in (0x0202BACC, 0x0202BB5C)},
+        # its buffer: 21 bytes and then a field whose loss hangs the game; a 7-letter name and "'s Room" are 22 and a NUL
+        **{a: ("word 0x02070C22", "word placebuf") for a in (0x0201B05C, 0x0201DB80, 0x0202BB84)},
     },
     1: {
         0x02084268: ("mov r0, #0xc", "mov r0, #1"),  # x of a column: columns are px now
@@ -440,8 +453,13 @@ SITES = {
         0x0209AA90: ("bl #0x2041598", "bl nick"),
         # menus that centre a text or put the next one behind it
         **{a: (STRLEN, "bl bytes6") for a in (
-            0x020A4B64, 0x020A4BEC, 0x020A4C6C, 0x020A4CD4, 0x020A4D4C, 0x020A4DA4, 0x020A4E1C, 0x020A4EC4, 0x020A4F80,
-            0x020A503C, 0x020A50F4, 0x020A5164, 0x020AAD70)},
+            0x020A4DA4, 0x020A4E1C, 0x020A4EC4, 0x020A4F80, 0x020A503C, 0x020A50F4, 0x020A5164, 0x020AAD70)},
+        # the shop's two questions with a name in them: centred and put together to the px. ASK = px of the rest of each.
+        **{a: (STRLEN, "bl pixels") for a in (0x020A4B64, 0x020A4BEC, 0x020A4C6C, 0x020A4CD4, 0x020A4D4C)},
+        0x020A4B68: ("add r0, r0, #0xe", f"add r0, r0, #{ASK[0]}"),
+        0x020A4C70: ("add r0, r0, #0xa", f"add r0, r0, #{ASK[1]}"),
+        **{a: ("rsb r0, r0, #0x20", "rsb r0, r0, #0xc0") for a in (0x020A4B6C, 0x020A4C74)},
+        **{a: ("mov r0, #6", "mov r0, #1") for a in (0x020A4B80, 0x020A4BF8, 0x020A4C88, 0x020A4CE0, 0x020A4D58)},
         # menu lists: six name slots of 17 letters and a NUL ran into each other. New ones behind the struct.
         0x0208EA48: ("word 0x126", f"word {SHOWN + 256}"),
         **{a: ("add r0, r0, #0x84", f"add r0, r0, #{SHOWN}") for a in (0x02096988, 0x02096B1C, 0x02097168)},
@@ -458,7 +476,7 @@ SITES = {
         **{a: ("add ip, r3, #0x18", f"add ip, r3, #{ROWS}") for a in (0x0209475C, 0x020976C8)},
         **{a + 4: ("mov r3, #0x12", f"mov r3, #{ROW}") for a in (0x0209475C, 0x020976C8)},
         0x020964C4: ("bgt #0x2096578", "nop"),  # no more than 11 characters from x = 126
-        0x020A8370: ("cmp r0, #0x100", "cmp r0, #0x200"),  # shop rows ended at 12 px a character
+        **{a: ("cmp r0, #0x100", "cmp r0, #0x200") for a in (0x020A8370, 0x020AAE0C)},  # shop rows, song titles: ended at 12 px a character
         # descriptions: characters a line (0x0209A964, by page). English breaks its lines itself, with @.
         **{a: ("mov r0, #7", "mov r0, #16") for a in (0x0209A9A0, 0x0209A9A8, 0x0209A9B0, 0x0209A9C0, 0x0209A9C8)},
         0x0209A9B8: ("mov r0, #8", "mov r0, #16"),
@@ -487,6 +505,9 @@ SITES = {
         0x02078814: ("add r0, sp, #0x14", "b #0x207891c"),
         0x02078940: ("add r3, sp, #4", "bl line_r3"),
         0x020783E0: ("cmp r5, #0xb", "cmp r5, #30"),  # reward card: characters a line
+        0x0207825C: ("bl #0x2043904", "bl pixels"),  # its name, centred to the px
+        0x02078264: ("rsb r1, r0, #0xb", "rsb r1, r0, #0x42"),
+        0x02078268: ("mov r0, #6", "mov r0, #1"),
         # name and nickname: full-width letters in the grid, start on the tab with A-Z (2), not hiragana (0)
         0x02077504: ("bl #0x20247f8", "bl raw"),
         0x0207D98C: ("mov r0, #0", "mov r0, #2"),
@@ -533,7 +554,7 @@ def word(text, at, labels):
     """An instruction, or "word N", as a 32-bit number."""
     op, _, arg = text.partition(" ")
     if op == "word":
-        return int(arg, 0)
+        return labels[arg] if arg in labels else int(arg, 0)
     if arg in labels:
         text = f"{op} #{labels[arg]}"
     raw = Ks(KS_ARCH_ARM, KS_MODE_ARM).asm(text, at)[0]
