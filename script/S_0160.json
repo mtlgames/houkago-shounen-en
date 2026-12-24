@@ -697,7 +697,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "…そ、そうだ。",
-  "en": "...Oh, th-that's right."
+  "en": "...Oh, th-that reminds me."
  },
  {
   "id": "S_0160:188",
@@ -1094,7 +1094,7 @@
   "jp": "うん…",
   "ptr": "4126",
   "same": "S_0000:172",
-  "en": ""
+  "en": "Um..."
  },
  {
   "id": "S_0160:268",
@@ -1866,7 +1866,7 @@
   "box": "say",
   "speaker": "!いく!",
   "jp": "…きっと寂しくないんだって。",
-  "en": "...it won't be lonely, he said."
+  "en": "...you won't be lonely, he said."
  },
  {
   "id": "S_0160:478",

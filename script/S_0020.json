@@ -386,7 +386,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "別に～。ヒマだから。",
-  "en": "Nothiiing. I'm bored."
+  "en": "Nothiiing. Mayu's bored."
  },
  {
   "id": "S_0020:100",
@@ -1293,14 +1293,14 @@
   "box": "say",
   "speaker": "時報",
   "jp": "ただいまより、!時!時ちょうどを\\nお知らせします。",
-  "en": "At the tone, the time will be exactly !時! o'clock."
+  "en": "At the tone, the time will be !時!:00 exactly."
  },
  {
   "id": "S_0020:348",
   "box": "say",
   "speaker": "時報",
   "jp": "ただいまより、!時!時!分!分を\\nお知らせします。",
-  "en": "At the tone, the time will be\\n!時! o'clock and !分! minutes."
+  "en": "At the tone, the time will be !時!:!分!."
  },
  {
   "id": "S_0020:350",

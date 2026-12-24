@@ -2741,7 +2741,7 @@
   "jp": "うん…",
   "ptr": "5e99",
   "same": "S_0000:172",
-  "en": ""
+  "en": "Um..."
  },
  {
   "id": "S_0260:738",
@@ -2777,7 +2777,7 @@
   "speaker": "!おさむ!",
   "jp": "大丈夫だから、気にしないで。",
   "same": "S_0050:420",
-  "en": ""
+  "en": "I'm okay, so don't worry."
  },
  {
   "id": "S_0260:748",
@@ -2792,7 +2792,7 @@
   "speaker": "!おさむ!",
   "jp": "ほっといてよ…",
   "same": "S_0050:426",
-  "en": ""
+  "en": "Leave me alone..."
  },
  {
   "id": "S_0260:752",
@@ -2823,7 +2823,7 @@
   "jp": "うん…",
   "ptr": "5f8f",
   "same": "S_0000:172",
-  "en": ""
+  "en": "Um..."
  },
  {
   "id": "S_0260:756",
@@ -2867,7 +2867,7 @@
   "speaker": "!おさむ!",
   "jp": "大丈夫だから、気にしないで。",
   "same": "S_0050:420",
-  "en": ""
+  "en": "I'm okay, so don't worry."
  },
  {
   "id": "S_0260:768",
@@ -2897,7 +2897,7 @@
   "speaker": "!おさむ!",
   "jp": "ほっといてよ…",
   "same": "S_0050:426",
-  "en": ""
+  "en": "Leave me alone..."
  },
  {
   "id": "S_0260:776",
@@ -2928,7 +2928,7 @@
   "jp": "うん…",
   "ptr": "60a9",
   "same": "S_0000:172",
-  "en": ""
+  "en": "Um..."
  },
  {
   "id": "S_0260:780",
@@ -2958,7 +2958,7 @@
   "speaker": "!おさむ!",
   "jp": "大丈夫だから、気にしないで。",
   "same": "S_0050:420",
-  "en": ""
+  "en": "I'm okay, so don't worry."
  },
  {
   "id": "S_0260:788",
@@ -2973,7 +2973,7 @@
   "speaker": "!おさむ!",
   "jp": "ほっといてよ…",
   "same": "S_0050:426",
-  "en": ""
+  "en": "Leave me alone..."
  },
  {
   "id": "S_0260:792",
@@ -4462,7 +4462,7 @@
   "box": "place",
   "jp": "階段",
   "ptr": "876d",
-  "en": "Stairs"
+  "en": "Steps"
  },
  {
   "id": "S_0260:1200",
@@ -5795,7 +5795,7 @@
   "box": "say",
   "speaker": "ラジオ",
   "jp": "お姉さんも、お兄さんも\\nみんなで一緒に歌ってみよう！",
-  "en": "Big sisters and big brothers too,\\nlet's all sing along together!"
+  "en": "Young ladies and young fellas too,\\nlet's all sing along together!"
  },
  {
   "id": "S_0260:1570",

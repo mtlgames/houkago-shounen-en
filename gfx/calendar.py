@@ -44,8 +44,9 @@ def photo(p):
         t = (x - 65) / 148
         p.put(x, mid(x) - 6, np.broadcast_to(left * (1 - t) + right * t, (13, 1, 3)), np.ones((13, 1), bool))
     ink = p.near((96, 80, 80))
-    m = gfxdraw.mask("Come home for our sunset sometimes", "helv8", None, 0, False)
-    x = 140 - m.shape[1] // 2
+    m = np.hstack([np.pad(gfxdraw.mask(w + " ", "helv8", None, 0, False), ((0, 0), (0, 1)))  # word gaps 1 px wider: the slope eats them
+                   for w in "Come home to our sunset now and then".split()])
+    x = 144 - m.shape[1] // 2
     edges = np.flatnonzero(np.diff(np.pad(m.any(0), 1).astype(int)))
     for a, b in edges.reshape(-1, 2):  # a letter's first and end column
         p.ink(x + a, mid(x + (a + b) // 2) - 5, m[:, a:b], ink)

@@ -618,7 +618,7 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "結果は…!wa060　　　文房具です！",
-  "en": "And the result is...!wa060   school supplies!"
+  "en": "And the result is...!wa060 school supplies!"
  },
  {
   "id": "S_0140_e01:156",
@@ -762,7 +762,7 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "結果は…!wa060　　　オモチャです！",
-  "en": "And the result is...!wa060   toys!"
+  "en": "And the result is...!wa060 toys!"
  },
  {
   "id": "S_0140_e01:196",
@@ -1601,7 +1601,7 @@
   "box": "say",
   "speaker": "!井上先生!",
   "jp": "…はい、というわけで\\n手を上げた人が多かったみたいね。",
-  "en": "...Well, there you have it.\\nIt looks like most hands went up."
+  "en": "...Well, there you have it.\\nIt looks like most of you raised your hands."
  },
  {
   "id": "S_0140_e01:428",

@@ -669,7 +669,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "え～！　お父さんに！？",
-  "en": "Whaaat!? Like Dad!?"
+  "en": "Whaaat!? Like Daddy!?"
  },
  {
   "id": "S_0020_e01:180",
@@ -782,7 +782,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "ねえ、お父さん。変だよね～？",
-  "en": "Hey, Dad! It's weird, isn't it?"
+  "en": "Hey, Daddy! It's weird, isn't it?"
  },
  {
   "id": "S_0020_e01:212",
@@ -2483,7 +2483,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "いただきます！",
-  "en": "Let's eat!"
+  "en": "Let's dig in!"
  },
  {
   "id": "S_0020_e01:690",
@@ -2567,7 +2567,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お父さん。テレビの見すぎ～。",
-  "en": "Dad, you watch too much TV."
+  "en": "Daddy, you watch too much TV."
  },
  {
   "id": "S_0020_e01:714",
@@ -2631,7 +2631,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "もう、お父さん、テレビの見すぎ～！",
-  "en": "Geez, Dad, you watch too much TV!"
+  "en": "Geez, Daddy, you watch too much TV!"
  },
  {
   "id": "S_0020_e01:732",

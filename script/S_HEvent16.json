@@ -1043,7 +1043,7 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "…まぁいいわ。\\n次からは、ちゃんと声かけてよね。",
-  "en": "...Very well. In future, kindly announce yourself."
+  "en": "...Very well. In the future,\\nkindly announce yourself."
  },
  {
   "id": "S_HEvent16:272",
@@ -1064,7 +1064,7 @@
   "box": "say",
   "speaker": "!まこと!",
   "jp": "次からは、ちゃんと声かけてよね。",
-  "en": "In future, kindly announce yourself."
+  "en": "In the future, kindly announce yourself."
  },
  {
   "id": "S_HEvent16:278",

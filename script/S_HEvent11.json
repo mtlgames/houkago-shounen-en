@@ -380,7 +380,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お母さんは、危ないから\\n行っちゃダメって言うけど…",
-  "en": "Mom says it's dangerous and\\nwe're not allowed to go, but..."
+  "en": "Mommy says it's dangerous and\\nwe're not allowed to go, but..."
  },
  {
   "id": "S_HEvent11:98",
@@ -481,7 +481,7 @@
   "speaker": "!まゆみ!",
   "jp": "別に～。ヒマだから。",
   "same": "S_0020:98",
-  "en": ""
+  "en": "Nothiiing. Mayu's bored."
  },
  {
   "id": "S_HEvent11:126",
@@ -699,7 +699,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "交換してくれたらいいのにな～。",
-  "en": "I wish they'd let us trade."
+  "en": "Mayu wishes they'd let us trade."
  },
  {
   "id": "S_HEvent11:178",
@@ -884,7 +884,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "カセットに録音しとこうかな…",
-  "en": "Maybe I'll record it on a tape..."
+  "en": "Maybe Mayu will record it on a tape..."
  },
  {
   "id": "S_HEvent11:230",
@@ -906,7 +906,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お父さんもお母さんもキライだもん…",
-  "en": "Mayu hates Dad, and Mom, too..."
+  "en": "Mayu hates Daddy and Mommy..."
  },
  {
   "id": "S_HEvent11:236",
@@ -1393,7 +1393,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うふふ…　楽しみ～。",
-  "en": "Hee hee... I can't wait!"
+  "en": "Hee hee... Mayu can't wait!"
  },
  {
   "id": "S_HEvent11:374",
@@ -1464,7 +1464,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "でも、言ったらお父さんとお母さん…\\n困らせちゃうから…",
-  "en": "But if Mayu says so, it'll make things hard...\\nfor Dad and Mom..."
+  "en": "But if Mayu says so, it'll make things hard...\\nfor Daddy and Mommy..."
  },
  {
   "id": "S_HEvent11:394",

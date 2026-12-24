@@ -417,7 +417,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お母さんに\\n猫ちゃんのこと話してみようよ～。",
-  "en": "Let's go talk to Mom about the kitty, pleeease!"
+  "en": "Let's go talk to Mommy\\nabout the kitty, pleeease!"
  },
  {
   "id": "S_0000:122",
@@ -571,7 +571,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "早く帰って、お母さんに\\n猫ちゃんのこと話してみようよ～。",
-  "en": "Let's hurry home and talk to\\nMom about the kitty, pleeease!"
+  "en": "Let's hurry home and talk to\\nMommy about the kitty, pleeease!"
  },
  {
   "id": "S_0000:166",
@@ -628,7 +628,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "うん、だってうちはお父さんも\\nお母さんも、動物好きでしょ？",
-  "en": "Yeah! 'Cause Mom and Dad\\nboth like animals, don't they?"
+  "en": "Yeah! 'Cause Mommy and Daddy\\nboth like animals, don't they?"
  },
  {
   "id": "S_0000:182",

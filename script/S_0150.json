@@ -954,7 +954,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "この!co13マスコット人形!co15\\n!co11!たけし!!co15が入れたんでしょ？",
-  "en": "!co11!たけし!!co15, you put this !co13mascot\\ndoll!co15 in there, didn't you?"
+  "en": "!co11!たけし!!co15, you put this !co13mascot\\ndoll!co15 in my shoe locker, didn't you?"
  },
  {
   "id": "S_0150:248",
@@ -2502,7 +2502,7 @@
   "box": "say",
   "speaker": "!かずゆき!",
   "jp": "そうそう、朝からずっと「秘密～」\\nって、一体何を見つけたんだよ？",
-  "en": "Yeah! \"It's a secret!\" all day long since\\nthis morning... What'd you find already?"
+  "en": "Yeah! All day it's been \"It's a secret!\"\\nSo what the heck did ya find?"
  },
  {
   "id": "S_0150:686",
@@ -2939,7 +2939,7 @@
   "jp": "うん…",
   "ptr": "7ce3",
   "same": "S_0000:172",
-  "en": ""
+  "en": "Um..."
  },
  {
   "id": "S_0150:798",
@@ -3015,7 +3015,7 @@
   "jp": "うん…",
   "ptr": "7dac",
   "same": "S_0000:172",
-  "en": ""
+  "en": "Um..."
  },
  {
   "id": "S_0150:814",

@@ -639,7 +639,7 @@
   "box": "say",
   "speaker": "!はるみ!",
   "jp": "ふふふ、♪い～けないんだ\\n!co11!おさむ!!co15。",
-  "en": "Hee hee hee, ♪ Ooooh,\\nI'm telling, !co11!おさむ!!co15!"
+  "en": "Hee hee hee ♪ Ooooh,\\nI'm telling, !co11!おさむ!!co15!"
  },
  {
   "id": "S_geko:138",
@@ -1974,7 +1974,7 @@
   "box": "say",
   "speaker": "!せつこ!",
   "jp": "じゃあ、また明日ね！　グッバイ！",
-  "en": "Okay, see ya tomorrow! Bye-bye, baby!"
+  "en": "Okay, see ya tomorrow! Goodbyyye!"
  },
  {
   "id": "S_geko:432",
@@ -2026,7 +2026,7 @@
   "box": "say",
   "speaker": "!みよ!",
   "jp": "「レッスン」ね。",
-  "en": "They're called \"lessons,\" silly."
+  "en": "It's \"lessons,\" not \"practice,\" silly."
  },
  {
   "id": "S_geko:446",

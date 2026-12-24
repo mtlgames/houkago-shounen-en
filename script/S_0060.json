@@ -487,42 +487,42 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!sp00グ!wa020リ!wa020ン!wa020ピ!wa020ー!wa020ス",
-  "en": "!sp00R!wa020A!wa020I!wa020S!wa020I!wa020N"
+  "en": "!sp00R-!wa020A-!wa020I-!wa020S-!wa020I-!wa020N"
  },
  {
   "id": "S_0060:122",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!sp00チ!wa020ヨ!wa020コ!wa020レ!wa020イ!wa020ト",
-  "en": "!sp00S!wa020U!wa020N!wa020D!wa020A!wa020E"
+  "en": "!sp00S-!wa020U-!wa020N-!wa020D-!wa020A-!wa020E"
  },
  {
   "id": "S_0060:124",
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "!sp00パ!wa020イ!wa020ナ!wa020ツ!wa020プ!wa020ル",
-  "en": "!sp00P!wa020E!wa020A!wa020N!wa020U!wa020T"
+  "en": "!sp00P-!wa020E-!wa020A-!wa020N-!wa020U-!wa020T"
  },
  {
   "id": "S_0060:126",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!sp00グ!wa020リ!wa020ン!wa020ピ!wa020ー!wa020ス",
-  "en": "!sp00R!wa020A!wa020I!wa020S!wa020I!wa020N"
+  "en": "!sp00R-!wa020A-!wa020I-!wa020S-!wa020I-!wa020N"
  },
  {
   "id": "S_0060:128",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!sp00チ!wa020ヨ!wa020コ!wa020レ!wa020イ!wa020ト",
-  "en": "!sp00S!wa020U!wa020N!wa020D!wa020A!wa020E"
+  "en": "!sp00S-!wa020U-!wa020N-!wa020D-!wa020A-!wa020E"
  },
  {
   "id": "S_0060:130",
   "box": "say",
   "speaker": "!みよ!",
   "jp": "!sp00パ!wa020イ!wa020ナ!wa020ツ!wa020プ!wa020ル",
-  "en": "!sp00P!wa020E!wa020A!wa020N!wa020U!wa020T"
+  "en": "!sp00P-!wa020E-!wa020A-!wa020N-!wa020U-!wa020T"
  },
  {
   "id": "S_0060:132",

@@ -19,7 +19,7 @@ MAPS = {
         (RED, (147, 117, 191, 136), "My House", (169, 126)),
         (BLUE, (13, 140, 42, 166), "To the\nRiver", (24, 153))],
     2: [(BLUE, (8, 10, 57, 42), "New\nTown", (31, 25)),
-        (RED, (114, 22, 169, 55), "Old Man\nThunder", (141, 38)),
+        (RED, (114, 22, 169, 55), "Old Man\nThunder", (154, 37)),  # clear of the bubble at the lot
         (BLUE, (91, 140, 132, 162), "To the\nStation", (106, 148))],
     3: [(BLUE, (150, 20, 198, 49), "To the\nBack Hill", (182, 35)),
         (BLUE, (8, 132, 71, 157), "To My House", (35, 145)),
@@ -27,7 +27,7 @@ MAPS = {
     4: [(BLUE, (39, 137, 89, 162), "To the\nBack Hill", (64, 151)),
         (BLUE, (195, 118, 254, 153), "To the\nVacant Lot", (224, 135))],
     5: [(BLUE, (13, 29, 61, 58), "To School", (39, 43)),
-        (RED, (153, 37, 208, 58), "Showa\nStation", (180, 45)),
+        (RED, (153, 37, 208, 58), "Showa\nStation", (173, 45)),
         (BLUE, (175, 139, 242, 160), "To the Shops", (209, 149))],
     6: [(BLUE, (34, 27, 93, 46), "Arareya", (60, 36)),
         (RED, (121, 126, 171, 157), "Secret\nBase", (146, 143))],
@@ -51,10 +51,10 @@ def dilate(a, n):
     return a
 
 
-def holes(rgb, color, box):
+def holes(rgb, color, box, red):
     """The pixels of one Japanese label: its ink and the pale rim around it."""
     r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
-    ink = (b > r + 5) & (b >= g - 10) if color == BLUE else (r > g + 30) & (r > b + 25)
+    ink = (b > r + 5) & (b >= g - 10) if color == BLUE else (r > g + red) & (r > b + 25)
     x0, y0, x1, y1 = box
     inside = np.zeros_like(ink)
     inside[y0:y1, x0:x1] = True
@@ -108,7 +108,10 @@ def draw(arc):
             keep[y0:y1, x0:x1] = True
         before = canvas.copy()
         for color, box, _, _ in labels:
-            diffuse(canvas, holes(before.astype(int), color, box))
+            hole = holes(before.astype(int), color, box, 80 if n == 5 else 30)  # the roof beside the station's label is brown
+            diffuse(canvas, hole)
+            if color == RED and n in (2, 5):  # and would smear in, as the red roofs under "Thunder" do
+                canvas[hole] = np.maximum(canvas[hole], (238, 236, 200))
         canvas[keep] = before[keep]  # arrows were filled too, so their ink did not bleed into the ground
         for color, _, word, (cx, cy) in labels:
             letters(canvas, word, cx, cy, color)

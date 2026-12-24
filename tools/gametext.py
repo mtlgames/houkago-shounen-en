@@ -461,6 +461,13 @@ def load():
             e["en"] = re.sub(r", \.\.\.(?=\S)", "... ", e["en"])
         if "★" in e.get("en", ""):  # our letters are narrow: without a space the star touches the last one
             e["en"] = re.sub(r"(?<=\S)★", " ★", e["en"])
+        e["en"] = re.sub(r'(?<=\w)"([.,])(?!\.)', r'\1"', e["en"])  # American: "Macho Max."
+        if e.get("box", "speaker") != "speaker":
+            en = re.sub(r"\.\.\. \.\.\.(?=[^ .])", "... ", e["en"])  # …⏎… joined on one line: one run
+            en = re.sub(r"^\.\.\. +(?=\S)", "...", en)  # a line opens "...Yes"
+            en = re.sub(r" ((?:!wa\d+)+) ", r" \1", en)  # a space on each side of a pause shows as two
+            en = re.sub(r"(?<=[fTV])'", "`'", en)  # f' T' V' touch: 1 px between
+            e["en"] = re.sub(r'(?<!!)\?!(?=$|[ "\\)])', "!?", en)  # not the "!" of a code: "Hm?!wa030"
     return script
 
 

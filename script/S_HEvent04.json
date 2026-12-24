@@ -1195,7 +1195,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "!co11!まこと!!co15って、こわい話\\nいろいろ知ってるなぁ…",
-  "en": "!co11!まこと!!co15\\nsure knows a lot of scary stories..."
+  "en": "!co11!まこと!!co15 sure knows\\na lot of scary stories..."
  },
  {
   "id": "S_HEvent04:326",
@@ -1865,7 +1865,7 @@
   "box": "say",
   "speaker": "!よしお!",
   "jp": "どっちもだといいな～。",
-  "en": "I hope it's both of them."
+  "en": "I sure hope it's both..."
  },
  {
   "id": "S_HEvent04:514",

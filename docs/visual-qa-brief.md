@@ -48,6 +48,18 @@ Standing non-bugs, `ok`:
 - text sheets set no game counters: a number that is 0 or empty there ("the 0 of us") is the tour's, not the game's;
 - a term or name broken over two lines of a dialogue box, and a name that follows a color code with its "...";
 - the green edit cursor of the class field to the right of its digit; word gaps of 3 px, the font's normal space, also after f and T;
+- a row of more than six dots, or dots before a word: each "..." comes after its own pause, as in the original;
+- centred headings of posters and tips ("About Saving") up to 10 px left of the box's middle: the original's are too;
+- plates with code names (`NSD_BUP_..`): keys in the script, never shown in the game;
+- a name in white where the original does not color it; "Kitten" is the cat's name until the player gives one;
+- Setsuko's broken polite speech ("if you'd be so kindly"); a choice with a typed or picked word in it a few px off centre;
+- S_mg_start: the choices under a line can be left from the line before; Win/Loss/Draw have no count until a match is played (the
+  original's box there is the counter word 回); the tabs beside a car's or menko's text card are half covered by it;
+- a line of a friend note, caption or description that breaks though one more word would seem to fit: the game's buffer holds 12
+  pairs of letters a line; the odd single word on a last line there;
+- "Nagano-ken", "Yamagata-ken" in the quiz: the trick question asks for the largest "-ken", which Hokkaido is not;
+- the tail of an "a" before a period ("sea.") can look like two dots;
+- a tile with no place plate, no choices' question or an empty plate: the tour shot it while the box was still opening;
 - the tiny print on the black band of the Choco Ball box: unreadable in the original too;
 - the item list's "Commem. Stamp" (98 px of room; "commemorative stamp" in dialogue);
 - honorifics (-san, -kun, -chan) and Sensei stay; given name first.

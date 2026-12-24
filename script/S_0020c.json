@@ -583,7 +583,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お父さん、そんなに\\nカッコよかったのかなあ…？",
-  "en": "Was Dad really that handsome...?"
+  "en": "Was Daddy really that handsome...?"
  },
  {
   "id": "S_0020c:156",
@@ -1601,7 +1601,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "なぁ、母さん？",
-  "en": "Isn't it, Mom?"
+  "en": "Right, Mom?"
  },
  {
   "id": "S_0020c:444",
@@ -2259,7 +2259,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "あ、お母さんの分が…\\n１個しかなかったんだ…",
-  "en": "Oh... So there was only one left for Mom..."
+  "en": "Oh... So there was only one left for Mommy..."
  },
  {
   "id": "S_0020c:632",
@@ -3758,7 +3758,7 @@
   "box": "say",
   "speaker": "!おさむ!",
   "jp": "………\\n（…やっぱり、ダメか…）",
-  "en": "......... (...I knew she'd say no...)"
+  "en": "(...I knew she'd say no...)"
  },
  {
   "id": "S_0020c:1056",
@@ -7140,7 +7140,7 @@
   "box": "say",
   "speaker": "!お父さん!",
   "jp": "ああ…、オレたちもそうだけど。\\n子供たちにしても、…同じだよ。",
-  "en": "No... Not you and me.\\nAnd for the kids... it'll be the same."
+  "en": "No... You and I never will.\\nAnd for the kids... it'll be the same."
  },
  {
   "id": "S_0020c:1944",
@@ -7359,7 +7359,7 @@
   "speaker": "!おさむ!",
   "jp": "えっ…",
   "same": "S_0020_e01:154",
-  "en": ""
+  "en": "He did...?"
  },
  {
   "id": "S_0020c:2006",

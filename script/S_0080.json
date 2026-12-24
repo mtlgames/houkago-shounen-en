@@ -1841,7 +1841,7 @@
   "jp": "うん…",
   "ptr": "49dc",
   "same": "S_0000:172",
-  "en": ""
+  "en": "Um..."
  },
  {
   "id": "S_0080:484",
@@ -2772,7 +2772,7 @@
   "box": "say",
   "speaker": "!かおる!",
   "jp": "１回、友だちになったらさぁ…\\nもう、ずーっとずっと友だちなんだよ。",
-  "en": "Once you're friends with somebody...\\nyou're friends for ever and ever."
+  "en": "Once you're friends with somebody...\\nyou're friends forever and ever."
  },
  {
   "id": "S_0080:746",

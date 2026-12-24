@@ -592,7 +592,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "この子のこと、お母さんたちには\\nナイショにしてて！",
-  "en": "Don't tell Mom and Dad about the kitty!"
+  "en": "Don't tell Mommy and Daddy\\nabout the kitty!"
  },
  {
   "id": "S_0071:158",
@@ -1723,7 +1723,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "そうよ、そうしよ！\\nお父さんもお母さんも、動物好きだし。",
-  "en": "Yeah, let's do it!\\nDad and Mom both like animals."
+  "en": "Yeah, let's do it!\\nDaddy and Mommy both like animals."
  },
  {
   "id": "S_0071:468",
@@ -1873,7 +1873,7 @@
   "box": "say",
   "speaker": "!まゆみ!",
   "jp": "お母さんたち、猫ちゃん飼っても\\nいいって言うよね？",
-  "en": "Mom and Dad are gonna say\\nwe can keep the kitty, right?"
+  "en": "Mommy and Daddy are gonna say\\nwe can keep the kitty, right?"
  },
  {
   "id": "S_0071:510",

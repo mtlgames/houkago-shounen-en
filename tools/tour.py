@@ -7,8 +7,8 @@
 
 Runs land in work/qa/cover/text/<script>/. Screens that are no story text: tools/screens.py.
 """
+import functools
 import hashlib
-import json
 import os
 import re
 import sys
@@ -43,8 +43,15 @@ def scripts():
     return [p.stem for p in sorted((ROOT / "script").glob("S_*.json"))]
 
 
+@functools.cache
+def every():
+    return gametext.load()
+
+
 def english(name):
-    return {e["id"]: e["en"] or e.get("same", "") for e in json.loads((ROOT / "script" / f"{name}.json").read_text(encoding="utf-8"))}
+    """What the build shows, repeats and central rules included: a block is skipped on this."""
+    en = {e["id"]: e["en"] for es in every().values() for e in es}
+    return {e["id"]: e["en"] or en.get(e.get("same"), "") for e in every()[name]}
 
 
 def blocks(name):
